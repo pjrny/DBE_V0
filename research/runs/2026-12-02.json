@@ -1,0 +1,440 @@
+{
+  "id": "run-2026-12-02-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-02T09:30:12-06:00",
+  "finishedAt": "2026-12-02T09:50:50-06:00",
+  "windowStart": "2026-11-25",
+  "windowEnd": "2026-12-02",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 15,
+      "new": 15,
+      "ms": 0,
+      "error": "The fifteen run-2026-11-25 carry-over ids, oldest first. All fifteen resolved. All fifteen are v1."
+    },
+    {
+      "id": "arxiv-ingest-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 7,
+      "returned": 45,
+      "new": null,
+      "ms": 1947,
+      "error": "The seven ingest.py QUERIES with submittedDate 202611250000 to 202612030600, max 40, one request per 3.2 seconds. ingest-0 3 of 3; ingest-1 3 of 3; ingest-2 3 of 3; ingest-3 7 of 7; ingest-4 17 of 17; ingest-5 12 of 12; ingest-6 0 of 0. ingest.py was not executed: it has no inter-request sleep and would replace this run log."
+    },
+    {
+      "id": "arxiv-fetch-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 11,
+      "returned": 112,
+      "new": null,
+      "ms": 3161,
+      "error": "The ten fetch_arxiv.py QUERIES as read-only searches, same window, max 30, paged to completion. fetch-anyons 31 of 31 in 2; fetch-tqc 0 of 0 in 1; fetch-majorana 3 of 3 in 1; fetch-braid-knot 2 of 2 in 1; fetch-topology 14 of 14 in 1; fetch-fracton 3 of 3 in 1; fetch-time-crystal 30 of 30 in 1; fetch-plasma 3 of 3 in 1; fetch-holography 10 of 10 in 1; fetch-fusion-quantum 16 of 16 in 1. fetch_arxiv.py was not run in write mode."
+    },
+    {
+      "id": "arxiv-keep-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 4,
+      "returned": 30,
+      "new": null,
+      "ms": 1152,
+      "error": "Same window. keep-qldpc-surface 13 of 13; keep-tokamak-control 3 of 3; keep-vlasov-srs 14 of 14; keep-anyon-braid-fusion 0 of 0."
+    },
+    {
+      "id": "arxiv-category-windows",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "partial",
+      "http": 200,
+      "requests": 5,
+      "returned": 363,
+      "new": null,
+      "ms": 1834,
+      "error": "Newest-first caps of 80, not a /list scrape. cat-quant-ph 80 of 562 partial; cat-cond-mat.str-el 80 of 119 partial; cat-cond-mat.mes-hall 80 of 128 partial; cat-hep-th 80 of 293 partial; cat-physics.plasm-ph 43 of 43 ok."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 15,
+      "returned": 15,
+      "new": 0,
+      "ms": 0,
+      "error": "GetRecord for the 15 scored ids. Every record had a licence. Only 2611.28898 had a DOI and a journal-ref: 10.1103/PhysRevE.107.065203, Phys. Rev. E 107 065203 (2023)."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. The one scored DOI was taken from the arXiv API and OAI, not from Crossref."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Wednesday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 565,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 24,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 14,
+    "newPillar": 0,
+    "reject": 1
+  },
+  "paperIds": [
+    "2611.23759",
+    "2611.23762",
+    "2611.24852",
+    "2611.25397",
+    "2611.25540",
+    "2611.25858",
+    "2611.25880",
+    "2611.26329",
+    "2611.26447",
+    "2611.26506",
+    "2611.27904",
+    "2611.28219",
+    "2611.28898",
+    "2611.28944",
+    "2611.32647"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2611.33590",
+      "reason": "2026-11-25 Silicon spin-qubit architecture aimed at logical operations and error correction. E-QEC. Not a device threshold. Over the cap after the 25 Nov carry-over."
+    },
+    {
+      "id": "2611.33665",
+      "reason": "2026-11-25 Distributed Union-Find decoder for the surface code. E-QEC. Hardware architecture, not a logical-error threshold. Over the cap."
+    },
+    {
+      "id": "2611.34481",
+      "reason": "2026-11-25 GPU parallel-window decoder for bivariate bicycle codes under circuit-level noise. E-QEC. Throughput is not a device threshold. Over the cap."
+    },
+    {
+      "id": "2611.34717",
+      "reason": "2026-11-25 Two-dimensional BOUT++/Hermes-3 fluid model of detached divertor plasmas. E-RL context, not a controller. G4 is likely to fail. Over the cap."
+    },
+    {
+      "id": "2611.34891",
+      "reason": "2026-11-25 Neural decoders for qubit loss. E-QEC. Not a device. Over the cap."
+    },
+    {
+      "id": "2611.35323",
+      "reason": "2026-11-25 Complementary-gap post-selection on the rotated surface code. E-QEC. The gap-versus-optimum ratios are not a Q. Over the cap."
+    },
+    {
+      "id": "2611.35663",
+      "reason": "2026-11-26 Reinforcement learning for multivariable tokamak feedback. E-RL. Not scored today. Do not treat a simulation as a closed plant shot. Over the cap."
+    },
+    {
+      "id": "2611.36156",
+      "reason": "2026-11-26 Tokamak edge-turbulence reconstruction and forecast. E-RL context. Not a coil command. Over the cap."
+    },
+    {
+      "id": "2611.38841",
+      "reason": "2026-11-28 RingBP, a compact real-time Relay-BP decoder for bivariate bicycle codes. E-QEC. Bare preprint. Over the cap."
+    },
+    {
+      "id": "2611.39335",
+      "reason": "2026-11-29 Offline reinforcement learning for real-time tokamak profile tracking. E-RL. Not a plant shot until the follow-up read. Over the cap."
+    },
+    {
+      "id": "2611.40557",
+      "reason": "2026-11-30 Kinetic continuous spectrum of shear-Alfven and slow-sound waves in toroidal plasmas. S-L3. Not a reactivity. Over the cap."
+    },
+    {
+      "id": "2611.40936",
+      "reason": "2026-11-30 Single-stage stellarator coil optimization. E-RL context. Not a shot. Over the cap."
+    },
+    {
+      "id": "2611.41716",
+      "reason": "2026-11-30 Lattice-surgery resource estimate at the MegaQuOp scale. E-QEC. An operations count, not a device. Over the cap."
+    },
+    {
+      "id": "2612.00815",
+      "reason": "2026-12-01 Neural moment closures benchmarked on one-dimensional Vlasov-Poisson Landau damping, 326 kinetic cases. S-L3. Not a reactivity and not a Q. Over the cap."
+    },
+    {
+      "id": "2612.01410",
+      "reason": "2026-12-01 Global momentum-moment bounds for the relativistic Vlasov-Poisson system. S-L3 math. Not a rate. Over the cap."
+    },
+    {
+      "id": "2612.01428",
+      "reason": "2026-12-01 Contextuality is not sufficient for magic-state distillation. E-QEC. Not a device. Over the cap."
+    },
+    {
+      "id": "2612.01535",
+      "reason": "2026-12-01 Consensus matching decoder for qLDPC codes under circuit-level noise. E-QEC. Over the cap."
+    },
+    {
+      "id": "2612.01694",
+      "reason": "2026-12-01 Bayesian sector decoupling for correlated decoding. E-QEC. Over the cap."
+    },
+    {
+      "id": "2612.01751",
+      "reason": "2026-12-01 Integrated transport and plasma-wall interaction with a D-T gain statement above the Greenwald density. Score against the ledger next time. S-Q stays CUT. Do not read a gain sentence as Q_eng. Over the cap."
+    },
+    {
+      "id": "2612.01819",
+      "reason": "2026-12-01 Pellet disruption-mitigation radiation on ADITYA-U. E-RL context. Not an M2 baseline. Over the cap."
+    },
+    {
+      "id": "2612.01970",
+      "reason": "2026-12-01 Magic-state distillation with a two-qubit stabilizer code. E-QEC. Over the cap."
+    },
+    {
+      "id": "2612.02133",
+      "reason": "2026-12-01 Self-correcting CSS qLDPC memories in D at least 3. Do not reverse the E-FR cut. Score as a code, not as hardware memory. Over the cap."
+    },
+    {
+      "id": "2612.02250",
+      "reason": "2026-12-01 Scaling laws for neural quantum-error decoders. E-QEC. The low-noise mutual-information term is not a fusion law. Over the cap."
+    },
+    {
+      "id": "2612.02257",
+      "reason": "2026-12-01 Real-time BP+OSD on Quantinuum Helios for Bring's [[30,8,3]] code. E-QEC. A bare preprint cannot raise C. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "tqc": 10,
+    "plasma": 4,
+    "majorana": 1,
+    "braid-knot": 2
+  },
+  "gateMisses": {
+    "A1": 1,
+    "A2": 2,
+    "A3": 15,
+    "A4": 15,
+    "A5": 14,
+    "A6": 0,
+    "A7": 14,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 2,
+    "G5": 0,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-02",
+  "pr": "https://github.com/pjrny/DBE_V0/pull/24",
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2611.23759",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.23759  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.23762",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.23762  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.24852",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.24852  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.25397",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.25397  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.25540",
+      "bind": "S-L3",
+      "cliBind": "S-L3",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION HOLD  PAPER 2611.25540  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in "
+    },
+    {
+      "paper": "2611.25858",
+      "bind": null,
+      "cliBind": "E-MZM",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-MZM (WATCH C1/T3/D3/A2) | ACTION REJECT  PAPER 2611.25858  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only"
+    },
+    {
+      "paper": "2611.25880",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.25880  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.26329",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.26329  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.26447",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.26447  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.26506",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.26506  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.27904",
+      "bind": "S-L3",
+      "cliBind": "S-L3",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION HOLD  PAPER 2611.27904  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in "
+    },
+    {
+      "paper": "2611.28219",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.28219  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.28898",
+      "bind": "S-L3",
+      "cliBind": "S-L3",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "PASS",
+      "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION HOLD  PAPER 2611.28898  VENUE Phys. Rev. E | A5 venue is not a bare preprint (still confirm journal or replicated hardware) | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count |"
+    },
+    {
+      "paper": "2611.28944",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.28944  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in"
+    },
+    {
+      "paper": "2611.32647",
+      "bind": "E-RL",
+      "cliBind": "E-RL",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL",
+      "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.32647  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in "
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Scored the fifteen unscored ids carried from run-2026-11-25, oldest first. No newer paper was scored: the cap is 15 cards. Fourteen HOLDs (ten E-QEC, three S-L3, one E-RL) and one REJECT. No claim moved and no version bumped. 2611.25858 is vortex-core Majorana braiding. E-MZM is WATCH, so it is not bound, and it is not an S3 fusion measurement. 2611.28898 is the accepted manuscript of Phys. Rev. E 107, 065203 (2023), posted to arXiv on 2026-11-21. A5 passes. A4 fails because no numerical rate bound tightens, so S-L3 stays C4. 2611.28944 builds non-Abelian twist defects in bivariate bicycle codes. It is bound to E-QEC only. A two-claim E-S3 reading was refused, so there is no C1 bridge. 2611.32647 is a funnel controller on a zero-dimensional tokamak burn model. G4 fails. It is not a plant shot and not a Q. 2611.25880's NeurIPS 2026 workshop comment is not a journal-ref. 2611.26447 (Rapids) has harvest importance 90 and tier-adjusted confidence 76. A5 still fails. PR #22 was squash-merged at 2026-12-02 09:34 CT (ee81068) before this scoring. Oscar decided on 2026-12-03 that each new HOLD card counts as an A7 miss (A7 = does not increase the active HOLD count). PR #23 was merged as 7d7be4c with the 2026-11-25 HOLD cards marked as A7 misses. The fourteen HOLD cards of this run now miss A7; the one REJECT card keeps A7 as pass. gateMisses.A7 is 14. This branch is cut from observatory/2026-11-25 after that branch was fast-forwarded to the additive merge 1400fba, whose tree matches 37f7bc7. Keyword hits that are finance, category theory, atomic Raman control, or Josephson Floquet dynamics were not queued. Harvest confidence is round(raw times 0.88) for preprint tier 0.7 and round(raw times 1) for the one journal. Popularity is min(40, 8 plus the API author count). S2_API_KEY is unset. No PDF was cached. DBE_FULLTEXT_STORE is unset. Prompt blob 226375bdc29fa23856dc38714f84b2fca90c5f1d. versions.json is DBE-0.2.2 / DBES-0.2.0 and claims.json freeze is 2026-10-02, matching the prompt. Pull request: https://github.com/pjrny/DBE_V0/pull/24. 2611.25858 role corrected from lookback to off-path after the Codex P2 on PR #24. It is an unbound reading-list REJECT. The A7 P2 on bound HOLD cards is addressed in this update."
+}
