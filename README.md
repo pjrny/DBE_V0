@@ -18,6 +18,10 @@ The eight example routes use real research sources with explicitly illustrative 
 - [Run the workbench and inventory a large paper collection](docs/SDBES/V9_10_PAPER_INTAKE_AND_PILOT_GUIDE.md)
 - [Implementation status and verification](docs/SDBES/V9_11_WORKBENCH_IMPLEMENTATION_REPORT.md)
 - [Local paper index and Observatory reconciliation](docs/SDBES/V9_12_LOCAL_CORPUS_RECONCILIATION.md)
+- [Local PDF byte audit and exact duplicates](docs/SDBES/V9_13_LOCAL_PDF_BYTE_AUDIT.md)
+- [Six arXiv revision reviews](docs/SDBES/V9_14_ARXIV_REVISION_REVIEW.md)
+- [Electrostatic direct-conversion source review](docs/SDBES/V9_15_DIRECT_CONVERSION_SOURCE_REVIEW.md)
+- [Next execution gates after local PDF intake](docs/SDBES/V9_16_EXECUTION_CHECKLIST.md)
 
 ## Why this branch exists
 
