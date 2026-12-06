@@ -27,6 +27,8 @@ jobs:
           python -m json.tool docs/SDBES/data/V9_LLBP_SOURCE_AUDIT.json >/dev/null
           python -m json.tool docs/SDBES/data/v9_local_paper_intake/2026-12-06/reconciliation.json >/dev/null
           python -m json.tool docs/SDBES/data/v9_local_paper_intake/2026-12-06/verification.json >/dev/null
+          python -m json.tool docs/SDBES/data/v9_operational_demo/factorization_clean.json >/dev/null
+          python -m json.tool docs/SDBES/data/v9_operational_demo/factorization_corrupt.json >/dev/null
       - name: Run V3 reference checks
         run: python tests/sdbes_v3_core_logic_checks.py
       - name: Run V4 R2 reference checks
@@ -55,6 +57,8 @@ jobs:
           tests/test_sdbes_v7.py
           tests/test_sdbes_corpus_intake.py
           tests/test_sdbes_corpus_reconcile.py
+          tests/test_sdbes_v9_polynomial_checker.py
+          tests/test_sdbes_v9_campaign.py
 
   navigator:
     runs-on: ubuntu-latest

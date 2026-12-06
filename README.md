@@ -18,6 +18,8 @@ The eight example routes use real research sources with explicitly illustrative 
 - [Run the workbench and inventory a large paper collection](docs/SDBES/V9_10_PAPER_INTAKE_AND_PILOT_GUIDE.md)
 - [Implementation status and verification](docs/SDBES/V9_11_WORKBENCH_IMPLEMENTATION_REPORT.md)
 - [Local paper index and Observatory reconciliation](docs/SDBES/V9_12_LOCAL_CORPUS_RECONCILIATION.md)
+- [Operational discovery development plan and research handoff](docs/SDBES/V9_OPERATIONAL_DISCOVERY_EXECUTION_PLAN.md)
+- [First executable campaign and pilot result](docs/SDBES/V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md)
 
 ## Why this branch exists
 

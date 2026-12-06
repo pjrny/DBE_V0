@@ -1,0 +1,346 @@
+{
+  "schema": "sdbes.v9.factorization.v1",
+  "source": {
+    "id": "synthetic-z-polynomial-pack",
+    "version": "1",
+    "domain": "Z[x]",
+    "assertions": [
+      {
+        "id": "x4_outer_split",
+        "left": [
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "factors": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "x6_outer_split",
+        "left": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "factors": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "false_z_polynomial_rule",
+        "left": [
+          1,
+          2,
+          1
+        ],
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "targets": [
+    {
+      "id": "factor_x4_minus_1",
+      "coefficients": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phase": 0
+    },
+    {
+      "id": "factor_x6_minus_1",
+      "coefficients": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phase": 1
+    }
+  ],
+  "lemmas": [
+    {
+      "id": "shared_difference_of_squares",
+      "left": [
+        -1,
+        0,
+        1
+      ],
+      "factors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "quartic_cyclotomic_split",
+      "left": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "factors": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "x4_direct",
+      "targetId": "factor_x4_minus_1",
+      "outerFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "finalFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "premiseIds": [],
+      "rank": 90,
+      "workUnits": 2
+    },
+    {
+      "id": "x4_shared_lemma",
+      "targetId": "factor_x4_minus_1",
+      "outerFactors": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "finalFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "premiseIds": [
+        "x4_outer_split",
+        "shared_difference_of_squares"
+      ],
+      "rank": 10,
+      "workUnits": 3
+    },
+    {
+      "id": "x6_direct",
+      "targetId": "factor_x6_minus_1",
+      "outerFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      "finalFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      "premiseIds": [],
+      "rank": 70,
+      "workUnits": 6
+    },
+    {
+      "id": "x6_shared_lemmas",
+      "targetId": "factor_x6_minus_1",
+      "outerFactors": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "finalFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      "premiseIds": [
+        "x6_outer_split",
+        "shared_difference_of_squares",
+        "quartic_cyclotomic_split"
+      ],
+      "rank": 95,
+      "workUnits": 3
+    },
+    {
+      "id": "x4_invalid_product",
+      "targetId": "factor_x4_minus_1",
+      "outerFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "finalFactors": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "premiseIds": [],
+      "rank": 100,
+      "workUnits": 1
+    }
+  ]
+}
