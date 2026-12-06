@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { claimsByConcept, inventory, runtime, sourceById } from "./data";
 import { Atlas } from "./components/Atlas";
 import { Filters } from "./components/Filters";
@@ -7,19 +7,29 @@ import { Inspector } from "./components/Inspector";
 import { Queue } from "./components/Queue";
 import { ScaleRun } from "./components/ScaleRun";
 import { KnowledgeUniverse } from "./components/KnowledgeUniverse";
+import { DiscoveryWorkbench } from "./components/DiscoveryWorkbench";
 import { Icon } from "./icons";
 import { useNavigatorState } from "./useNavigatorState";
 
 export function App() {
   const state = useNavigatorState();
-  const [surface, setSurface] = useState<"universe" | "records">(() =>
-    new URLSearchParams(window.location.search).get("surface") === "records" ? "records" : "universe");
-  const changeSurface = (next: "universe" | "records") => {
+  type Surface = "universe" | "records" | "discovery";
+  const readSurface = (): Surface => {
+    const value = new URLSearchParams(window.location.search).get("surface");
+    return value === "records" || value === "discovery" ? value : "universe";
+  };
+  const [surface, setSurface] = useState<Surface>(readSurface);
+  useEffect(() => {
+    const sync = () => setSurface(readSurface());
+    window.addEventListener("popstate", sync);
+    return () => window.removeEventListener("popstate", sync);
+  }, []);
+  const changeSurface = (next: Surface) => {
     setSurface(next);
     const params = new URLSearchParams(window.location.search);
-    if (next === "universe") params.delete("surface"); else params.set("surface", "records");
+    if (next === "universe") params.delete("surface"); else params.set("surface", next);
     const query = params.toString();
-    window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
+    window.history.pushState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
   };
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [queueOpen, setQueueOpen] = useState(false);
@@ -59,16 +69,16 @@ export function App() {
   };
 
   return <div className="app-shell">
-    <Header query={state.query} onQuery={state.setQuery} onExport={exportSession}/>
-    <div className="integrity-banner"><Icon name="warning"/><strong>Staging boundary:</strong><span>{inventory.warning}</span></div>
-    <ScaleRun />
+    {surface === "discovery" ? <header className="v9-topbar"><div className="brand"><strong>SDBES</strong><span>Research navigator</span></div><span>Planning preview · evidence preserved</span></header> : <Header query={state.query} onQuery={state.setQuery} onExport={exportSession}/>}
+    {surface !== "discovery" && <><div className="integrity-banner"><Icon name="warning"/><strong>Staging boundary:</strong><span>{inventory.warning}</span></div><ScaleRun /></>}
     <div className="v8-switch" aria-label="Research navigation mode">
       <button aria-pressed={surface === "universe"} onClick={() => changeSurface("universe")}>Knowledge universe · V8</button>
       <button aria-pressed={surface === "records"} onClick={() => changeSurface("records")}>Evidence record table</button>
+      <button aria-pressed={surface === "discovery"} onClick={() => changeSurface("discovery")}>Discovery workbench · V9 pilot</button>
       <span className="v8-switch-note">6 domains · 90 discovery concepts · evidence first</span>
     </div>
-    {(state.query || filterCount > 0) && <div className="filter-caution"><Icon name="info"/><span>Current filters may hide relevant challenging or null records. Clear filters before interpreting the evidence set.</span><button onClick={() => { state.setQuery(""); state.setDomain("ALL"); state.setClassCode("ALL"); }}>Clear filters</button></div>}
-    <main className={`workspace ${surface === "universe" ? "v8-layout" : ""}`}>
+    {surface !== "discovery" && (state.query || filterCount > 0) && <div className="filter-caution"><Icon name="info"/><span>Current filters may hide relevant challenging or null records. Clear filters before interpreting the evidence set.</span><button onClick={() => { state.setQuery(""); state.setDomain("ALL"); state.setClassCode("ALL"); }}>Clear filters</button></div>}
+    {surface === "discovery" ? <DiscoveryWorkbench/> : <><main className={`workspace ${surface === "universe" ? "v8-layout" : ""}`}>
       <div className={`filter-drawer ${filtersOpen ? "open" : ""}`}><Filters domain={state.domain} classCode={state.classCode} onDomain={state.setDomain} onClass={state.setClassCode} onClose={() => setFiltersOpen(false)}/></div>
       <Filters domain={state.domain} classCode={state.classCode} onDomain={state.setDomain} onClass={state.setClassCode}/>
       {surface === "universe" ?
@@ -77,5 +87,6 @@ export function App() {
       <Inspector concept={selected} tab={state.tab} onTab={state.setTab}/>
     </main>
     <div className="desktop-queue"><Queue expanded={queueOpen} onToggle={() => setQueueOpen((value) => !value)}/></div>
+    </>}
   </div>;
 }

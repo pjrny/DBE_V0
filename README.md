@@ -4,6 +4,20 @@ This branch is the continuously versioned framework branch for **SDBES: the Sear
 
 It grows out of the DBE project but has a different job from the repository's simulation and paper-research branches: **SDBES defines the evidence ledger, claim taxonomy, dependency mathematics, visualization grammar, and eventual simulation rules used to organize and connect the research.**
 
+## Current development: V9 Discovery Workbench
+
+The `sdbes/v9-discovery-workbench` branch builds on the preserved V9 research foundation and V1–V8 framework. It adds a working **discovery-planning preview**, primary-source research audits, and a read-only local paper inventory. The discovery engine sits within the wider evidence, dependency, verification, and scenario system.
+
+Open the navigator and select **Discovery workbench**, or use `?surface=discovery`. Adjust the campaign objective, finite work budget, exploration reserve, audit breadth, and recovery policy. Inspect why each example route should **expand, simplify, suspend, or recover**. Separate formula and derivation sandboxes explain the local mathematics.
+
+The eight example routes use real research sources with explicitly illustrative campaign inputs. The preview does not execute investigations, certify transfers, or change scientific evidence. The original Knowledge Universe and Evidence Record Table remain available.
+
+- [Next phase and whole-system architecture](docs/SDBES/V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md)
+- [LLBP primary-source audit](docs/SDBES/V9_08_LLBP_SOURCE_AUDIT.md)
+- [Discovery methods and small-data safeguards](docs/SDBES/V9_09_DISCOVERY_METHODS_AND_SMALL_DATA.md)
+- [Run the workbench and inventory a large paper collection](docs/SDBES/V9_10_PAPER_INTAKE_AND_PILOT_GUIDE.md)
+- [Implementation status and verification](docs/SDBES/V9_11_WORKBENCH_IMPLEMENTATION_REPORT.md)
+
 ## Why this branch exists
 
 Other branches in this repository are being used to explore or collect research in areas such as:
@@ -124,7 +138,7 @@ and authorization gates are satisfied.
 
 ## Development sequence
 
-Current planned sequence:
+Current sequence (updated for the implemented visual workbench and discovery direction):
 
 ```text
 V1  Typed ledger and mathematical safety rules
@@ -133,13 +147,15 @@ V3  Dependency mathematics and structural semantics — committed
 V4  Causal dynamics, composition and research intervention — R2 implemented
 V5  Read-only Evidence Workbench — R2 implemented
 V6  90-concept staging pilot — R2 implemented; source reconciliation incomplete
-V7  Failure-mode and consistency tests at scale
-V8  Probabilistic inference layer
-V9  Scaled domain-simulation orchestration
+V7  Observatory-scale failure-mode and consistency checks — implemented
+V8  Multidimensional Knowledge Universe and gated model views — implemented
+V9  Bounded discovery engine — research foundation and planning preview implemented
 V1.0 Validated research platform milestone
 ```
 
 Version labels here describe SDBES framework progression. They do not imply that the underlying scientific claims have been validated.
+
+Calibrated inference, autonomous research execution, and scaled domain simulation remain later integration work; the version sequence does not imply they already exist.
 
 ### V7 — Observatory-scale stress run
 
@@ -221,7 +237,8 @@ python tests/sdbes_v1_v4_regression.py
 python tests/sdbes_v4_r2_requirement_audit.py
 python scripts/build_v5_v6_assets.py
 python tests/sdbes_v5_v6_integrity_checks.py
-python -m pytest -q tests/test_sdbes_v4_r2.py tests/test_sdbes_v1_v4_regression.py tests/test_sdbes_v4_r2_requirement_audit.py
+python tests/sdbes_v7_stress_checks.py
+python -m pytest -q tests/test_sdbes_v4_r2.py tests/test_sdbes_v1_v4_regression.py tests/test_sdbes_v4_r2_requirement_audit.py tests/test_sdbes_v5_v6.py tests/test_sdbes_v7.py tests/test_sdbes_corpus_intake.py
 
 cd navigator
 npm ci
@@ -236,7 +253,7 @@ simulator modules or reinterpret their outputs.
 
 ## V9 — Proposed discovery-engine research package (R1)
 
-Draft specification and benchmark design, not a released implementation. Preserves the V1–V8 baseline and incorporates the V5/V6 simplification rule into adaptive bounded discovery.
+Preserved R1 specification and benchmark design. These documents are the research foundation; the current branch implements the limited planning and intake pilot described above. R1's full executor, verification, and benchmark requirements are not yet implemented. The foundation preserves the V1–V8 baseline and incorporates the V5/V6 simplification rule into adaptive bounded discovery.
 
 - [01 Master specification](docs/SDBES/V9_01_MASTER_SPECIFICATION.md)
 - [02 Backward compatibility audit](docs/SDBES/V9_02_BACKWARD_COMPATIBILITY.md)

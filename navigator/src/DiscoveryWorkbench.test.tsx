@@ -1,0 +1,53 @@
+import { fireEvent, render, screen, within } from "@testing-library/react";
+import { beforeEach, describe, expect, it } from "vitest";
+import { App } from "./App";
+
+describe("Discovery Workbench", () => {
+  beforeEach(() => window.history.replaceState(null, "", "/?surface=discovery"));
+
+  it("opens the new surface with explicit illustrative and evidence boundaries", () => {
+    render(<App/>);
+    expect(screen.getByRole("heading", { name: "Find the next useful connection." })).toBeInTheDocument();
+    expect(screen.getByText("Source papers are real. These campaign inputs are illustrative.")).toBeInTheDocument();
+    expect(screen.getByText("Scientific transfer status: UNKNOWN")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Knowledge universe · V8" }));
+    expect(screen.getByText("Dimensions Beyond Energy Scarcity")).toBeInTheDocument();
+  });
+
+  it("updates preview policy and shareable URL without promoting evidence", () => {
+    render(<App/>);
+    fireEvent.change(screen.getByRole("slider", { name: /Campaign budget/ }), { target: { value: "240" } });
+    fireEvent.change(screen.getByRole("slider", { name: /Audit breadth before a simplification trial/ }), { target: { value: "12" } });
+    fireEvent.click(screen.getByRole("button", { name: /Simplify with a way back/ }));
+    const inspector = screen.getByRole("region", { name: "Simplify with a way back" });
+    expect(within(inspector).getByText("Simplify")).toBeInTheDocument();
+    expect(within(inspector).getByText("Scientific transfer status: UNKNOWN")).toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).get("v9audits")).toBe("12");
+    fireEvent.click(screen.getByRole("button", { name: "Reset preview" }));
+    expect(screen.getByRole("slider", { name: /Audit breadth before a simplification trial/ })).toHaveValue("20");
+  });
+
+  it("restores URL state on browser navigation and contains unknown selections", () => {
+    render(<App/>);
+    window.history.pushState(null, "", "/?surface=discovery&v9budget=45&v9route=missing");
+    fireEvent.popState(window);
+    expect(screen.getByRole("slider", { name: /Campaign budget/ })).toHaveValue("45");
+    expect(screen.getByRole("region", { name: "Respond to stalled searches" })).toBeInTheDocument();
+  });
+
+  it("keeps an independent route available when another route fails", () => {
+    render(<App/>);
+    fireEvent.change(screen.getByLabelText("Premise B in route 1"), { target: { value: "FALSE" } });
+    fireEvent.change(screen.getByLabelText("Independent route 2"), { target: { value: "TRUE" } });
+    const graph = screen.getByLabelText("Illustrative derivation with AND premises and OR routes");
+    expect(within(graph).getByText("Route 1: FALSE")).toBeInTheDocument();
+    expect(within(graph).getByText("TRUE", { exact: true })).toBeInTheDocument();
+  });
+
+  it("explains the zero-slope affine case with accessible persistent values", () => {
+    render(<App/>);
+    fireEvent.change(screen.getByRole("slider", { name: /Control leverage D/ }), { target: { value: "0" } });
+    expect(screen.getByText("No control leverage")).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: /Frozen-input affine response/ })).toHaveAccessibleName(/next belief 0.75/);
+  });
+});
