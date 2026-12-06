@@ -1,0 +1,163 @@
+{
+  "schema": "SDBES.V9.LocalPaperReconciliationReceipt.1",
+  "date": "2026-12-06",
+  "timezone": "America/Chicago",
+  "scope": "Filename metadata only; no local paper bytes received, opened, deduplicated or deleted.",
+  "source_provenance": {
+    "repository": "pjrny/DBE_V0",
+    "source_branch": "feature/research-grade-physics",
+    "source_commit": "40b54df6b00febdcbb399b17d7564c15514cac11",
+    "dated_branch": "observatory/2026-12-02",
+    "dated_commit": "dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0",
+    "research_tree": "e981db62b6b1a7daa2504d6d10e2f94af011f7b0",
+    "trees_byte_identical": true,
+    "catalog_generated_at": "2026-12-02T09:50:50-06:00",
+    "catalog_blob": "1a514511d8b860c3d65b1fcbe1c327bf8d156b17",
+    "catalog_sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "reviews_blob": "5bf90b009f0525bace587692fc64f6f30d572c31",
+    "reviews_sha256": "0468b0c1deff75fd4fd47cd826c98bd19b207f0c64f09f113813ed33cbb29e02"
+  },
+  "listed_files": 286,
+  "listed_total_size_bytes": 926209283,
+  "classification_counts": {
+    "DOI_SUFFIX_CANDIDATE": 18,
+    "MATCHED_METADATA": 133,
+    "PARTIAL_IDENTIFIER_HINT": 3,
+    "TITLE_CANDIDATES_ONLY": 5,
+    "UNMATCHED": 127
+  },
+  "version_counts": {
+    "LOCAL_NEWER": 6,
+    "SAME": 58,
+    "UNKNOWN": 222
+  },
+  "review_coverage": {
+    "complete_identifiers": {
+      "catalog_records": 129,
+      "records_with_cards": 97,
+      "card_rows": 97
+    },
+    "including_doi_suffix_candidates": {
+      "catalog_records": 145,
+      "records_with_cards": 100,
+      "card_rows": 101
+    },
+    "including_all_candidates": {
+      "catalog_records": 152,
+      "records_with_cards": 100,
+      "card_rows": 101
+    }
+  },
+  "same_basename_copy_candidates": [
+    [
+      "2609.20537v1 (1).pdf",
+      "2609.20537v1.pdf"
+    ],
+    [
+      "s41560-026-02151-1 (1).pdf",
+      "s41560-026-02151-1.pdf"
+    ],
+    [
+      "s41598-026-79996-9_reference (1).pdf",
+      "s41598-026-79996-9_reference.pdf"
+    ]
+  ],
+  "equal_reported_size_candidates": [
+    {
+      "reported_size_bytes": 488600,
+      "filenames": [
+        "2609.20537v1 (1).pdf",
+        "2609.20537v1.pdf"
+      ],
+      "byte_identity": "NOT_VERIFIED"
+    },
+    {
+      "reported_size_bytes": 1206288,
+      "filenames": [
+        "Laser-assisted-deuterium-tritium-fusion-A-quantum-dynamical-model.pdf",
+        "PhysRevC.110.034614.pdf"
+      ],
+      "byte_identity": "NOT_VERIFIED"
+    },
+    {
+      "reported_size_bytes": 8421588,
+      "filenames": [
+        "paper_028c9915903f5cb38abfae6cebb01a1b.pdf",
+        "s41586-024-07024-9.pdf"
+      ],
+      "byte_identity": "NOT_VERIFIED"
+    },
+    {
+      "reported_size_bytes": 7146018,
+      "filenames": [
+        "s41560-026-02151-1 (1).pdf",
+        "s41560-026-02151-1.pdf"
+      ],
+      "byte_identity": "NOT_VERIFIED"
+    },
+    {
+      "reported_size_bytes": 5365928,
+      "filenames": [
+        "s41598-026-79996-9_reference (1).pdf",
+        "s41598-026-79996-9_reference.pdf"
+      ],
+      "byte_identity": "NOT_VERIFIED"
+    }
+  ],
+  "multiple_local_arxiv_versions": {
+    "2609.20780": [
+      {
+        "filename": "2609.20780v1.pdf",
+        "version": 1
+      },
+      {
+        "filename": "2609.20780v2.pdf",
+        "version": 2
+      }
+    ],
+    "2609.31541": [
+      {
+        "filename": "2609.31541v1.pdf",
+        "version": 1
+      },
+      {
+        "filename": "2609.31541v2.pdf",
+        "version": 2
+      }
+    ],
+    "2610.00845": [
+      {
+        "filename": "2610.00845v1.pdf",
+        "version": 1
+      },
+      {
+        "filename": "2610.00845v2.pdf",
+        "version": 2
+      }
+    ]
+  },
+  "independent_row_comparison": {
+    "rows": 286,
+    "mismatches": 0,
+    "module_sha256": "cc558e493077c52a30c226c12564f0cae0fc9788b7eb19eb125ef5ea29de33a5",
+    "independent_crosswalk": "independent-audit.json"
+  },
+  "software_checks": {
+    "reconciliation_tests_passed": 38,
+    "combined_python_tests_passed": 64,
+    "reported_by": "implementation agent and independent reviewer; hosted CI tracked separately"
+  },
+  "scientific_promotions": 0,
+  "evaluation_assignments": 0,
+  "catalog_or_review_mutations": 0,
+  "artifact_sha256": {
+    "action-queues.csv": "8f238142c45e6685c141463362870661d22e1da3394a5c667b8d1ccbf81c3511",
+    "identity-hints.json": "4c4b6d8efd5c85ef46115ba638cd806238bdb36e416ec37b772a86acbd607aab",
+    "independent-audit.json": "cc45d5973e163d25287752eebe506035f5f54fb98ec20a4224113604eb1d9f2b",
+    "paper-index.csv": "809f7688ea81082b4f4ee6fd304c08cfc9b00c3c7bafa391505f6b1932a38f41",
+    "reconciliation.csv": "4f75aaafe77ca170a3c8ddfd33a95856fac9d114c2354e07ec4d4da77e8715ee",
+    "reconciliation.json": "54541c29ef53f04ed3a8cb4e7c0f948e86b622ef539fa8f4cfc3f5c08cc6592d",
+    "unmatched.csv": "56d6e3d736090c09d8fe72784d5e363385c33fc4c23b494f9269e5a59c9011f2",
+    "version-updates.csv": "7cdad88d1ce1af2757013d489bf1c61c1fa458519c47094555df16df961663b0"
+  }
+}

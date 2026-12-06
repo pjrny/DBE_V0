@@ -17,6 +17,7 @@ The eight example routes use real research sources with explicitly illustrative 
 - [Discovery methods and small-data safeguards](docs/SDBES/V9_09_DISCOVERY_METHODS_AND_SMALL_DATA.md)
 - [Run the workbench and inventory a large paper collection](docs/SDBES/V9_10_PAPER_INTAKE_AND_PILOT_GUIDE.md)
 - [Implementation status and verification](docs/SDBES/V9_11_WORKBENCH_IMPLEMENTATION_REPORT.md)
+- [Local paper index and Observatory reconciliation](docs/SDBES/V9_12_LOCAL_CORPUS_RECONCILIATION.md)
 
 ## Why this branch exists
 
@@ -238,7 +239,7 @@ python tests/sdbes_v4_r2_requirement_audit.py
 python scripts/build_v5_v6_assets.py
 python tests/sdbes_v5_v6_integrity_checks.py
 python tests/sdbes_v7_stress_checks.py
-python -m pytest -q tests/test_sdbes_v4_r2.py tests/test_sdbes_v1_v4_regression.py tests/test_sdbes_v4_r2_requirement_audit.py tests/test_sdbes_v5_v6.py tests/test_sdbes_v7.py tests/test_sdbes_corpus_intake.py
+python -m pytest -q tests/test_sdbes_v4_r2.py tests/test_sdbes_v1_v4_regression.py tests/test_sdbes_v4_r2_requirement_audit.py tests/test_sdbes_v5_v6.py tests/test_sdbes_v7.py tests/test_sdbes_corpus_intake.py tests/test_sdbes_corpus_reconcile.py
 
 cd navigator
 npm ci

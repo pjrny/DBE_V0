@@ -31,6 +31,16 @@ Share that CSV first, then upload selected PDFs in manageable batches. A OneDriv
 
 The CSV contains filenames, relative paths and file sizes only. Name matches are tentative identities. The next step checks the primary paper and version; hashing actual bytes is needed for exact-content duplicate groups.
 
+## Compare the index with an existing Observatory catalog
+
+The [December 6 reconciliation](V9_12_LOCAL_CORPUS_RECONCILIATION.md) records the first 286-file comparison. The reusable command reads only the index and a supplied catalog JSON; it does not read the PDF paths listed in the CSV. Preserve the catalog commit and input hashes when comparing another batch.
+
+```bash
+python scripts/reconcile_paper_index.py paper-index.csv observatory-catalog.json --output new-reconciliation.json --csv-output new-reconciliation.csv --catalog-repository pjrny/DBE_V0 --catalog-commit 40b54df6b00febdcbb399b17d7564c15514cac11 --catalog-path research/catalog.json --catalog-blob 1a514511d8b860c3d65b1fcbe1c327bf8d156b17
+```
+
+Use a newly named output file. The example pins identify the catalog used for the December 6 comparison; the offline command records supplied pins but does not independently resolve Git references. Complete identifiers, publisher suffixes, incomplete legacy identifiers and title-only candidates have separate statuses. Missing version information stays unknown. A match reuses a canonical record; it neither authenticates local PDF bytes nor establishes scientific acceptance.
+
 ## Read-only directory or ZIP inventory
 
 The Python command uses only the standard library and reads PDF bytes to compute SHA-256 hashes. It works with a locally accessible ordinary directory or a ZIP without extracting it. It creates a new JSON manifest, preserving original paths relative to the input root and all duplicate copies. It does not move, delete, modify or upload the source files.

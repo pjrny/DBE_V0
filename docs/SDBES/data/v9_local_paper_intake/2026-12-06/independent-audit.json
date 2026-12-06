@@ -1,0 +1,3093 @@
+{
+  "auditDate": "2026-12-06",
+  "auditTimeZone": "America/Chicago",
+  "scope": "Independent filename-to-catalog metadata reconciliation; no PDFs received or read; no scientific or evaluation status changed.",
+  "sourcePins": {
+    "paper_index": {
+      "path": "docs/SDBES/data/v9_local_paper_intake/2026-12-06/paper-index.csv",
+      "sha256": "809f7688ea81082b4f4ee6fd304c08cfc9b00c3c7bafa391505f6b1932a38f41",
+      "byteLength": 16582
+    },
+    "catalog": {
+      "path": "research/catalog.json",
+      "sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+      "byteLength": 1373391,
+      "generatedAt": "2026-12-02T09:50:50-06:00",
+      "paperCount": 607,
+      "repository": "pjrny/DBE_V0",
+      "commit": "40b54df6b00febdcbb399b17d7564c15514cac11"
+    },
+    "reviews": {
+      "path": "research/reviews.json",
+      "sha256": "0468b0c1deff75fd4fd47cd826c98bd19b207f0c64f09f113813ed33cbb29e02",
+      "byteLength": 1170769,
+      "asOf": "2026-12-02",
+      "cardCount": 493,
+      "repository": "pjrny/DBE_V0",
+      "commit": "40b54df6b00febdcbb399b17d7564c15514cac11"
+    }
+  },
+  "summary": {
+    "rowCount": 286,
+    "uniqueFileNames": 286,
+    "totalListedBytes": 926209283,
+    "methodCounts": {
+      "LEGACY_ARCHIVE_MISSING_CANDIDATE": 3,
+      "NO_CATALOG_MATCH": 127,
+      "MODERN_ARXIV_METADATA_MATCH": 133,
+      "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH": 18,
+      "NORMALIZED_EXACT_TITLE_CANDIDATE": 5
+    },
+    "candidateInclusiveRows": 159,
+    "candidateInclusiveCatalogRecords": 152,
+    "inclusiveReviewedCatalogRecords": 100,
+    "inclusiveReviewCards": 101,
+    "versionLabelCountsAllRows": {
+      "UNKNOWN": 222,
+      "SAME_LABEL": 58,
+      "FILENAME_VERSION_HIGHER": 6
+    },
+    "completeIdentifierMatchedRows": 133,
+    "completeIdentifierMatchedCatalogRecords": 129,
+    "completeIdentifierReviewedCatalogRecords": 97,
+    "completeIdentifierReviewCards": 97,
+    "distinctiveDoiSuffixCandidateRows": 18,
+    "identifierAssociationRowsIncludingDoiSuffixCandidates": 151,
+    "identifierAssociationCatalogRecordsIncludingDoiSuffixCandidates": 145,
+    "identifierAssociationReviewedCatalogRecords": 100,
+    "identifierAssociationReviewCards": 101,
+    "legacyOrTitleCandidateRows": 8
+  },
+  "reviewAliasResolutions": [
+    {
+      "reviewCardID": "2026-09-21/fqh-braid",
+      "rawPaperID": "2609.20985",
+      "canonID": "gattu-jain-2026"
+    },
+    {
+      "reviewCardID": "2026-09-21/connes-fusion",
+      "rawPaperID": "2609.20725",
+      "canonID": "faurot-2026"
+    }
+  ],
+  "versionDifferences": [
+    {
+      "rowIndex": 122,
+      "fileName": "2610.13880v2.pdf",
+      "canonID": "2610.13880",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 132,
+      "fileName": "2610.22315v2.pdf",
+      "canonID": "2610.22315",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 137,
+      "fileName": "2610.23844v2.pdf",
+      "canonID": "2610.23844",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 143,
+      "fileName": "2610.32347v2.pdf",
+      "canonID": "2610.32347",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 149,
+      "fileName": "2611.12236v2.pdf",
+      "canonID": "2611.12236",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 156,
+      "fileName": "2611.15293v2.pdf",
+      "canonID": "2611.15293",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    }
+  ],
+  "partialLegacyAndExactTitleCandidates": [
+    {
+      "rowIndex": 1,
+      "fileName": "0010440v2.pdf",
+      "canonID": "kitaev-2001-wires",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "catalogTitles": [
+        "Unpaired Majorana fermions in quantum wires"
+      ]
+    },
+    {
+      "rowIndex": 4,
+      "fileName": "0506438v3.pdf",
+      "canonID": "kitaev-honeycomb",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "catalogTitles": [
+        "Anyons in an exactly solved model and beyond"
+      ]
+    },
+    {
+      "rowIndex": 191,
+      "fileName": "9707021v1.pdf",
+      "canonID": "kitaev-1997",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "catalogTitles": [
+        "Fault-tolerant quantum computation by anyons"
+      ]
+    },
+    {
+      "rowIndex": 202,
+      "fileName": "Dynamically-assisted-tunneling-in-the-Floquet-picture.pdf",
+      "canonID": "floquet-tunneling-2023",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "catalogTitles": [
+        "Dynamically assisted tunneling in the Floquet picture"
+      ]
+    },
+    {
+      "rowIndex": 203,
+      "fileName": "Enhancing-the-creation-of-elements-in-laser-assisted-heavy-ion-fusion-reactions.pdf",
+      "canonID": "thomson-prc112-2025",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "catalogTitles": [
+        "Enhancing the creation of elements in laser-assisted heavy-ion fusion reactions"
+      ]
+    },
+    {
+      "rowIndex": 209,
+      "fileName": "Keldysh-parameter-for-laser-nucleus-interactions.pdf",
+      "canonID": "zheltikov-2025",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "catalogTitles": [
+        "Keldysh parameter for laser-nucleus interactions"
+      ]
+    },
+    {
+      "rowIndex": 210,
+      "fileName": "Laser-assisted-deuterium-tritium-fusion-A-quantum-dynamical-model.pdf",
+      "canonID": "prc110-2024",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "catalogTitles": [
+        "Laser-assisted deuterium-tritium fusion: A quantum dynamical model"
+      ]
+    },
+    {
+      "rowIndex": 285,
+      "fileName": "Traversable-wormhole-dynamics-on-a-quantum-processor.pdf",
+      "canonID": "wormhole-2022",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "catalogTitles": [
+        "Traversable wormhole dynamics on a quantum processor"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "rowIndex": 1,
+      "fileName": "0010440v2.pdf",
+      "canonID": "kitaev-2001-wires",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 2,
+      "fileName": "0104032v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 3,
+      "fileName": "024402_1_online.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 4,
+      "fileName": "0506438v3.pdf",
+      "canonID": "kitaev-honeycomb",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 5,
+      "fileName": "062503_1_5.0204671.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 6,
+      "fileName": "0707.1889v2.pdf",
+      "canonID": "nayak-2008",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 7,
+      "fileName": "0803.0348v6.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v6",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 8,
+      "fileName": "0807.0754v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 9,
+      "fileName": "103107_1_5.0283440.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 10,
+      "fileName": "1112.3252v1.pdf",
+      "canonID": "bravyi-haah-2011",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 11,
+      "fileName": "1202.2539v2.pdf",
+      "canonID": "wilczek-2012",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 12,
+      "fileName": "1410.2143v3.pdf",
+      "canonID": "watanabe-2014",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 13,
+      "fileName": "1411.7041v3.pdf",
+      "canonID": "almheiri-2015",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 14,
+      "fileName": "1504.02098v2.pdf",
+      "canonID": "levaillant-2015",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 15,
+      "fileName": "1606.04474v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 16,
+      "fileName": "1609.02962v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 17,
+      "fileName": "1709.07417v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 18,
+      "fileName": "1902.04905v1.pdf",
+      "canonID": "assisted-fusion-2019",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 19,
+      "fileName": "2001.01685v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 20,
+      "fileName": "2025-07-08-cracking-fusion-codes-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 21,
+      "fileName": "2025-07-08-future-ignition-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 22,
+      "fileName": "2025-07-08-ignition-energy-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 23,
+      "fileName": "2026-07-density-functional-theory-expands-its-reach.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 24,
+      "fileName": "21-0308.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 25,
+      "fileName": "2108.10436v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 26,
+      "fileName": "2204.08667v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 27,
+      "fileName": "2205.01933v2.pdf",
+      "canonID": "bravyi-2022",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 28,
+      "fileName": "2209.03964v2.pdf",
+      "canonID": "tantivasadakarn-2022",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 29,
+      "fileName": "2210.10255v2.pdf",
+      "canonID": "google-anyons-2023",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 30,
+      "fileName": "2302.03029v1.pdf",
+      "canonID": "foss-feig-2023",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 31,
+      "fileName": "2305.03766v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 32,
+      "fileName": "2307.11546v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 33,
+      "fileName": "2308.02913v4.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v4",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 34,
+      "fileName": "2312.16777v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 35,
+      "fileName": "2408.10672v3.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 36,
+      "fileName": "2504.07279v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 37,
+      "fileName": "2505.03834v6.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v6",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 38,
+      "fileName": "2506.13267v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 39,
+      "fileName": "2507.02897v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 40,
+      "fileName": "2508.15909v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 41,
+      "fileName": "2509.04235v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 42,
+      "fileName": "2509.26349v3.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 43,
+      "fileName": "2512.03758v2.pdf",
+      "canonID": "jennings-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 44,
+      "fileName": "2512.07737v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 45,
+      "fileName": "2512.18767v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 46,
+      "fileName": "2601.06736v1.pdf",
+      "canonID": "zhu-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 47,
+      "fileName": "2602.11258v1.pdf",
+      "canonID": "lyons-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 48,
+      "fileName": "2602.21293v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 49,
+      "fileName": "2604.02033v1.pdf",
+      "canonID": "magdalena-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 50,
+      "fileName": "2605.19005v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 51,
+      "fileName": "2605.19298v1.pdf",
+      "canonID": "hopkin-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 52,
+      "fileName": "2606.03582v1.pdf",
+      "canonID": "hu-2026-fth",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 53,
+      "fileName": "2606.12527v2.pdf",
+      "canonID": "vadali-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 54,
+      "fileName": "2607.12047v1.pdf",
+      "canonID": "biswas-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 55,
+      "fileName": "2607.26324v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 56,
+      "fileName": "2608.04103v1.pdf",
+      "canonID": "braid-no-transport-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 57,
+      "fileName": "2608.05140v1.pdf",
+      "canonID": "xu-2026-fqh",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 58,
+      "fileName": "2608.09416v1.pdf",
+      "canonID": "sahu-noisy-braid-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 59,
+      "fileName": "2608.18042v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 60,
+      "fileName": "2608.18512v1.pdf",
+      "canonID": "jing-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 61,
+      "fileName": "2608.18961v1.pdf",
+      "canonID": "canossa-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 62,
+      "fileName": "2608.23976v3.pdf",
+      "canonID": "wang-invgs-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 63,
+      "fileName": "2608.26251v1.pdf",
+      "canonID": "stangier-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 64,
+      "fileName": "2608.27444v1.pdf",
+      "canonID": "diluca-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 65,
+      "fileName": "2608.27452v2.pdf",
+      "canonID": "roy-mzmcapp-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 66,
+      "fileName": "2608.27740v1.pdf",
+      "canonID": "dehghani-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 67,
+      "fileName": "2608.28468v1.pdf",
+      "canonID": "virtual-circuits-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 68,
+      "fileName": "2608.31001v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 69,
+      "fileName": "2608.31011v1.pdf",
+      "canonID": "hu-2026-qudits",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 70,
+      "fileName": "2609.03703v1.pdf",
+      "canonID": "floquet-fracton-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 71,
+      "fileName": "2609.03716v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 72,
+      "fileName": "2609.04187v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 73,
+      "fileName": "2609.05643v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 74,
+      "fileName": "2609.09270v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 75,
+      "fileName": "2609.10684v1.pdf",
+      "canonID": "bousso-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 76,
+      "fileName": "2609.12474v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 77,
+      "fileName": "2609.13065v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 78,
+      "fileName": "2609.15966v1.pdf",
+      "canonID": "majorana-shotnoise-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 79,
+      "fileName": "2609.16125v2.pdf",
+      "canonID": "2609.16125",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 80,
+      "fileName": "2609.18138v1.pdf",
+      "canonID": "majorana-landscape-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 81,
+      "fileName": "2609.19484v2.pdf",
+      "canonID": "polley-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 82,
+      "fileName": "2609.20537v1 (1).pdf",
+      "canonID": "han-qldpc-coherent-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 83,
+      "fileName": "2609.20537v1.pdf",
+      "canonID": "han-qldpc-coherent-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 84,
+      "fileName": "2609.20708v1.pdf",
+      "canonID": "tamiya-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 85,
+      "fileName": "2609.20780v1.pdf",
+      "canonID": "gay-qltc-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 86,
+      "fileName": "2609.20780v2.pdf",
+      "canonID": "gay-qltc-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 87,
+      "fileName": "2609.20985v1.pdf",
+      "canonID": "gattu-jain-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 88,
+      "fileName": "2609.21182v2.pdf",
+      "canonID": "witten-cs-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 89,
+      "fileName": "2609.21376v3.pdf",
+      "canonID": "shutty-dense-color-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v3",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 90,
+      "fileName": "2609.22915v1.pdf",
+      "canonID": "milovanov-staircase-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 91,
+      "fileName": "2609.23957v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 92,
+      "fileName": "2609.24201v2.pdf",
+      "canonID": "baldelli-qd-qldpc-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 93,
+      "fileName": "2609.24443v1.pdf",
+      "canonID": "koshizuka-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 94,
+      "fileName": "2609.26880v2.pdf",
+      "canonID": "2609.26880",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 95,
+      "fileName": "2609.28116v1.pdf",
+      "canonID": "sol-surrogate-2026",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 96,
+      "fileName": "2609.29018v1.pdf",
+      "canonID": "2609.29018",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 97,
+      "fileName": "2609.30069v1.pdf",
+      "canonID": "2609.30069",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 98,
+      "fileName": "2609.30159v1.pdf",
+      "canonID": "2609.30159",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 99,
+      "fileName": "2609.30452v1.pdf",
+      "canonID": "2609.30452",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 100,
+      "fileName": "2609.31424v1.pdf",
+      "canonID": "2609.31424",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 101,
+      "fileName": "2609.31541v1.pdf",
+      "canonID": "2609.31541",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 102,
+      "fileName": "2609.31541v2.pdf",
+      "canonID": "2609.31541",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 103,
+      "fileName": "2609.34076v1.pdf",
+      "canonID": "2609.34076",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 104,
+      "fileName": "2609.36528v1.pdf",
+      "canonID": "2609.36528",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 105,
+      "fileName": "2609.37629v1.pdf",
+      "canonID": "2609.37629",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 106,
+      "fileName": "2609.39874v1.pdf",
+      "canonID": "2609.39874",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 107,
+      "fileName": "2609.39879v1.pdf",
+      "canonID": "2609.39879",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 108,
+      "fileName": "2609.40313v1.pdf",
+      "canonID": "2609.40313",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 109,
+      "fileName": "2610.00452v1.pdf",
+      "canonID": "2610.00452",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 110,
+      "fileName": "2610.00464v1.pdf",
+      "canonID": "2610.00464",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 111,
+      "fileName": "2610.00845v1.pdf",
+      "canonID": "2610.00845",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 112,
+      "fileName": "2610.00845v2.pdf",
+      "canonID": "2610.00845",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 113,
+      "fileName": "2610.00919v1.pdf",
+      "canonID": "2610.00919",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 114,
+      "fileName": "2610.02137v1.pdf",
+      "canonID": "2610.02137",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 115,
+      "fileName": "2610.11769v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 116,
+      "fileName": "2610.12079v1.pdf",
+      "canonID": "2610.12079",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 117,
+      "fileName": "2610.12155v1.pdf",
+      "canonID": "2610.12155",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 118,
+      "fileName": "2610.12597v1.pdf",
+      "canonID": "2610.12597",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 119,
+      "fileName": "2610.13428v1.pdf",
+      "canonID": "2610.13428",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 120,
+      "fileName": "2610.13589v1.pdf",
+      "canonID": "2610.13589",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 121,
+      "fileName": "2610.13879v1.pdf",
+      "canonID": "2610.13879",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 122,
+      "fileName": "2610.13880v2.pdf",
+      "canonID": "2610.13880",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 123,
+      "fileName": "2610.15857v1.pdf",
+      "canonID": "2610.15857",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 124,
+      "fileName": "2610.16375v1.pdf",
+      "canonID": "2610.16375",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 125,
+      "fileName": "2610.17198v1.pdf",
+      "canonID": "2610.17198",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 126,
+      "fileName": "2610.17520v1.pdf",
+      "canonID": "2610.17520",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 127,
+      "fileName": "2610.17612v1.pdf",
+      "canonID": "2610.17612",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 128,
+      "fileName": "2610.18130v1.pdf",
+      "canonID": "2610.18130",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 129,
+      "fileName": "2610.18965v1.pdf",
+      "canonID": "2610.18965",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 130,
+      "fileName": "2610.19451v1.pdf",
+      "canonID": "2610.19451",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 131,
+      "fileName": "2610.21357v1.pdf",
+      "canonID": "2610.21357",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 132,
+      "fileName": "2610.22315v2.pdf",
+      "canonID": "2610.22315",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 133,
+      "fileName": "2610.22357v1.pdf",
+      "canonID": "2610.22357",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 134,
+      "fileName": "2610.23493v1.pdf",
+      "canonID": "2610.23493",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 135,
+      "fileName": "2610.23740v1.pdf",
+      "canonID": "2610.23740",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 136,
+      "fileName": "2610.23840v1.pdf",
+      "canonID": "2610.23840",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 137,
+      "fileName": "2610.23844v2.pdf",
+      "canonID": "2610.23844",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 138,
+      "fileName": "2610.24503v1.pdf",
+      "canonID": "2610.24503",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 139,
+      "fileName": "2610.25213v1.pdf",
+      "canonID": "2610.25213",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 140,
+      "fileName": "2610.25472v1.pdf",
+      "canonID": "2610.25472",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 141,
+      "fileName": "2610.28538v1.pdf",
+      "canonID": "2610.28538",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 142,
+      "fileName": "2610.31877v1.pdf",
+      "canonID": "2610.31877",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 143,
+      "fileName": "2610.32347v2.pdf",
+      "canonID": "2610.32347",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 144,
+      "fileName": "2610.35124v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 145,
+      "fileName": "2610.35735v1.pdf",
+      "canonID": "2610.35735",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 146,
+      "fileName": "2610.41398v1.pdf",
+      "canonID": "2610.41398",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 147,
+      "fileName": "2611.00404v1.pdf",
+      "canonID": "2611.00404",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 148,
+      "fileName": "2611.09773v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 149,
+      "fileName": "2611.12236v2.pdf",
+      "canonID": "2611.12236",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 150,
+      "fileName": "2611.12795v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 151,
+      "fileName": "2611.12833v1.pdf",
+      "canonID": "2611.12833",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 152,
+      "fileName": "2611.13174v1.pdf",
+      "canonID": "2611.13174",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 153,
+      "fileName": "2611.13371v1.pdf",
+      "canonID": "2611.13371",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 154,
+      "fileName": "2611.13630v1.pdf",
+      "canonID": "2611.13630",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 155,
+      "fileName": "2611.15248v1.pdf",
+      "canonID": "2611.15248",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 156,
+      "fileName": "2611.15293v2.pdf",
+      "canonID": "2611.15293",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "FILENAME_VERSION_HIGHER"
+    },
+    {
+      "rowIndex": 157,
+      "fileName": "2611.15952v1.pdf",
+      "canonID": "2611.15952",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 158,
+      "fileName": "2611.16234v1.pdf",
+      "canonID": "2611.16234",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 159,
+      "fileName": "2611.17724v2.pdf",
+      "canonID": "2611.17724",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v2",
+      "catalogArxivVersion": "v2",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 160,
+      "fileName": "2611.18476v1.pdf",
+      "canonID": "2611.18476",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 161,
+      "fileName": "2611.19715v1.pdf",
+      "canonID": "2611.19715",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 162,
+      "fileName": "2611.20410v1.pdf",
+      "canonID": "2611.20410",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 163,
+      "fileName": "2611.21086v1.pdf",
+      "canonID": "2611.21086",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 164,
+      "fileName": "2611.21578v1.pdf",
+      "canonID": "2611.21578",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 165,
+      "fileName": "2611.22035v1.pdf",
+      "canonID": "2611.22035",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 166,
+      "fileName": "2611.23132v1.pdf",
+      "canonID": "2611.23132",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 167,
+      "fileName": "2611.23165v1.pdf",
+      "canonID": "2611.23165",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 168,
+      "fileName": "2611.23759v1.pdf",
+      "canonID": "2611.23759",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 169,
+      "fileName": "2611.23762v1.pdf",
+      "canonID": "2611.23762",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 170,
+      "fileName": "2611.24852v1.pdf",
+      "canonID": "2611.24852",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 171,
+      "fileName": "2611.25397v1.pdf",
+      "canonID": "2611.25397",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 172,
+      "fileName": "2611.25540v1.pdf",
+      "canonID": "2611.25540",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 173,
+      "fileName": "2611.25858v1.pdf",
+      "canonID": "2611.25858",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 174,
+      "fileName": "2611.25880v1.pdf",
+      "canonID": "2611.25880",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 175,
+      "fileName": "2611.26329v1.pdf",
+      "canonID": "2611.26329",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 176,
+      "fileName": "2611.26447v1.pdf",
+      "canonID": "2611.26447",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 177,
+      "fileName": "2611.26506v1.pdf",
+      "canonID": "2611.26506",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 178,
+      "fileName": "2611.27904v1.pdf",
+      "canonID": "2611.27904",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 179,
+      "fileName": "2611.28219v1.pdf",
+      "canonID": "2611.28219",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 180,
+      "fileName": "2611.28898v1.pdf",
+      "canonID": "2611.28898",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 181,
+      "fileName": "2611.28944v1.pdf",
+      "canonID": "2611.28944",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 182,
+      "fileName": "2611.32647v1.pdf",
+      "canonID": "2611.32647",
+      "method": "MODERN_ARXIV_METADATA_MATCH",
+      "matchClass": "COMPLETE_IDENTIFIER_METADATA_MATCH",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": "v1",
+      "versionComparison": "SAME_LABEL"
+    },
+    {
+      "rowIndex": 183,
+      "fileName": "2612.03815v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 184,
+      "fileName": "2612.04303v1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 185,
+      "fileName": "3434304.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 186,
+      "fileName": "3622834.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 187,
+      "fileName": "3632900.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 188,
+      "fileName": "3674653.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 189,
+      "fileName": "3729326.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 190,
+      "fileName": "3bpt-f9pd.pdf",
+      "canonID": "2506.04221",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 191,
+      "fileName": "9707021v1.pdf",
+      "canonID": "kitaev-1997",
+      "method": "LEGACY_ARCHIVE_MISSING_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": "v1",
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 192,
+      "fileName": "999m-b763.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 193,
+      "fileName": "99sy-kggw.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 194,
+      "fileName": "aao0990_akimov_sm.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 195,
+      "fileName": "abd5677.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 196,
+      "fileName": "advanced-physicsprize2026.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 197,
+      "fileName": "applsci-15-10441.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 198,
+      "fileName": "b9hf-gx4f.pdf",
+      "canonID": "ren-solvable-2025",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 199,
+      "fileName": "backline-whitepaper.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 200,
+      "fileName": "ChainTheoryCompendium.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 201,
+      "fileName": "Chen_2026_Nucl._Fusion_66_036014.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 202,
+      "fileName": "Dynamically-assisted-tunneling-in-the-Floquet-picture.pdf",
+      "canonID": "floquet-tunneling-2023",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 203,
+      "fileName": "Enhancing-the-creation-of-elements-in-laser-assisted-heavy-ion-fusion-reactions.pdf",
+      "canonID": "thomson-prc112-2025",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 204,
+      "fileName": "epjconf_rfppc2017_03040.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 205,
+      "fileName": "Experimental+study+on+electrostatic+direct+conversion+of+kinetic+energy+of+charged+energetic+particles+to+electric+energy.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 206,
+      "fileName": "Federici_2024_Nucl._Fusion_64_036025.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 207,
+      "fileName": "gbkc-6nlj.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 208,
+      "fileName": "jne-04-00016-v2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 209,
+      "fileName": "Keldysh-parameter-for-laser-nucleus-interactions.pdf",
+      "canonID": "zheltikov-2025",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 210,
+      "fileName": "Laser-assisted-deuterium-tritium-fusion-A-quantum-dynamical-model.pdf",
+      "canonID": "prc110-2024",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 211,
+      "fileName": "lattice-confinement-fusion-and-astral-systems-4.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 212,
+      "fileName": "LIPIcs.ICDT.2025.11.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 213,
+      "fileName": "lrqp-pnl1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 214,
+      "fileName": "McNamara_2024_Nucl._Fusion_64_112020.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 215,
+      "fileName": "p231.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 216,
+      "fileName": "paper_028c9915903f5cb38abfae6cebb01a1b.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 217,
+      "fileName": "paper_0579a23d8a505e92b6221067c1fc5a97.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 218,
+      "fileName": "paper_0d8cdfbf561c531d87648d2e371cfc9c.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 219,
+      "fileName": "paper_877a2e878ac459ff98ed1ce74a7ea9ce.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 220,
+      "fileName": "paper_d94734f168c458028c2075b8f44d125a.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 221,
+      "fileName": "paper_e79a3eaf928459c4bbbf8813d8418a91.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 222,
+      "fileName": "Perovskite-silicon-tandem-solar-cells-with-bilayer-interface-passivation.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 223,
+      "fileName": "PhysRevC.110.034614.pdf",
+      "canonID": "prc110-2024",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 224,
+      "fileName": "PhysRevX.11.041058.pdf",
+      "canonID": "ryan-anderson-2021",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 225,
+      "fileName": "PhysRevX.4.011051.pdf",
+      "canonID": "wootton-2014",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 226,
+      "fileName": "PRXQuantum.3.040337.pdf",
+      "canonID": "lu-2022",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 227,
+      "fileName": "PRXQuantum.6.020345.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 228,
+      "fileName": "Rossel_etal_2026.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 229,
+      "fileName": "Rothstein_2026_Nucl._Fusion_66_076050.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 230,
+      "fileName": "s41467-024-47566-0.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 231,
+      "fileName": "s41467-025-61493-8.pdf",
+      "canonID": "natcomms-2025",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 232,
+      "fileName": "s41467-026-73331-6.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 233,
+      "fileName": "s41467-026-79076-6_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 234,
+      "fileName": "s41467-026-79241-x.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 235,
+      "fileName": "s41467-026-79291-1_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 236,
+      "fileName": "s41524-026-02384-4_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 237,
+      "fileName": "s41534-026-01334-8.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 238,
+      "fileName": "s41534-026-01403-y_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 239,
+      "fileName": "s41534-026-01404-x.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 240,
+      "fileName": "s41557-026-02320-5.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 241,
+      "fileName": "s41560-026-02148-w.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 242,
+      "fileName": "s41560-026-02151-1 (1).pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 243,
+      "fileName": "s41560-026-02151-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 244,
+      "fileName": "s41560-026-02180-w.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 245,
+      "fileName": "s41563-026-02778-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 246,
+      "fileName": "s41567-024-02741-4.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 247,
+      "fileName": "s41567-026-03429-7.pdf",
+      "canonID": "lesko-floquet-ti-2026",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 248,
+      "fileName": "s41586-021-04301-9.pdf",
+      "canonID": "degrave-2022",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 249,
+      "fileName": "s41586-023-05954-4.pdf",
+      "canonID": "google-anyons-2023",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 250,
+      "fileName": "s41586-023-06469-8.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 251,
+      "fileName": "s41586-023-06927-3.pdf",
+      "canonID": "bluvstein-2023",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 252,
+      "fileName": "s41586-023-06927-3_reference.pdf",
+      "canonID": "bluvstein-2023",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 253,
+      "fileName": "s41586-024-07024-9.pdf",
+      "canonID": "seo-2024",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 254,
+      "fileName": "s41586-024-08449-y.pdf",
+      "canonID": "google-willow-2024",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 255,
+      "fileName": "s41586-025-08788-4.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 256,
+      "fileName": "s41586-025-09322-2.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 257,
+      "fileName": "s41586-026-10709-y.pdf",
+      "canonID": "lo-2026",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 258,
+      "fileName": "s41586-026-10759-2.pdf",
+      "canonID": "sivak-rlqec-2026",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 259,
+      "fileName": "s41586-026-11282-0.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 260,
+      "fileName": "s41586-026-11294-w.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 261,
+      "fileName": "s41586-026-11295-9.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 262,
+      "fileName": "s41586-026-11299-5.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 263,
+      "fileName": "s41597-026-08915-4_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 264,
+      "fileName": "s41598-022-18748-x.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 265,
+      "fileName": "s41598-026-56685-1.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 266,
+      "fileName": "s41598-026-70466-w_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 267,
+      "fileName": "s41598-026-76977-w_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 268,
+      "fileName": "s41598-026-79996-9_reference (1).pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 269,
+      "fileName": "s41598-026-79996-9_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 270,
+      "fileName": "s41893-026-01976-8.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 271,
+      "fileName": "s41893-026-01986-6.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 272,
+      "fileName": "s42005-026-02832-z_reference.pdf",
+      "canonID": "wang-ysr-mimic-2026",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 273,
+      "fileName": "s42005-026-02905-z.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 274,
+      "fileName": "s42256-023-00687-5.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 275,
+      "fileName": "s42256-026-01322-9.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 276,
+      "fileName": "s42256-026-01340-7.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 277,
+      "fileName": "s43246-026-01421-5_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 278,
+      "fileName": "s43247-026-04183-7_reference.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 279,
+      "fileName": "s44488-026-00017-9.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 280,
+      "fileName": "s44488-026-00027-7.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 281,
+      "fileName": "sb8g-qvn6.pdf",
+      "canonID": "perez-fadon-2026",
+      "method": "DISTINCTIVE_DOI_SUFFIX_METADATA_MATCH",
+      "matchClass": "DOI_SUFFIX_CANDIDATE",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 282,
+      "fileName": "smiet2015.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 283,
+      "fileName": "Subbotin_2026_Nucl._Fusion_66_026040.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 284,
+      "fileName": "The_SPARC_Toroidal_Field_Model_Coil_Program.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 285,
+      "fileName": "Traversable-wormhole-dynamics-on-a-quantum-processor.pdf",
+      "canonID": "wormhole-2022",
+      "method": "NORMALIZED_EXACT_TITLE_CANDIDATE",
+      "matchClass": "CANDIDATE_ONLY",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    },
+    {
+      "rowIndex": 286,
+      "fileName": "zhao_NF_24.pdf",
+      "canonID": null,
+      "method": "NO_CATALOG_MATCH",
+      "matchClass": "UNRESOLVED",
+      "filenameArxivVersion": null,
+      "catalogArxivVersion": null,
+      "versionComparison": "UNKNOWN"
+    }
+  ],
+  "limitations": [
+    "Filename identity is a metadata hypothesis, never PDF-content or byte validation.",
+    "Legacy category-less suffixes and normalized exact titles remain candidates.",
+    "No fuzzy title acceptance is used.",
+    "ArXiv versions are preserved, not merged away.",
+    "Matching a reviewed record does not prove the listed version was reviewed.",
+    "Duplicate-sized files and copy suffixes do not certify byte equality.",
+    "No source, scientific evidence, or evaluation status was changed.",
+    "DOI suffix associations omit the namespace in the filename and remain candidates even when the explicit catalog DOI has a unique suffix match."
+  ],
+  "implementationVerification": {
+    "date": "2026-12-06",
+    "timeZone": "America/Chicago",
+    "modulePath": "sdbes/corpus_reconcile.py",
+    "moduleSha256": "cc558e493077c52a30c226c12564f0cae0fc9788b7eb19eb125ef5ea29de33a5",
+    "rowsCompared": 286,
+    "rowCanonMethodVersionMismatches": 0,
+    "inputHashesAgree": true,
+    "targetedTestCommand": "python -m pytest -q tests/test_sdbes_corpus_reconcile.py",
+    "targetedTestsPassed": 38,
+    "independentlyReproducedFixes": [
+      {
+        "case": "typed_field_confusion",
+        "expected": "UNMATCHED",
+        "observed": "UNMATCHED"
+      },
+      {
+        "case": "contradictory_full_identifiers",
+        "expected": "IDENTIFIER_CONFLICT",
+        "observed": "IDENTIFIER_CONFLICT"
+      }
+    ],
+    "scientificOrEvaluationStatusChanges": 0
+  }
+}
