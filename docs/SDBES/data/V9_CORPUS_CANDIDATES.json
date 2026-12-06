@@ -1,0 +1,2680 @@
+{
+  "schema": "SDBES.V9.CorpusCandidateManifest.1",
+  "status": "PROVISIONAL_METADATA_SELECTION_NOT_FROZEN_EVALUATION",
+  "baseline_commit": "6f721bdef3cd2e24d9db4c2049352ed62c98282d",
+  "observatory_commit": "dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0",
+  "source_blobs": {
+    "research/catalog.json": "1a514511d8b860c3d65b1fcbe1c327bf8d156b17",
+    "research/reviews.json": "5bf90b009f0525bace587692fc64f6f30d572c31",
+    "docs/SDBES/data/v7_observatory_snapshot/catalog.json": "e2104515a1d8e10493ae1f7b9cf2448645ce7dce",
+    "docs/SDBES/tests/V1_V4_R2_EXISTING_CASES.json": "0314b459d94d8b4efd2efd2f5e4362601f115c23"
+  },
+  "counts": {
+    "october": 405,
+    "december": 607,
+    "overlap": 405,
+    "added": 202,
+    "removed": 0,
+    "review_cards": 493,
+    "review_actions": {
+      "HOLD": 282,
+      "REJECT": 180,
+      "INCLUDE": 29,
+      "NEW PILLAR": 2
+    },
+    "selected": 90,
+    "selected_cohorts": {
+      "oct08": 60,
+      "later": 30
+    },
+    "selected_review_actions": {
+      "HOLD": 31,
+      "INCLUDE": 10,
+      "UNREVIEWED": 11,
+      "REJECT": 36,
+      "NEW PILLAR": 2
+    },
+    "selected_primary_fields": {
+      "plasma": 14,
+      "fusion-quantum": 10,
+      "tqc": 12,
+      "anyons": 13,
+      "topology": 10,
+      "majorana": 12,
+      "braid-knot": 6,
+      "time-crystal": 6,
+      "fracton": 3,
+      "holography": 4
+    },
+    "selected_source_tier": {
+      "preprint": 42,
+      "UNKNOWN": 44,
+      "journal": 4
+    }
+  },
+  "selection": {
+    "seed": "SDBES-V9-CORPUS-2026-12-05-R1",
+    "algorithm": "FNV-1a 32-bit over UTF-16 code units of seed+'|'+key; sort strata by hash then lexicographic, each stratum by ID hash then ID; round-robin nonempty strata separately for 60 old/30 later. Primary field = lexicographically first tag. Stratum = primary field | latest review action (date then ID descending, unreviewed if no card) | source-tier availability. Deduplicate exact DOI then arXiv then normalized title as available; exclude exact normalized original-regression titles and listed discussion arXiv IDs; final cross-bucket DOI/title/author and family dedupe required. Deliberate coverage sample, not prevalence estimator.",
+    "excluded_discussion_arxiv": [
+      "2610.13880",
+      "2610.13589",
+      "2609.37629",
+      "2610.41398",
+      "2611.09773",
+      "2512.03758",
+      "2611.25880",
+      "2609.20537",
+      "2602.11258"
+    ],
+    "split": "UNASSIGNED: independent family clustering and leakage audit required before pilot/frozen evaluation"
+  },
+  "regression_papers": [
+    {
+      "id": "N01",
+      "title": "The SPARC Toroidal Field Model Coil Program",
+      "record": {
+        "id": "N01",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "The SPARC Toroidal Field Model Coil Program",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "component evidence requires composition and transfer assessment before whole-plant use"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "C02",
+      "title": "Self-Organizing Knotted Magnetic Structures in Plasma",
+      "record": {
+        "id": "C02",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Self-Organizing Knotted Magnetic Structures in Plasma",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "mechanistic simulation is SCENARIO_ONLY and cannot claim fusion-grade validation"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "C09",
+      "title": "Superabsorption in an organic microcavity: Toward a quantum battery",
+      "record": {
+        "id": "C09",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Superabsorption in an organic microcavity: Toward a quantum battery",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "charging mechanism cannot become storage service without a complete typed cycle balance"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "I01",
+      "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+      "record": {
+        "id": "I01",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+        "prior_conclusion": "PASS",
+        "r2_conclusion": "PASS",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "bounded source-device intervention remains valid; cross-device transfer remains PARTIAL"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "I02",
+      "title": "Scaling deep learning for materials discovery",
+      "record": {
+        "id": "I02",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Scaling deep learning for materials discovery",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "candidate discovery updates K(t), not deployed energy-system state X(t)"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "I03",
+      "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+      "record": {
+        "id": "I03",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+        "prior_conclusion": "PASS_SCHEMA_AMENDMENT_REQUIRED",
+        "r2_conclusion": "PASS_SCHEMA_AMENDMENT_REQUIRED",
+        "scientific_detail_added": false,
+        "schema_only": false,
+        "expected_classification": "UNCHANGED",
+        "v4_contract": "V4 preserves the V2/V3 correction and assessment lineage without changing the verdict"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "I04",
+      "title": "Quantum error correction below the surface code threshold",
+      "record": {
+        "id": "I04",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Quantum error correction below the surface code threshold",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "memory demonstration cannot silently promote to fault-tolerant computer or scientific workload"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "I07",
+      "title": "Quantum Self-Correction in the 3D Cubic Code Model",
+      "record": {
+        "id": "I07",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Quantum Self-Correction in the 3D Cubic Code Model",
+        "prior_conclusion": "PASS",
+        "r2_conclusion": "PASS",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "formal/model result is not authorized for device prediction or hardware transfer"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "E03",
+      "title": "Absence of Quantum Time Crystals",
+      "record": {
+        "id": "E03",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Absence of Quantum Time Crystals",
+        "prior_conclusion": "STRONG_PASS",
+        "r2_conclusion": "STRONG_PASS",
+        "scientific_detail_added": false,
+        "schema_only": false,
+        "expected_classification": "UNCHANGED",
+        "v4_contract": "formal no-go scope is preserved and not expanded into a physical claim outside assumptions"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    },
+    {
+      "id": "E04",
+      "title": "Quantum Energy Teleportation in Spin Chain Systems",
+      "record": {
+        "id": "E04",
+        "group": "V1_V2_TEN_PAPER",
+        "title": "Quantum Energy Teleportation in Spin Chain Systems",
+        "prior_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "r2_conclusion": "PASS_WITH_SCHEMA_EXTENSION",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "model protocol cannot claim practical energy service without complete resource accounting"
+      },
+      "split": "REGRESSION_ONLY",
+      "identity_status": "fixture identity; primary source crosswalk pending"
+    }
+  ],
+  "engineering_regressions": [
+    {
+      "id": "M2_INTERNAL_BURN_CONTROL",
+      "title": "Internal near-ignition burn-control / E-RL result",
+      "record": {
+        "id": "M2_INTERNAL_BURN_CONTROL",
+        "group": "PREVIOUS_V1_V4_CASES",
+        "title": "Internal near-ignition burn-control / E-RL result",
+        "prior_conclusion": "DOES_NOT_CLOSE_M2",
+        "r2_conclusion": "DOES_NOT_CLOSE_M2",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "observations": {
+          "headline_success_rate_upper_bound": 0.05,
+          "pure_ppo": "FAILED",
+          "hybrid": "PARTIAL",
+          "model_fidelity": "0-D single-temperature",
+          "omissions": [
+            "profiles",
+            "MHD",
+            "disruption physics"
+          ],
+          "training_seeds_per_learned_controller": 1
+        },
+        "v4_contract": "SCENARIO_ONLY 0-D precursor; cannot promote to TORAX, MHD, or machine validation"
+      },
+      "split": "REGRESSION_ONLY_NON_PAPER"
+    },
+    {
+      "id": "BUS_B_OFFLINE_COMPUTE",
+      "title": "Bus B offline topological compute",
+      "record": {
+        "id": "BUS_B_OFFLINE_COMPUTE",
+        "group": "PREVIOUS_V1_V4_CASES",
+        "title": "Bus B offline topological compute",
+        "prior_conclusion": "NO_DIRECT_CAUSAL_PATH_TO_Q",
+        "r2_conclusion": "NO_DIRECT_CAUSAL_PATH_TO_Q",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "research compute may change K(t); X(t) requires experiment and validated engineering intervention"
+      },
+      "split": "REGRESSION_ONLY_NON_PAPER"
+    },
+    {
+      "id": "S_L2_BARRIER_EVASION",
+      "title": "DBE-S S-L2 Floquet / multiphoton barrier evasion",
+      "record": {
+        "id": "S_L2_BARRIER_EVASION",
+        "group": "PREVIOUS_V1_V4_CASES",
+        "title": "DBE-S S-L2 Floquet / multiphoton barrier evasion",
+        "prior_conclusion": "HOLD",
+        "r2_conclusion": "HOLD",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "kill_condition": "net enhancement below 2x thermal at reachable field/intensity after hole-burning and instability",
+        "v4_contract": "method disagreement is represented by a fidelity family and explicit kill test, not averaged"
+      },
+      "split": "REGRESSION_ONLY_NON_PAPER"
+    },
+    {
+      "id": "Q_ENG_1000",
+      "title": "Engineering gain Q_eng approximately 1000",
+      "record": {
+        "id": "Q_ENG_1000",
+        "group": "PREVIOUS_V1_V4_CASES",
+        "title": "Engineering gain Q_eng approximately 1000",
+        "prior_conclusion": "CUT_AS_OUTPUT_KEEP_AS_LEDGER_TEST",
+        "r2_conclusion": "CUT_AS_OUTPUT_KEEP_AS_LEDGER_TEST",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "required_terms": [
+          "P_fusion",
+          "P_coh",
+          "P_repopulate",
+          "P_drive",
+          "P_aux",
+          "P_rad",
+          "eta_conv"
+        ],
+        "v4_contract": "strict result is blocked unless the typed plant ledger closes"
+      },
+      "split": "REGRESSION_ONLY_NON_PAPER"
+    },
+    {
+      "id": "COMPONENT_COUPLING",
+      "title": "Cross-model component coupling",
+      "record": {
+        "id": "COMPONENT_COUPLING",
+        "group": "PREVIOUS_V1_V4_CASES",
+        "title": "Cross-model component coupling",
+        "prior_conclusion": "NO_INTERFACE_NO_PILLAR",
+        "r2_conclusion": "NO_INTERFACE_NO_PILLAR",
+        "scientific_detail_added": true,
+        "schema_only": false,
+        "expected_classification": "EXPECTED_REFINEMENT",
+        "v4_contract": "composition requires semantic, unit, timebase, validity-domain, uncertainty, resource, and failure contracts"
+      },
+      "split": "REGRESSION_ONLY_NON_PAPER"
+    }
+  ],
+  "observatory_candidates": [
+    {
+      "id": "2609.36123",
+      "title": "Bayesian Active Learning of Ion Loss-Cone Boundaries in Tokamaks",
+      "authors": [
+        "Omar E. Lopez",
+        "Minglei Yang",
+        "Mark Cianciosa",
+        "Gary M. Staebler"
+      ],
+      "doi": null,
+      "arxiv": "2609.36123",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.36123",
+      "fulltext_url": "https://arxiv.org/pdf/2609.36123v1",
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-04-2609.36123"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "prc109-2024",
+      "title": "Dynamically assisted nuclear fusion in the strong-field regime",
+      "authors": [
+        "Martin Louis Lindsey",
+        "John Jasper Bekx",
+        "Karl-Georg Schlesinger",
+        "Siegfried Heinz Glenzer"
+      ],
+      "doi": "10.1103/PhysRevC.109.044605",
+      "arxiv": null,
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1103/PhysRevC.109.044605",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fusion-quantum"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "rev-2026-09-20-prc109"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.40252",
+      "title": "From Random Quantum Codes to Explicit qLDPC Codes via Local Properties",
+      "authors": [
+        "Fernando Granha Jeronimo",
+        "Xiaojuan Ma",
+        "Nikhil Shagrithaya"
+      ],
+      "doi": null,
+      "arxiv": "2609.40252",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.40252",
+      "fulltext_url": "https://arxiv.org/pdf/2609.40252v1",
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-04-2609.40252"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "diluca-2026",
+      "title": "Trapping e/4 quasiparticles in bilayer graphene",
+      "authors": [
+        "Mario Di Luca",
+        "et al."
+      ],
+      "doi": null,
+      "arxiv": "2608.27444",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.27444",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "anyons",
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.05395",
+      "title": "Complete Entanglement Structure of the Kitaev Honeycomb Spin Liquid from Exact Tensor Networks",
+      "authors": [
+        "Hidehiro Saito",
+        "Chisa Hotta"
+      ],
+      "doi": null,
+      "arxiv": "2610.05395",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.05395",
+      "fulltext_url": "https://arxiv.org/pdf/2610.05395v1",
+      "cohort": "oct08",
+      "fields": [
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-07-2610.05395"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.29247",
+      "title": "GIMLI: a toolkit connecting linear and non-linear magnetohydrodynamic regimes",
+      "authors": [
+        "Jordi De Jonghe",
+        "Nicolas Brughmans",
+        "Rony Keppens"
+      ],
+      "doi": null,
+      "arxiv": "2609.29247",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.29247",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-26/2609.29247"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.01954",
+      "title": "Hardware-Efficient Ground-State Preparation using Variational Imaginary-Time Majorana Evolution",
+      "authors": [
+        "Federico Santona",
+        "Manuel G. Algaba",
+        "Aeishah Ameera Anuar",
+        "Anna M. Wernbacher",
+        "Prachi Sharma",
+        "Fedor Šimkovic"
+      ],
+      "doi": null,
+      "arxiv": "2610.01954",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2610.01954",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-10-02/2610.01954"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.37296",
+      "title": "Parametric DRAG for leakage-suppressed exchange gates in superconducting qubits",
+      "authors": [
+        "Yiwen Li",
+        "Xinsheng Tan",
+        "Yang Yu"
+      ],
+      "doi": null,
+      "arxiv": "2609.37296",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.37296",
+      "fulltext_url": "https://arxiv.org/pdf/2609.37296v1",
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-05-2609.37296"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "polley-2026",
+      "title": "Scalable simulation of quantum dynamics on topological quantum hardware",
+      "authors": [
+        "Kritanjan Polley",
+        "Mark E. Tuckerman"
+      ],
+      "doi": null,
+      "arxiv": "2609.19484",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.19484",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "fusion-quantum",
+        "braid-knot"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "rev-2026-09-20-polley"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.38085",
+      "title": "Learning quantum symmetries",
+      "authors": [
+        "Isaac Holt",
+        "Sathyawageeswar Subramanian"
+      ],
+      "doi": null,
+      "arxiv": "2609.38085",
+      "arxiv_version": "v2",
+      "url": "https://arxiv.org/abs/2609.38085",
+      "fulltext_url": "https://arxiv.org/pdf/2609.38085v2",
+      "cohort": "oct08",
+      "fields": [
+        "anyons",
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-05-2609.38085"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.28924",
+      "title": "Quantum Gates Built on a Spin Qubit and a Kitaev Parity Qubit",
+      "authors": [
+        "Zhi-Hai Liu",
+        "Jiang Zhang",
+        "Guilu Long",
+        "H. Q. Xu"
+      ],
+      "doi": null,
+      "arxiv": "2609.28924",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.28924",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-26/2609.28924"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "roy-mzmcapp-2026",
+      "title": "Distinguishing Quantum Capacitance Signatures of a Topological Majorana Wire from a Normal Wire Segment",
+      "authors": [
+        "Binayyak Bhusan Roy",
+        "Jay Deep Sau",
+        "Sumanta Tewari"
+      ],
+      "doi": null,
+      "arxiv": "2608.27452",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.27452",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-22/roy-mzmcapp-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "li-elmo-2026",
+      "title": "ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction",
+      "authors": [
+        "Nami Li",
+        "X. Q. Xu",
+        "T. Osborne",
+        "E. Suchyta",
+        "Y. C. Fu"
+      ],
+      "doi": null,
+      "arxiv": "2608.28763",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.28763",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-20/li-elmo-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "jangir-schwinger-2026",
+      "title": "Effects of super-Gaussian pulse shape and relative phase on dynamically assisted pair production in spatially inhomogeneous electric fields with frequency chirping",
+      "authors": [
+        "Abhinav Jangir",
+        "Anees Ahmed"
+      ],
+      "doi": null,
+      "arxiv": "2609.26013",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.26013",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fusion-quantum"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-23/jangir-schwinger-2026"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "ha-floquet-clifford-2026",
+      "title": "Measurement-Induced Phase Transitions and Logical-Space Localization in Floquet Monitored Clifford Circuits",
+      "authors": [
+        "Hyunsoo Ha",
+        "David A. Huse"
+      ],
+      "doi": null,
+      "arxiv": "2609.25201",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.25201",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "time-crystal"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-23/ha-floquet-clifford-2026"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.39959",
+      "title": "Haah's 3D cubic code thermalizes rapidly",
+      "authors": [
+        "Sebastian Stengele",
+        "Libor Caha",
+        "Ángela Capel",
+        "Simone Warzel"
+      ],
+      "doi": null,
+      "arxiv": "2609.39959",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.39959",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fracton",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-10-01/2609.39959"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "sengupta-kdv-2026",
+      "title": "Periodic Korteweg–de Vries potentials generate quasisymmetric magnetic fields",
+      "authors": [
+        "W. Sengupta",
+        "N. Nikulsin",
+        "S. Buller",
+        "R. Madan",
+        "E. J. Paul",
+        "R. Nies"
+      ],
+      "doi": "10.1063/5.0341763",
+      "arxiv": null,
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1063/5.0341763",
+      "fulltext_url": "https://www.osti.gov/servlets/purl/17033582",
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "journal",
+      "review_ids": [
+        "rev-2026-10-05-sengupta-kdv-2026"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.30241",
+      "title": "The Flavor of Non-Abelian Orbifolds",
+      "authors": [
+        "Miguel Hernandez-Segura",
+        "Xiang-Gan Liu",
+        "Ricardo Perez-Martinez",
+        "Saul Ramos-Sanchez"
+      ],
+      "doi": null,
+      "arxiv": "2609.30241",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.30241",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-25/2609.30241"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "dehghani-2026",
+      "title": "Error-adaptive quasi-local decoding of the toric code",
+      "authors": [
+        "Hossein Dehghani",
+        "Sarang Gopalakrishnan",
+        "Michael Gullans"
+      ],
+      "doi": null,
+      "arxiv": "2608.27740",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.27740",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.28536",
+      "title": "Toric Richardson Varieties and Slice Links",
+      "authors": [
+        "Thomas C. Martinez",
+        "Matthew J. Tyler"
+      ],
+      "doi": null,
+      "arxiv": "2609.28536",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.28536",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "braid-knot"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-25/2609.28536"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.10941",
+      "title": "On Diagrammatic Categorification of Verma Modules I: Braiding",
+      "authors": [
+        "Pedro Guicardi"
+      ],
+      "doi": null,
+      "arxiv": "2609.10941",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.10941",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "braid-knot",
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.40319",
+      "title": "Local Automorphism-Aware Syndrome Compilation for General Quantum LDPC Codes",
+      "authors": [
+        "Eugenio Durazo Rocha",
+        "Olai Å. Mostad",
+        "Hsuan-Yin Lin",
+        "Eirik Rosnes"
+      ],
+      "doi": null,
+      "arxiv": "2609.40319",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.40319",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-10-01/2609.40319"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "milovanov-staircase-2026",
+      "title": "Interaction renormalization and the plasma staircase",
+      "authors": [
+        "Alexander V. Milovanov",
+        "Alexander Iomin",
+        "Jens Juul Rasmussen"
+      ],
+      "doi": null,
+      "arxiv": "2609.22915",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.22915",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-23/milovanov-staircase-2026"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "floquet-fracton-2026",
+      "title": "Fractalizing spacetime: Floquet codes with fractonic excitations that are immobile in space and time",
+      "authors": [
+        "Juliette Soule",
+        "Dominic J. Williamson"
+      ],
+      "doi": null,
+      "arxiv": "2609.03703",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.03703",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fracton",
+        "time-crystal",
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "rev-2026-09-20-ffracton"
+      ],
+      "latest_review_action": "NEW PILLAR",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "kasner-holo-2026",
+      "title": "Critical Kasner scaling from Cauchy-horizon collapse near holographic phase transitions",
+      "authors": [
+        "Ling-Long Gao",
+        "Yan Liu",
+        "Hong-Da Lyu"
+      ],
+      "doi": null,
+      "arxiv": "2609.24227",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.24227",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "holography"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-23/kasner-holo-2026"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.20534",
+      "title": "Holographic correlators with non-supersymmetric multi-particle states",
+      "authors": [
+        "Michele Giorgi",
+        "Stefano Giusto"
+      ],
+      "doi": null,
+      "arxiv": "2609.20534",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.20534",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "holography"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.28625",
+      "title": "RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory",
+      "authors": [
+        "Noa Rubin",
+        "Zohar Ringel"
+      ],
+      "doi": null,
+      "arxiv": "2609.28625",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.28625",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-25/2609.28625"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "kitaev-2001-wires",
+      "title": "Unpaired Majorana fermions in quantum wires",
+      "authors": [
+        "A. Yu. Kitaev"
+      ],
+      "doi": "10.1070/1063-7869/44/10S/S29",
+      "arxiv": "cond-mat/0010440",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/cond-mat/0010440",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana",
+        "tqc",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "marshall-2026",
+      "title": "Real-time virtual circuits for plasma shape control via neural network emulators: integration and testing in the MAST-U PCS",
+      "authors": [
+        "Matthew J. Marshall",
+        "Edward Jones",
+        "Graham J. McArdle",
+        "Alasdair Ross",
+        "Kamran Pentland"
+      ],
+      "doi": null,
+      "arxiv": "2608.26216",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.26216",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.27698",
+      "title": "Forced Oscillations in Power Systems Induced by Data Centers Hosting AI Workloads",
+      "authors": [
+        "Jovan Krajacic",
+        "Georgia Pierrou",
+        "Maitraya Desai",
+        "Gabriela Hug",
+        "Gustavo Valverde"
+      ],
+      "doi": null,
+      "arxiv": "2609.27698",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.27698",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "time-crystal"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-24/2609.27698"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "tesfaye-2026",
+      "title": "Few-body bound states in the anyon-Hubbard model",
+      "authors": [
+        "Isaac Tesfaye",
+        "Christina Mascherbauer",
+        "Joyce Kwan",
+        "Perrin Segura",
+        "Yanfei Li"
+      ],
+      "doi": null,
+      "arxiv": "2609.09125",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.09125",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-20/tesfaye-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.30363",
+      "title": "Disentangling the Toric Code",
+      "authors": [
+        "Lei Gioia",
+        "Salvatore D. Pace",
+        "Ruben Verresen",
+        "Shu-Heng Shao",
+        "Ryan Thorngren"
+      ],
+      "doi": null,
+      "arxiv": "2609.30363",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.30363",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "topology",
+        "tqc",
+        "anyons"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-29/2609.30363"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "degrave-2022",
+      "title": "Magnetic control of tokamak plasmas through deep reinforcement learning",
+      "authors": [
+        "Jonas Degrave",
+        "Federico Felici",
+        "Jonas Buchli",
+        "et al."
+      ],
+      "doi": "10.1038/s41586-021-04301-9",
+      "arxiv": null,
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1038/s41586-021-04301-9",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.08907",
+      "title": "Zero Mode Operators and Charge-Conjugation Defects in Non-Abelian Fractional Quantum Hall-Superconductor Heterostructures",
+      "authors": [
+        "Junyi Cao",
+        "Eduardo Fradkin"
+      ],
+      "doi": null,
+      "arxiv": "2610.08907",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.08907",
+      "fulltext_url": "https://arxiv.org/pdf/2610.08907v1",
+      "cohort": "oct08",
+      "fields": [
+        "anyons",
+        "braid-knot"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-08-2610.08907"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.28957",
+      "title": "The Tambara-Yamagami calculus and finite semigroups",
+      "authors": [
+        "Super Cao",
+        "Daniel Tubbenhauer"
+      ],
+      "doi": null,
+      "arxiv": "2609.28957",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.28957",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-25/2609.28957"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "ryan-anderson-2021",
+      "title": "Realization of real-time fault-tolerant quantum error correction",
+      "authors": [
+        "C. Ryan-Anderson",
+        "J. G. Bohnet",
+        "K. Lee",
+        "D. Gresh",
+        "et al."
+      ],
+      "doi": "10.1103/PhysRevX.11.041058",
+      "arxiv": null,
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1103/PhysRevX.11.041058",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "baldelli-qd-qldpc-2026",
+      "title": "High-Rate Quasi-Dyadic Quantum LDPC Codes",
+      "authors": [
+        "Alessio Baldelli",
+        "Sisi Miao",
+        "Laurent Schmalen",
+        "Massimo Battaglioni",
+        "Marco Baldi"
+      ],
+      "doi": null,
+      "arxiv": "2609.24201",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.24201",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-22/baldelli-qd-qldpc-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.00478",
+      "title": "Algebraic structure in holographic tensor networks",
+      "authors": [
+        "Abhisek Sahu",
+        "Jeremy van der Heijden",
+        "Mark Van Raamsdonk",
+        "Rana Zibakhsh"
+      ],
+      "doi": null,
+      "arxiv": "2610.00478",
+      "arxiv_version": "v2",
+      "url": "https://arxiv.org/abs/2610.00478",
+      "fulltext_url": "https://arxiv.org/pdf/2610.00478v2",
+      "cohort": "oct08",
+      "fields": [
+        "holography"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-06-2610.00478"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.15986",
+      "title": "Cyclic Haagerup-Izumi fusion categories at every odd order",
+      "authors": [
+        "Tzu-Chen Huang"
+      ],
+      "doi": null,
+      "arxiv": "2609.15986",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.15986",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "anyons",
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-21/haagerup-izumi"
+      ],
+      "latest_review_action": "NEW PILLAR",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2506.04221",
+      "title": "Topological Mixed States: Phases of Matter from Axiomatic Approaches",
+      "authors": [
+        "Tai-Hsuan Yang",
+        "Bowen Shi",
+        "Jong Yeon Lee"
+      ],
+      "doi": "10.1103/3bpt-f9pd",
+      "arxiv": "2506.04221",
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1103/3bpt-f9pd",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-10-03/2506.04221"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.16263",
+      "title": "Zero- and Finite-Temperature Casimir Effect in a Fracton Gauge Field",
+      "authors": [
+        "Celio R. Muniz"
+      ],
+      "doi": null,
+      "arxiv": "2609.16263",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.16263",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fracton"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "nevins-advanced-fuels-1998",
+      "title": "A Review of Confinement Requirements for Advanced Fuels",
+      "authors": [
+        "W. M. Nevins"
+      ],
+      "doi": "10.1023/A:1022513215080",
+      "arxiv": null,
+      "arxiv_version": null,
+      "url": "https://doi.org/10.1023/A:1022513215080",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": "journal",
+      "review_ids": [
+        "rev-2026-10-06-nevins-advanced-fuels-1998"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.07169",
+      "title": "Proposing one-sided tetrons as topological qubits for Majorana-based quantum computation",
+      "authors": [
+        "Tudor D. Stanescu",
+        "Sumanta Tewari"
+      ],
+      "doi": null,
+      "arxiv": "2610.07169",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.07169",
+      "fulltext_url": "https://arxiv.org/pdf/2610.07169v1",
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-08-2610.07169"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.30400",
+      "title": "Generation of Photonic Graph States with minimal number of quantum emitters",
+      "authors": [
+        "Konstantinos-Rafail Revis",
+        "Nils Tomke Ottink",
+        "Pierre-Emmanuel Emeriau",
+        "Paul Hilaire"
+      ],
+      "doi": null,
+      "arxiv": "2609.30400",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.30400",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "fusion-quantum",
+        "tqc"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-28/2609.30400"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "shen-aspt-2026",
+      "title": "Realization of decoherence-induced averaged symmetry-protected topological phases on quantum processors",
+      "authors": [
+        "Ruizhe Shen",
+        "Xue-Jia Yu",
+        "Ching Hua Lee"
+      ],
+      "doi": null,
+      "arxiv": "2609.07831",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.07831",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-20/shen-aspt-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.19117",
+      "title": "Floquet-Plasmon Enhanced Charge Transfer at Catalytic Interfaces",
+      "authors": [
+        "Annabelle Canestraight",
+        "Phillip Christopher",
+        "Vojtech Vlcek"
+      ],
+      "doi": null,
+      "arxiv": "2609.19117",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.19117",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "time-crystal"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.40259",
+      "title": "Self-testing the toric code against classical communication",
+      "authors": [
+        "Gustavo Fróes",
+        "Amanda Wei",
+        "Carlos de Gois",
+        "Denis Rochette",
+        "Marc-Olivier Renou"
+      ],
+      "doi": null,
+      "arxiv": "2609.40259",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.40259",
+      "fulltext_url": "https://arxiv.org/pdf/2609.40259v1",
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-04-2609.40259"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.39817",
+      "title": "Phonon-mediated closing of topological Floquet gaps in graphene: Non-phenomenological analysis",
+      "authors": [
+        "Royi Ledermann",
+        "Rave Hanoch Saadon",
+        "Adam Herling",
+        "Ofer Neufeld"
+      ],
+      "doi": null,
+      "arxiv": "2609.39817",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.39817",
+      "fulltext_url": "https://arxiv.org/pdf/2609.39817v1",
+      "cohort": "oct08",
+      "fields": [
+        "time-crystal"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-05-2609.39817"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.00536",
+      "title": "Rapid Vacuum Response Calculations for Non-axisymmetric Plasma Geometries",
+      "authors": [
+        "Jacob Halpern",
+        "Nikolas Logan",
+        "Carolin Nührenberg",
+        "Elizabeth Paul",
+        "Carlos Paz-Soldan"
+      ],
+      "doi": null,
+      "arxiv": "2610.00536",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.00536",
+      "fulltext_url": "https://arxiv.org/pdf/2610.00536v1",
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-04-2610.00536"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "wang-invgs-2026",
+      "title": "An Inverse Grad-Shafranov Neural Network Approach to Tokamak Magnetic Control",
+      "authors": [
+        "Allen M. Wang",
+        "Adriano Mele",
+        "Cosmas Heiß",
+        "Cristian Galperti",
+        "Zander Keith",
+        "Alessandro Pau",
+        "Antoine Merle",
+        "Olivier Sauter"
+      ],
+      "doi": null,
+      "arxiv": "2608.23976",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.23976",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-22/wang-invgs-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.02648",
+      "title": "Random Quantum LDPC Codes Approaching the Gilbert-Varshamov Bound",
+      "authors": [
+        "Tushant Mittal",
+        "Shashank Srivastava",
+        "Madhur Tulsiani",
+        "Mary Wootters"
+      ],
+      "doi": null,
+      "arxiv": "2610.02648",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.02648",
+      "fulltext_url": "https://arxiv.org/pdf/2610.02648v1",
+      "cohort": "oct08",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-06-2610.02648"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "hu-2026-qudits",
+      "title": "Protected logical qudits in Kitaev quantum double models via stable representations",
+      "authors": [
+        "Naihong Hu"
+      ],
+      "doi": null,
+      "arxiv": "2608.31011",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2608.31011",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "tqc",
+        "anyons",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [],
+      "latest_review_action": "UNREVIEWED",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.07165",
+      "title": "Non-invertible SPT phases from fusion rings via Tannaka duality",
+      "authors": [
+        "Antonio Santaniello",
+        "Roberto Valandro",
+        "Massimo Zorzenon"
+      ],
+      "doi": null,
+      "arxiv": "2610.07165",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.07165",
+      "fulltext_url": "https://arxiv.org/pdf/2610.07165v1",
+      "cohort": "oct08",
+      "fields": [
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-08-2610.07165"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.29257",
+      "title": "The quadratic density response function for non-interacting fermions at arbitrary temperature",
+      "authors": [
+        "Pontus Svensson",
+        "Jan Vorberger",
+        "Zhandos A. Moldabekov",
+        "Panagiotis Tolias",
+        "Paul Hamann"
+      ],
+      "doi": null,
+      "arxiv": "2609.29257",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.29257",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-26/2609.29257"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "mzm-hubbard-2026",
+      "title": "Fermion bag study of the two-dimensional Majorana-Hubbard model at finite hopping",
+      "authors": [
+        "Mark Johnston",
+        "Emilie Huffman"
+      ],
+      "doi": null,
+      "arxiv": "2609.26881",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.26881",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-24/mzm-hubbard-2026"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.35287",
+      "title": "The dimension block of a spherical fusion category",
+      "authors": [
+        "Andrew Schopieray"
+      ],
+      "doi": null,
+      "arxiv": "2609.35287",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2609.35287",
+      "fulltext_url": "https://arxiv.org/pdf/2609.35287v1",
+      "cohort": "oct08",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-05-2609.35287"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "ding-mzm-film-2026",
+      "title": "Coexistence and Interconversion of Multiple-Order Majorana Modes in Topological Superconductor Films with Varying Thickness",
+      "authors": [
+        "Zhizhong Ding",
+        "Chuanbao Zhang",
+        "Shunhong Zhang",
+        "Xiaoyu Zhu",
+        "Wei Qin",
+        "Ping Cui"
+      ],
+      "doi": null,
+      "arxiv": "2609.24311",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.24311",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-23/ding-mzm-film-2026"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "majorana-landscape-2026",
+      "title": "Landscape geometry of Majorana zero modes in inhomogeneous superconductors",
+      "authors": [
+        "arXiv:2609.18138"
+      ],
+      "doi": null,
+      "arxiv": "2609.18138",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.18138",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "majorana",
+        "topology"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "rev-2026-09-20-mzml"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "antonenas-2026",
+      "title": "Hamiltonian Particle Dynamics in Fusion Plasmas: Orbital Tomography and Spectrum Analysis for Energy and Momentum Transport under Resonant Non-Axisymmetric Perturbations",
+      "authors": [
+        "Yiannis Antonenas"
+      ],
+      "doi": null,
+      "arxiv": "2609.07759",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.07759",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-09-20/antonenas-2026"
+      ],
+      "latest_review_action": "INCLUDE",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2609.40132",
+      "title": "FIREWALL: A surrogate model for the rapid assessment of tokamak wall loading and melting by runaway electrons",
+      "authors": [
+        "Victor Johan Svensson",
+        "Tommaso Rizzi",
+        "Svetlana Ratynskaia",
+        "Hannes Bergström",
+        "Luca Venerando Greco",
+        "Matthias Hoelzl",
+        "Panagiotis Tolias"
+      ],
+      "doi": null,
+      "arxiv": "2609.40132",
+      "arxiv_version": null,
+      "url": "https://arxiv.org/abs/2609.40132",
+      "fulltext_url": null,
+      "cohort": "oct08",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": null,
+      "review_ids": [
+        "2026-10-01/2609.40132"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.11004",
+      "title": "Reconstruction of Multiscale Plasma Dynamics Across Operating Regimes",
+      "authors": [
+        "Maryam Reza",
+        "Farbod Faraji"
+      ],
+      "doi": null,
+      "arxiv": "2610.11004",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.11004",
+      "fulltext_url": "https://arxiv.org/pdf/2610.11004v1",
+      "cohort": "later",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-13-2610.11004"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.23762",
+      "title": "Addressable transversal CCZ gates on almost good quantum LDPC codes and nearly optimal magic state protocols",
+      "authors": [
+        "Shi Jie Samuel Tan",
+        "Guanyu Zhu"
+      ],
+      "doi": null,
+      "arxiv": "2611.23762",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.23762",
+      "fulltext_url": "https://arxiv.org/pdf/2611.23762v1",
+      "cohort": "later",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-12-02-2611.23762"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.21317",
+      "title": "Thermodynamic-limit bootstrap: Solving fractional quantum Hall ground states",
+      "authors": [
+        "Qiang Gao",
+        "Taige Wang"
+      ],
+      "doi": null,
+      "arxiv": "2610.21317",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.21317",
+      "fulltext_url": "https://arxiv.org/pdf/2610.21317v1",
+      "cohort": "later",
+      "fields": [
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-28-2610.21317"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.32428",
+      "title": "Quantum Secret Sharing from CSS qLDPC Codes: Computable Access Structures, Accessible Logical Dimension, and Topology-Aware Network Cost",
+      "authors": [
+        "Malik Mouaji",
+        "Saif Al-Kuwari"
+      ],
+      "doi": null,
+      "arxiv": "2610.32428",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.32428",
+      "fulltext_url": "https://arxiv.org/pdf/2610.32428v1",
+      "cohort": "later",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-04-2610.32428"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.28148",
+      "title": "Field theories and critical excitations at anyon condensation transitions",
+      "authors": [
+        "Luisa Eck",
+        "Xie Chen"
+      ],
+      "doi": null,
+      "arxiv": "2610.28148",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.28148",
+      "fulltext_url": "https://arxiv.org/pdf/2610.28148v1",
+      "cohort": "later",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-28-2610.28148"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.11122",
+      "title": "The Richtmyer-Meshkov Instability of Thermal, Isotope, and Species Interfaces in a five-moment multi-fluid plasma",
+      "authors": [
+        "K. C. Tapinou",
+        "V. Wheatley",
+        "D. Bond",
+        "Ingo Jahn"
+      ],
+      "doi": "10.1017/jfm.2022.847",
+      "arxiv": "2610.11122",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.11122",
+      "fulltext_url": "https://arxiv.org/pdf/2610.11122v1",
+      "cohort": "later",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "journal",
+      "review_ids": [
+        "rev-2026-10-13-2610.11122"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.04290",
+      "title": "An example of universal braiding in Links--Gould topological quantum computation",
+      "authors": [
+        "Matthew Harper",
+        "Ben-Michael Kohli"
+      ],
+      "doi": null,
+      "arxiv": "2611.04290",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.04290",
+      "fulltext_url": "https://arxiv.org/pdf/2611.04290v1",
+      "cohort": "later",
+      "fields": [
+        "braid-knot"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-11-2611.04290"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.02411",
+      "title": "Gate-tunable superconductor-semiconductor coupling and its impact on zero-energy modes in PbTe-Pb nanowires",
+      "authors": [
+        "Ruidong Li",
+        "Shuai Yang",
+        "Wenyu Song",
+        "Zeyu Yan",
+        "Yuhao Wang",
+        "Zehao Yu",
+        "Li Chen",
+        "Zixun Xia",
+        "Zonglin Li",
+        "Shan Zhang",
+        "Jiaye Xu",
+        "Lining Yang",
+        "Weizhao Wang",
+        "Xiao Feng",
+        "Tiantian Wang",
+        "Yunyi Zang",
+        "Lin Li",
+        "Runan Shang",
+        "Dong E. Liu",
+        "Qi-Kun Xue",
+        "Ke He",
+        "Hao Zhang"
+      ],
+      "doi": "10.1103/93jd-gbsb",
+      "arxiv": "2611.02411",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.02411",
+      "fulltext_url": "https://arxiv.org/pdf/2611.02411v1",
+      "cohort": "later",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": "journal",
+      "review_ids": [
+        "rev-2026-11-11-2611.02411"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.11080",
+      "title": "Reaching high fusion gain with grams of spin-polarized fuel",
+      "authors": [
+        "J. F. Parisi"
+      ],
+      "doi": null,
+      "arxiv": "2610.11080",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.11080",
+      "fulltext_url": "https://arxiv.org/pdf/2610.11080v1",
+      "cohort": "later",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-09-2610.11080"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.25472",
+      "title": "Topological Quantum Gates on FCIs with Bounded Quantum Geometry",
+      "authors": [
+        "Hisham Sati",
+        "Urs Schreiber"
+      ],
+      "doi": null,
+      "arxiv": "2610.25472",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.25472",
+      "fulltext_url": "https://arxiv.org/pdf/2610.25472v1",
+      "cohort": "later",
+      "fields": [
+        "anyons",
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-20-2610.25472"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.28944",
+      "title": "Non-Abelian Twist Defects in Bivariate Bicycle Codes",
+      "authors": [
+        "Rui Zeng",
+        "Li-Wei Yu"
+      ],
+      "doi": null,
+      "arxiv": "2611.28944",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.28944",
+      "fulltext_url": "https://arxiv.org/pdf/2611.28944v1",
+      "cohort": "later",
+      "fields": [
+        "tqc",
+        "braid-knot"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-12-02-2611.28944"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.11081",
+      "title": "Quantum Simulation of a Hyperbolically Driven Quantum System with Superconducting Circuits",
+      "authors": [
+        "Han-xin Che",
+        "Yangyang Yu",
+        "Tao Zhang",
+        "Wen Zheng",
+        "Hai-Feng Yu",
+        "Xinsheng Tan",
+        "Yang Yu"
+      ],
+      "doi": null,
+      "arxiv": "2610.11081",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.11081",
+      "fulltext_url": "https://arxiv.org/pdf/2610.11081v1",
+      "cohort": "later",
+      "fields": [
+        "holography"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-15-2610.11081"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.26537",
+      "title": "Beyond Radiation Hydrodynamics: A Coupled Kinetic Plasma and Radiation Modeling of NIF Polar Direct Drive Capsule",
+      "authors": [
+        "Hans R Hammer",
+        "William T Taitano",
+        "Steven E Anderson",
+        "Brett D Keenan",
+        "Luis Chacon",
+        "Andrei N Simakov"
+      ],
+      "doi": null,
+      "arxiv": "2610.26537",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.26537",
+      "fulltext_url": "https://arxiv.org/pdf/2610.26537v1",
+      "cohort": "later",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-20-2610.26537"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.10011",
+      "title": "Topological and kinetic origins of fractional thermal conductance at the topological insulator--superconductor interface",
+      "authors": [
+        "Laurence A. Jacobs",
+        "Guillermo R. Zemba"
+      ],
+      "doi": null,
+      "arxiv": "2610.10011",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.10011",
+      "fulltext_url": "https://arxiv.org/pdf/2610.10011v1",
+      "cohort": "later",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-09-2610.10011"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.23132",
+      "title": "Non-equilibrium topological order from Floquet anyon proliferation in the toric code",
+      "authors": [
+        "Francesco Petiziol"
+      ],
+      "doi": null,
+      "arxiv": "2611.23132",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.23132",
+      "fulltext_url": "https://arxiv.org/pdf/2611.23132v1",
+      "cohort": "later",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-25-2611.23132"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.12551",
+      "title": "Engineering Ergodicity-Breaking and Stable Emergent Conservation Laws in a Generic Quantum Many-body System Under Strong Periodic Drive",
+      "authors": [
+        "Sagnik Chaudhuri",
+        "Anirban Das",
+        "Asmi Haldar",
+        "Arnab Das"
+      ],
+      "doi": null,
+      "arxiv": "2610.12551",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.12551",
+      "fulltext_url": "https://arxiv.org/pdf/2610.12551v1",
+      "cohort": "later",
+      "fields": [
+        "time-crystal"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-13-2610.12551"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.23493",
+      "title": "Conservative Numerical Construction of Vlasov-Maxwell Equilibria and an Exact Cancellation of $E\\times B$ Flow by an Electrostatic Pressure-Gradient Flow",
+      "authors": [
+        "Benjamin J. Sturdevant",
+        "Hong Qin"
+      ],
+      "doi": null,
+      "arxiv": "2610.23493",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.23493",
+      "fulltext_url": "https://arxiv.org/pdf/2610.23493v1",
+      "cohort": "later",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-21-2610.23493"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.10731",
+      "title": "Single-shot magic state factories for quantum LDPC codes",
+      "authors": [
+        "Varun Menon",
+        "Rohan Mehta",
+        "Andi Gu",
+        "Andrei C. Diaconu",
+        "Daniel Bochen Tan",
+        "Xiao Xiao",
+        "Michael J. Gullans",
+        "Qian Xu",
+        "Hengyun Zhou",
+        "Mikhail D. Lukin",
+        "J. Pablo Bonilla Ataides"
+      ],
+      "doi": null,
+      "arxiv": "2610.10731",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.10731",
+      "fulltext_url": "https://arxiv.org/pdf/2610.10731v1",
+      "cohort": "later",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-11-2610.10731"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.06699",
+      "title": "A Cohomological Characterization of the Clifford Hierarchy",
+      "authors": [
+        "Junaid Aftab"
+      ],
+      "doi": null,
+      "arxiv": "2610.06699",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.06699",
+      "fulltext_url": "https://arxiv.org/pdf/2610.06699v1",
+      "cohort": "later",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-09-2610.06699"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.28253",
+      "title": "Proliferation Transitions for Quantum Doubles of Groups",
+      "authors": [
+        "Yuhan Gai",
+        "Sakura Schafer-Nameki"
+      ],
+      "doi": null,
+      "arxiv": "2610.28253",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.28253",
+      "fulltext_url": "https://arxiv.org/pdf/2610.28253v1",
+      "cohort": "later",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-28-2610.28253"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.08180",
+      "title": "Fast-ion effects on E x B staircase organization and the heat-flux response to the ion-temperature gradient",
+      "authors": [
+        "Il-Hwan Kim",
+        "Jaemin Seo"
+      ],
+      "doi": null,
+      "arxiv": "2610.08180",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.08180",
+      "fulltext_url": "https://arxiv.org/pdf/2610.08180v1",
+      "cohort": "later",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-12-2610.08180"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.25858",
+      "title": "Nonmagnetic Impurity Effects on Majorana Braiding Quantum Gates in Vortex Cores",
+      "authors": [
+        "Jiangwei Long",
+        "Zihui Liu",
+        "Yizhi Li",
+        "Lijun Meng"
+      ],
+      "doi": null,
+      "arxiv": "2611.25858",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.25858",
+      "fulltext_url": "https://arxiv.org/pdf/2611.25858v1",
+      "cohort": "later",
+      "fields": [
+        "majorana",
+        "braid-knot"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-12-02-2611.25858"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.19923",
+      "title": "Majorana Edge Modes Reshape Kibble-Zurek Scaling in Kitaev Honeycomb Ribbons",
+      "authors": [
+        "Hyesung Choi",
+        "Antonio Mandarino",
+        "Mahn-Soo Choi"
+      ],
+      "doi": null,
+      "arxiv": "2610.19923",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.19923",
+      "fulltext_url": "https://arxiv.org/pdf/2610.19923v1",
+      "cohort": "later",
+      "fields": [
+        "majorana",
+        "time-crystal"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-20-2610.19923"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.04906",
+      "title": "Modeling runaway electron mitigation via passively driven plasma instabilities in a high-current tokamak",
+      "authors": [
+        "R Datta",
+        "C Clauser",
+        "G Hu",
+        "A Braun",
+        "N Ferraro",
+        "R Sweeney",
+        "R A Tinguely"
+      ],
+      "doi": null,
+      "arxiv": "2611.04906",
+      "arxiv_version": "v3",
+      "url": "https://arxiv.org/abs/2611.04906",
+      "fulltext_url": "https://arxiv.org/pdf/2611.04906v3",
+      "cohort": "later",
+      "fields": [
+        "plasma",
+        "fusion-quantum"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-11-2611.04906"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.18965",
+      "title": "Measurement-induced criticality for non-Abelian anyons: The monitored golden chain",
+      "authors": [
+        "Zhaohui Zhi",
+        "Bo Han",
+        "Romain Vasseur",
+        "Andreas W. W. Ludwig",
+        "Simon Trebst",
+        "Guo-Yi Zhu"
+      ],
+      "doi": null,
+      "arxiv": "2610.18965",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.18965",
+      "fulltext_url": "https://arxiv.org/pdf/2610.18965v1",
+      "cohort": "later",
+      "fields": [
+        "anyons"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-15-2610.18965"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.17701",
+      "title": "Observation of stacked vortex structure with number controllable Majorana zero mode in Bi$_{2}$Te$_{3}$/FeTe heterojunction",
+      "authors": [
+        "Xinru Han",
+        "Zhaokun Luo",
+        "Quanxin Hu",
+        "Xingjian Zhu",
+        "Xiaohong Pan",
+        "Dan Mu",
+        "Xinyu Liang",
+        "Zulin Xu",
+        "Qiheng Wang",
+        "Ryan L. Kong",
+        "Mingyuan Li",
+        "Zhengliang Zhang",
+        "Fazhi Yang",
+        "Mojun Pan",
+        "Xin Liu",
+        "Qiangqiang Gu",
+        "Baiqing Lv",
+        "Gan Wang",
+        "Hong Ding"
+      ],
+      "doi": null,
+      "arxiv": "2610.17701",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.17701",
+      "fulltext_url": "https://arxiv.org/pdf/2610.17701v1",
+      "cohort": "later",
+      "fields": [
+        "majorana"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-15-2610.17701"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.07017",
+      "title": "Threshold-Free Symmetry-Enriched Topological Quantum Memory",
+      "authors": [
+        "Abhijat Sarma",
+        "Ruochen Ma",
+        "Cenke Xu"
+      ],
+      "doi": null,
+      "arxiv": "2611.07017",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.07017",
+      "fulltext_url": "https://arxiv.org/pdf/2611.07017v1",
+      "cohort": "later",
+      "fields": [
+        "tqc",
+        "topology"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-18-2611.07017"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.18124",
+      "title": "Local error correction prolongs time-crystalline memory",
+      "authors": [
+        "Benedikt Fauseweh"
+      ],
+      "doi": null,
+      "arxiv": "2610.18124",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.18124",
+      "fulltext_url": "https://arxiv.org/pdf/2610.18124v1",
+      "cohort": "later",
+      "fields": [
+        "time-crystal",
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-20-2610.18124"
+      ],
+      "latest_review_action": "REJECT",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2611.10870",
+      "title": "Online Imitation Learning for Stabilizing Vlasov--Poisson Plasmas",
+      "authors": [
+        "Xiaofan Xia",
+        "Qin Li",
+        "Wenlong Mou"
+      ],
+      "doi": null,
+      "arxiv": "2611.10870",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2611.10870",
+      "fulltext_url": "https://arxiv.org/pdf/2611.10870v1",
+      "cohort": "later",
+      "fields": [
+        "plasma"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-11-18-2611.10870"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    },
+    {
+      "id": "2610.06574",
+      "title": "CT-bMPS: Approximate Tensor Network Contraction with Boundary MPS on Contraction Trees",
+      "authors": [
+        "Hidetaka Manabe",
+        "Feng Pan"
+      ],
+      "doi": null,
+      "arxiv": "2610.06574",
+      "arxiv_version": "v1",
+      "url": "https://arxiv.org/abs/2610.06574",
+      "fulltext_url": "https://arxiv.org/pdf/2610.06574v1",
+      "cohort": "later",
+      "fields": [
+        "tqc"
+      ],
+      "source_tier": "preprint",
+      "review_ids": [
+        "rev-2026-10-12-2610.06574"
+      ],
+      "latest_review_action": "HOLD",
+      "status": "METADATA_SELECTED_FULLTEXT_AND_FAMILY_UNVERIFIED",
+      "split": "UNASSIGNED"
+    }
+  ],
+  "quota": {
+    "regression": 10,
+    "observatory": 90,
+    "discussion": 15,
+    "independent": 20,
+    "user": 15,
+    "additional_nonpaper": 5
+  },
+  "user_slots": 15,
+  "final_dedupe_status": "OPEN"
+}

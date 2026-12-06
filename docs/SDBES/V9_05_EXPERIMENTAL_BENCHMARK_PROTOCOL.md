@@ -1,0 +1,35 @@
+# SDBES V9 — 05 Experimental benchmark protocol (draft preregistration)
+
+Status: not yet preregistered, no empirical runs. Gate: source/family split, verifier, resource limits, budget weights or vector envelopes, pilot-derived effect/margins/sample size and analysis code all frozen before evaluation.
+
+## Hypotheses and endpoints
+Primary: independently verified unique scoped discoveries per matched end-to-end resource envelope, paired by task family; also task-normalized verified success to prevent cheap tasks dominating. Compare V9.4 and V9.5 against the strongest preregistered baseline, not only random search. Dedup by verified equivalence; independent checker and novelty adjudication blind to method. H0 includes no practically meaningful gain; negative result allowed. Secondary: equivalence compression, adaptive routing cost at noninferior yield, retention/recovery, generative operator benefit on unseen families, frontier diversity, model mismatch, and false promotion. AIRBD hypothesis: reduce peak memory, stored bytes and total cost with noninferior verified yield/retention and zero protected-evidence loss; report storage/replay tradeoffs rather than presume benefit.
+
+## Comparators
+Frozen executable V1–V8 baseline (if available; read-only capabilities compared only where meaningful), uniform/random, conventional heuristic, domain-native solver, SAT/SMT/proof assistant, bounded guided e-graph/solver as appropriate. V9.4 without experimental math mandatory for V9.5. AIRBD comparisons: bounded search with full retention; lossless dedup only; certified pruning only; heuristic beam with dormancy; full adaptive retention + reactivation. Keep all arms bounded, including reference enumeration; small finite oracles can exhaust. Ablate canonicalization, witness-first, adaptive fidelity, typed directed graph, alternative derivations, reactivation, trajectory reuse, protected novelty, tensor feature, learned landscape, learned graph, generated operators, retention tiers. Test interaction between pruning and reactivation.
+
+## Budgets and experimental procedure
+Common sources, task statements, allowed tools, hardware, independent verification rules, tuning effort and information. Use paired instances/seeds and multiple budget levels (wall-limited and compute/cost-limited views). Record actual CPU/GPU seconds, wall time, peak RAM/storage, bytes written/read, tokens/API costs, setup, training, indexing, checkpoint/replay, verifier, human/lab, operator development and amortization volumes. Include failures/timeouts; do not retry selectively. Pilot families excluded from evaluation; estimate cluster variance and meaningful thresholds, power 80–90% as proposed. Predeclare paired task-level bootstrap/randomization or hierarchical analysis by task family; confidence intervals and multiplicity control for secondary endpoints. Freeze task/engine/environment/model/index/operator/policy/seed/analysis hashes and stopping rules. No leakage or optional stopping except preregistered safety/futility. Right-censor unresolved times. Protect verification and exploratory quotas.
+
+Known-target accounting: A final verified retention, B observed valid target then lost/pruned, C never observed, X unresolved/failed verification or logging (report X explicitly, never fold into C). Track found-then-recovered and event sequence separately; report B/N, B/(A+B) where defined, recovery and target discovery rates with intervals. Do not call best observed a global optimum without proof. For open-ended tasks, use externally checked unique outputs and blind novelty/utility evaluation; unknown unseen solutions cannot be counted. Zero observed events not zero risk.
+
+## AIRBD test families and acceptance
+| Fixture | Expected behavior |
+|---|---|
+| Infinite/recursive generator or zero-cost self-loop | Finite caps on yields/work/depth/time; terminate INCOMPLETE/BUDGET_EXHAUSTED, no falsification. |
+| Exponential branching with known finite oracle | Count generated/evaluated/retained/pruned/recovered; verify memory and cost including ledger. |
+| Valid bound below verified incumbent | Scoped certified prune; equality retained for ties; no descendant violation on exhaustive small oracle. |
+| Bound applies only to current node | No subtree prune; mark uncertainty or evaluate descendants. |
+| Surrogate/beam misses rare stepping stone | Log heuristic dormancy, protected exploration and later reactivation; count lost target. |
+| Exact equivalence versus conditional or approximate equivalence | Only checked scoped exact merge; preserve alternate representations and sources; invalidate stale witness. |
+| Exponential tail | Bound omitted sum under assumptions; restore fidelity if tolerance/regime changes; errors accumulate conservatively. |
+| Axiom-strike and operator ablation | Unused in current proof != universal irrelevance; finite sample agreement != proof; original retained. |
+| Archive/restore plus changed objective/assumptions/verifier | Verify hashes and replay; reopen affected decisions; no lost protected evidence. |
+| Missing source or corrupt checkpoint | Fail closed; unknown/unrecoverable flagged; never silently claim verification. |
+| Parallel workers, queue overflow, oscillating tier moves | Atomic budget reserve, bounded in-flight state, hysteresis/cooldown, log and stop rather than drop protected records. |
+| Hidden new operator/novel representation | Count verified held-out downstream benefit vs primitive baseline after invention/verification costs. |
+
+Metrics: IVUD/B, task-normalized success, duplicate rate, generation/evaluation/verification counts, peak active nodes and bytes, persistent bytes by tier, total costs including restore, proof compression at fixed primitive ruler, cumulative error bound, false certified prune (hard failure), heuristic premature pruning, recovery recall and latency, novel/rare-route retention, false scientific promotion (hard failure if violates invariants), archive integrity, complexity/maintenance. Test per domain and budget frontier. For protected evidence, no policy-driven irreversible deletion or unresolved reference is acceptable. Define empirical noninferiority margin and minimum worthwhile benefit in development pilot, freeze before test. If no net benefit, narrow/retire mechanism; if scientific integrity fails, block release regardless of speed.
+
+## Benchmark outputs and meta-research
+Immutable run manifest, event ledger including aggregate receipts for safely discarded transient events, verifier receipts, cost vector, per-task outcomes, error bounds, archive/restore evidence and negative results. Do not allow research logs themselves to grow unbounded: bound the run, chunk/dedup, preserve decision/certificate records and use reconstructible compact ranges for transient events. Report counts and any incomplete logging as X. Development uses same canonicalize -> cheap screen -> primary verify -> compare -> record adverse findings -> update policy loop, but no held-out learning. No scientific or implementation result is implied by this preregistration draft.

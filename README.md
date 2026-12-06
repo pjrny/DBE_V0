@@ -233,3 +233,14 @@ The legacy DBE simulator tests are intentionally separate from the SDBES
 release gate because the inherited `SDBES` branch already contains nine
 simulator API/test mismatches at its V3 baseline. V4 R2 does not touch those
 simulator modules or reinterpret their outputs.
+
+## V9 — Proposed discovery-engine research package (R1)
+
+Draft specification and benchmark design, not a released implementation. Preserves the V1–V8 baseline and incorporates the V5/V6 simplification rule into adaptive bounded discovery.
+
+- [01 Master specification](docs/SDBES/V9_01_MASTER_SPECIFICATION.md)
+- [02 Backward compatibility audit](docs/SDBES/V9_02_BACKWARD_COMPATIBILITY.md)
+- [03 Mathematical research register](docs/SDBES/V9_03_MATHEMATICAL_RESEARCH_REGISTER.md)
+- [04 Evaluation corpus](docs/SDBES/V9_04_EVALUATION_CORPUS.md)
+- [05 Experimental benchmark protocol](docs/SDBES/V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md)
+- [Adaptive Information Retention and Bounded Discovery](docs/SDBES/V9_ADAPTIVE_INFORMATION_RETENTION.md)
