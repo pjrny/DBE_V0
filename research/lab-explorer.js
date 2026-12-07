@@ -30,7 +30,13 @@
     const out = [];
     const ag = String(card.autoGate || "");
     if (/^miss/i.test(ag)) (ag.match(/A\d/g) || []).forEach((a) => out.push(a));
-    else if (!ag && card.whyQueued) (String(card.whyQueued).match(/\b(A\d)\s+miss/g) || []).forEach((m) => out.push(m.slice(0, 2)));
+    else if (!ag) {
+      // Older cards carry no autoGate string. Use the same autoGate() the Daily tab uses, plus any
+      // "A# miss" written in whyQueued, so the filter never calls a card passed that the Daily tab blocks.
+      const gate = G("autoGate");
+      if (typeof gate === "function") (gate(card).misses || []).forEach((a) => out.push(a));
+      if (card.whyQueued) (String(card.whyQueued).match(/\b(A\d)\s+miss/g) || []).forEach((m) => out.push(m.slice(0, 2)));
+    }
     Object.entries(card.gates || {}).forEach(([k, v]) => { if (/^G\d$/.test(k) && String(v).toLowerCase() !== "pass") out.push(k); });
     return uniq(out).sort();
   }
@@ -84,7 +90,7 @@
         cardDate: card ? day(card.date) : "",
         gateMiss: misses,
         gateMissCount: card ? misses.length : null,
-        autoGatePass: card ? misses.filter((m) => m[0] === "A").length === 0 : false,
+        autoGatePass: card ? misses.length === 0 : false,
         hasCard: !!card,
         oa: p.oaStatus || "not recorded",
         sourceTier: p.sourceTier || "not recorded",
@@ -212,6 +218,7 @@
   }
   let S = defaults();
   let VIEWS = [];
+  let selectedView = "";
 
   function sanitize(s) {
     const d = defaults();
@@ -517,7 +524,7 @@
   function toolsHtml() {
     const topicF = X.fields.topic;
     const sl = S.slider;
-    const views = VIEWS.map((v, i) => `<option value="${i}">${h(v.name)}</option>`).join("");
+    const views = VIEWS.map((v, i) => `<option value="${i}" ${String(i) === selectedView ? "selected" : ""}>${h(v.name)}</option>`).join("");
     return `<div class="xbar">
       <div class="xrow presets" role="group" aria-label="Scope">
         ${PRESETS.map(([id, l]) => `<button type="button" class="chip ${S.preset === id ? "active" : ""}" data-preset="${id}">${l}</button>`).join("")}
@@ -631,11 +638,12 @@
     tools.querySelectorAll("[data-density]").forEach((b) => b.onclick = () => { S.density = b.dataset.density; tools.querySelectorAll("[data-density]").forEach((x) => x.classList.toggle("on", x === b)); paintResults(); });
     // saved views
     const vsel = document.getElementById("xview");
-    vsel.onchange = () => { const v = VIEWS[+vsel.value]; if (v) { S = sanitize(JSON.parse(JSON.stringify(v.state))); paintAll(); toastX("Loaded view “" + v.name + "”"); } };
+    vsel.onchange = () => { selectedView = vsel.value; const v = VIEWS[+vsel.value]; if (v) { S = sanitize(JSON.parse(JSON.stringify(v.state))); paintAll(); toastX("Loaded view “" + v.name + "”"); } };
     document.getElementById("xsave").onclick = () => {
       const name = (prompt("Name this view", "My view " + (VIEWS.length + 1)) || "").trim();
       if (!name) return;
       VIEWS = VIEWS.filter((v) => v.name !== name).concat({ name, state: persistable() });
+      selectedView = String(VIEWS.length - 1);
       try { localStorage.setItem(VIEWS_KEY, JSON.stringify(VIEWS)); } catch (e) { /* ignore */ }
       paintAll(); toastX("Saved view “" + name + "” in this browser");
     };
@@ -643,7 +651,7 @@
     if (dv) dv.onclick = () => {
       const i = +vsel.value;
       if (!(i >= 0) || !VIEWS[i] || vsel.value === "") { toastX("Pick a saved view first"); return; }
-      const name = VIEWS[i].name; VIEWS.splice(i, 1);
+      const name = VIEWS[i].name; VIEWS.splice(i, 1); selectedView = "";
       try { localStorage.setItem(VIEWS_KEY, JSON.stringify(VIEWS)); } catch (e) { /* ignore */ }
       paintAll(); toastX("Deleted “" + name + "”");
     };

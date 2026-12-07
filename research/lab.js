@@ -400,7 +400,7 @@ Promise.all([
   CAT = cat; CLAIMS = claims; VERS = versions; REVIEWS = reviews; LEDGER = ledger;
   if (cat.generatedAt) NOW = new Date(cat.generatedAt);
   FREEZE = loadFreeze();
-  Explorer.connect(() => ({ CAT, CLAIMS, REVIEWS, FREEZE, tab }));
+  Explorer.connect(() => ({ CAT, CLAIMS, REVIEWS, FREEZE, tab, autoGate }));
   Explorer.build();
   setup();
 }).catch((err) => {
