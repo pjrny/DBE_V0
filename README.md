@@ -4,9 +4,11 @@ This branch is the continuously versioned framework branch for **SDBES: the Sear
 
 It grows out of the DBE project but has a different job from the repository's simulation and paper-research branches: **SDBES defines the evidence ledger, claim taxonomy, dependency mathematics, visualization grammar, and eventual simulation rules used to organize and connect the research.**
 
-## Current development: V9 Discovery Workbench
+## Current development: V9 workbench and bounded pilot
 
-The `sdbes/v9-discovery-workbench` branch builds on the preserved V9 research foundation and V1–V8 framework. It adds a working **discovery-planning preview**, primary-source research audits, and a read-only local paper inventory. The discovery engine sits within the wider evidence, dependency, verification, and scenario system.
+The `sdbes/v9-discovery-workbench` branch builds on the preserved V9 research foundation and V1–V8 framework. It provides a **discovery-planning preview**, source/method audits and a read-only paper inventory. Draft PR #25 adds local PDF verification; draft PR #26 adds a finite mathematical campaign on `sdbes/v9-operational-discovery`. These development tracks are not a completed scientific platform release.
+
+The [next-release roadmap proposal](docs/SDBES/V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md) places mathematics beneath the scientific pillars and connects real-source intake, method records, dependency reasoning and bounded resources in V9.0–V9.2. It schedules an existing-document benchmark before a limited daily Observatory pilot, subject to the requested scope confirmation and activation checks.
 
 Open the navigator and select **Discovery workbench**, or use `?surface=discovery`. Adjust the campaign objective, finite work budget, exploration reserve, audit breadth, and recovery policy. Inspect why each example route should **expand, simplify, suspend, or recover**. Separate formula and derivation sandboxes explain the local mathematics.
 
@@ -152,7 +154,7 @@ V5  Read-only Evidence Workbench — R2 implemented
 V6  90-concept staging pilot — R2 implemented; source reconciliation incomplete
 V7  Observatory-scale failure-mode and consistency checks — implemented
 V8  Multidimensional Knowledge Universe and gated model views — implemented
-V9  Bounded discovery engine — research foundation and planning preview implemented
+V9  Bounded discovery — workbench implemented; finite V9.0–V9.2 pilot in draft PR #26
 V1.0 Validated research platform milestone
 ```
 
@@ -256,7 +258,7 @@ simulator modules or reinterpret their outputs.
 
 ## V9 — Proposed discovery-engine research package (R1)
 
-Preserved R1 specification and benchmark design. These documents are the research foundation; the current branch implements the limited planning and intake pilot described above. R1's full executor, verification, and benchmark requirements are not yet implemented. The foundation preserves the V1–V8 baseline and incorporates the V5/V6 simplification rule into adaptive bounded discovery.
+Preserved R1 specification and benchmark design. These documents are the research foundation; the development tracks implement the planning/intake pilot and a finite synthetic mathematical campaign described above. R1's full real-source execution, verification and comparative benchmark requirements are not yet implemented. The foundation preserves the V1–V8 baseline and incorporates the V5/V6 simplification rule into adaptive bounded discovery.
 
 - [01 Master specification](docs/SDBES/V9_01_MASTER_SPECIFICATION.md)
 - [02 Backward compatibility audit](docs/SDBES/V9_02_BACKWARD_COMPATIBILITY.md)
@@ -264,3 +266,4 @@ Preserved R1 specification and benchmark design. These documents are the researc
 - [04 Evaluation corpus](docs/SDBES/V9_04_EVALUATION_CORPUS.md)
 - [05 Experimental benchmark protocol](docs/SDBES/V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md)
 - [Adaptive Information Retention and Bounded Discovery](docs/SDBES/V9_ADAPTIVE_INFORMATION_RETENTION.md)
+
