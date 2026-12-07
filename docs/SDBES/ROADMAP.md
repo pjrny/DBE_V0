@@ -30,10 +30,10 @@ Steps with independent input work can proceed together. Scientific promotion and
 
 | Step | Depends on | Deliverable / quick cross-check questions | State |
 | --- | --- | --- | --- |
-| R1 integration | Approved scope | Can both intake and pilot histories be reproduced? Are C/X labels scoped to their original benchmark contract? | Combined draft tree and versioned outcome contract; full CI pending |
+| R1 integration | Approved scope | Can both intake and pilot histories be reproduced? Are C/X labels scoped to their original benchmark contract? | Combined draft tree and versioned outcome contract; CI passed at 6cdd2b4; final release handoff pending |
 | R2a foundation leads | R1 schema compatibility | Does each shared operation have one meaning and explicit assumptions? Can a method enter with zero legacy claim bindings? | Candidate catalogue staged; primary sources and exact assumptions not yet reconciled |
-| R2b upstream read | R1 schema compatibility | Does the parser detect changes, preserve source lineage and withhold scientific promotion? Does retry duplicate any review work? | Manual offline delta implementation; durable queue/remote resolver pending |
-| R3a contract regression | R1/R2 | Do existing V1–V8 conclusions still pass? Do changes retain scope and receipts? | CI configured; current results require verification |
+| R2b upstream read | R1 schema compatibility | Does the parser detect changes, preserve source lineage and withhold scientific promotion? Does retry duplicate any review work? | Manual delta plus bounded local staging proposed; authenticated remote resolver, admission and cursor acknowledgement pending |
+| R3a contract regression | R1/R2 | Do existing V1–V8 conclusions still pass? Do changes retain scope and receipts? | V1–V7 checks and Navigator build/test passed at 6cdd2b4; rerun after changes |
 | R3b existing-document replay | R2 + reviewed source manifests | Can independent reviewers trace each fresh assessment to a source? Is agreement actually independent evidence? | Draft replay manifest; fresh assessment not run |
 | R4 reconstruction/resources | R3 + scoped checker adapters | Do incremental and full reevaluation agree? Are alternatives, budget exhaustion and protected records preserved? | Existing finite pilot only; additional families and metering pending |
 | R5 manual/daily shadow read | R3/R4 + durable queue/admission + agreed limits | Can interruption recover without lost candidates or duplicate promotion? Is weekly review manageable? | Disabled pending gates |
@@ -66,3 +66,46 @@ Review all metadata deltas; stage them durably before cursor acknowledgement. A 
 ## Verification boundary
 
 The previously reproduced 18-test polynomial pilot and its negative adaptive-cost result are still historical evidence. The new integration must have its own CI and fresh document-review receipts. No source-lead inventory, metadata comparison or test fixture proves original discovery or scientific applicability.
+
+
+## Consolidation and deployment review — December 7, 2026
+
+Audited integrated draft [6cdd2b4](https://github.com/pjrny/DBE_V0/commit/6cdd2b4770d952875495c1d1eb520ebeda5ae9cd), with PR #25 as a merge parent and PR #26 in its ancestry. [CI 47748514839](https://github.com/pjrny/DBE_V0/actions/runs/47748514839) passed the Python 3.10/3.11/3.12 framework jobs (V1–V7 checks and V9 adapters) and Navigator test/build. Contract verification is not fresh document assessment; the 15-case replay and nine method records remain staged. PR #27 is draft. Preserve the local PDF audit and unresolved identities/versions, not just successful matches.
+
+[PR #30](https://github.com/pjrny/DBE_V0/pull/30) merged a tested minimal Observatory explorer: AND/OR filters, grouping, sorting, saved views and corrected time windows. [Pages deployment 47851946535](https://github.com/pjrny/DBE_V0/actions/runs/47851946535) succeeded at d012c0b6af180e72d7691c80250bd7070203d52d; direct live inspection unavailable in this review. The existing publisher checks out stable SDBES and replaces only the compiled navigator subtree. It does not publish the V9 draft. Complete R1–R4 gates and agree the exact release commit before advancing stable SDBES. Verify the scoped Pages build/live build identity and preserve a rollback path. Deployment, scientific validation and schedule activation are separate.
+
+### First actual upstream comparison
+
+Connector retrieval of research/catalog.json at dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0 (December 2) and d012c0b6af180e72d7691c80250bd7070203d52d (published) returned the same Git blob 1a514511d8b860c3d65b1fcbe1c327bf8d156b17: 607 unique IDs, 39 runs, 150 without legacy bindings, 322 without sourceTier. Thus 0 added/changed/missing, 607 unchanged. This is a connector-backed content comparison, not an executed Python reader or admission. Reviews blob 5bf90b009f0525bace587692fc64f6f30d572c31: 493 cards, 492 distinct referenced IDs, including two previously identified orphan IDs. PR #28's 52 open issues and 16 proposed changes are a separate candidate artifact feed, not automatic evidence.
+
+The local delta reader now has an optional `--stage-db` SQLite staging path using the existing parser: preserve exact bytes once per SHA-256, source/commit pins and deterministic batch receipts; replay without adding an identical batch; restore and recheck original bytes. Default caps: 100 batches and 64 MiB unique logical source bytes per local database, not physical file-size limits or optimized policies. No network identity verification, cursor advancement, scientific promotion, central deduplication/admission or scheduler. A stale caller-provided previous pin can still stage overlapping work: authenticated cursor and exactly-once admission remain gates. Keep staging DB outside Git; do not equate pending batches with active review items. Test cap rollback, tampering, no-change, source isolation and restore in existing CI.
+
+### Consolidated architecture decisions
+
+| Decision | Component | Acceptance criterion |
+| --- | --- | --- |
+| Retain | V1/V2 evidence, V3 joint-premise AND/OR routes, V4 tests/authorization | One scientific ledger and dependency semantics; no competing status model. |
+| Consolidate | Independent Observatory inputs, shared parser and admission | Versioned identity/lineage, zero-legacy-binding methods, protected adverse evidence, no-change and partial-coverage receipts. |
+| Extend | V9 Workbench, finite executor, AIRBD | Typed bounded campaigns, substrate/computation/applicability checks, measured resource and retention receipts, safe suspend/recover and scope-specific certified pruning. |
+| Extend | V9.3 bottlenecks | End-to-end costs, blocked prerequisites, alternative routes and shared gates, coupled/parallel constraints. Centrality alone is not evidence of value. |
+| Protect | Surprises, counterexamples, alternative representations and pillar reconstruction | Novelty, utility, uncertainty, evidence and cost separate; reserve unfamiliar routes with unknown immediate usefulness. Directional amplification/damping requires input/output, regime, units and evidence. Versioned pillar-revision proposals with discriminating tests. |
+| Experiment | Sheaves, tensor pricing, learned landscape/message passing and invented operators | Compare native solvers and simple graph/fixed policies under matched total budgets; remove or suspend if no benefit. No global geometry or free research cost assumed. |
+| Consolidate | Read and Discovery views | Reuse PR #30 explorer behavior and V8/V9 visualization, one shared typed query/read adapter, no second catalogue. |
+
+Historical finite pilot: all policies retained two synthetic targets; exhaustive 15 work/7 runtime checks, fixed heuristic 6/5, adaptive 9/6 with a recovered route. Adaptive is not automatically superior. Preserve versioned target outcomes: SDBES.V9.FiniteRoutePilot.1 C = all declared routes rejected; general benchmark C = never observed. X meanings also differ. Do not combine incompatible totals. Keep 60/20/20 directed/exploration/checking as current preview budget policy, not a scientific quality score or measured optimum. Compare policies on frozen families with all resource and review costs.
+
+### Two-area Navigator after integrated foundation
+
+**Read:** plain searchable table, record-type filters/exclusions, grouping/sort, optional existing-data columns, saved views, detail drawer; reuse PR #30's interaction semantics/tests. Optional metrics/charts use typed queries, units, denominators and missing-value rules; upstream harvest gauges are not SDBES confidence.
+
+**Discovery:** primary visual workspace shows the question, bottleneck, alternative derivations, methods, novelty or representation change, directional effects, expand/simplify/suspend/recover reason, budget, verification receipt and pillar-revision proposal. Paper cloud optional scoped neighborhood. Formula/if-then panels show sources, variables, units, allowed ranges, assumptions and policy-preview/hypothetical/measured distinctions. Lazy-load visual modules, bound relationships, stop hidden layouts; measure initial bytes, usable table latency, interaction cost and memory on same data and scaled fixtures. Preserve old evidence and links.
+
+### Next ordered gates
+
+1. Complete R1 acceptance and R2 reviewed source/method adapters, primary locators, unique work/version accounting, authenticated remote resolution and durable admission/cursor. Do not fabricate missing assessments.
+2. R3 fresh document replay separately from regression; R4 additional mathematical families, incremental/full parity, resource receipts, conservative small-data suspension and restore tests.
+3. Publish the accepted integrated foundation via scoped existing publisher; verify deployment and rollback. Report exact blockers rather than calling green CI deployment.
+4. R5 bounded manual then daily shadow reads; preserve weekly central DBE Discovery Scan and independent upstream schedules. No overlapping timer or unattended promotion.
+5. R6/V9.3 send bounded requests for bottleneck breakers, discriminating evidence, surprises, counterexamples, alternative methods and pillar challenges. Upstreams choose their own search approach. V9.4–V9.6 compare reusable operators, reconstruction and representation experiments; simplify by ablation. Integrate Read/Discovery on these same contracts.
+
+No production deployment, scheduler change, scientific admission or fresh benchmark is claimed by this consolidation change.
