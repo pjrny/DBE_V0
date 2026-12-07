@@ -8,6 +8,8 @@ Three layers, never mixed into one score bar:
 
 Current freeze: **DBE-0.2.2** / **DBES-0.2.0** (reviewed 29 Sep 2026; no version bump).
 
+Run history, PR links, and review-card paths are in [`runs/INDEX.md`](runs/INDEX.md). SHAs for the old per-run `observatory/*` branches are in [`runs/BRANCH_ARCHIVE.md`](runs/BRANCH_ARCHIVE.md), so a branch can be restored after those remotes are deleted. The public lab is at [https://pjrny.github.io/DBE_V0/research/lab.html](https://pjrny.github.io/DBE_V0/research/lab.html).
+
 The viewable tab (`lab.html` + `lab.js`) hosts five layers:
 
 - **Mission** — pillar strength (▲/▼ this week), dependencies, blockers, bridge papers, Q=1000 milestone path.
