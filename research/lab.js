@@ -7,13 +7,6 @@ const TABS = [
   ["engine", "Engine"],
   ["ledger", "Q ledger"],
 ];
-const RANGES = [
-  ["week", "This week"],
-  ["month", "Month"],
-  ["lookback", "Year"],
-  ["catalog", "All"],
-  ["foundational", "Foundational"],
-];
 const AUTOGATE = [
   ["A1", "Binds to exactly one existing KEEP or HOLD claim ID."],
   ["A2", "G1–G6 all pass."],
@@ -33,7 +26,7 @@ let CLAIMS = { claims: [], axes: {} };
 let VERS = { history: [], buses: [], milestones: [], lines: [], current: {} };
 let REVIEWS = { cards: [] };
 let LEDGER = {};
-let tab = "mission", range = "week", field = "all", q = "", sort = "importance", hideOffPath = true;
+let tab = "mission";
 let FREEZE = { actions: [], dbe: "DBE-0.2.2", dbes: "DBES-0.2.0", log: [], parkedPaperIds: [] };
 
 const esc = (s) => String(s ?? "")
@@ -49,9 +42,12 @@ const fieldLabel = (id) => (CAT.fields.find((f) => f.id === id) || {}).short || 
 const paperById = (id) => CAT.papers.find((p) => p.id === id || p.arxiv === id);
 const claimById = (id) => (CLAIMS.claims || []).find((c) => c.id === id);
 const pillarById = (id) => (CAT.pillars || []).find((p) => p.id === id);
-const inWeek = (p) => { const t = Date.parse(pdate(p)); return (Number.isFinite(t) && NOW - t <= 7 * 864e5) || p.role === "week"; };
-const inMonth = (p) => String(pdate(p)).startsWith("2026-09") || String(pdate(p)).startsWith("2026-08") || p.role === "month" || inWeek(p);
-const inLookback = (p) => pdate(p) >= "2025-09-20" || ["lookback", "week", "month"].includes(p.role);
+// Time windows follow the observatory runs, not the arXiv date. Runs score carry-overs (role "lookback"),
+// so a publication-date window went stale. "Week" = the latest run; month / year = rolling windows ending
+// at the latest run date (scored in a run, reviewed, or published inside the window).
+const inWeek = (p) => Explorer.latestPaperIds().has(p.id);
+const inMonth = (p) => inWeek(p) || Explorer.inWindow(p.id, 30);
+const inLookback = (p) => inMonth(p) || Explorer.inWindow(p.id, 365);
 const isFound = (p) => p.foundational || p.role === "pillar" || p.role === "internal";
 const high = (p) => (p.importance || 0) >= 85 && (p.confidence || 0) >= 80;
 const low = (p) => (p.importance || 0) < 40 && (p.confidence || 0) < 40;
@@ -236,7 +232,7 @@ function commandStats() {
     ["Freeze", FREEZE.dbe.replace("DBE-", "") + " / " + FREEZE.dbes.replace("DBES-", ""), "working manuscripts"],
     ["Publish", ready.label, ready.note],
     ["KEEP Cmin", "C" + minKeepC(), keepClaims().map((c) => c.id).join(" · ") || "none"],
-    ["This week", String(CAT.papers.filter(inWeek).length), "new harvest cards"],
+    ["Latest run", String(CAT.papers.filter(inWeek).length), "scored " + esc(((Explorer.latestRun() || {}).date) || "—")],
     ["Auto-add", String(waitingAuto().length), "INCLUDE passing A1–A8"],
     ["Blockers", String(openBlockers()), "open milestones + HOLD/WATCH"],
   ];
@@ -258,22 +254,6 @@ function meters(p) {
 function axisPills(c) {
   return "<span class=\"axis\"><b>C</b>" + (c.C || "—") + " <b>T</b>" + (c.T || "—") + " <b>D</b>" + (c.D || "—") + " <b>A</b>" + (c.A || "—") + "</span>";
 }
-function pool() {
-  let papers = CAT.papers.slice();
-  if (range === "week") papers = papers.filter(inWeek);
-  else if (range === "month") papers = papers.filter(inMonth);
-  else if (range === "lookback") papers = papers.filter(inLookback);
-  else if (range === "foundational") papers = papers.filter(isFound);
-  if (field !== "all") papers = papers.filter((p) => (p.fields || []).includes(field));
-  if (q) {
-    const s = q.toLowerCase();
-    papers = papers.filter((p) => [p.title, authors(p).join(" "), idea(p), p.whyItMatters, p.limitation, p.arxiv, ...(p.tags || []), ...(p.claimIds || [])].join(" ").toLowerCase().includes(s));
-  }
-  papers = papers.filter((p) => !(FREEZE.parkedPaperIds || []).includes(p.id) || range === "catalog");
-  if (hideOffPath && range !== "catalog") papers = papers.filter((p) => p.role !== "off-path" && p.bindAction !== "REJECT");
-  papers.sort((a, b) => sort === "date" ? String(pdate(b)).localeCompare(String(pdate(a))) : (b[sort] || 0) - (a[sort] || 0));
-  return papers;
-}
 function openPaper(id) {
   const p = paperById(id);
   if (!p) return;
@@ -283,7 +263,7 @@ function openPaper(id) {
   const overlay = document.createElement("div");
   overlay.className = "overlay";
   overlay.setAttribute("role", "dialog");
-  overlay.innerHTML = "<article class=\"panel\"><p class=\"kicker\">" + esc(p.source || p.venue || "Library") + "</p><h2>" + esc(p.title) + "</h2><p class=\"meta\">" + esc(authors(p).join(", ")) + " · " + esc(pdate(p)) + " · " + esc(p.venue || "") + "</p><div>" + (p.fields || []).map((f) => "<span class=\"tag\">" + esc(fieldLabel(f)) + "</span>").join("") + (p.claimIds || []).map((t) => "<span class=\"tag acc\">" + esc(t) + "</span>").join("") + (p.foundational ? "<span class=\"tag acc\">Foundational</span>" : "") + "</div>" + meters(p) + "<p class=\"notice\">Harvest gauges are ingest metadata (0–100). They are not C, T, D, or A and cannot raise a frozen claim.</p>" + bound.map((c) => "<p class=\"meta\"><span class=\"tag " + statusClass(c.status) + "\">" + esc(c.status) + "</span> <b>" + esc(c.id) + "</b> " + axisPills(c) + "<br/>" + esc(c.verdict) + "</p>").join("") + "<p><b>Core idea.</b> " + esc(idea(p)) + "</p><p><b>Why it matters.</b> " + esc(p.whyItMatters || "") + "</p><p><b>One limitation.</b> " + esc(p.limitation || "") + "</p>" + (pillar ? "<p class=\"meta\"><b>" + esc(pillar.engineStatus || pillar.status) + ": " + esc(pillar.name) + "</b><br/>" + esc(pillar.engineNote || pillar.dbeGoal || "") + "</p>" : "") + "<p class=\"meta\">Next-version prompt: <b>" + esc(prop.action) + "</b> — " + esc(prop.reason) + "</p><div style=\"display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem\">" + (p.url && String(p.url).startsWith("http") ? "<a class=\"chip active\" href=\"" + esc(p.url) + "\" target=\"_blank\" rel=\"noreferrer\">Open source</a>" : "") + (String(p.url || "").endsWith(".md") ? "<a class=\"chip active\" href=\"" + esc(p.url) + "\">Open note</a>" : "") + "<button class=\"btn ok\" type=\"button\" data-propose=\"" + esc(p.id) + "\">Prompt " + esc(prop.action) + "</button><button class=\"ghost\" type=\"button\">Close</button></div></article>";
+  overlay.innerHTML = "<article class=\"panel\"><p class=\"kicker\">" + esc(p.source || p.venue || "Library") + "</p><h2>" + esc(p.title) + "</h2><p class=\"meta\">" + esc(authors(p).join(", ")) + " · " + esc(pdate(p)) + " · " + esc(p.venue || "") + "</p><div>" + (p.fields || []).map((f) => "<span class=\"tag\">" + esc(fieldLabel(f)) + "</span>").join("") + (p.claimIds || []).map((t) => "<span class=\"tag acc\">" + esc(t) + "</span>").join("") + (p.foundational ? "<span class=\"tag acc\">Foundational</span>" : "") + "</div>" + Explorer.detail(p.id) + meters(p) + "<p class=\"notice\">Harvest gauges are ingest metadata (0–100). They are not C, T, D, or A and cannot raise a frozen claim.</p>" + bound.map((c) => "<p class=\"meta\"><span class=\"tag " + statusClass(c.status) + "\">" + esc(c.status) + "</span> <b>" + esc(c.id) + "</b> " + axisPills(c) + "<br/>" + esc(c.verdict) + "</p>").join("") + "<p><b>Core idea.</b> " + esc(idea(p)) + "</p><p><b>Why it matters.</b> " + esc(p.whyItMatters || "") + "</p><p><b>One limitation.</b> " + esc(p.limitation || "") + "</p>" + (pillar ? "<p class=\"meta\"><b>" + esc(pillar.engineStatus || pillar.status) + ": " + esc(pillar.name) + "</b><br/>" + esc(pillar.engineNote || pillar.dbeGoal || "") + "</p>" : "") + "<p class=\"meta\">Next-version prompt: <b>" + esc(prop.action) + "</b> — " + esc(prop.reason) + "</p><div style=\"display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem\">" + (p.url && String(p.url).startsWith("http") ? "<a class=\"chip active\" href=\"" + esc(p.url) + "\" target=\"_blank\" rel=\"noreferrer\">Open source</a>" : "") + (String(p.url || "").endsWith(".md") ? "<a class=\"chip active\" href=\"" + esc(p.url) + "\">Open note</a>" : "") + "<button class=\"btn ok\" type=\"button\" data-propose=\"" + esc(p.id) + "\">Prompt " + esc(prop.action) + "</button><button class=\"ghost\" type=\"button\">Close</button></div></article>";
   overlay.addEventListener("click", (e) => {
     if (e.target === overlay || e.target.closest(".ghost")) overlay.remove();
     const b = e.target.closest("[data-propose]");
@@ -343,6 +323,7 @@ function renderEngine() {
     + "<h2>Version log</h2>" + hist;
 }
 function renderDaily() {
+  const lr = Explorer.latestRun();
   const week = CAT.papers.filter(inWeek).sort((a, b) => (b.importance || 0) - (a.importance || 0));
   const brief = week.slice(0, 6).map((p) => {
     const prop = inferProposal(p);
@@ -356,49 +337,31 @@ function renderDaily() {
   }).join("");
   return "<p class=\"notice\">Daily rule: ADD only on KEEP/HOLD with Auto-Gate pass. HOLD queues a pillar or bridge. CUT removes low-C / denylist sections from the working paper. Same catalog — no rebuild.</p>"
     + "<div class=\"grid\">" + AUTOGATE.map((a) => "<p class=\"meta\"><span class=\"mono\" style=\"color:var(--acc)\">" + a[0] + "</span> " + a[1] + "</p>").join("") + "</div>"
-    + "<h2>This week, in plain language</h2><div class=\"grid\">" + (brief || "<p class=\"meta\">No week-window papers.</p>") + "</div>"
+    + "<h2>Latest run" + (lr ? " · " + esc(lr.date) : "") + ", in plain language</h2><div class=\"grid\">" + (brief || "<p class=\"meta\">No papers in the latest run.</p>") + "</div>"
     + "<h2>Review cards</h2>" + cards;
 }
 function renderLedger() {
   const defs = (LEDGER.definitions || []).map((d) => "<article class=\"card\"><div class=\"kicker\">" + esc(d.id) + "</div><h3>" + esc(d.name) + "</h3><p class=\"meta\">" + esc(d.meaning) + "</p><p>" + esc(d.current) + "</p></article>").join("");
   const terms = (LEDGER.terms || []).map((t) => "<article class=\"card\"><b>" + esc(t.id) + "</b> " + esc(t.name) + "<p class=\"meta\">" + esc(t.note) + "</p></article>").join("");
   const feeds = (CAT.feeds || []).map((f) => "<article class=\"card\"><h3>" + esc(f.label) + "</h3><a href=\"" + esc(f.url) + "\" target=\"_blank\" rel=\"noreferrer\">" + esc(String(f.url).replace("https://", "")) + "</a></article>").join("");
-  const runs = (CAT.runs || []).slice(-6).reverse().map((r) => "<article class=\"card\"><span class=\"tag acc\">" + esc(r.kind) + "</span> <span class=\"meta\">" + esc(r.startedAt || "") + "</span><p>" + esc(r.notes || "") + "</p><p class=\"meta\">" + (r.paperIds || []).length + " papers · " + esc(r.windowStart || "") + " → " + esc(r.windowEnd || "") + "</p></article>").join("");
+  const runs = (CAT.runs || []).slice().sort((a, b) => String(b.startedAt || "").localeCompare(String(a.startedAt || ""))).slice(0, 6).map((r) => "<article class=\"card\"><span class=\"tag acc\">" + esc(r.kind) + "</span> <span class=\"meta\">" + esc(r.startedAt || "") + "</span><p>" + esc(r.notes || "") + "</p><p class=\"meta\">" + (r.paperIds || []).length + " papers · " + esc(r.windowStart || "") + " → " + esc(r.windowEnd || "") + "</p></article>").join("");
   return "<p class=\"lede\">" + esc(LEDGER.northStar || "") + "</p><div class=\"grid3\">" + defs + "</div><h2>Required terms</h2>" + terms + "<h2>Feeds</h2><div class=\"grid\">" + feeds + "</div><h2>Ingest runs</h2>" + runs;
-}
-function renderPapers() {
-  const papers = pool();
-  const latest = papers.reduce((m, p) => String(pdate(p)) > m ? String(pdate(p)) : m, "");
-  const drop = range === "week" ? papers.filter((p) => String(pdate(p)).slice(0, 10) === latest.slice(0, 10)).slice(0, 4) : [];
-  const brief = drop.length
-    ? "<section class=\"card\" style=\"margin-top:0.5rem\"><p class=\"kicker\">Latest drop · " + esc(latest) + "</p><h2>What landed, in plain language</h2>" + drop.map((p) => "<button class=\"row\" data-id=\"" + p.id + "\" type=\"button\" style=\"border:0;border-top:1px solid var(--border);padding-left:0;padding-right:0\"><div><h3>" + esc(p.title) + "</h3><p><b>Idea.</b> " + esc(idea(p)) + "</p><p class=\"meta\"><b>Why.</b> " + esc(p.whyItMatters || "") + "</p><p class=\"meta\"><b>Limit.</b> " + esc(p.limitation || "") + "</p></div></button>").join("") + "</section>"
-    : "";
-  return papers.length
-    ? brief + "<p class=\"meta\" style=\"margin-top:1.25rem\">" + papers.length + " sources, ranked by " + sort + ". Harvest gauges are not C.</p><div class=\"list\">" + papers.map(paperRow).join("") + "</div>"
-    : "<p class=\"empty\">No papers in this slice. Foundational pillars stay in All. Off-path harvest hits are hidden by default.</p>";
 }
 function render() {
   const main = document.getElementById("main");
   const tools = document.getElementById("tools");
   const showTools = tab === "papers";
   tools.style.display = showTools ? "block" : "none";
+  main.classList.toggle("is-papers", showTools);
   if (tab === "mission") main.innerHTML = renderMission();
   else if (tab === "engine") main.innerHTML = renderEngine();
   else if (tab === "daily") main.innerHTML = renderDaily();
   else if (tab === "ledger") main.innerHTML = renderLedger();
-  else main.innerHTML = renderPapers();
-  main.querySelectorAll("[data-id], [data-open]").forEach((btn) => btn.addEventListener("click", () => openPaper(btn.dataset.id || btn.dataset.open)));
-  main.querySelectorAll("[data-apply]").forEach((btn) => btn.addEventListener("click", () => applyCard(btn.dataset.apply)));
-  main.querySelectorAll("[data-propose]").forEach((btn) => btn.addEventListener("click", () => proposePaper(btn.dataset.propose)));
+  else Explorer.render();
 }
 function setup() {
   paintFreeze();
   document.getElementById("tabs").innerHTML = TABS.map(([id, label]) => "<button data-tab=\"" + id + "\" class=\"" + (id === tab ? "active" : "") + "\">" + label + "</button>").join("");
-  const counts = {};
-  CAT.papers.forEach((p) => (p.fields || []).forEach((f) => counts[f] = (counts[f] || 0) + 1));
-  document.getElementById("tools").innerHTML = "<div class=\"range\" id=\"range\"></div><div class=\"tools\"><input id=\"q\" placeholder=\"Search title, claim, idea…\"/><select id=\"sort\"><option value=\"importance\">Sort: importance</option><option value=\"confidence\">Sort: confidence</option><option value=\"popularity\">Sort: popularity</option><option value=\"date\">Sort: date</option></select><label class=\"meta\" style=\"display:flex;align-items:center;gap:0.5rem;min-height:44px\"><input id=\"hideOff\" type=\"checkbox\" " + (hideOffPath ? "checked" : "") + "/> Hide off-path</label></div><div class=\"chips\" id=\"chips\"></div><p class=\"meta\" id=\"goal\" hidden></p>";
-  document.getElementById("range").innerHTML = RANGES.map(([id, label]) => "<button class=\"chip " + (range === id ? "active" : "") + "\" data-range=\"" + id + "\">" + label + "</button>").join("");
-  document.getElementById("chips").innerHTML = "<button class=\"chip " + (field === "all" ? "active" : "") + "\" data-field=\"all\">All fields<span>" + CAT.papers.length + "</span></button>" + CAT.fields.map((f) => "<button class=\"chip " + (field === f.id ? "active" : "") + "\" data-field=\"" + f.id + "\">" + f.short + "<span>" + (counts[f.id] || 0) + "</span></button>").join("");
   document.getElementById("tabs").onclick = (e) => {
     const b = e.target.closest("[data-tab]");
     if (!b) return;
@@ -408,31 +371,19 @@ function setup() {
     [...document.getElementById("tabs").children].forEach((x) => x.classList.toggle("active", x === b));
     render();
   };
-  document.getElementById("chips").onclick = (e) => {
-    const b = e.target.closest("[data-field]");
-    if (!b) return;
-    field = b.dataset.field;
-    [...document.getElementById("chips").children].forEach((x) => x.classList.toggle("active", x === b));
-    const meta = CAT.fields.find((f) => f.id === field);
-    const g = document.getElementById("goal");
-    if (meta && meta.goal) { g.hidden = false; g.innerHTML = "<b>" + meta.label + ".</b> " + meta.goal; }
-    else g.hidden = true;
-    render();
-  };
-  document.getElementById("range").onclick = (e) => {
-    const b = e.target.closest("[data-range]");
-    if (!b) return;
-    range = b.dataset.range;
-    [...document.getElementById("range").children].forEach((x) => x.classList.toggle("active", x === b));
-    render();
-  };
-  document.getElementById("q").oninput = (e) => { q = e.target.value; render(); };
-  document.getElementById("sort").onchange = (e) => { sort = e.target.value; render(); };
-  document.getElementById("hideOff").onchange = (e) => { hideOffPath = e.target.checked; render(); };
+  // One delegated listener survives the explorer's partial repaints.
+  document.getElementById("main").addEventListener("click", (e) => {
+    const open = e.target.closest("[data-id], [data-open]");
+    const apply = e.target.closest("[data-apply]");
+    const prop = e.target.closest("[data-propose]");
+    if (apply) applyCard(apply.dataset.apply);
+    else if (prop) proposePaper(prop.dataset.propose);
+    else if (open && !e.target.closest("a")) openPaper(open.dataset.id || open.dataset.open);
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") document.querySelectorAll(".overlay").forEach((n) => n.remove());
   });
-  const start = location.hash.replace("#", "");
+  const start = location.hash.replace("#", "").split("?")[0];
   if (TABS.some(([id]) => id === start)) {
     tab = start;
     [...document.getElementById("tabs").children].forEach((x) => x.classList.toggle("active", x.dataset.tab === tab));
@@ -449,7 +400,10 @@ Promise.all([
   CAT = cat; CLAIMS = claims; VERS = versions; REVIEWS = reviews; LEDGER = ledger;
   if (cat.generatedAt) NOW = new Date(cat.generatedAt);
   FREEZE = loadFreeze();
+  Explorer.connect(() => ({ CAT, CLAIMS, REVIEWS, FREEZE, tab }));
+  Explorer.build();
   setup();
-}).catch(() => {
+}).catch((err) => {
+  console.error(err);
   document.getElementById("main").innerHTML = "<p class='empty'>Serve this folder so catalog.json can load.</p>";
 });
