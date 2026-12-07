@@ -7,9 +7,9 @@ This manual development run starts at PR #31, commit `7034fbf5bd04da2453a79f9d24
 Run from the repository root with Git and Python 3.10 or newer. Use the same database for the three commands. The first command resolves the registered feed over HTTPS and verifies the catalog blob against the Git tree. The next two can run offline.
 
 ```sh
-python -m sdbes.v9_admission --db w23.sqlite admit --source authentic-human --commit 10ceefa3aeffa0edde8d7e31f1472c13f360708c --record W23 --version 2
-python -m sdbes.v9_admission --db w23.sqlite restore eadb1f789b3af23390aebfd9e71201dd2ff0a50211a08a3b4c798157d7a5b2b8
-python -m sdbes.v9_w23 --db w23.sqlite eadb1f789b3af23390aebfd9e71201dd2ff0a50211a08a3b4c798157d7a5b2b8
+python -m sdbes.v9_admission --db ../w23.sqlite admit --source authentic-human --commit 10ceefa3aeffa0edde8d7e31f1472c13f360708c --record W23 --version 2
+python -m sdbes.v9_admission --db ../w23.sqlite restore eadb1f789b3af23390aebfd9e71201dd2ff0a50211a08a3b4c798157d7a5b2b8
+python -m sdbes.v9_w23 --db ../w23.sqlite eadb1f789b3af23390aebfd9e71201dd2ff0a50211a08a3b4c798157d7a5b2b8
 ```
 
 The saved [decision and provenance](data/V9_W23_CHECKED_DECISION.json) identify the feed row, snapshot, paper version, primary bytes, appendix listing and checker. The source contains 61 observations. One paper version received detailed admission. The source cursor records the durably staged inventory. Run the last command twice to verify the stored assessment against a fresh computation. Both the evidence-record and discovery views in the Navigator expose the resulting decision and source link.
