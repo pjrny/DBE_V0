@@ -43,3 +43,14 @@ Run exhaustive, frozen heuristic and adaptive policies against the same source p
 V9.3 can add bottleneck analysis and shared-prerequisite scheduling only after real task and cost receipts exist. V9.4 may learn from verified trajectories, with a separate frozen evaluation family. V9.5 can compare sheaf, tensor or learned representations against the simple typed graph. V9.6 should run matched-budget benchmarks and remove mechanisms that add cost without benefit. The Research Navigator can first display immutable campaign receipts beside the existing preview; its broader visual redesign should preserve the original universe and evidence views.
 
 No PDF catalog record, V1–V8 scientific assessment, or physical simulation state is changed by this development slice.
+
+## Next release proposal: mathematical foundation and Observatory integration
+
+The [December 6 roadmap proposal](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md) adds a cross-cutting mathematical foundation to the existing V9.0–V9.2 implementation gates. It uses V1/V2 source and assessment records, V3 joint-premise routes and V4 research-test contracts.
+
+The immediate sequence is reviewed real-source intake, a small method/operator catalogue, existing-document assessment replay, then dependency/resource integration. Before comparing larger runs, resolve the C/X outcome-definition difference between the general benchmark protocol and this finite pilot. The targeted reproduction passed the existing 18 tests and reproduced the negative adaptive-cost result; it did not rerun a full paper-classification benchmark.
+
+A manual pinned-catalogue batch and bounded daily shadow reader follow the existing-document benchmark and admission checks. One canonical intake consumes independent upstream catalogues without controlling their agents or schedules. Foundation, method and dataset records need typed catalogue targets rather than a fabricated physics pillar. Preserve the central weekly Discovery Scan; upstream review backlogs remain separate.
+
+V9.3 adds the gap-to-research-request feedback; V9.4–V9.6 remain later learning, representation and comparative-validation work. The roadmap change itself does not activate a scheduler or alter scientific assessments.
+

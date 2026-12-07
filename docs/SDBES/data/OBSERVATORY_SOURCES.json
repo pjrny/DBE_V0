@@ -1,0 +1,19 @@
+{
+  "schema": "SDBES.ObservatorySources.1",
+  "status": "CONFIGURATION_LEAD_MANUAL_ONLY",
+  "sources": [
+    {
+      "id": "dbe-physics",
+      "repository": "pjrny/DBE_V0",
+      "branch": "feature/research-grade-physics",
+      "catalog_path": "research/catalog.json",
+      "human_url": "https://pjrny.github.io/DBE_V0/research/lab.html#papers",
+      "adapter": "dbe_catalog_papers",
+      "role": "independent_upstream",
+      "enabled_for_manual_preview": true,
+      "automatic_read_enabled": false
+    }
+  ],
+  "central_weekly_scan": "DBE Discovery Scan",
+  "daily_read_status": "GATED_NOT_ENABLED"
+}
