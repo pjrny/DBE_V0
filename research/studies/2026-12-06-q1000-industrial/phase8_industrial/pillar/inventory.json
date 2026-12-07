@@ -1,0 +1,326 @@
+[
+ {
+  "family": "Core",
+  "beam": "Better confinement (H98 1.0 -> 1.2)",
+  "mechanism": "plasma holds heat longer",
+  "term": "tau_E -> x (Q_sci)",
+  "lever": "R_min 6.7 -> 5.3 m; ARC design assumes H98 1.8",
+  "tier": "E2",
+  "source": "beams_stack.py; Sorbom 2015 p4"
+ },
+ {
+  "family": "Core",
+  "beam": "High-field HTS magnets (11.8 -> 23 T)",
+  "mechanism": "stronger field allows denser, better-confined plasma in a smaller machine",
+  "term": "B -> n, beta, tau_E",
+  "lever": "alone 6.7 -> 6.7 m (exhaust binds); with x2 divertor 4.2 m; SPARC coil 20.1 T demonstrated",
+  "tier": "E2",
+  "source": "beams_stack.py; TFMC p1; Federici 2024 p6"
+ },
+ {
+  "family": "Core",
+  "beam": "Lower aspect ratio (A 3 -> 2.5)",
+  "mechanism": "fatter torus for the same size",
+  "term": "geometry -> I_p, tau_E",
+  "lever": "R_min 6.7 -> 5.7 m; A 2.6-4.1 no show-stopper",
+  "tier": "E2",
+  "source": "beams_stack.py; Kembleton p3"
+ },
+ {
+  "family": "Core",
+  "beam": "Threshold-free L-mode (negative triangularity stand-in)",
+  "mechanism": "remove the H-mode power floor",
+  "term": "exhaust window lower edge",
+  "lever": "alone 6.7 -> 6.15 m; with HTS 3.85 m; \"quite speculative\"",
+  "tier": "E3",
+  "source": "beams_stack.py; Federici 2024 p5"
+ },
+ {
+  "family": "Core",
+  "beam": "Profile / gradient shaping (density peaking 0.45 -> 0.9)",
+  "mechanism": "more fuel in the hot centre",
+  "term": "reactivity profile",
+  "lever": "R_min 6.7 -> 6.1 m (OURS level); core impurity accumulation not modelled",
+  "tier": "E2",
+  "source": "gradient_beam.py; NOMINAL fit Kovari 2014 via phase6"
+ },
+ {
+  "family": "Core",
+  "beam": "Hot-ion mode (T_i > T_e)",
+  "mechanism": "put heat into ions that fuse",
+  "term": "reactivity at fixed pressure",
+  "lever": "ST40 T_i 9.6 keV; not modelled (0-D assumes T_i = T_e)",
+  "tier": "E2",
+  "source": "McNamara 2024 p2"
+ },
+ {
+  "family": "Fuel",
+  "beam": "Spin-polarised D-T",
+  "mechanism": "aligned nuclear spins fuse more often",
+  "term": "reactivity <sigma v>",
+  "lever": "cross-section up to +50%; R_min 6.7 -> 5.05 m; heating saved 33% at Q 5, 50% at Q 8.5; ~6 kg/day per GW continuous",
+  "tier": "E4",
+  "source": "Parisi 2610.11080 p1, p2, p4; beams_stack.py"
+ },
+ {
+  "family": "Fuel",
+  "beam": "Advanced fuels (D-3He, catalysed D-D, p-11B)",
+  "mechanism": "fewer neutrons, more charged products",
+  "term": "reactivity, radiation",
+  "lever": "ignition triple product D-3He 2.4e23 (49x DT at rho* 5); cat-DD 1.1e23, no ignition with impurities; p-11B Q < 3",
+  "tier": "E3",
+  "source": "Nevins 1998 p2, p4, p5"
+ },
+ {
+  "family": "Fuel",
+  "beam": "Non-thermal enhancement (ICRH fast ions)",
+  "mechanism": "fast tail fuses more",
+  "term": "reactivity",
+  "lever": "+0.7% fusion in SPARC PRD",
+  "tier": "E3",
+  "source": "062503 p6"
+ },
+ {
+  "family": "Fuel",
+  "beam": "Laser-assisted cross sections",
+  "mechanism": "strong fields help nuclei tunnel",
+  "term": "reactivity",
+  "lever": "+7-70% needs 1e27-1e29 W/cm2, 5-7 orders above ZEUS 1e22",
+  "tier": "E4",
+  "source": "PRC 110 034614 p1; ZEUS p2; 2204.08667"
+ },
+ {
+  "family": "Fuel",
+  "beam": "Alpha channeling",
+  "mechanism": "route alpha energy to waves/ions",
+  "term": "alpha heating split",
+  "lever": "no source in corpus or catalog",
+  "tier": "E0",
+  "source": "-"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Stronger divertor (x2 EU-DEMO)",
+  "mechanism": "divertor survives more heat per size",
+  "term": "exhaust window upper edge",
+  "lever": "alone 6.7 -> 6.0 m; with HTS 4.2 m",
+  "tier": "E3",
+  "source": "beams_stack.py; Federici 2024 p6"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Strike-point sweeping",
+  "mechanism": "spread heat over more surface",
+  "term": "transient heat load",
+  "lever": "ELM temperature rise cut x3",
+  "tier": "E2",
+  "source": "Horacek 2022"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Detachment feedback control",
+  "mechanism": "keep the divertor plasma cold and detached",
+  "term": "divertor protection",
+  "lever": "DIII-D control within 2%",
+  "tier": "E1",
+  "source": "Chen 2026 NF"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Impurity seeding (core Ar 0.12% -> 0.30%)",
+  "mechanism": "radiate power before it reaches the divertor",
+  "term": "core radiation (Q_sci ledger)",
+  "lever": "R_min +24% on average; Q=1000 lost in 8 of 128 stacks, incl. the baseline",
+  "tier": "E1",
+  "source": "beams_stack.py; floor_diag.py"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Helium-ash pumping (rho* 5 -> 3)",
+  "mechanism": "remove spent fuel faster",
+  "term": "ash dilution c_He",
+  "lever": "R_min 6.7 -> 5.9 m; DT ignition 3.0e21 (no ash), 4.9e21 (rho* 5), 8.5e21 (rho* 10)",
+  "tier": "E2",
+  "source": "beams_stack.py; Nevins 1998 p5"
+ },
+ {
+  "family": "Exhaust",
+  "beam": "Low alpha losses",
+  "mechanism": "keep alphas in to heat",
+  "term": "alpha heating",
+  "lever": "stellarator design ~0.8% alpha energy loss (NOMINAL tokamak 0.5%)",
+  "tier": "E3",
+  "source": "Stellaris p5"
+ },
+ {
+  "family": "Control",
+  "beam": "Burn control (model-based / CBF / RL)",
+  "mechanism": "hold the plasma at 1/200 heating ratio",
+  "term": "P_aux/P_alpha (holds Q)",
+  "lever": "M2 sim FAIL (RL) / PARTIAL (hybrid); funnel controller benchmarked at Q 10",
+  "tier": "E3",
+  "source": "Part I M2; 2611.32647 p5"
+ },
+ {
+  "family": "Control",
+  "beam": "Magnetic shape control by RL",
+  "mechanism": "learned controller shapes the plasma",
+  "term": "operating window",
+  "lever": "TCV hardware",
+  "tier": "E1",
+  "source": "Degrave 2022"
+ },
+ {
+  "family": "Control",
+  "beam": "Tearing-mode avoidance by RL",
+  "mechanism": "avoid disruptive instabilities",
+  "term": "availability, beta",
+  "lever": "DIII-D hardware",
+  "tier": "E1",
+  "source": "Seo 2024"
+ },
+ {
+  "family": "Control",
+  "beam": "Fast inference hardware",
+  "mechanism": "react in microseconds",
+  "term": "control latency",
+  "lever": "3.6 us CPU, 28 us A100 at p99",
+  "tier": "E2",
+  "source": "2610.00845v2 p1"
+ },
+ {
+  "family": "Control",
+  "beam": "Depolarising wave as burn brake",
+  "mechanism": "switch reactivity down fast",
+  "term": "P_alpha actuator",
+  "lever": "faster than transport; no hardware",
+  "tier": "E4",
+  "source": "Parisi 2610.11080 p1"
+ },
+ {
+  "family": "Current",
+  "beam": "Helicon current drive",
+  "mechanism": "efficient RF current drive",
+  "term": "P_aux / P_recirc",
+  "lever": "first MW-level evidence; efficiency not stated in abstract",
+  "tier": "E2",
+  "source": "2609.12474 p1"
+ },
+ {
+  "family": "Current",
+  "beam": "Bootstrap / pulsed operation",
+  "mechanism": "plasma drives its own current",
+  "term": "P_aux for current",
+  "lever": ">= 99.4% bootstrap or inductive needed at Q 1000",
+  "tier": "E2",
+  "source": "Part I ledger_restored.py"
+ },
+ {
+  "family": "Current",
+  "beam": "Stellarator (no current drive)",
+  "mechanism": "coils, not plasma current, confine",
+  "term": "P_recirc, disruptions",
+  "lever": "no current drive, no current-driven disruptions; ~2700 MW design",
+  "tier": "E3",
+  "source": "Stellaris p2-p3"
+ },
+ {
+  "family": "Plant",
+  "beam": "Heating wall-plug efficiency (0.40)",
+  "mechanism": "less electricity per watt of heating",
+  "term": "P_aux/eta_H",
+  "lever": "elasticity of Q_eng 0.015 at Q_sci 1000",
+  "tier": "E1",
+  "source": "Kembleton p5; qeng.py"
+ },
+ {
+  "family": "Plant",
+  "beam": "Blanket energy multiplication (1.27 -> 1.34)",
+  "mechanism": "neutron reactions add heat",
+  "term": "M",
+  "lever": "elasticity 0.21",
+  "tier": "E3",
+  "source": "Kembleton p5; Sorbom p4 (OURS arithmetic); qeng.py"
+ },
+ {
+  "family": "Plant",
+  "beam": "Hotter thermal cycle (37.5% -> 46%)",
+  "mechanism": "Brayton cycle at 1100 K blanket outlet",
+  "term": "eta_th",
+  "lever": "elasticity 1.0; ARC Qe 3.0 -> 3.5",
+  "tier": "E3",
+  "source": "Kembleton p5; Sorbom p3; qeng.py"
+ },
+ {
+  "family": "Plant",
+  "beam": "Lower coolant pumping (10% of thermal)",
+  "mechanism": "less power to move coolant",
+  "term": "f_pump (P_recirc)",
+  "lever": "elasticity -0.75; ceiling Q_eng = eta_th/f_pump = 3.75",
+  "tier": "E3",
+  "source": "Kembleton p5; qeng.py"
+ },
+ {
+  "family": "Plant",
+  "beam": "Lower fixed loads (cryo, tritium, buildings)",
+  "mechanism": "smaller house load",
+  "term": "F (P_recirc)",
+  "lever": "inferred 77 MW for EU-DEMO (OURS); elasticity -0.24",
+  "tier": "E3",
+  "source": "Kembleton p5; qeng.py"
+ },
+ {
+  "family": "Plant",
+  "beam": "Direct energy conversion",
+  "mechanism": "turn charged exhaust straight into electricity",
+  "term": "eta on P_sep",
+  "lever": "48% measured on a mirror beam; +3% Q_eng at the Q=1000 optimum",
+  "tier": "E2",
+  "source": "Barr & Moir 1983 p1; qeng.py"
+ },
+ {
+  "family": "Grid",
+  "beam": "Pulsed-power storage / grid integration",
+  "mechanism": "buffer the pulse cycle",
+  "term": "time-averaged P_recirc",
+  "lever": "ITER converters 1.8 GVA; DEMO recirc 300-500 MW, on-site storage proposed",
+  "tier": "E2",
+  "source": "p231 p1; Ciattaglia p7; network.py"
+ },
+ {
+  "family": "Grid",
+  "beam": "Waste-heat and grid-stress management",
+  "mechanism": "use low-grade heat; avoid heatwave bottlenecks",
+  "term": "none in Q ledgers",
+  "lever": "not a Q lever (data-centre and grid studies)",
+  "tier": "E3",
+  "source": "2607.26324; s41560-026-02151-1"
+ },
+ {
+  "family": "Network",
+  "beam": "Many nodes side by side",
+  "mechanism": "add machines together",
+  "term": "none (averaging)",
+  "lever": "network Q = P_f-weighted harmonic mean of node Q",
+  "tier": "proved",
+  "source": "network.py N1"
+ },
+ {
+  "family": "Network",
+  "beam": "Cascades (node output heats next node)",
+  "mechanism": "recirculate output as input",
+  "term": "P_recirc relabelled",
+  "lever": "Q_eng unchanged by routing (2.180 vs 2.180)",
+  "tier": "proved",
+  "source": "network.py N2"
+ },
+ {
+  "family": "Network",
+  "beam": "Shared balance of plant",
+  "mechanism": "one site pays fixed loads once",
+  "term": "F",
+  "lever": "never exceeds one plant of equal total power",
+  "tier": "E3",
+  "source": "network.py N3"
+ }
+]

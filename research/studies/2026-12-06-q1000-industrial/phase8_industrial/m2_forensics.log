@@ -1,0 +1,41 @@
+OpenLoop {'episodes': 40, 'exact_match_with_csv': 40, 'held': 0, 'ivp_calls': 4062, 'ivp_failures': 0, 'density_floor_steps': 0}
+PID {'episodes': 40, 'exact_match_with_csv': 40, 'held': 8, 'ivp_calls': 19200, 'ivp_failures': 0, 'density_floor_steps': 0}
+LyapunovGS {'episodes': 40, 'exact_match_with_csv': 40, 'held': 2, 'ivp_calls': 5201, 'ivp_failures': 0, 'density_floor_steps': 0}
+LyapunovIso {'episodes': 40, 'exact_match_with_csv': 40, 'held': 8, 'ivp_calls': 19200, 'ivp_failures': 0, 'density_floor_steps': 0}
+{
+ "success_counts": {
+  "Hyb": 10,
+  "LyapunovGS": 0,
+  "LyapunovIso": 1,
+  "OpenLoop": 0,
+  "PID": 0,
+  "RL": 5
+ },
+ "mcnemar": {
+  "Hyb vs LyapunovIso": {
+   "a_only": 9,
+   "b_only": 0,
+   "p": 0.00390625
+  },
+  "LyapunovGS vs LyapunovIso": {
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "OpenLoop vs LyapunovIso": {
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "PID vs LyapunovIso": {
+   "a_only": 0,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "RL vs LyapunovIso": {
+   "a_only": 4,
+   "b_only": 0,
+   "p": 0.125
+  }
+ }
+}

@@ -1,0 +1,1090 @@
+{
+ "n_files": 286,
+ "n_qpath_files": 56,
+ "n_qpath_unique": 49,
+ "depth": {
+  "D": 28,
+  "T": 28
+ },
+ "axes": {
+  "X1_coupling": {
+   "full": 1,
+   "partial": 12,
+   "n": 49,
+   "share_full": 0.02040816326530612,
+   "ci_full": [
+    0.003611579538530695,
+    0.10693768467754147
+   ],
+   "share_any": 0.2653061224489796,
+   "ci_any": [
+    0.1621113124514944,
+    0.4026255615265835
+   ]
+  },
+  "X2_safety": {
+   "full": 1,
+   "partial": 13,
+   "n": 49,
+   "share_full": 0.02040816326530612,
+   "ci_full": [
+    0.003611579538530695,
+    0.10693768467754147
+   ],
+   "share_any": 0.2857142857142857,
+   "ci_any": [
+    0.1784943493972417,
+    0.4240914920610033
+   ]
+  },
+  "X3_breadth": {
+   "full": 0,
+   "partial": 18,
+   "n": 49,
+   "share_full": 0.0,
+   "ci_full": [
+    0.0,
+    0.07270029673590504
+   ],
+   "share_any": 0.3673469387755102,
+   "ci_any": [
+    0.24664982524781223,
+    0.5073318861311014
+   ]
+  },
+  "X4_closed_loop": {
+   "full": 10,
+   "partial": 4,
+   "n": 49,
+   "share_full": 0.20408163265306123,
+   "ci_full": [
+    0.11481727042813812,
+    0.33637270110943834
+   ],
+   "share_any": 0.2857142857142857,
+   "ci_any": [
+    0.1784943493972417,
+    0.4240914920610033
+   ]
+  },
+  "X5_validation": {
+   "full": 20,
+   "partial": 11,
+   "n": 49,
+   "share_full": 0.40816326530612246,
+   "ci_full": [
+    0.2821503460597105,
+    0.5475293002795374
+   ],
+   "share_any": 0.6326530612244898,
+   "ci_any": [
+    0.4926681138688987,
+    0.7533501747521878
+   ]
+  }
+ },
+ "joint_closedloop_hardware_coupled": [
+  "Chen_2026_Nucl._Fusion_66_036014",
+  "s41586-024-07024-9",
+  "s41586-021-04301-9",
+  "Rothstein_2026_Nucl._Fusion_66_076050"
+ ],
+ "burn_control_on_hardware": [],
+ "keyword_vs_manual": {
+  "both": 56,
+  "kw_only": 71,
+  "manual_only": 0,
+  "neither": 159,
+  "agreement": 0.7517482517482518,
+  "kappa": 0.4672298892795298,
+  "kw_only_ids": [
+   "0807.0754v1",
+   "1202.2539v2",
+   "1410.2143v3",
+   "1606.04474v2",
+   "1609.02962v1",
+   "1709.07417v2",
+   "2001.01685v1",
+   "2026-07-density-functional-theory-expands-its-reach",
+   "21-0308",
+   "2108.10436v1",
+   "2408.10672v3",
+   "2504.07279v2",
+   "2508.15909v2",
+   "2509.26349v3",
+   "2605.19005v2",
+   "2608.26251v1",
+   "2608.27444v1",
+   "2608.31001v1",
+   "2609.03716v1",
+   "2609.05643v1",
+   "2609.10684v1",
+   "2609.15966v1",
+   "2609.21182v2",
+   "2609.23957v1",
+   "2609.36528v1",
+   "2610.12155v1",
+   "2610.23493v1",
+   "2610.23740v1",
+   "2611.15248v1",
+   "2611.15293v2",
+   "2611.16234v1",
+   "2611.21086v1",
+   "2611.25540v1",
+   "2611.27904v1",
+   "2611.28898v1",
+   "2612.03815v1",
+   "2612.04303v1",
+   "3434304",
+   "3674653",
+   "Perovskite-silicon-tandem-solar-cells-with-bilayer-interface-passivation",
+   "abd5677",
+   "gbkc-6nlj",
+   "paper_0579a23d8a505e92b6221067c1fc5a97",
+   "s41467-024-47566-0",
+   "s41467-026-79076-6_reference",
+   "s41467-026-79241-x",
+   "s41467-026-79291-1_reference",
+   "s41524-026-02384-4_reference",
+   "s41534-026-01334-8",
+   "s41560-026-02148-w",
+   "s41560-026-02151-1",
+   "s41560-026-02151-1 (1)",
+   "s41563-026-02778-1",
+   "s41586-023-06469-8",
+   "s41586-025-09322-2",
+   "s41586-026-10759-2",
+   "s41586-026-11282-0",
+   "s41586-026-11294-w",
+   "s41586-026-11295-9",
+   "s41586-026-11299-5",
+   "s41597-026-08915-4_reference",
+   "s41598-026-56685-1",
+   "s41598-026-76977-w_reference",
+   "s42005-026-02832-z_reference",
+   "s42005-026-02905-z",
+   "s42256-023-00687-5",
+   "s42256-026-01340-7",
+   "s43246-026-01421-5_reference",
+   "s43247-026-04183-7_reference",
+   "s44488-026-00017-9",
+   "s44488-026-00027-7"
+  ],
+  "manual_only_ids": []
+ },
+ "keyword_clusters": {
+  "ICF_laser_driver": 20,
+  "magnets_HTS": 28,
+  "exhaust_divertor": 31,
+  "burn_control_ML": 32,
+  "plasma_confinement_transport": 13,
+  "QEC_quantum": 96,
+  "alpha_ash_impurities": 2,
+  "other": 26,
+  "topology_braids": 37,
+  "direct_conversion": 1
+ },
+ "venue": {
+  "bare arXiv": 172,
+  "journal/proceedings (DOI)": 96,
+  "report/unknown": 18
+ },
+ "coded": [
+  {
+   "id": "2505.03834v6",
+   "key": "2505.03834",
+   "cluster": "lawson_metrics",
+   "depth": "D",
+   "X": [
+    1,
+    0,
+    1,
+    0,
+    2
+   ],
+   "note": "W&H Lawson update: records, conventions",
+   "venue": "bare arXiv",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "Federici_2024_Nucl._Fusion_64_036025",
+   "key": "Federici_2024",
+   "cluster": "magnets_size_exhaust",
+   "depth": "D",
+   "X": [
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "note": "B vs size; 9.2 MW T/m; exhaust caps B",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "s41598-022-18748-x",
+   "key": "s41598-022-18748",
+   "cluster": "exhaust",
+   "depth": "D",
+   "X": [
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "note": "fast divertor sweeping (design+sim)",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "p231",
+   "key": "p231",
+   "cluster": "plant_power",
+   "depth": "D",
+   "X": [
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "note": "ITER converters 1.8 GVA installed",
+   "venue": "report/unknown",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "paper_877a2e878ac459ff98ed1ce74a7ea9ce",
+   "key": "paper_877a2e878ac",
+   "cluster": "magnets_HTS",
+   "depth": "D",
+   "X": [
+    0,
+    1,
+    1,
+    0,
+    2
+   ],
+   "note": "SPARC TFMC 20.1 T (dup)",
+   "venue": "report/unknown",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "The_SPARC_Toroidal_Field_Model_Coil_Program",
+   "key": "The_SPARC_Toroidal",
+   "cluster": "magnets_HTS",
+   "depth": "D",
+   "X": [
+    0,
+    1,
+    1,
+    0,
+    2
+   ],
+   "note": "SPARC TFMC 20.1 T",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "jne-04-00016-v2",
+   "key": "jne-04",
+   "cluster": "exhaust_materials",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "note": "W bubbles under D/He + ELM loads (PSI-2)",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "2025-07-08-future-ignition-1",
+   "key": "2025-07-08-future-ignition",
+   "cluster": "ICF",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "NIF campaign history",
+   "venue": "report/unknown",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "Laser-assisted-deuterium-tritium-fusion-A-quantum-dynamical-model",
+   "key": "Laser-assisted-deuterium",
+   "cluster": "busC_laser_nuclear",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "duplicate of PRC 110",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "PhysRevC.110.034614",
+   "key": "PhysRevC.110",
+   "cluster": "busC_laser_nuclear",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "laser-assisted DT 7-70% at 1e27-1e29 W/cm2",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "2507.02897v1",
+   "key": "2507.02897",
+   "cluster": "exhaust_control",
+   "depth": "T",
+   "X": [
+    1,
+    1,
+    0,
+    2,
+    2
+   ],
+   "note": "arXiv version of Chen 2026",
+   "venue": "bare arXiv",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "2609.30452v1",
+   "key": "2609.30452",
+   "cluster": "error_field",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "note": "EF ID in one discharge",
+   "venue": "bare arXiv",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2025-07-08-cracking-fusion-codes-1",
+   "key": "2025-07-08-cracking",
+   "cluster": "ICF",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "HYDRA codes",
+   "venue": "report/unknown",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "Chen_2026_Nucl._Fusion_66_036014",
+   "key": "Chen_2026",
+   "cluster": "exhaust_control",
+   "depth": "D",
+   "X": [
+    1,
+    1,
+    0,
+    2,
+    2
+   ],
+   "note": "DIII-D camera detachment control",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "McNamara_2024_Nucl._Fusion_64_112020",
+   "key": "McNamara",
+   "cluster": "confinement_ST",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    1,
+    0,
+    2
+   ],
+   "note": "ST40 Ti 9.6 keV",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "paper_028c9915903f5cb38abfae6cebb01a1b",
+   "key": "paper_028c9915903",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "dup Seo 2024",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "s41586-024-07024-9",
+   "key": "s41586-024-07024",
+   "cluster": "plant_control_RL",
+   "depth": "D",
+   "X": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "Seo 2024 tearing avoidance",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "062503_1_5.0204671",
+   "key": "062503",
+   "cluster": "heating_fast_ions",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "note": "ICRH fusion enhancement 0.7% in SPARC PRD",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2609.28116v1",
+   "key": "2609.28116",
+   "cluster": "exhaust_surrogate",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "note": "bimodal detachment surrogate",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "applsci-15-10441",
+   "key": "applsci-15",
+   "cluster": "plant_power",
+   "depth": "T",
+   "X": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "note": "DTT divertor coil PS",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "2025-07-08-ignition-energy-1",
+   "key": "2025-07-08-ignition-energy",
+   "cluster": "ICF",
+   "depth": "D",
+   "X": [
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "IFE needs gain >=30",
+   "venue": "report/unknown",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "s41586-021-04301-9",
+   "key": "s41586-021-04301",
+   "cluster": "plant_control_RL",
+   "depth": "D",
+   "X": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "Degrave 2022 TCV magnetic RL",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2608.28468v1",
+   "key": "2608.28468",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   "note": "virtual circuits emulators",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2307.11546v2",
+   "key": "2307.11546",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
+   "note": "TCV RL accuracy",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2506.13267v1",
+   "key": "2506.13267",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    0,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "arXiv of Subbotin",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2611.32647v1",
+   "key": "2611.32647",
+   "cluster": "burn_control",
+   "depth": "D",
+   "X": [
+    1,
+    2,
+    1,
+    2,
+    0
+   ],
+   "note": "funnel burn+density control, proof under compatibility assumption; ITER Q=10 benchmark",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "Rothstein_2026_Nucl._Fusion_66_076050",
+   "key": "Rothstein_2026",
+   "cluster": "plant_control_RL",
+   "depth": "D",
+   "X": [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "PACMAN DIII-D",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2608.23976v3",
+   "key": "2608.23976",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    2,
+    1
+   ],
+   "note": "inverse GS NN",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "epjconf_rfppc2017_03040",
+   "key": "epjconf",
+   "cluster": "heating_fast_ions",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "CQL3D helicons ITER",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2609.34076v1",
+   "key": "2609.34076",
+   "cluster": "plant_control_RL",
+   "depth": "T",
+   "X": [
+    0,
+    1,
+    0,
+    2,
+    1
+   ],
+   "note": "observer MPC EXL-50U",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2609.12474v1",
+   "key": "2609.12474",
+   "cluster": "current_drive",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "first helicon CD evidence DIII-D",
+   "venue": "bare arXiv",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2610.00919v1",
+   "key": "2610.00919",
+   "cluster": "edge_transport",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "note": "island-chain transport",
+   "venue": "bare arXiv",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2609.31424v1",
+   "key": "2609.31424",
+   "cluster": "edge_transport",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "TCV Er",
+   "venue": "bare arXiv",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "lattice-confinement-fusion-and-astral-systems-4",
+   "key": "lattice-confinement",
+   "cluster": "alt_concept",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "note": "NASA LCF brief",
+   "venue": "report/unknown",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "2610.00845v1",
+   "key": "2610.00845v1",
+   "cluster": "control_latency",
+   "depth": "T",
+   "X": [
+    0,
+    1,
+    0,
+    1,
+    2
+   ],
+   "note": "v1",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "Experimental+study+on+electrostatic+direct+conversion+of+kinetic+energy+of+charged+energetic+particles+to+electric+energy",
+   "key": "Experimental+study",
+   "cluster": "direct_conversion",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "note": "electrostatic DEC >80% bench",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "alpha_ash_impurities"
+  },
+  {
+   "id": "2204.08667v1",
+   "key": "2204.08667",
+   "cluster": "busC_laser_nuclear",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "p-11B in high-frequency fields",
+   "venue": "bare arXiv",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "Subbotin_2026_Nucl._Fusion_66_026040",
+   "key": "Subbotin_2026",
+   "cluster": "plant_control_RL",
+   "depth": "D",
+   "X": [
+    0,
+    1,
+    1,
+    2,
+    2
+   ],
+   "note": "reconstruction-free DIII-D",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "zhao_NF_24",
+   "key": "zhao_NF",
+   "cluster": "disruption",
+   "depth": "D",
+   "X": [
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "note": "M3D-C1 Ar pellet + RE",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "2609.22915v1",
+   "key": "2609.22915",
+   "cluster": "transport_theory",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "staircase",
+   "venue": "bare arXiv",
+   "kw": "plasma_confinement_transport"
+  },
+  {
+   "id": "1902.04905v1",
+   "key": "1902.04905",
+   "cluster": "busC_laser_nuclear",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "dynamically assisted fusion (XFEL)",
+   "venue": "bare arXiv",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "Keldysh-parameter-for-laser-nucleus-interactions",
+   "key": "Keldysh",
+   "cluster": "busC_laser_nuclear",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "nuclear Keldysh parameter",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "2609.24443v1",
+   "key": "2609.24443",
+   "cluster": "disruption",
+   "depth": "T",
+   "X": [
+    0,
+    1,
+    1,
+    1,
+    2
+   ],
+   "note": "horizon-aware alarms 3 machines",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "2610.00845v2",
+   "key": "2610.00845v2",
+   "cluster": "control_latency",
+   "depth": "D",
+   "X": [
+    0,
+    1,
+    0,
+    1,
+    2
+   ],
+   "note": "3.6 us CPU / 28 us A100 p99 at DIII-D",
+   "venue": "bare arXiv",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "Enhancing-the-creation-of-elements-in-laser-assisted-heavy-ion-fusion-reactions",
+   "key": "Enhancing-the-creation",
+   "cluster": "busC_laser_nuclear",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "laser-assisted heavy-ion",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "2610.11769v1",
+   "key": "2610.11769",
+   "cluster": "MTF",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "LM26 Te 1.09 keV",
+   "venue": "bare arXiv",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "2610.13428v1",
+   "key": "2610.13428",
+   "cluster": "MHD",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "RWM free boundary",
+   "venue": "bare arXiv",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "2610.23844v2",
+   "key": "2610.23844",
+   "cluster": "MHD_surrogate",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "ModeCast",
+   "venue": "bare arXiv",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "2312.16777v1",
+   "key": "2312.16777",
+   "cluster": "busC_laser_nuclear",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "multiphoton fusion",
+   "venue": "bare arXiv",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "Dynamically-assisted-tunneling-in-the-Floquet-picture",
+   "key": "Dynamically-assisted-tunneling",
+   "cluster": "busC_laser_nuclear",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "Floquet tunnelling",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "exhaust_divertor"
+  },
+  {
+   "id": "s41893-026-01986-6",
+   "key": "s41893-026-01986",
+   "cluster": "thermoelectric",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "note": "ZnSb 8% at dT 400 K",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "direct_conversion"
+  },
+  {
+   "id": "s41598-026-79996-9_reference (1)",
+   "key": "s41598-026-79996-9",
+   "cluster": "plant_power",
+   "depth": "T",
+   "X": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "note": "Thailand Plasma Focus-2 control+power (2 copies)",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "s41598-026-79996-9_reference",
+   "key": "s41598-026-79996-9",
+   "cluster": "plant_power",
+   "depth": "T",
+   "X": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "note": "Thailand Plasma Focus-2 control+power (2 copies)",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "burn_control_ML"
+  },
+  {
+   "id": "smiet2015",
+   "key": "smiet2015",
+   "cluster": "topology_plasma",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "knotted fields",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "magnets_HTS"
+  },
+  {
+   "id": "024402_1_online",
+   "key": "024402",
+   "cluster": "laser_facility",
+   "depth": "T",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "ELI-NP",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  },
+  {
+   "id": "103107_1_5.0283440",
+   "key": "103107",
+   "cluster": "laser_facility",
+   "depth": "D",
+   "X": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "note": "ZEUS >1e22 W/cm2 context",
+   "venue": "journal/proceedings (DOI)",
+   "kw": "ICF_laser_driver"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "A_knife_edge": {
+  "x_at_Q1000": 0.9950248756218906,
+  "ignition_margin_pct": 0.497512437810943,
+  "dlnQ_dlnx": 201.0,
+  "P_aux_over_P_alpha": 0.005,
+  "Q_if_tau_minus_1pct": 330.00000000000153,
+  "Q_if_tau_plus_1pct": Infinity,
+  "Q_if_tau_minus_15pct": 27.419354838709687,
+  "Q_if_tau_minus_5pct": 86.36363636363642,
+  "note": "x is the fraction of ignition nTtau at fixed T; IPB98 RMS ~15% (phase7 caveat 2) => a-priori Q is unknowable between ~28 and infinity; Q=1000 is a CONTROL set-point (P_aux/P_alpha = 1/200), not a design output"
+ },
+ "B_Qeng": {
+  "inputs": {
+   "M": 1.27,
+   "eta_th": 0.375,
+   "eta_H": 0.4,
+   "recirc_DEMO": [
+    300.0,
+    500.0
+   ],
+   "P_base_range": [
+    175.0,
+    375.0
+   ]
+  },
+  "rows": [
+   {
+    "Pfus": 2000.0,
+    "Qsci": 10,
+    "Pbase": 175.0,
+    "Qeng": 1.4622222222222223,
+    "Pgross": 987.0,
+    "Precirc": 675.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 10,
+    "Pbase": 375.0,
+    "Qeng": 1.128,
+    "Pgross": 987.0,
+    "Precirc": 875.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 50,
+    "Pbase": 175.0,
+    "Qeng": 3.370909090909091,
+    "Pgross": 927.0,
+    "Precirc": 275.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 50,
+    "Pbase": 375.0,
+    "Qeng": 1.951578947368421,
+    "Pgross": 927.0,
+    "Precirc": 475.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 1000,
+    "Pbase": 175.0,
+    "Qeng": 5.070833333333334,
+    "Pgross": 912.75,
+    "Precirc": 180.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 1000,
+    "Pbase": 375.0,
+    "Qeng": 2.4019736842105264,
+    "Pgross": 912.75,
+    "Precirc": 380.0
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 1000000000000.0,
+    "Pbase": 175.0,
+    "Qeng": 5.211428571283959,
+    "Pgross": 912.00000000075,
+    "Precirc": 175.000000005
+   },
+   {
+    "Pfus": 2000.0,
+    "Qsci": 1000000000000.0,
+    "Pbase": 375.0,
+    "Qeng": 2.431999999969573,
+    "Pgross": 912.00000000075,
+    "Precirc": 375.000000005
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 10,
+    "Pbase": 175.0,
+    "Qeng": 0.9690545454545453,
+    "Pgross": 333.11249999999995,
+    "Precirc": 343.75
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 10,
+    "Pbase": 375.0,
+    "Qeng": 0.6126206896551724,
+    "Pgross": 333.11249999999995,
+    "Precirc": 543.75
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 50,
+    "Pbase": 175.0,
+    "Qeng": 1.4987425149700597,
+    "Pgross": 312.86249999999995,
+    "Precirc": 208.75
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 50,
+    "Pbase": 375.0,
+    "Qeng": 0.7654128440366972,
+    "Pgross": 312.86249999999995,
+    "Precirc": 408.75
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 1000,
+    "Pbase": 175.0,
+    "Qeng": 1.7434913335691544,
+    "Pgross": 308.05312499999997,
+    "Precirc": 176.6875
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 1000,
+    "Pbase": 375.0,
+    "Qeng": 0.8177949228471876,
+    "Pgross": 308.05312499999997,
+    "Precirc": 376.6875
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 1000000000000.0,
+    "Pbase": 175.0,
+    "Qeng": 1.7588571428416284,
+    "Pgross": 307.8000000002531,
+    "Precirc": 175.0000000016875
+   },
+   {
+    "Pfus": 675.0,
+    "Qsci": 1000000000000.0,
+    "Pbase": 375.0,
+    "Qeng": 0.8207999999969813,
+    "Pgross": 307.8000000002531,
+    "Precirc": 375.0000000016875
+   }
+  ],
+  "Pbase_needed_for_Qeng1000_at_Pfus2000": 0.9119999999999999,
+  "gap_factor_vs_DEMO_base_at_Pfus2000": [
+   191.8859649122807,
+   411.18421052631584
+  ],
+  "Pbase_needed_for_Qeng1000_at_Pfus675": 0.30779999999999996,
+  "gap_factor_vs_DEMO_base_at_Pfus675": [
+   568.5510071474985,
+   1218.3235867446394
+  ]
+ },
+ "C_current_drive": {
+  "opt": {
+   "R": 6.7,
+   "B0": 6.3,
+   "I_MA": 23.710129443000003,
+   "n20": 0.7329723419859918,
+   "Pfus": 674.8696419140362,
+   "q95": 3.0,
+   "fG": 0.48440724604323804,
+   "T": 13.0,
+   "W_MJ": 532.3344411591887,
+   "Psep": 87.99939205897918,
+   "PLH": 79.07974916252104,
+   "div": 9.193966334520212,
+   "Prad": 46.88194163039404,
+   "Palpha": 135.05066171332615
+  },
+  "P_aux_MW": 0.6748696419140362,
+  "I_CD_max_MA_per_unit_gamma20": 0.13742239161856476,
+  "required_noninductive_fraction_if_gamma20_is_1": 0.9942040640499693,
+  "note": "I_CD = gamma_20 * P_CD /(n20 R). Even at gamma_20 = 1 the whole Q=1000 heating budget drives this many MA; the rest of I_p must be bootstrap or inductive (pulsed). OURS arithmetic."
+ },
+ "D_core_radiation": {
+  "P_heat": 135.05027804667355,
+  "P_rad_core": 46.88194163039404,
+  "f_rad": 0.34714435474313926,
+  "Psep": 87.99939205897918,
+  "Psep_over_PLH": 1.1127930094736,
+  "div_metric": 9.193966334520212,
+  "note": "At the optimum both the L-H floor (Psep>=1.1 PLH) and the divertor ceiling bind; the window between them is the design."
+ },
+ "E_gap": {
+  "best_mcf": {
+   "JT60U_E31872_peak": 5.6e+20,
+   "JET_99972_peak": 2.2e+20
+  },
+  "need_peak": [
+   5.9e+21,
+   6.7e+21
+  ],
+  "factor_JT60U": [
+   10.535714285714286,
+   11.964285714285714
+  ],
+  "factor_JET2021": [
+   26.818181818181817,
+   30.454545454545453
+  ],
+  "Qsci_best_MCF": 0.63,
+  "Qsci_best_MCF_src": "W&H Table p9, JET 42976 (1997)",
+  "Qsci_best_ICF": 4.13,
+  "Qsci_best_ICF_src": "W&H p3/p9, NIF N250406",
+  "Q_factor_MCF": 1587.3015873015872,
+  "Q_factor_ICF": 242.13075060532688,
+  "note": "The Q gap looks like ~3 orders but the confinement gap is ~1 order: near ignition Q diverges. Gap must be stated in nTtau."
+ },
+ "F_busC": {
+  "required_W_cm2": [
+   1e+27,
+   1e+29
+  ],
+  "enhancement": [
+   0.07,
+   0.7
+  ],
+  "src": "PhysRevC.110.034614 abstract p1",
+  "demonstrated_W_cm2": 1e+22,
+  "demo_src": "ZEUS 103107_1_5.0283440 p2 (\"focused intensities exceeding 10^22 W/cm2\")",
+  "orders_short": [
+   5.0,
+   7.0
+  ]
+ },
+ "G_icrh": {
+  "enhancement_SPARC_PRD": 0.007,
+  "src": "062503_1_5.0204671 p6 (\"fusion rate enhancement of only 0.7%\")"
+ }
+}

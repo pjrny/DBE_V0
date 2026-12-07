@@ -1,0 +1,1418 @@
+{
+  "schema_version": 1,
+  "title": "Q = 1000 open issues and known limitations register",
+  "description": "Machine-readable list of outstanding issues and known limitations of currently known confinement, exhaust, plant and mathematics, from the two 2026-12-06 studies (Part I Industrial Dossier, Part II Pillar). Not part of the Observatory score; no claim in claims.json is changed by this file.",
+  "sources": {
+    "study": "research/studies/2026-12-06-q1000-industrial/",
+    "page": "https://cursor.com/canvas/store-f90ab3ff-777d-4783-809d-79bc1994c56f/507aaccf-4262-44ec-8877-81a05e3cca29",
+    "part1": "research/studies/2026-12-06-q1000-industrial/dossier.md",
+    "part2": "research/studies/2026-12-06-q1000-industrial/pillar.md"
+  },
+  "asOf": "2026-12-06",
+  "categories": [
+    "confinement",
+    "exhaust",
+    "magnets",
+    "burn control",
+    "plant & Q_eng",
+    "network",
+    "fuels",
+    "mathematics & modeling",
+    "data & provenance",
+    "Observatory process"
+  ],
+  "tiers": [
+    "PROVED",
+    "SEMANTICALLY UNVERIFIED",
+    "CONDITIONAL",
+    "OPEN"
+  ],
+  "kinds": [
+    "gap",
+    "limitation",
+    "inconsistency",
+    "process"
+  ],
+  "statuses": [
+    "open",
+    "in-progress",
+    "closed",
+    "superseded"
+  ],
+  "update_procedure": [
+    "Append new issues with the next OI-nnn id; never reuse or renumber an id.",
+    "To update an issue, change its fields, set updated to the run date, and append {date, run, change, evidence} to history. Do not delete: close it by setting status to closed or superseded with the evidence in history.",
+    "Keep every number traceable: gap.source must name a file and page, or a script in a study folder. Tier changes need the evidence in history.",
+    "Proposed paper changes stay status \"proposed, awaiting approval\" until the user approves; record approval or rejection in the change item, not by silently editing.",
+    "Run python research/validate_open_issues.py then python research/render_open_issues.py (rewrites OPEN_ISSUES.md). Observatory daily runs do not read or write this file unless a run explicitly appends to it."
+  ],
+  "issues": [
+    {
+      "id": "OI-001",
+      "title": "IPB98(y,2) confinement unverified in alpha-dominated burn",
+      "category": "confinement",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Nobody has measured how well a plasma holds heat when it is mostly heated by its own fusion products.",
+      "statement": "The Q ledger takes tau_E from IPB98(y,2) (RMS scatter about 15%). The databases behind IPB98 and the Martin L-H scaling contain no alpha-dominated plasma. H98 has the largest decision-flip index for ITER-size Q=1000.",
+      "gap": {
+        "quantified": "Decision-flip index H98 0.30 (23 T, A=3, n=320); Spearman with R_min -0.69; JT-60U triple product x10.5-12 short, JET 2021 DT x27-30 short (peak convention)",
+        "source": "Part I dossier Phase 4 and Phase 1; phase8_industrial/voi_analysis.json; ledger_restored.json (E); W&H 2505.03834v6 p6"
+      },
+      "test": {
+        "hypothesis": "A burning-plasma discharge with alpha heating >= 50% of total holds H98 >= 1.0",
+        "null": "H98 < 0.85 in alpha-dominated plasma",
+        "kill": "H98 < 0.85 at reactor-relevant alpha fraction: withdraw every compact (R <= 3.3 m) stack in Part II NB2",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "NB2",
+      "studies": [
+        "I",
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-002",
+      "title": "Q = 1000 is a knife-edge control set-point, not a design output",
+      "category": "confinement",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Q = 1000 means ignition minus half a percent; a 1% error in heat confinement swings Q from 330 to infinity.",
+      "statement": "x = nTtau/nTtau_ign = Q/(Q+5), so dlnQ/dlnx = 201. A 15% tau_E error (IPB98 scatter) spans Q 27 to infinity. Q = 1000 equals P_aux/P_alpha = 1/200.",
+      "gap": {
+        "quantified": "tau_E -1%: Q 330; -5%: Q 86; -15%: Q 27; +1%: ignited",
+        "source": "phase8_industrial/ledger_restored.py (A); ledger_restored.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-003",
+      "title": "L-H power threshold scatter and threshold-free L-mode are unproven",
+      "category": "confinement",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Whether the plasma can stay in good-confinement mode at reactor scale, or avoid needing it, is not settled.",
+      "statement": "Martin 2008 P_LH has 30.8% RMS scatter; f_LH = 1.1. A threshold-free L-mode (negative-triangularity stand-in) is called \"quite speculative\" by Federici 2024. P_LH multiplier flip index 0.25.",
+      "gap": {
+        "quantified": "No L-H floor alone: R_min 6.7 -> 6.15 m; with 23 T magnets 3.85 m; flip index 0.25",
+        "source": "Federici 2024 NF 64 036025 p5; phase8_industrial/dark_region.json (S2); pillar/beams_stack.json; voi_analysis.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I",
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-004",
+      "title": "Disruption and runaway energy at the Q = 1000 optimum is uncoupled",
+      "category": "confinement",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "A machine that stores half a gigajoule and carries 24 million amps has not been checked for what a disruption does.",
+      "statement": "At the baseline optimum W_th = 532 MJ at I_p = 23.7 MA. The corpus disruption study (zhao NF 24) is simulation only and is not coupled to Q.",
+      "gap": {
+        "quantified": "W_th 532 MJ; I_p 23.7 MA",
+        "source": "phase8_industrial/baseline_opt.json; Part I dossier Phase 2 Lens B"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-005",
+      "title": "Hot-ion mode and profile shaping are not in the 0-D model",
+      "category": "confinement",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Heating the ions harder than the electrons, or peaking the density, could help; the simple model cannot say.",
+      "statement": "The 0-D ledger assumes T_i = T_e and fixed parabolic profiles. ST40 reached T_i 9.6 keV. Density peaking alpha_n 0.45 -> 0.9 (our level) gives R_min 6.7 -> 6.1 m, with impurity accumulation not modelled.",
+      "gap": {
+        "quantified": "ST40 T_i 9.6 +/- 0.4 keV; R_min 6.7 -> 6.1 m at alpha_n 0.9 (ours)",
+        "source": "McNamara 2024 NF 64 112020 p2; pillar/gradient_beam.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-006",
+      "title": "Divertor capability x2 EU-DEMO is undemonstrated and sets compact size",
+      "category": "exhaust",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "A small machine only works if its exhaust can take twice the heat per size that the EU-DEMO design allows.",
+      "statement": "The EU-DEMO rule P_sep*B/(q95*A*R) <= 9.2 MW T/m (P_sep = 1.1 P_LH) binds at the Q=1000 optimum (margin 0.999). Divertor x2 alone gives 6.0 m; with 23 T magnets 4.2 m. Federici: \"There will always be a field strength above which the divertor protection constraints prevent further size reduction.\"",
+      "gap": {
+        "quantified": "Divertor limit x3/x4 hit the same floor (~3.0 m at H98 1.2): another constraint then binds; ARC size needs x2 with H98 >= 1.2, or x3 with H98 >= 1.1",
+        "source": "Federici 2024 NF 64 036025 p6; phase8_industrial/dark_region.json (S1); pillar/beams_stack.json"
+      },
+      "test": {
+        "hypothesis": "A two-point SOL + detachment model coupled to core seeding predicts published ITER, EU-DEMO 2018, ARC and SPARC P_fus within |ln ratio| <= 0.3 and supports x2 divertor",
+        "null": "Coupled model moves R_min by > 30% or fails any design",
+        "kill": "Coupled model moves R_min by > 30%: withdraw the 0-D headline radii",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "B2",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-007",
+      "title": "Helium ash exhaust rho* <= 5 at reactor scale",
+      "category": "exhaust",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "The burn dies if spent helium is not removed fast enough; nobody has shown the needed pumping at reactor size.",
+      "statement": "rho* = tau_He*/tau_E enters the ash fraction. NOMINAL uses rho* = 5. Burn vanishes near rho* 8 in the ledger. DT ignition nTtau 3.0e21 (no ash), 4.9e21 (rho* 5), 8.5e21 (rho* 10) in Nevins 1998.",
+      "gap": {
+        "quantified": "R_min at div 9.2: rho* 3 -> 5.85 m, 5 -> 6.7, 6.5 -> 7.7, 8 -> none",
+        "source": "Nevins 1998 p5; phase8_industrial/dark_region.json (S3)"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-008",
+      "title": "Core impurity seeding for detachment conflicts with the Q ledger",
+      "category": "exhaust",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The radiation that protects the exhaust also drains the core heat that Q depends on.",
+      "statement": "Raising core Ar 0.12% -> 0.30% raises R_min by 24% on average over the 120 stacks where both versions work and makes Q = 1000 impossible in 8 of 128 stacks, including the baseline. The model puts all seeded radiation in the core (pessimistic).",
+      "gap": {
+        "quantified": "R_min +24% mean (range +4% to +238%); Q=1000 lost in 8 of 128 stacks",
+        "source": "pillar/floor_diag.json; pillar/beams_stack.json"
+      },
+      "test": {
+        "hypothesis": "Radiating in the divertor/SOL instead of the core removes most of the 24% penalty within the divertor limit",
+        "null": "Penalty remains >= 15%",
+        "kill": "No placement keeps both the divertor limit and R_min within 5% of the unseeded stack: detachment and Q=1000 stay in conflict",
+        "thresholds": "proposed (ours), not sourced",
+        "note": "Paired over the 120 feasible stacks, Wilcoxon signed-rank p < 0.05"
+      },
+      "blueprint": "NB3",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-009",
+      "title": "Detachment is bimodal near the operating point",
+      "category": "exhaust",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Models that give one average answer for the exhaust may describe a state that never exists.",
+      "statement": "The detachment surrogate splits into a hot and a cold mode; point estimates average across a bifurcation. Chen 2026 shows DIII-D detachment control within 2% on hardware, but not at reactor P_sep/R.",
+      "gap": {
+        "quantified": "Chen 2026: within 2% (DIII-D); no reactor-scale data",
+        "source": "2609.28116 abstract; Chen 2026 NF 66 036014"
+      },
+      "test": null,
+      "blueprint": "B2",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-010",
+      "title": "Tungsten content and He-induced tungsten damage not coupled to Q",
+      "category": "exhaust",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Helium from the burn damages tungsten walls, and tungsten in the core radiates away the heat.",
+      "statement": "jne-04 (PSI-2 linear device) shows helium causes tungsten bubbles. The Part I Phase-5 DAG carries c_W <= 2e-4 as an OPEN premise; the underlying source of that threshold was not re-verified in this run.",
+      "gap": {
+        "quantified": "c_W <= 2e-4 (carried from Part I DAG; source not re-verified)",
+        "source": "jne-04 (corpus); Part I dossier Phase 5"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-011",
+      "title": "23 T magnets are necessary for compact Q = 1000 and are not demonstrated at 23 T",
+      "category": "magnets",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Every small-machine recipe we found needs stronger magnets than any built so far.",
+      "statement": "The 23 T peak field (ARC design B_max) is in all 74 of the stacks that reach R <= 3.3 m; without it the best is 3.9 m. SPARC TFMC demonstrated 20.1 T at 40.5 kA. Alone, 23 T does nothing (6.7 m) because exhaust binds first.",
+      "gap": {
+        "quantified": "20.1 T demonstrated vs 23 T design (-2.9 T); HTS in 74/74 stacks <= 3.3 m",
+        "source": "Sorbom 2015 ARC Table 1 p4; SPARC TFMC p1; pillar/beams_stack.json, beams_analysis.json"
+      },
+      "test": {
+        "hypothesis": "HTS + divertor x2 + polarised fuel (3.0 m) or HTS + H98 1.2 + polarised fuel (3.15 m) still reach Q_sci = 1000 at R <= 3.3 m in 1-D transport (TORAX) plus a two-point exhaust model",
+        "null": "R_min > 3.3 m",
+        "kill": "Both frozen stacks exceed 3.3 m: withdraw the ARC-size claim",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "NB2",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-012",
+      "title": "Inboard shield/blanket thickness sets the 2.6 m size floor",
+      "category": "magnets",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Even with every trick, the smallest machine is limited by how thin the wall around the magnet can be.",
+      "statement": "With all eight beams on, R_min is 2.6 m and is set by the 0.85 m inboard build; a 0.6 m build (our level) makes 2.3 m feasible. ARC shield reduces coil neutron flux by 9e-5, giving at least 9 full-power years.",
+      "gap": {
+        "quantified": "floor 2.6 m; 0.6 m build allows 2.3 m; coil flux x9e-5, >= 9 FPY",
+        "source": "pillar/floor_diag.json; Sorbom 2015 p3"
+      },
+      "test": null,
+      "blueprint": "NB2",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-013",
+      "title": "Burn control at P_aux/P_alpha <= 1/200 has never been shown on hardware",
+      "category": "burn control",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Holding a fusion burn steady at 200 times the heating is unproven anywhere in our 289 papers.",
+      "statement": "Zero burn controllers on hardware in the corpus. The only paper with a stated Q (funnel controller 2611.32647) benchmarks at ITER Q = 10 with a proof under a compatibility assumption. Our M2 simulation: PPO FAIL, Hybrid PARTIAL (5%).",
+      "gap": {
+        "quantified": "Hybrid 10/200 and RL 5/200 successes; 0 of 49 Q-path works are burn control on hardware",
+        "source": "2611.32647 p5; phase8_industrial/coding.json; m2_forensics.json"
+      },
+      "test": {
+        "hypothesis": "At least one arm holds T within +/-10% for 120 s at P_aux/P_alpha <= 1/200 with zero barrier violations in >= 90% of 1000 held-out scenarios x 5 seeds",
+        "null": "Not better than the best classical arm (Lyapunov + fuel + CBF); exact McNemar p >= 0.05/3",
+        "kill": "No arm reaches >= 0.5 success at rho <= 1/200 under the exhaust constraint: Q=1000 operation is OPEN-FAIL in simulation and the paper restates the target",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-014",
+      "title": "M2 v1 success rates are below the estimability floor",
+      "category": "burn control",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "The test ran too few successful episodes to say how often the controller works, only which one is better.",
+      "statement": "Success counts are 0-10 of 200 episodes. Estimating a 0.5% success rate with E_retained >= 50 needs 10,000 episodes; 5% needs 1,000. Exact McNemar recomputed: Hybrid 9 vs 0 (p = 0.0039), PPO 4 vs 0 (p = 0.125).",
+      "gap": {
+        "quantified": "n needed: 10,000 at p=0.005; 1,000 at p=0.05; 323 at p=0.155",
+        "source": "phase8_industrial/power_calc.json; m2_forensics.json"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-015",
+      "title": "M2 plant omits radiation, exhaust and drift; one missing solver check",
+      "category": "burn control",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The practice plant is simpler than the real problem, so passing it would not prove much.",
+      "statement": "M2 has no line radiation, synchrotron or exhaust constraint; its design point is Q = 2000 with H98 = 1.35 (derived). sim.py never checks sol.success (0 failures and 0 density-floor hits in 47,663 LSODA calls over 160 episodes: latent risk only). Classical controllers rerun byte-equal (160/160).",
+      "gap": {
+        "quantified": "0/47,663 solver failures; design Q 2000 vs target 1000",
+        "source": "phase8_industrial/m2_forensics.py, m2_forensics.json (sim/m2 itself is not in this repo)"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-016",
+      "title": "Helium and isotope measurement latency is a control gap",
+      "category": "burn control",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "The controller needs to know the helium and fuel mix quickly, and the sensors may be too slow.",
+      "statement": "n_He and isotope-ratio measurement latency is 0.1-1 s against a 0.25 s control step and a ~1 s equilibrium time. Pellets run at 16 Hz per injector (II = 62.5 ms); NBI thermalisation 0.5 s and gas >= 0.5 s exceed one period.",
+      "gap": {
+        "quantified": "latency 0.1-1 s vs DT 0.25 s",
+        "source": "Part I dossier Phase 6; phase6 notes cited there"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-017",
+      "title": "Spin-polarised depolarising wave as a burn brake is concept-only",
+      "category": "burn control",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "A radio wave that scrambles fuel spins could act as an emergency brake on fusion power; it exists only on paper.",
+      "statement": "Parisi 2610.11080 states that a resonant depolarising wave lowers reactivity faster than transport. No hardware, and no numeric gain is stated in the abstract.",
+      "gap": {
+        "quantified": "no measured number",
+        "source": "Parisi arXiv 2610.11080 p1"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-018",
+      "title": "Q_eng is capped by thermal efficiency over coolant pumping, not by plasma physics",
+      "category": "plant & Q_eng",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Even with perfect fusion gain, the power plant cannot return much more than 3.7-4.6 times what it uses.",
+      "statement": "As Q_sci -> infinity and fixed loads -> 0, Q_eng -> eta_th/f_pump: 3.75 (37.5%, 10% He pumping) and 4.6 (46%). Q_eng = 1000 needs pumping <= 0.04% of thermal power and Q_sci >= 4,260-5,480 even with zero other loads. Elasticities at Q_sci 1000: eta_th +1.0, f_pump -0.75, F -0.24, M +0.21, Q_sci +0.015.",
+      "gap": {
+        "quantified": "ceiling 3.75-4.6; Q_eng 1.17 at Q_sci 10, 2.19 at 50, 2.81 at 1000, 2.85 at infinity",
+        "source": "Kembleton 2022 p5; Sorbom 2015 p3-p4; pillar/qeng.py, qeng.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-019",
+      "title": "EU-DEMO-class plant loads put Q_eng near 1-5 for any Q_sci",
+      "category": "plant & Q_eng",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The plant's own pumps, cryogenics and buildings already use most of what it produces.",
+      "statement": "DEMO recirculating power 300-500 MW (Ciattaglia p7). Base load 175-375 MW after removing 125 MW_e H&CD. At P_fus 2 GW Q_eng 5.07/2.40 at Q_sci 1000; at the 675 MW Part-I optimum 1.74/0.82 (loads not scaled with size). Q_eng = 1000 needs 192-411x lower base loads (0.91 MW).",
+      "gap": {
+        "quantified": "Q_eng 0.82-1.74 at 675 MW; gap 192-411x (2 GW), 569-1218x (675 MW)",
+        "source": "Ciattaglia 2019 p7; Kembleton 2022 p5; phase8_industrial/ledger_restored.json (B)"
+      },
+      "test": null,
+      "blueprint": "NB1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-020",
+      "title": "Fixed plant loads (cryogenics, tritium, vacuum, buildings) are inferred, not measured",
+      "category": "plant & Q_eng",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "We do not know how much of the plant's self-use is fixed no matter the size, and that decides whether many small machines lose out.",
+      "statement": "F = 77 MW is our inference (Kembleton ~450 MW steady minus 125 MW H&CD minus pumping). The size scaling exponent s of fixed loads is unknown. With fixed per-node loads Q_eng falls from 2.81 to 0.90 at 10 nodes and 0.11 at 100.",
+      "gap": {
+        "quantified": "F 77 MW (inferred); Q_eng 2.81 -> 0.90 (10 nodes, s=0)",
+        "source": "Kembleton 2022 p5; pillar/qeng.json, network.json (N3)"
+      },
+      "test": {
+        "hypothesis": "Fixed plant loads scale at least linearly with fusion power (s >= 1), so networks of smaller nodes lose no Q_eng",
+        "null": "s < 1",
+        "kill": "Upper 95% CI bound of s < 1: networks of smaller nodes lose Q_eng against one plant",
+        "thresholds": "proposed (ours), not sourced",
+        "note": "Regress ln F on ln P_f over >= 10 published designs spanning >= 1 decade; bootstrap CI, one-sided alpha 0.05"
+      },
+      "blueprint": "NB1",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-021",
+      "title": "At least 99.4% of plasma current must be bootstrap or inductive",
+      "category": "plant & Q_eng",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Pushing current with external heating costs too much; the machine must drive its own current or run in pulses.",
+      "statement": "I_CD,max = 0.137 MA x gamma_20 against I_p = 23.7 MA. Helicon current drive has first MW-level DIII-D evidence; efficiency is not stated in its abstract. Stellarators avoid current drive (Stellaris ~2700 MW design).",
+      "gap": {
+        "quantified": "I_CD / I_p <= 0.6% at gamma_20 = 1",
+        "source": "phase8_industrial/ledger_restored.json (C); 2609.12474 p1; Stellaris p2-p3"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-022",
+      "title": "Thermal cycle and blanket multiplication assumptions differ across sources",
+      "category": "plant & Q_eng",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Hotter blankets and better neutron heat capture help the electricity output, but the plant studies assume different values.",
+      "statement": "Kembleton: M = 1.27, eta_th = 37.5%. ARC: Brayton cycle ~40% at 900 K, ~46% at 1100 K, Qe 3.0 -> 3.5 (fusion power core only; whole-plant Qe is lower per Sorbom). M_ARC = 1.34 is our arithmetic on Table 1.",
+      "gap": {
+        "quantified": "eta_th 37.5% vs 46%; M 1.27 vs 1.34 (ours)",
+        "source": "Kembleton 2022 p5; Sorbom 2015 p3-p4; pillar/qeng.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-023",
+      "title": "Direct energy conversion adds little for D-T",
+      "category": "plant & Q_eng",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Turning the exhaust directly into electricity works on a bench but helps D-T only a few percent.",
+      "statement": "48% efficiency measured on a mirror end-loss beam (Barr & Moir 1983); >80% on a bench electrostatic device (PST 2026 054001) but DT puts ~80% of energy in neutrons. +3.0% Q_eng at the 675 MW Q=1000 optimum if P_sep (88 MW) is converted.",
+      "gap": {
+        "quantified": "+3.0% Q_eng",
+        "source": "Barr & Moir 1983 p1; PST 28 054001 abstract; pillar/qeng.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I",
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-024",
+      "title": "A side-by-side network cannot beat its best node",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Many small machines side by side average out; the average is pulled toward the weakest.",
+      "statement": "Network Q = sum P_f / sum P_in is the P_in-weighted mean of node Q (fusion-weighted harmonic mean), so it lies between the worst and best node. 0 violations in 100,000 random networks. With every beam on, nodes below ~2.6 m (~410 MW) cannot reach Q = 1000, so neither can a network of them.",
+      "gap": {
+        "quantified": "identity; 0/100,000 violations",
+        "source": "pillar/network.py (N1), network.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-025",
+      "title": "Cascades only relabel recirculated power",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Feeding one machine's output into another does not create new gain.",
+      "statement": "Chain gain per external watt = Q(eta Q)^(N-1) with eta = 0.375 x 0.40 = 0.15, growing only if Q > 6.7; a self-loop diverges at f eta Q = 1. Network Q_eng = sum P_gross / sum P_recirc is routing-invariant (2.180 = 2.180). Direct particle transfer between nodes has no source and is not quantified.",
+      "gap": {
+        "quantified": "Q_eng invariance 2.180 vs 2.180",
+        "source": "pillar/network.py (N2), network.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-026",
+      "title": "Shared balance of plant never beats one plant of equal total power",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Sharing pumps and buildings across a site saves cost but cannot do better than building one big plant.",
+      "statement": "With partly fixed loads Q_eng at 100 nodes is 1.72 (shared site) vs 1.24 (separate plants), vs 2.81 for one plant; pumping (~10% of thermal) scales with heat removed and cannot be shared, capping every arrangement at 3.75.",
+      "gap": {
+        "quantified": "shared <= single at all N",
+        "source": "pillar/network.py (N3), network.json; Kembleton 2022 p5"
+      },
+      "test": null,
+      "blueprint": "NB1",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-027",
+      "title": "Heterogeneous networks with p-11B or D-3He nodes lower network Q",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Mixing in cleaner fuels reduces neutrons but drags the average gain down.",
+      "statement": "p-11B Q < 3 (Nevins p4): 0.1% of network fusion power from p-11B gives network Q 751; 1% gives 231; 10% gives 29. D-3He needs 49x the DT ignition triple product (Nevins p5).",
+      "gap": {
+        "quantified": "network Q 751 / 231 / 29 at 0.1% / 1% / 10% p-11B",
+        "source": "Nevins 1998 p2, p4, p5; pillar/network.py (N4)"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-028",
+      "title": "Distributed burn control cannot create ignition margin",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Coordinating many machines smooths total output but does not make any single burn more stable.",
+      "statement": "Spreading each node's ignition fraction by 1/5/15% gives median network Q (100 nodes) of 144/45/16 and P(network Q >= 1000) about 0. Ignited nodes count as zero heating, which assumes they are controllable.",
+      "gap": {
+        "quantified": "median Q 144/45/16",
+        "source": "pillar/network.py (N6), network.json"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-029",
+      "title": "Availability, pulsing and storage lower Q_eng and are not gain levers",
+      "category": "network",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Downtime and the pulse cycle use power and store energy with losses; grid tools only smooth them.",
+      "statement": "Availability 0.5 with standby loads: Q_eng 2.81 -> 2.27. Pulsed duty 0.8 with 80% storage: 2.61. ITER converters are ~1.8 GVA installed; DEMO recirculating 300-500 MW with on-site storage proposed.",
+      "gap": {
+        "quantified": "Q_eng 2.27-2.61 vs 2.81",
+        "source": "pillar/network.py (N5); Ciattaglia 2019 p7; p231 p1"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-030",
+      "title": "Spin-polarised D-T: survival in a burning plasma and fuel supply unproven",
+      "category": "fuels",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Aligned fuel nuclei could fuse up to 50% faster, but nobody has shown the alignment survives or how to supply it.",
+      "statement": "Parisi 2610.11080 (bare arXiv; author at Marathon Fusion, a commercial interest): cross section up to +50%; heating saved 33% at Q 5 and 50% at Q 8.5; continuous supply ~6 kg/day per GW. Observatory review: REJECT, G4 fail, no number for gain. Part II stack: R_min 6.7 -> 5.05 m assuming full polarisation and no depolarisation.",
+      "gap": {
+        "quantified": "x1.5 reactivity assumed; R_min 5.05 m alone",
+        "source": "Parisi 2610.11080 p1, p2, p4; research/reviews/2026-10-09/2610.11080.md; pillar/beams_stack.json"
+      },
+      "test": {
+        "hypothesis": "Polarised stacks in NB2 still reach Q = 1000 at R <= 3.3 m when polarisation loss is modelled",
+        "null": "R_min > 3.3 m",
+        "kill": "Both frozen stacks exceed 3.3 m",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "NB2",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-031",
+      "title": "Advanced fuels need orders of magnitude more confinement",
+      "category": "fuels",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Fuels without neutrons need far better confinement than D-T, and one cannot reach high gain at all.",
+      "statement": "Ignition nTtau: D-3He 2.4e23 (49x D-T at rho* 5), catalysed D-D 1.1e23 with no ignition with plausible impurities, p-11B limited to Q < 3. Nevins (1998, p7) quotes the then-best advanced-fuel value as nearly seven orders of magnitude below D-3He ignition need (1998 context).",
+      "gap": {
+        "quantified": "49x (D-3He); Q < 3 (p-11B)",
+        "source": "Nevins 1998 p2, p4, p5, p7"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-032",
+      "title": "Laser-assisted fusion cross sections need 5-7 orders more intensity than demonstrated",
+      "category": "fuels",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Using lasers to make fusion easier needs light a million to ten million times brighter than the strongest built.",
+      "statement": "Bus C needs 1e27-1e29 W/cm2 for a 7-70% gain (PRC 110 034614 p1); ZEUS reports >1e22 W/cm2 (103107 p2). ICRH fast-ion enhancement in SPARC PRD is only 0.7% (062503 p6).",
+      "gap": {
+        "quantified": "5-7 orders of intensity; ICRH +0.7%",
+        "source": "PRC 110 034614 p1; ZEUS 103107 p2; 062503 p6"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-033",
+      "title": "Alpha channeling has no source in the corpus or catalog",
+      "category": "fuels",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "A method to steer fusion alpha energy into useful places is on the list, but we have no paper on it.",
+      "statement": "No hit for \"alpha channel*\" in the 289 PDFs or the 607-paper catalog. Not quantified (evidence tier E0).",
+      "gap": {
+        "quantified": "not quantified",
+        "source": "pillar/inventory.json; keyword search over phase8_industrial/txt (not shipped) and research/catalog.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-034",
+      "title": "The Q ledger is 0-D and CONDITIONAL; no independent second code has been run",
+      "category": "mathematics & modeling",
+      "kind": "gap",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "Our simple model has not yet been checked against a full engineering or transport code.",
+      "statement": "IPB98 + Mavrin + parabolic profiles + 9.2 rule + Martin P_LH. Reproduces TORAX regression values and EU-DEMO I_p (17.67 vs 17.75 MA) but no PROCESS or TORAX run exists on the optimum; table-vs-exact re-solve agrees within 0.4%.",
+      "gap": {
+        "quantified": "0.4% self-consistency; no second code",
+        "source": "phase6/qledger_stress.py; phase7 notes in Part I Phase 5 (G4 partial)"
+      },
+      "test": {
+        "hypothesis": "Frozen compact stacks pass in 1-D transport",
+        "null": "R_min > 3.3 m",
+        "kill": "Both exceed 3.3 m",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "NB2",
+      "studies": [
+        "I",
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-035",
+      "title": "Phase-7 radii are biased by up to 0.2 m; the minimum machine has zero operating margin",
+      "category": "mathematics & modeling",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "The smallest machine we found fits only at one exact setting, with no room for error, and earlier sizes were slightly too large.",
+      "statement": "Exhaustive R scan shows feasibility is non-monotone in R. optimise() reported 4.4 m (true 4.2 m, A=3 x2 divertor) and 5.6 m (true 5.4 m, A=2.5). Each earlier radius is a single grid point. Confinement, divertor and L-H margins at the optimum are 1.0115, 0.999, 1.012.",
+      "gap": {
+        "quantified": "0.2 m (one coarse step); margins within 1.2%",
+        "source": "phase8_industrial/prune_check.json, prune_detail.json, baseline_opt.json"
+      },
+      "test": null,
+      "blueprint": "B2",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-036",
+      "title": "Beam levels in the Part II stack are illustrative choices, not sourced values",
+      "category": "mathematics & modeling",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The synergy results depend on assumed improvement sizes that we picked, not ones from papers.",
+      "statement": "H98 1.2, divertor x2, rho* 3, A 2.5, Ar 0.30%, alpha_n 0.9 and the 0.6 m inboard build are our levels. Only the 23 T field (ARC design), the +50% polarised cross section and the 9.2 baseline are sourced. Interaction signs could change at other levels.",
+      "gap": {
+        "quantified": "levels labelled OURS in beams_stack.py",
+        "source": "pillar/beams_stack.py docstring"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-037",
+      "title": "Monte Carlo odds depend on our priors and the NOMINAL ledger",
+      "category": "mathematics & modeling",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The 53% and 6% chances come from our assumed ranges, so they are scenario odds, not predictions.",
+      "statement": "Priors: H98 logN(0,0.15), m_LH logN(0,0.308), divertor log-uniform 6-18.4, beta_N U[2.6,3.5], f_G U[0.85,1], D_in U[0.7,1.0] (last three ours). No rho* or c_W uncertainty. P(R <= 6.2) = 0.534 +/- 0.028; P(R <= 3.3) = 0.062 +/- 0.014 (23 T); 0 at 11.8 T.",
+      "gap": {
+        "quantified": "n = 320, seed 20261206",
+        "source": "phase8_industrial/voi_mc.py, voi_mc_results.json, voi_analysis.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-038",
+      "title": "No formal (Lean) artifact touches the Q path",
+      "category": "mathematics & modeling",
+      "kind": "gap",
+      "status": "open",
+      "tier": "SEMANTICALLY UNVERIFIED",
+      "plain": "Nothing in the Q = 1000 chain has been machine-proved; compiled code would not equal confidence anyway.",
+      "statement": "There is no Lean in the repo. The only formal artifact (openai/math #362 Vlasov-Maxwell at fd4aeeb2e) binds S-L3 as background only. The SEMANTICALLY UNVERIFIED tier is empty for the Q path.",
+      "gap": {
+        "quantified": "0 formal artifacts on the Q path",
+        "source": "Part I dossier Phase 5; research/claims.json (S-L3)"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-039",
+      "title": "Paper abstract Q = 1000 radius conflicts with the exhaust-constrained result",
+      "category": "mathematics & modeling",
+      "kind": "inconsistency",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The paper's headline machine size ignores the exhaust limit and is about half the size the exhaust-aware model gives.",
+      "statement": "The abstract says Q = 1000 needs R ~ 2.9-3.3 m with 23 T. That figure has no divertor constraint; Phase 7 gives 5.4-6.7 m at the EU-DEMO divertor rule and 4.2-4.4 m with x2.",
+      "gap": {
+        "quantified": "2.9-3.3 m vs 5.4-6.7 m",
+        "source": "paper/main.tex abstract; phase8_industrial/dark_region.json"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-040",
+      "title": "dbe/ package holds placeholder physics and a dependency on a CUT claim",
+      "category": "mathematics & modeling",
+      "kind": "inconsistency",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "The code package must not be quoted as physics; parts of it still use ideas the project cut.",
+      "statement": "dbe/*.py are labelled Phase 1 placeholders (risk.py; base_chi 0.5; ELM crash 0.2; RMP factor). controller.py uses FractonMemory although E-FR is CUT.",
+      "gap": {
+        "quantified": "n/a",
+        "source": "repo dbe/risk.py, dbe/controller.py; research/claims.json (E-FR CUT)"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-041",
+      "title": "Gap in Q terms hides the real distance",
+      "category": "mathematics & modeling",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Saying we are 1000 times short sounds worse than the real gap, which is about 10-30 times in the triple product.",
+      "statement": "The Q-gap is x1587 (MCF) and x242 (ICF); the nTtau gap is x10.5-12 (JT-60U) and x27-30 (JET DT). Avg-vs-peak convention changes nTtau by about 2x. Q_sci, P_aux/P_alpha and Q_fuel (W&H Eq. 3) must not be mixed.",
+      "gap": {
+        "quantified": "x1587 / x242 in Q vs x10.5-30 in nTtau",
+        "source": "phase8_industrial/ledger_restored.json (E); W&H 2505.03834v6 p6, p9"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-042",
+      "title": "NIF Q_sci 4.13 shots were not peer reviewed at the time of the census",
+      "category": "data & provenance",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The best inertial-fusion gain number came from shots not yet in a journal when it was recorded.",
+      "statement": "W&H cite NIF N250406 Q_sci 4.13 (p3, p9); the eight ignition shots after the first were not peer reviewed at writing. Best MCF Q_sci is 0.63 (JET 42976).",
+      "gap": {
+        "quantified": "Q_sci 4.13 (ICF), 0.63 (MCF)",
+        "source": "W&H 2505.03834v6 p3, p9"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-043",
+      "title": "Corpus quality: duplicates, corrections and preprint-only sources",
+      "category": "data & provenance",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "Many of the 289 files are copies, notices or unreviewed preprints, so counting them overstates the evidence.",
+      "statement": "5 byte-identical duplicate pairs; at least 6 further preprint/journal or v1/v2 pairs (about 274 distinct works); 4 files under 300 words are correction or retraction notices; 172 bare arXiv, 96 journal/proceedings, 18 report/unknown; 3 files are not PDFs. Keyword clusters disagree with manual coding (agreement 0.75, kappa 0.47, 73 false positives).",
+      "gap": {
+        "quantified": "286 PDFs; ~274 distinct; kappa 0.47",
+        "source": "phase8_industrial/coding.json; study corpus_index.csv"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-044",
+      "title": "Single-coder Q-path coding and heuristic corpus index fields",
+      "category": "data & provenance",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "One reviewer scored the 49 key papers, and some auto-extracted titles and years are wrong.",
+      "statement": "5-axis shares have Wilson 95% CIs (e.g. X4 closed loop 20%, 12-34%); coded by one coder. corpus_index.csv title_auto_extracted and year are text heuristics (for example Federici 2024 shows year 2026).",
+      "gap": {
+        "quantified": "n = 49 unique Q-path works",
+        "source": "phase8_industrial/coding.py, coding.json; corpus_index.csv"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-045",
+      "title": "Third-party PDFs and extracted text cannot be redistributed in this repo",
+      "category": "data & provenance",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "PROVED",
+      "plain": "The papers themselves stay out of the public repo; only our notes and numbers are included.",
+      "statement": "The repo is public via GitHub Pages. This study ships metadata, our scripts and our outputs only. Parisi 2610.11080 was read from a public preprint copy that is not committed. Rerunning the corpus scripts needs the user to supply the PDFs.",
+      "gap": {
+        "quantified": "n/a",
+        "source": "study README"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I",
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-046",
+      "title": "E-QEC scope inconsistency: G4 verdicts and evidence list disagree",
+      "category": "Observatory process",
+      "kind": "inconsistency",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "The quantum-error-correction claim is applied unevenly: the same kind of paper passes the platform gate in some runs and fails it in others.",
+      "statement": "E-QEC (KEEP C4) evidence includes shutty-dense-color-2026, a compilation/layout paper (\"Not a hardware demo\") reviewed INCLUDE with G4 pass. Of 162 cards bound only to E-QEC, 84 pass G4 and 78 fail it; 155 are HOLD, 7 INCLUDE. 168 of 493 cards (34%) touch E-QEC.",
+      "gap": {
+        "quantified": "G4 84 pass / 78 fail among 162 E-QEC cards",
+        "source": "research/claims.json (E-QEC evidence); research/reviews/2026-09-21/shutty-2026.md; research/reviews.json"
+      },
+      "test": {
+        "hypothesis": "After re-binding, the share of E-QEC-bound cards that pass G4 is consistent across runs (narrow scope: Shutty moved to context)",
+        "null": "No change in the pass/fail split",
+        "kill": "Audit finds no card pair with the same evidence type and opposite G4 verdicts: close as consistent",
+        "thresholds": "proposed (ours), not sourced",
+        "note": "Per-card audit still to be done"
+      },
+      "blueprint": "B3",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-047",
+      "title": "No claim covers exhaust, helium exhaust or Q-level burn control (A1 block)",
+      "category": "Observatory process",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "The Observatory has no slot for the papers that matter most for Q = 1000, so they are rejected on a technicality.",
+      "statement": "123 of 493 cards have no claim bound; claims.json has E-S3, E-QEC, E-RL, E-MZM, E-TC, E-FR, E-HOL, E-5, S-L1..S-L4, S-Q only. Exhaust (H3), He exhaust (H4) and burn control (H5) have no claim ID, so Auto-Gate A1 misses.",
+      "gap": {
+        "quantified": "123/493 unbound cards",
+        "source": "research/reviews.json; research/claims.json; Part I dossier Master Index"
+      },
+      "test": {
+        "hypothesis": "Adding HOLD claims E-EXH, E-HE, E-BURN raises the share of cards binding H2-H5 to >= 30% over the next 8 runs",
+        "null": "No change versus the last 8 runs; Fisher exact one-sided p >= 0.05",
+        "kill": "No OPEN premise moves to CONDITIONAL in 8 runs",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "B3",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-048",
+      "title": "Backlog and cadence: harvest exceeds scoring capacity every run",
+      "category": "Observatory process",
+      "kind": "process",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Hundreds of new papers arrive each week but only fifteen can be scored, so most are never reviewed.",
+      "statement": "Cap is 15 scored cards and 60 new records per run. Weekly harvests since 28 Oct were 428-619 records, with 15-24 unscored ids carried forward (24 on 2 Dec). 493 cards so far: 282 HOLD, 180 REJECT, 29 INCLUDE, 2 NEW PILLAR. Each new HOLD counts as an A7 miss (Oscar, 3 Dec). Cadence moved from daily (Oct) to weekly.",
+      "gap": {
+        "quantified": "harvested 565-619/week vs 15 scored; carry-over 15-24",
+        "source": "research/runs/2026-10-28.json to 2026-12-02.json; research/OBSERVATORY_PROMPT.md step 5 (CAP)"
+      },
+      "test": {
+        "hypothesis": "VoI-priced routing of the 15-card cap increases the share of cards that bind OPEN Q premises vs the 34% E-QEC baseline",
+        "null": "No change; Fisher exact p >= 0.05",
+        "kill": "No OPEN premise moves in 8 weeks",
+        "thresholds": "proposed (ours), not sourced",
+        "note": ""
+      },
+      "blueprint": "B3",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-049",
+      "title": "G4 and G5 fail on most cards",
+      "category": "Observatory process",
+      "kind": "process",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Most papers fail the platform-match and held-out-test checks, which says the gates are tuned for different fields than the ones being fed in.",
+      "statement": "G4 failed on 342 of 493 cards (69%); G5 failed on 111 (23%).",
+      "gap": {
+        "quantified": "G4 fail 342/493; G5 fail 111/493",
+        "source": "research/reviews.json"
+      },
+      "test": null,
+      "blueprint": "B3",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-050",
+      "title": "E-RL C4 rests on magnetic, tearing and detachment control, not burn control",
+      "category": "Observatory process",
+      "kind": "inconsistency",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The learned-control claim is strong for shaping the plasma, but is sometimes read as if it covered holding the burn.",
+      "statement": "E-RL (KEEP C4) evidence: Seo 2024, Degrave 2022, Rothstein 2026, Chen 2026 and others. None is burn control on hardware (0 in the corpus). S-Q (\"Net Q = 1000 from L1-L4\") is CUT.",
+      "gap": {
+        "quantified": "0 hardware burn-control papers",
+        "source": "research/claims.json (E-RL, S-Q); phase8_industrial/coding.json"
+      },
+      "test": null,
+      "blueprint": "B1",
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-051",
+      "title": "Plant recirculation (pumping, fixed loads) has no claim although it now limits Q_eng",
+      "category": "Observatory process",
+      "kind": "gap",
+      "status": "open",
+      "tier": "OPEN",
+      "plain": "Power-plant self-use limits electricity gain more than plasma gain does, but the Observatory does not track it.",
+      "statement": "Part II shows Q_eng is capped at 3.75-4.6 by eta_th/f_pump regardless of Q_sci. No claim or review binds plant loads.",
+      "gap": {
+        "quantified": "ceiling 3.75-4.6",
+        "source": "pillar/qeng.json; research/claims.json"
+      },
+      "test": null,
+      "blueprint": "NB1",
+      "studies": [
+        "II"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    },
+    {
+      "id": "OI-052",
+      "title": "Protocol methods are transplanted from other fields (G4 platform mismatch)",
+      "category": "Observatory process",
+      "kind": "limitation",
+      "status": "open",
+      "tier": "CONDITIONAL",
+      "plain": "The review method was built from quantum-computing and data-centre papers and may not fit fusion without checking.",
+      "statement": "Disagreement escalation (2609.37629), drift diagnostics (2609.29018), common-mode error (2609.23957) and the 5-axis gap set (2609.03716) come from QEC, materials and data-centre work. 2609.37629 reports the top 20% escalated steps recover 85-92% of the gain (QEC).",
+      "gap": {
+        "quantified": "85-92% recovery (QEC context)",
+        "source": "2609.37629 p1, p3; 2609.29018 p7; 2609.23957; 2609.03716"
+      },
+      "test": null,
+      "blueprint": null,
+      "studies": [
+        "I"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "history": []
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "PC-01",
+      "part": "I",
+      "text": "Abstract: replace R ~ 2.9-3.3 m with the exhaust-constrained 5.4-6.7 m (4.2-4.4 m with x2 divertor); 2.9-3.3 m holds only without exhaust and L-H limits.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-039"
+      ]
+    },
+    {
+      "id": "PC-02",
+      "part": "I",
+      "text": "Add a knife-edge paragraph: dlnQ/dlnx = 201; +/-1% in tau_E spans Q 330 to infinity.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-002"
+      ]
+    },
+    {
+      "id": "PC-03",
+      "part": "I",
+      "text": "State the experimental gap in nTtau (x10.5-12 and x27-30, peak convention) beside the Q ratios.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-041"
+      ]
+    },
+    {
+      "id": "PC-04",
+      "part": "I",
+      "text": "Add restored overheads: c_He 8.3%, f_rad 0.35, >= 99.4% bootstrap or inductive current, Q_eng table including 0.8-1.7 at the 675 MW optimum.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-021",
+        "OI-019"
+      ]
+    },
+    {
+      "id": "PC-05",
+      "part": "I",
+      "text": "Correct phase-7 radii for pruning bias (5.6 -> 5.4 m, 4.4 -> 4.2 m) and note the zero-margin windows.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-035"
+      ]
+    },
+    {
+      "id": "PC-06",
+      "part": "I",
+      "text": "Add a VoI paragraph with the Monte Carlo probabilities and stated priors.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-037"
+      ]
+    },
+    {
+      "id": "PC-07",
+      "part": "I",
+      "text": "M2 section: add the estimability caveat and pre-register B1 (M2 v3).",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-014",
+        "OI-013"
+      ]
+    },
+    {
+      "id": "PC-08",
+      "part": "I",
+      "text": "sim/m2/sim.py: abort on not sol.success (results unchanged; 0 failures observed).",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-015"
+      ]
+    },
+    {
+      "id": "PC-09",
+      "part": "I",
+      "text": "dbe/: label plasma.py, risk.py and controller.py as placeholders; drop the FractonMemory dependency (E-FR is CUT).",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-040"
+      ]
+    },
+    {
+      "id": "PC-10",
+      "part": "I",
+      "text": "Observatory: add E-EXH, E-HE and E-BURN HOLD claims; narrow E-QEC; state that E-RL C4 is magnetic, tearing and detachment control, not burn control.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-047",
+        "OI-046",
+        "OI-050"
+      ]
+    },
+    {
+      "id": "PC-11",
+      "part": "II",
+      "text": "Network-identity paragraph: side-by-side Q is a fusion-weighted harmonic mean; cascades are recirculation; Q_eng does not depend on routing.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-024",
+        "OI-025"
+      ]
+    },
+    {
+      "id": "PC-12",
+      "part": "II",
+      "text": "Q_eng ceiling eta_th/f_pump with the elasticity table; Q_eng = 1000 needs pumping <= 0.04% of thermal power and Q_sci >= 4,300-5,500.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-018"
+      ]
+    },
+    {
+      "id": "PC-13",
+      "part": "II",
+      "text": "Beam inventory with evidence tiers and minimal sets (23 T magnets necessary at ARC size; 2.6 m floor from the inboard build).",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-011",
+        "OI-012"
+      ]
+    },
+    {
+      "id": "PC-14",
+      "part": "II",
+      "text": "Seeding caveat: +24% radius on average, and Q = 1000 lost in 8 of 128 stacks.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-008"
+      ]
+    },
+    {
+      "id": "PC-15",
+      "part": "II",
+      "text": "Catalog note for 2610.11080: record the up-to-50% cross section, the 33/50% heating saving and the ~6 kg/day/GW figure with pages; flag the commercial affiliation; keep the REJECT and add no claim unless the user decides otherwise.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-030"
+      ]
+    },
+    {
+      "id": "PC-16",
+      "part": "II",
+      "text": "Observatory: consider a HOLD claim for plant recirculation (pumping, fixed loads), which now limits Q_eng more than Q_sci does.",
+      "status": "proposed, awaiting approval",
+      "related_issues": [
+        "OI-051"
+      ]
+    }
+  ]
+}
