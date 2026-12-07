@@ -109,3 +109,5 @@ The new offline reconciler reads only the CSV and catalog. It does not open any 
 Tests cover named canonical aliases, version preservation, missing versions, DOI namespace separation, conflicting or unresolved complete identifiers, partial legacy identifiers, title-only candidates, duplicate catalog records, nonfinite JSON, resource caps and output non-overwrite. This is software and metadata validation, not scientific validation of the papers.
 
 The next ingestion step should reuse matched records, resolve revision differences, and examine selected unresolved documents. The entire archive does not need to be uploaded to continue.
+
+Follow-up: the [local PDF byte audit](V9_13_LOCAL_PDF_BYTE_AUDIT.md) reads the collection and records hashes and exact duplicate groups. This reconciliation remains the filename-and-catalog snapshot described above.

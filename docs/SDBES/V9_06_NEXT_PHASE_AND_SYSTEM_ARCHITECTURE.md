@@ -94,13 +94,13 @@ The formula lab illustrates a frozen one-step response `R_next = A + D * gamma`.
 
 ## Next release proposal
 
-The [mathematical foundation and Observatory integration roadmap](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md) is the December 6 scope proposal for review. It preserves the existing V9 numbering and gives the next implementation this order:
+The [mathematical foundation and Observatory integration roadmap](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md) is the December 6 scope, approved with the federated Observatory correction. It preserves the existing V9 numbering and gives the next implementation this order:
 
 1. Reconcile the paper-intake and executable-pilot tracks, including their versioned outcome definitions.
 2. Complete V9.0 real-source intake and catalogue targets for foundations, methods and datasets within the existing ledger.
 3. Benchmark fresh assessment on existing documents separately from the frozen V1–V8 contract regressions.
 4. Extend V9.1 typed methods/dependency routes and V9.2 resource/recovery receipts using a small set of solved examples.
-5. After the requested confirmation and passing checks, test one bounded daily Observatory coordinator with interchangeable scouts. V9.3 can then use measured gaps and shared prerequisites to issue research requests.
+5. After the existing-document benchmark and admission gates, test a bounded central daily reader of registered independent Observatory catalogues. Preserve upstream autonomy and the existing weekly DBE Discovery Scan. V9.3 can propose gap-directed research briefs without controlling upstream jobs.
 
 Clarity, confidence and creativity remain separate operational views. The current 60/20/20 directed/exploration/checking preview split is a budget policy, not a three-part scientific confidence score. The detailed proposal includes source leads, acceptance criteria, backlog limits and the later V9.4–V9.6 work.
 

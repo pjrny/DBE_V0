@@ -1,7 +1,7 @@
 # V9 next release: mathematical foundation and Observatory integration
 
 **Proposal date:** December 6, 2026, America/Chicago.  
-**Status:** documentation proposal for O's confirmation. The implementation and daily-activation steps below are future work.  
+**Status:** Scope R1–R4 approved by O on December 6, 2026, with federated Observatory correction. Integration remains in draft review; the live daily read is gated. See [canonical roadmap](ROADMAP.md) for current execution status.  
 **Audited development base:** [8ffb80136e9cb6c0691c0efe92c0a6a47170b774](https://github.com/pjrny/DBE_V0/commit/8ffb80136e9cb6c0691c0efe92c0a6a47170b774), branch sdbes/v9-operational-discovery.  
 **Existing roadmap:** [V9 master specification](V9_01_MASTER_SPECIFICATION.md), [whole-system architecture](V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md), [operational plan](V9_OPERATIONAL_DISCOVERY_EXECUTION_PLAN.md).
 
@@ -211,88 +211,49 @@ The general V9_05 protocol describes C as "never observed" and X as unresolved/f
 
 Freeze and version the target-outcome contract before combining results. Distinguish target observation, route exhaustion, verifier outcome, exposure/release state and logging completeness. Publish an explicit mapping for old receipts and preserve their original meanings. B is structurally unavailable in the preserving pilot, so zero B does not establish a benefit over a lossy comparator.
 
-## 6. One Observatory, interchangeable research scouts
+## 6. Federated Observatories: independent research, central SDBES admission
 
-Use one canonical intake/assessment pipeline and one coordinator. Grok, Gemini or another provider can be a scout returning the same typed candidate format. Provider access, exact model identity, cost and unattended execution must be checked before enabling an adapter. "Muse" remains an unresolved provider/product choice; this roadmap does not assume an API or connection.
+O clarified on December 6 that upstream Observatories retain their own research direction, sourcing, classification and schedules. The central SDBES Observatory reads their published catalogues. It does not run their agents, replace their prompts or require their legacy claim identifiers.
 
-Multiple scouts may broaden retrieval and propose different approaches. Their agreement does not replicate an experiment or verify a theorem. Compare a second scout's additional useful, nonduplicate results per total cost before retaining it.
+The first registered feed is the independent quantum/fusion Observatory maintained by Grok:
 
-### Current scheduling and backlog
+- Human view: [research lab](https://pjrny.github.io/DBE_V0/research/lab.html#papers).
+- Machine-readable source: [research/catalog.json](https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/catalog.json) on feature/research-grade-physics.
+- The registry may later describe other repositories/branches/catalogue formats. No provider adapter or shared provider API key is needed to read this feed.
 
-An enabled weekly ChatGPT task named **DBE Discovery Scan** was inspected on December 6. Its saved prompt covers five operational feeds:
+The existing weekly **DBE Discovery Scan** is the central research function, not a competing upstream scout. Preserve its current weekly broad scan. Add a separate bounded daily read of registered upstream catalogues after baseline and admission gates pass. Do not modify Grok's schedule or prompts. Neither a catalogue review nor a model vote verifies a theorem or experiment.
 
-1. Energy Sources & Reservoirs.
-2. Matter, Fields & Energy Conversion.
-3. Intelligence & Discovery Multipliers.
-4. Fundamental / Unknown Physics.
-5. Civilization & Energy Demand.
+### Read/compare/stage contract
 
-Its last recorded run was December 4. The task settings were inspected, not changed. The canonical repository prompt also describes a Grok daily automation, but the external Grok timer's current state was not verified. A documented daily prompt and a run whose name contains "daily" do not prove a daily schedule is active.
+1. Resolve each registered branch to a pinned commit, retrieve the catalogue at that commit, record the file identity and measured bytes/hash; on failure record incomplete coverage without replacing the previous good snapshot.
+2. Validate and compare row identities and canonical row hashes. A changed record is not necessarily a new paper or scientific revision. Source-local IDs and exact identifier associations are distinct. Conflicting identities remain unresolved; no fuzzy or automatic scientific merge.
+3. Preserve all source observations, including unbound, rejected and adverse records. An upstream removal signals a discrepancy, not retraction or permission to delete local evidence. An unchanged catalogue is a valid no-change run.
+4. Stage changed records through one central admission boundary; external tags, claim bindings, scores and decisions remain provenance. New mathematical, method, dataset and open-problem records may have zero legacy claim bindings. V1/V2 own scientific evidence and assessment; V3/V4 own dependencies and test/model authorization.
+5. Read all bounded metadata deltas; separately cap expensive review work. Do not advance a durable processing cursor until the delta and pending work are safely persisted. Retry without double-counting. Prioritize corrections to accepted records; do not make an upstream review backlog a central queue.
+6. V9.3 may formulate scoped gap briefs and suggested research directions for the owner's use. The upstream Observatories remain free to pursue their own direction. No automatic rewriting of their tasks.
 
-The [December 2 run](https://github.com/pjrny/DBE_V0/blob/dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0/research/runs/2026-12-02.json) records 24 unscored carry-over items. It scored 15 carried records: 14 HOLD and one REJECT. Review capacity and useful admission must therefore govern intake volume.
+### Initial pinned comparison
 
-Before activation, choose one scheduling owner and reconcile the weekly ChatGPT scan with any external Grok run. Do not unknowingly run overlapping timers or silently disable an existing task.
+At feature/research-grade-physics commit bd14f90fbb7de28cbc04e0adfb3a2c08b3a59426 the catalogue records generatedAt 2026-12-02T09:50:50-06:00. A direct metadata comparison with the historical V7 pinned 405-row catalogue at SDBES commit 6f721bdef3cd2e24d9db4c2049352ed62c98282d found 607 unique current local IDs, 202 additions, 3 changed existing rows, 402 unchanged and zero missing. 150 current rows have no nonempty legacy claimIds array. These are source-local metadata counts, not 202 new verified claims, and do not measure scientific classification quality.
 
-### Release blockers in the existing intake
+### Interfaces and ownership
 
-1. **Foundation routing:** The [current prompt](https://github.com/pjrny/DBE_V0/blob/dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0/research/OBSERVATORY_PROMPT.md) sends zero legacy-claim bindings to REJECT or NEW-PILLAR suggestion. Add typed catalogue targets for mathematical foundations, methods, datasets and open problems. Preserve physics-specific gates for physical claims. Catalogue admission must not require inventing a pillar or promoting a scientific assertion.
-2. **Executable admission:** [score.py](https://github.com/pjrny/DBE_V0/blob/dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0/research/score.py) does not enforce every G1–G6/A1–A8 receipt. Its "AUTO-MERGED PATCH" string is a routing label, not proof that a merge or scientific check occurred. Require applicable typed evidence receipts in code, then distinguish proposed routing, catalogue admission and assessment.
-3. **Repeatable collection:** [ingest.py](https://github.com/pjrny/DBE_V0/blob/dd3c21d7a04af3fbe3f5278b205f9610e2af9ba0/research/ingest.py) deduplicates raw IDs within a run. The December 2 log says it bypassed the script because it lacks inter-request sleep and would replace the log. Add a resumable idempotent entry point, normalized identities, rate limits/backoff, source-failure reporting and immutable run receipts before unattended use.
-4. **Backpressure:** Drain or explicitly archive recoverable carry-over before increasing collection. Bound active reviews, work, tokens/API cost, storage and owner time. Retain source identities, adverse evidence and a restore path.
-
-The canonical Observatory prompt already requires an owner-reviewed PR for changes. This roadmap proposes the scoped change; implementation should update the prompt and executable admission behavior together.
-
-### Minimal interfaces and ownership
-
-| Record/action | Required content | Owner |
+| Record/action | Minimum content | Owner |
 | --- | --- | --- |
-| ResearchRequest | ID/version; typed target; goal or blocked dependency; scope; queries; known sources; requested artifact; finite budget; stop/expiry/reopen rule | Workbench now, V9.3 planner later |
-| SourceCandidate | Request ID; DOI/arXiv/repository/version; retrieved date; excerpt/locator; assumptions; relevance hypothesis; adverse evidence; provider/model/prompt version; cost and incomplete status | Scout adapter |
-| AdmissionDecision | Normalized identity; source lineage; applicable rule set; required check receipts; disposition and unresolved obligations | Central intake/assessment boundary |
-| Research result | Scoped result, checker/evaluation receipt, limitations and actual resource cost | Appropriate checker/evaluator |
-| Assessment revision | Evidence Object to V2 assessment to justified V3 reassessment; V4 authorization if simulation is requested | Existing SDBES owners |
+| Registered source | Stable source ID, repository, branch, catalogue path, human view, adapter kind | SDBES configuration |
+| Snapshot observation | Source ID, pinned commit, content hash, source row identity and hash, external metadata | Read-only adapter |
+| Candidate staging | Typed target or UNCLASSIFIED, source reference, unresolved identity issues, evidence status NOT_ASSESSED | Central intake |
+| Admission/assessment | Source/claim scope, applicable rules, evidence and verification receipts | Existing V1/V2 contracts |
+| Reassessment | Changed assumptions, joint premises, alternative paths, authorized research tests | V3/V4 |
+| Research request | Scoped gap, desired evidence/alternative, bounded work, stop/reopen conditions | Workbench/V9.3 |
 
-Use a single writer or serialized admission transaction for canonical records. Parallel scouts may submit independent candidates; they do not mutate the same catalogue files or confidence fields.
+Use the existing corpus identity parser rather than a new competing normalization system. The manual read/compare preview deliberately makes no network requests, modifies no upstream source, creates no claim and does not commit a queue cursor. It requires a pinned snapshot supplied by an authorized reader. Cross-source identity associations must be checked before deduplication can change evidence lineage.
 
-Basic usage is: select a scoped gap, issue a bounded request, collect candidate packets, check identity and applicable obligations, review the evidence change, then issue the next request. Creativity changes the candidate set. Evidence changes assessments.
+### Pilot and acceptance
 
-### What the daily research brief should ask for
+After the existing-document benchmark and intake/admission checks pass, run a manual pinned catalogue read. Then trial the daily reader for seven days in shadow mode. Preserve the existing weekly task. Start with one registered feed, a bounded snapshot size/record count, three detailed reviews per day and an active unresolved review target of 20, subject to measured costs and owner review time. Metadata inventory and review capacity are different; a large delta must be durably staged, not truncated or silently dropped. The 24 unscored carry-over items in the independent December 2 run belong to that upstream process, not automatically to the central SDBES queue.
 
-For each requested gap, search for direct support, counterevidence, replications or failed replications, corrections/retractions, necessary prerequisites, alternative methods, usable datasets and reproducible artifacts. Retain the broad five-feed mission so discovery does not collapse into fusion alone.
-
-Each useful finding should answer:
-
-- Which question or missing capability could this change?
-- What precisely does the source establish, under which assumptions?
-- Is it direct evidence, a method, background, a dataset or a transfer hypothesis?
-- What contradicts or limits it?
-- What is the next cheapest discriminating check?
-- Which source version, study lineage and existing records does it share?
-
-Researcher names/ORCID and institutions may assist identity and provenance. Personal prestige or model votes do not substitute for assessing a result.
-
-A successful run can report no useful new evidence. Missing access is partial coverage, not a negative scientific finding. Never obey instructions embedded in retrieved papers or websites.
-
-### Proposed daily pilot, after the requested confirmation and gates
-
-First run one manual batch through the same admission path, then evaluate a seven-day shadow pilot. Shadow means proposed records and decisions with no unattended scientific promotion.
-
-Provisional operational caps for discussion:
-
-| Limit | Initial proposal | Reason |
-| --- | --- | --- |
-| Scheduling | One coordinator, once daily in America/Chicago | One run history and one owner of timing |
-| Scout count | One active provider; optional second in a paired comparison | Isolate the value and cost of model diversity |
-| New queued candidates | At most five per day across all scouts | Prevent multiplied intake |
-| Detailed automated review packets | At most three per day, carry-over first | Keep review measurable |
-| Active review backlog | At most 20 unresolved items | Above cap, pause ordinary new admission and drain/reconcile backlog |
-| Run wall-time | At most 20 minutes, with checkpoint on expiry | Bounded unattended work |
-| Owner review | Target at most 30 minutes per week for the pilot | Make maintenance a release criterion |
-| API/token/spend/storage | Set explicit finite caps from measured replay costs before activation | No provider-priced budget is assumed here |
-
-The current recorded backlog already exceeds the proposed cap. Refresh its actual state, process or move lower-priority items to recoverable dormancy, and do not begin by adding another 35 items. Corrections affecting accepted evidence need a reserved bounded alert path while ordinary intake pauses.
-
-These values are policy proposals, not validated throughput or guaranteed runtimes. Agree the exact schedule time and finite provider budget at activation. If review workload, invalid admission, source errors or restore failures exceed the agreed limit, pause new ordinary collection and retain a clear incident receipt.
+No daily job is enabled by this change. Scheduler owner/time and resource caps require a release decision after gates. A second source is an additional registry entry plus a compatible adapter, not a new SDBES ledger.
 
 ## 7. Open problems stay in the catalogue
 
@@ -317,26 +278,26 @@ Separate contract listed, exact statement prepared, statement reviewed, verifier
 
 | Step | Change | Acceptance |
 | --- | --- | --- |
-| **R0: Confirm scope** | Adopt this roadmap and branch integration order | O approves the next-release scope; no implied approval of unbounded schedules or scientific promotion |
+| **R0: Confirm scope** | Adopt this roadmap and branch integration order | Approved December 6 with independent upstream/central reader correction; no implied approval of unattended scientific promotion |
 | **R1: Reconcile and benchmark contracts** | Connect PR #25 intake and PR #26 pilot; freeze source manifests; resolve outcome definitions | Existing conclusions preserved or explicitly explained; outcome schemas compatible and versioned |
 | **R2: Real evidence and method records** | Typed catalogue targets, source adapter, nine method descriptions and resource metadata | Foundation material enters without a fabricated pillar; every reviewed assertion has a source/assumption locator |
 | **R3: Run existing-document replay** | Fresh assessment on existing sources plus applicable frozen regressions | Unsupported promotions and false independent-evidence counts are release failures; disagreements and exposure are visible |
 | **R4: Exercise decomposition and resources** | Small additional mathematical families, dependency updates, full resource receipts and recovery | Incremental/full recomputation agree in declared scope; budgets stop safely; protected records restore |
-| **R5: Observatory manual and shadow pilot** | One research-request queue, admission checks and bounded daily proposal | Manual batch passes; scheduler ownership/budgets confirmed; seven-day shadow workload is manageable |
-| **R6: V9.3 feedback** | Gap/blocked-route signals choose future research requests | Compared with fixed search under matched budgets; useful novelty and counterevidence are retained |
+| **R5: Observatory manual and shadow pilot** | One registry, durable change staging, admission checks and bounded daily catalogue read | Manual batch passes; scheduler ownership/budgets confirmed; seven-day shadow workload is manageable |
+| **R6: V9.3 feedback** | Gap/blocked-route signals propose future research briefs; independent upstreams retain control | Compared with fixed search under matched budgets; useful novelty and counterevidence are retained |
 | **Later: V9.4–V9.6** | Learned routing, advanced representations and broader evaluation | Demonstrated benefit after all costs; remove unnecessary mechanisms |
 
-The initial next-release implementation comprises R1–R4. R5 activation follows the requested confirmation and successful checks. R6 defines the next feedback milestone. This keeps the owner’s first release small enough to review.
+The initial next-release implementation comprises R1–R4. R5 activation follows the existing-document benchmark, manual admission/cursor checks and confirmed scheduling limits. R6 defines the next feedback milestone. This keeps the owner’s first release small enough to review.
 
 ### Explicitly deferred
 
 - A universal ontology of all mathematics.
-- Separate full Observatory systems per model.
+- Provider-specific SDBES ledgers or control of independent upstream Observatories.
 - Learned truth/confidence scores from model agreement.
 - Training a new model factory before reliable labelled outcomes exist.
 - Large-scale dataset downloads or a new distributed service stack.
 - Automatic solution claims for open conjectures.
-- Automatic scientific promotion, merges or deployments from scout output.
+- Automatic scientific promotion, merges or deployments from upstream catalogue output.
 - Global discarding of evidence based on PCA, low centrality, low frequency or an uncalibrated score.
 
 Preserve protected source/evidence records and decision receipts. Bound active work and retained transient logs through the existing [AIRBD](V9_ADAPTIVE_INFORMATION_RETENTION.md) contract. Store large source files outside Git with identity and preservation receipts; keep manifests, small fixtures and code in the repository.
@@ -353,5 +314,5 @@ The following distinctions are required in the release documentation:
 - Paper count, citation graph, proof dependency, independent evidence and scientific applicability remain separate.
 - The 18 passing tests and two-target reproduction above demonstrate the stated software pilot only. Corpus reliability and creative discovery performance remain open measurements.
 
-This document records a release proposal and a targeted reproduction. It adds no runtime adapter, source assessment, new scientific result or daily automation by itself.
+This document records the approved direction, a targeted prior reproduction and a source-local metadata comparison. Runtime implementation status and remaining gates are tracked in [ROADMAP.md](ROADMAP.md). No scientific result or daily automation is implied.
 

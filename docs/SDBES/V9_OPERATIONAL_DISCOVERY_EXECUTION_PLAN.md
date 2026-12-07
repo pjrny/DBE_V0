@@ -50,7 +50,7 @@ The [December 6 roadmap proposal](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROAD
 
 The immediate sequence is reviewed real-source intake, a small method/operator catalogue, existing-document assessment replay, then dependency/resource integration. Before comparing larger runs, resolve the C/X outcome-definition difference between the general benchmark protocol and this finite pilot. The targeted reproduction passed the existing 18 tests and reproduced the negative adaptive-cost result; it did not rerun a full paper-classification benchmark.
 
-A manual Observatory batch and bounded daily shadow pilot follow confirmation and acceptance checks. One canonical intake and assessment pipeline can accept multiple provider scouts. Foundation, method and dataset records need typed catalogue targets rather than a fabricated physics pillar. Daily activation must account for the existing weekly Discovery Scan, any external Grok timer and the recorded review backlog.
+A manual pinned-catalogue batch and bounded daily shadow reader follow the existing-document benchmark and admission checks. One canonical intake consumes independent upstream catalogues without controlling their agents or schedules. Foundation, method and dataset records need typed catalogue targets rather than a fabricated physics pillar. Preserve the central weekly Discovery Scan; upstream review backlogs remain separate.
 
 V9.3 adds the gap-to-research-request feedback; V9.4–V9.6 remain later learning, representation and comparative-validation work. The roadmap change itself does not activate a scheduler or alter scientific assessments.
 
