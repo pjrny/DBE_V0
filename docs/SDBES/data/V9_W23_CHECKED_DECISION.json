@@ -1,0 +1,56 @@
+{
+  "admission": {
+    "admission_id": "eadb1f789b3af23390aebfd9e71201dd2ff0a50211a08a3b4c798157d7a5b2b8",
+    "assessment_status": "NOT_ASSESSED",
+    "catalog_path": "data/observatory.tsv",
+    "coverage": "COMPLETE_CATALOG_STAGED_SELECTED_WORK_ADMITTED",
+    "primary_bytes": 1274386,
+    "primary_sha256": "c6137df36ff9ea2aaf99a9eb86ae60d818836f47c13ebeaabcc977222740b2ee",
+    "primary_url": "https://arxiv.org/html/2611.18504v2",
+    "primary_version": 2,
+    "repository": "pjrny/authentichuman",
+    "schema": "SDBES.ManualArxivAdmission.1",
+    "scientific_promotion": false,
+    "source_blob": "420db30bc9f0efe611f1fdd0e3304d9cd02b822f",
+    "source_commit": "10ceefa3aeffa0edde8d7e31f1472c13f360708c",
+    "source_id": "authentic-human",
+    "source_record_id": "W23",
+    "source_row_sha256": "068e67fe0750be7bc8b7f566fe561e520dc7cc1e4aa4802ec32782bd16d0d8dd",
+    "source_snapshot_sha256": "b59e95dfb6808711bde7d5fd49e33b2e0bca0dfa197e762fc4e30e69a3399577",
+    "stage_batch_id": "a11cac52e866bb6160279793d4dfaeafa51fdda9433f4b2309717083ec94af1c",
+    "upstream_asserted_versions": [],
+    "upstream_status": "watch-pending",
+    "upstream_url": "https://arxiv.org/abs/2611.18504",
+    "work_version": "arxiv:2611.18504v2"
+  },
+  "assessment": {
+    "schema": "SDBES.CheckedDecision.1",
+    "checker": "SDBES.W23.IdealSurface3.1",
+    "work_version": "arxiv:2611.18504v2",
+    "primary_sha256": "c6137df36ff9ea2aaf99a9eb86ae60d818836f47c13ebeaabcc977222740b2ee",
+    "primary_url": "https://arxiv.org/html/2611.18504v2",
+    "locators": [
+      "A4.SS4.SSS1",
+      "S2.T1"
+    ],
+    "listing_sha256": "cd86d59ce2e50c01b1f2ce46ac7ecc6da58ef29b5346c0c5a1688d53357de4e9",
+    "decision": "RETAIN_AS_DEVELOPMENT_METHOD",
+    "verified_claim": "The native distance-3 preparation yields ideal logical zero with 27 CNOTs.",
+    "computational_receipt": {
+      "data_qubits": 9,
+      "ancillas": 8,
+      "input_superposition_terms": 16,
+      "output_terms_equal_positive_amplitude": 16,
+      "terminal_ancillas_all_zero": true,
+      "cnot_gates": 27
+    },
+    "source_reported_only": [
+      "fault enumeration",
+      "larger distances",
+      "search performance"
+    ],
+    "hardware_evidence": "NONE_FROM_THIS_CHECK",
+    "scientific_promotion": false,
+    "exposure": "DEVELOPMENT"
+  }
+}

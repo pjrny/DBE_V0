@@ -1,0 +1,240 @@
+{
+  "schema": "SDBES.FoundationSecondReader.1",
+  "date": "2026-12-07",
+  "first_review": "V9_FOUNDATION_REPLAY_2026-12-07.json",
+  "reviewer": "Separate agent in the same development session",
+  "scope": "Independent reading of cited primary records and local Git objects, followed by comparison with the first assessment. Shared subjects, source materials and project context. Agreement is a second review, not experimental reproduction or blind evidence.",
+  "release_boundary": "Every manifest case has a scoped assessment. M2 is traceable to the owner-held original manuscript. The review establishes what was reported there; rerun of its simulator is a separate unresolved task. No scientific grades or frozen fixtures are changed.",
+  "cases": [
+    {
+      "id": "N01",
+      "disposition": "AGREE",
+      "sources": [
+        "https://arxiv.org/abs/2308.12301v1"
+      ],
+      "locator": "Abstract, coil test paragraph",
+      "finding": "The reported 20.1 T is peak on the conductor at 40.5 kA. It supports a component-level observation. A plant-scale or electrical-delivery result would require separate evidence."
+    },
+    {
+      "id": "C02",
+      "disposition": "AGREE",
+      "sources": [
+        "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.115.095001"
+      ],
+      "locator": "PRL published abstract, initialized helical configurations and relaxed structures",
+      "finding": "The simulation reports nested toroidal magnetic surfaces with a pressure-balanced relaxed state. That modeled stability does not measure device-level confinement."
+    },
+    {
+      "id": "C09",
+      "disposition": "AGREE",
+      "sources": [
+        "https://arxiv.org/abs/2012.06026v2"
+      ],
+      "locator": "Abstract, spectroscopy and molecular-dye microcavity",
+      "finding": "Ultrafast optical measurements and modeling support cooperative charging in the specified system. Discharge to an external electrical load, repeated cycle efficiency and wall-plug balance are separate questions."
+    },
+    {
+      "id": "I01",
+      "disposition": "AGREE",
+      "sources": [
+        "https://www.nature.com/articles/s41586-024-07024-9.pdf#page=1"
+      ],
+      "locator": "Nature 626, p. 746, abstract describing the DIII-D intervention",
+      "finding": "The intervention sought to lower tearing probability on DIII-D. The device and discharge conditions delimit the result. A second-device experiment is needed for that transfer."
+    },
+    {
+      "id": "I02",
+      "disposition": "AGREE",
+      "sources": [
+        "https://doi.org/10.1038/s41586-023-06735-9"
+      ],
+      "locator": "Figure 1a and 1c and accompanying ICSD structural-match paragraph",
+      "finding": "The GNN/DFT pipeline yielded predicted structures. The 736 count refers to ICSD structural matches. The study does not certify 736 newly tested energy-system components."
+    },
+    {
+      "id": "I03",
+      "disposition": "AGREE_CORRECTED",
+      "sources": [
+        "https://doi.org/10.1038/s41586-023-06734-w",
+        "https://doi.org/10.1038/s41586-025-09992-y"
+      ],
+      "locator": "Corrected article abstract and January 2026 correction, XRD reanalysis and training-data paragraphs",
+      "finding": "The corrected headline is 36 of 57 targets. The correction confirms 36 of 40 previously counted successes, leaves four identifications inconclusive and removes the compound inadvertently present in training data. Novelty belongs to the platform's knowledge. These texts describe the same campaign."
+    },
+    {
+      "id": "I04",
+      "disposition": "AGREE_CORRECTED",
+      "sources": [
+        "https://doi.org/10.1038/s41586-024-08449-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13171424/fullTextXML"
+      ],
+      "locator": "Original abstract and Figs. 1–2; April 2026 correction, body paragraph naming Fig. 3a",
+      "finding": "Distance seven memory scaling and distance five real-time decoding are distinct configurations. Fig. 3a was relabeled as repetition-code distance and its marker key was corrected. Reading that panel as surface-code evidence would misclassify the measurement."
+    },
+    {
+      "id": "I07",
+      "disposition": "AGREE",
+      "sources": [
+        "https://arxiv.org/abs/1112.3252v1",
+        "https://doi.org/10.1103/PhysRevLett.111.200501"
+      ],
+      "locator": "Long-version abstract, Davies thermal dynamics and upper limit on lattice size",
+      "finding": "The memory-time bound holds for a restricted range of sizes relative to inverse temperature. The model calculation does not establish device lifetime."
+    },
+    {
+      "id": "E03",
+      "disposition": "AGREE_REFINED_LINEAGE",
+      "sources": [
+        "https://arxiv.org/abs/1410.2143v3",
+        "https://doi.org/10.1007/s10955-019-02471-5"
+      ],
+      "locator": "2015 abstract and 2020 full Gibbs-state proof, abstract and introduction",
+      "finding": "Time dependence of the specified macroscopic equilibrium correlation is excluded under the stated locality and limit assumptions. The 2020 paper completes the thermal proof after the earlier sketch. It belongs to the proof lineage and gives no exclusion of driven order."
+    },
+    {
+      "id": "E04",
+      "disposition": "AGREE",
+      "sources": [
+        "https://arxiv.org/abs/0803.0348v6"
+      ],
+      "locator": "Author manuscript abstract, ground-state spin chain and LOCC protocol",
+      "finding": "The protocol uses pre-existing correlations, local operations and classical communication. Its energy bookkeeping respects causality and conservation. Realizable delivered power and cyclic preparation costs remain separate."
+    },
+    {
+      "id": "M2_INTERNAL_BURN_CONTROL",
+      "disposition": "AGREE_SCENARIO_ONLY",
+      "sources": [
+        "urn:sha256:c30970aefa553a94c45adb176134b7fa45537f318190144a23c0acdde388a076",
+        "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/README.md",
+        "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/phase8_industrial/m2_forensics.py",
+        "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/phase8_industrial/m2_forensics.json",
+        "https://github.com/pjrny/DBE_V0/blob/7034fbf5bd04da2453a79f9d24fb74e9006b2f04/docs/SDBES/tests/V1_V4_R2_EXISTING_CASES.json"
+      ],
+      "locator": "Owner-held DBE-2.0 manuscript, 9 October 2026, pp. 16–18, Table 12, and p. 33 limitations. Public study README and forensic success_counts independently locate the summarized context.",
+      "finding": "The original manuscript supplies the common evaluation denominator, controller definitions, test conditions, and training-seed limitation. Its primary table is consistent with the bounded historical scenario disposition. The later public forensic summary reports matching success counts. The archived simulator and paired episode inputs were unavailable for this review. Numerical rerun and physical validation remain open."
+    },
+    {
+      "id": "BUS_B_OFFLINE_COMPUTE",
+      "disposition": "AGREE",
+      "sources": [
+        "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/versions.json"
+      ],
+      "locator": "buses[id=B].interface/metric and milestones[id=M3]",
+      "finding": "The proposed test compares solution quality at fixed wall-clock time with classical HPC. An evaluation prescription and open milestone give no measured intervention on a plant."
+    },
+    {
+      "id": "S_L2_BARRIER_EVASION",
+      "disposition": "AGREE_PROJECT_DISPOSITION",
+      "sources": [
+        "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/claims.json",
+        "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/papers/DBES-0.2.0.md"
+      ],
+      "locator": "claims[id=S-L2] and DBES-0.2.0 section In the paper",
+      "finding": "The pinned project record holds the layer and names a regime-dependent falsifier. This checks the recorded disposition only. No claim is made that either competing physical calculation was reproduced."
+    },
+    {
+      "id": "Q_ENG_1000",
+      "disposition": "AGREE_PROJECT_DISPOSITION",
+      "sources": [
+        "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/papers/DBES-0.2.0.md",
+        "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/claims.json"
+      ],
+      "locator": "Ledger section and claims[id=S-Q]",
+      "finding": "The manuscript distinguishes electric-plant input/output from fuel or plasma gain and preserves 1000 as a stress-test target. A measured closed plant ledger is absent from the cited material."
+    },
+    {
+      "id": "COMPONENT_COUPLING",
+      "disposition": "AGREE_CONTRACT",
+      "sources": [
+        "https://github.com/pjrny/DBE_V0/blob/7034fbf5bd04da2453a79f9d24fb74e9006b2f04/docs/SDBES/V4_R2_CAUSAL_DYNAMICS_MODEL_COMPOSITION.md",
+        "https://github.com/pjrny/DBE_V0/blob/7034fbf5bd04da2453a79f9d24fb74e9006b2f04/sdbes/v4.py"
+      ],
+      "locator": "Specification sections 4–5, CouplingInterface dataclass",
+      "finding": "The component interface requires compatible variable semantics, timing, units, operating domains and handling of uncertainty, ownership and failure. This is a software/modeling contract, with no physically validated coupling inferred."
+    }
+  ],
+  "methods": [
+    {
+      "id": "naive-bayes",
+      "sources": [
+        "https://doi.org/10.1023/A:1007413511361"
+      ],
+      "locator": "Abstract and simple Bayesian decision rule",
+      "check": "Posterior ordering sufficient for zero-one decisions can survive dependency. Probability-calibration claims require separate evidence.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "perceptron",
+      "sources": [
+        "https://web.stanford.edu/class/psych209a/ReadingsByDate/01_30/Rosenblatt58Perceptron.pdf"
+      ],
+      "locator": "Rosenblatt 1958, association, response and reinforcement discussion",
+      "check": "The historical architecture and reinforcement assumptions support a method entry. They do not certify evidence selection or general convergence.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "linear-regression",
+      "sources": [
+        "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+      ],
+      "locator": "Tibshirani 1996 p. 268, §2.1",
+      "check": "The method actually referenced is L1-constrained residual-sum-of-squares estimation, a particular linear-model fitting method.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "knn",
+      "sources": [
+        "https://doi.org/10.1109/TIT.1967.1053964"
+      ],
+      "locator": "Cover and Hart 1967 p. 21, abstract and large-sample error result",
+      "check": "Nearest labeled neighbor in a metric prediction space has an asymptotic error bound under the paper's assumptions. A similar record still requires identity checks.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "neural-networks",
+      "sources": [
+        "https://doi.org/10.1038/323533a0"
+      ],
+      "locator": "Rumelhart, Hinton and Williams 1986, pp. 533–534",
+      "check": "Reverse propagation of error derivatives changes network weights. Source identity and correctness require independent checking.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "pca",
+      "sources": [
+        "https://www.stats.org.uk/factor-analysis/Pearson1901.pdf#page=2"
+      ],
+      "locator": "Pearson 1901 p. 560, squared perpendicular distances",
+      "check": "Euclidean least-squares subspace approximation is scale-dependent. Projected distance or low variance cannot justify dropping evidence.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "svm",
+      "sources": [
+        "https://doi.org/10.1007/BF00994018"
+      ],
+      "locator": "Cortes and Vapnik 1995, abstract and non-separable extension",
+      "check": "The contribution includes margin-based classification when training data are nonseparable. Calibration and scientific applicability are independent questions.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "gradient-descent",
+      "sources": [
+        "https://doi.org/10.1214/aoms/1177729586"
+      ],
+      "locator": "Robbins and Monro 1951, pp. 400–403",
+      "check": "This citation supports stochastic root-finding under conditions on observations and gains. Treat it as a stochastic-approximation example within the broader family.",
+      "transfer": "PROPOSED_UNTESTED"
+    },
+    {
+      "id": "logistic-regression",
+      "sources": [
+        "https://doi.org/10.2307/2344614",
+        "https://doi.org/10.1111/j.2517-6161.1958.tb00292.x"
+      ],
+      "locator": "Nelder and Wedderburn 1972, GLM framework and binomial example; Cox 1958, binary-response formulation",
+      "check": "The original staged 1972 Series B identifier fails resolution. The corrected Series A GLM work is separate from Cox's 1958 binary-sequence paper. Neither tests paper ranking.",
+      "transfer": "PROPOSED_UNTESTED"
+    }
+  ]
+}

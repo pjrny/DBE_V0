@@ -109,3 +109,7 @@ Historical finite pilot: all policies retained two synthetic targets; exhaustive
 5. R6/V9.3 send bounded requests for bottleneck breakers, discriminating evidence, surprises, counterexamples, alternative methods and pillar challenges. Upstreams choose their own search approach. V9.4–V9.6 compare reusable operators, reconstruction and representation experiments; simplify by ablation. Integrate Read/Discovery on these same contracts.
 
 No production deployment, scheduler change, scientific admission or fresh benchmark is claimed by this consolidation change.
+
+## Foundation development run from PR #31
+
+The [intake handoff](FOUNDATION_INTAKE_HANDOFF.md) records the W23 decision, historical regression, 15-case fresh replay, nine method assessments and two additional mathematical families. The [W23 receipt](data/V9_W23_CHECKED_DECISION.json) can be regenerated from the authenticated catalog and versioned primary paper. The stable publication and scheduled-reader decisions remain separate from this development run.

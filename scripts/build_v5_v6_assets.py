@@ -142,17 +142,17 @@ def main() -> None:
         ),
         "source_snapshots": [
             {
-                "path": str(ATLAS.relative_to(ROOT)),
+                "path": ATLAS.relative_to(ROOT).as_posix(),
                 "sha256": sha256(ATLAS),
                 "role": "concept inventory source",
             },
             {
-                "path": str(LIBRARY.relative_to(ROOT)),
+                "path": LIBRARY.relative_to(ROOT).as_posix(),
                 "sha256": sha256(LIBRARY),
                 "role": "source-record inventory",
             },
             {
-                "path": str(GAPS.relative_to(ROOT)),
+                "path": GAPS.relative_to(ROOT).as_posix(),
                 "sha256": sha256(GAPS),
                 "role": "quarantined source-gap artifact",
                 "content_status": "INVALID_SOURCE_CONTENT" if gap_invalid else "UNREVIEWED",
@@ -161,7 +161,7 @@ def main() -> None:
         "source_incidents": [
             {
                 "id": "INC-SEARCH-AND-GAPS-001",
-                "path": str(GAPS.relative_to(ROOT)),
+                "path": GAPS.relative_to(ROOT).as_posix(),
                 "status": "INVALID_SOURCE_CONTENT" if gap_invalid else "UNREVIEWED",
                 "effect": "The reported 19 background-only/adjacent-source identities remain unreconciled.",
                 "do_not_infer": "Do not infer that the remaining 71 concepts have direct support.",
@@ -184,7 +184,7 @@ def main() -> None:
 
     OUT.mkdir(parents=True, exist_ok=True)
     target = OUT / "V6_CONCEPT_INVENTORY.json"
-    target.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    target.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     paper_cases = json.loads(PAPER_CASES.read_text(encoding="utf-8"))["papers"]
     regressions = json.loads(REGRESSION_CASES.read_text(encoding="utf-8"))["cases"]
     regression_by_id = {case["id"]: case for case in regressions}
@@ -236,7 +236,7 @@ def main() -> None:
         "mode": "READ_ONLY",
         "source_snapshots": [
             {
-                "path": str(PROGRAM_CLAIMS.relative_to(ROOT)),
+                "path": PROGRAM_CLAIMS.relative_to(ROOT).as_posix(),
                 "sha256": sha256(PROGRAM_CLAIMS),
                 "role": "13 legacy Observatory program claims",
             }
@@ -270,7 +270,7 @@ def main() -> None:
         "scenario_message": "No registered scientific model package available",
     }
     runtime_target = OUT / "V5_RUNTIME_VIEW.json"
-    runtime_target.write_text(json.dumps(runtime, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    runtime_target.write_text(json.dumps(runtime, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {target.relative_to(ROOT)}: {len(concepts)} concepts, {len(sources)} sources")
     print(
         f"wrote {runtime_target.relative_to(ROOT)}: {len(reviewed_claims)} reviewed claim cases, "

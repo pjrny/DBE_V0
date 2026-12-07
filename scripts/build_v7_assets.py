@@ -27,7 +27,7 @@ SOURCE_FILES = {
 
 def write_json(path: Path, data: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def capture(ref: str) -> dict[str, object]:
@@ -52,7 +52,7 @@ def build(snapshot_override: dict[str, object] | None = None) -> None:
     for name in SOURCE_FILES:
         path = SOURCE_DIR / f"{name}.json"
         manifest["captured_files"][name] = {
-            "path": str(path.relative_to(ROOT)),
+            "path": path.relative_to(ROOT).as_posix(),
             "sha256": sha256_file(path),
             "bytes": path.stat().st_size,
         }

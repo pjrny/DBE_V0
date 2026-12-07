@@ -43,3 +43,18 @@ For known targets, outcome A means a verified result is retained, B means a vali
 4. **Navigator integration:** Display immutable run receipts beside the planning workbench before changing the broader Universe and evidence views. Keep any scenario controls separate from scientific evidence state.
 
 V9.3 bottleneck analysis and V9.4–V9.6 learning, representation experiments and larger benchmarking should follow these gates. The existing V1–V8 assessments and Observatory catalog are unchanged.
+
+## R4 reconstruction and resource replay, December 7, 2026
+
+The separate R4 development replay preserves the polynomial pilot above. It tests two additional exact certificate families. The projection checker accepts a vector on a given line when its residual is orthogonal to the line. The subset checker verifies a supplied set of indices reaches an integer target and exhaustively excludes every smaller cardinality. The eight candidate routes include alternative witnesses, a failed minimum, a wrong-domain projection and a better projection under a revised observation. A target requires both input premises. Either valid witness suffices for a family. The joint decision requires both families.
+
+Run from the repository root using a fresh output directory. The benchmark creates a SQLite checkpoint and a JSON report.
+
+```sh
+python -m sdbes.v9_reconstruction benchmark docs/SDBES/data/v9_operational_demo/reconstruction.json .work/r4-replay
+python -m unittest tests.test_sdbes_v9_reconstruction -v
+```
+
+Five successive source revisions produced 40 route assessments per mode. Incremental replay made 19 checker calls and reused 21 content-matched receipts. Full recomputation made 40 checker calls. Every status and reason matched. Withdrawing the subset target made the joint result unresolved. Changing one weight retained the valid alternative, and restoring the original inputs restored the original set of verified routes. All 80 route receipts, including rejections and scope mismatches, survived the final cold restore. These known-answer development cases exercise dependency handling. They provide no held-out estimate of discovery performance. [Fixture](data/v9_operational_demo/reconstruction.json) · [Recorded receipt](data/v9_operational_demo/reconstruction_receipt.json)
+
+The runner stages an exact source copy and pins both checker and runner bytes. A single SQLite transaction commits each bounded slice and its integrity-chain tip. Check and wall-time limits leave unfinished routes resumable. A logical-storage limit reserves room for a certificate before the check. The tests also forcibly terminate a separate process after an uncommitted mutation and verify recovery of the prior receipts. Each committed slice reports restored rows, remaining queue length, elapsed and CPU time, payload bytes and retained SQLite bytes. The campaign report includes Python allocation peak, process I/O transfers and lifetime resident-memory peak on Windows/Linux. These figures cover the automated replay and restore. Fixture design labor and the cost of any transaction lost in an actual crash require separate accounting.
