@@ -123,6 +123,16 @@ G1 units/dimensions close  G2 conservation/energy accounting holds  G3 no unboun
 one parameter  G4 platform matches the claim's platform  G5 a falsifier exists this year or
 quarter  G6 does not smuggle Q_eng ≈ 1000 as an output
 
+For a new card bound to E-QEC, apply G4-E-QEC 1.0 from
+research/rules/G4-E-QEC-1.0.md at the same checkout or commit as this prompt.
+Record the version, focal arm, source locator, comparator and four classifications
+in the Markdown rationale and the JSON card's gates.note. Set binary G4 to pass
+only for a platform match. Use the hardware-scaling field when considering the
+empirical distance-scaling test.
+Keep the existing action and grade gates. When the rule or required facts cannot
+be retrieved, hold for review and record the missing evidence. Apply this rule
+prospectively. Historical cards retain the rubric and decisions of their run.
+
 6. SOURCES (respect every limit; one connection per host; back off on 429/503 with
    exponential delay 5s→10s→20s, max 3 retries; set User-Agent "DBE-Observatory/2.0
    (+https://github.com/pjrny/DBE_V0)"; use mailto/email params only from env DBE_CONTACT_EMAIL)
