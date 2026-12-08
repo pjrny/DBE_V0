@@ -31,7 +31,7 @@ function DiscoveryRunIndex() {
     <summary>Discovery runs and methodological lessons</summary>
     <section aria-label="Discovery run index">
       <p>Read-only index of prior investigations. Pinned receipts remain authoritative. Development records are not new scientific assessments or evidence of general discovery superiority.</p>
-      <p><a href="https://github.com/pjrny/DBE_V0/blob/sdbes/v9-discovery-run-index/docs/SDBES/research/README.md" target="_blank" rel="noreferrer">Research library and contribution pilot ↗</a> · Manual reviewed submissions only.</p>
+      <p><a href="https://github.com/pjrny/DBE_V0/blob/SDBES/docs/SDBES/research/README.md" target="_blank" rel="noreferrer">Research library and contribution pilot ↗</a> · Manual reviewed submissions only.</p>
       <label htmlFor="v9-run-search">Search discovery runs</label>
       <input id="v9-run-search" type="search" value={search} onChange={e => setSearch(e.target.value)} placeholder="Method, phase or lesson"/>
       <label htmlFor="v9-run-status">Run record status</label>
@@ -54,7 +54,7 @@ function DiscoveryRunIndex() {
           {run.artifacts.length > 0 && <ul>{run.artifacts.map(a => <li key={a.path}>
             <a href={`https://github.com/pjrny/DBE_V0/blob/${a.commit}/${a.path}`} target="_blank" rel="noreferrer">{a.role}: {a.path.split("/").at(-1)} ↗</a>
           </li>)}</ul>}
-          {run.status === "AWAITING_ARTIFACTS" && <p>No original trial result admitted. See the <a href="https://github.com/pjrny/DBE_V0/tree/sdbes/v9-discovery-run-index/docs/SDBES/data/v9_discovery_runs/open-problem-trial-001">handoff instructions</a>.</p>}
+          {run.status === "AWAITING_ARTIFACTS" && <p>No original trial result admitted. See the <a href="https://github.com/pjrny/DBE_V0/tree/SDBES/docs/SDBES/data/v9_discovery_runs/open-problem-trial-001">handoff instructions</a>.</p>}
         </div>
       </details>)}
       {visible.length === 0 && <p>No matching run records.</p>}

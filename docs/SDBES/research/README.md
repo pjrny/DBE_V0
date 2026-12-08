@@ -95,3 +95,7 @@ Use the current minimum contribution manifest above rather than another submissi
 The two trials test the interaction model as well as discovery. Record submission errors, review disagreements, time to reproducibility, missing fields, false admissions, failed attempts and any extra process overhead; simplify the contract only where the evidence justifies it. Keep this pilot manual. Wider public participation is gated on a deliberate licensing/rights decision, maintainer responsibilities, branch protection, review policy and an approved sandbox. No scheduler, public worker, release, or new subsystem is authorized here.
 
 Actual trial plans and receipts live in the [trial archive](trials/README.md). Earlier proposed budgets are not claims of enforced or measured resources for these executions. The two executed packets test format and deterministic local computations; independent user experience, time/cost accounting, and production-engine transfer remain open. Do not silently upgrade them to held-out evidence.
+
+### Publication scope
+
+The owner authorized publication of the supported SDBES framework. This manual contribution pilot remains review-only: no automatic admission, public execution service, or expanded rights. Use the stable SDBES pin when it is published. Licensing and contribution rights must be explicitly resolved before wider external contributions; do not infer permission from public visibility. Independent review and the sandbox/branch protection policy remain outstanding.
