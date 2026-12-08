@@ -1,0 +1,301 @@
+{
+  "schema": "SDBES.OI046.Screen.1",
+  "physics_commit": "d012c0b6af180e72d7691c80250bd7070203d52d",
+  "source_url_prefix": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/",
+  "inputs": {
+    "research/reviews.json": {
+      "sha256": "0468b0c1deff75fd4fd47cd826c98bd19b207f0c64f09f113813ed33cbb29e02",
+      "bytes": 1170769
+    },
+    "research/catalog.json": {
+      "sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+      "bytes": 1373391
+    },
+    "research/open_issues.json": {
+      "sha256": "8eed24deac4bcde4922e66d6776a237be18505c8f4df55ad3bbb6c8b8f59eafb",
+      "bytes": 59873
+    }
+  },
+  "protocol": {
+    "cohort": "Published index cards bound exclusively to E-QEC. Markdown history is linked separately.",
+    "work_unit": "One distinct catalog work for detailed review; aliases and repeated versions share the unit.",
+    "max_detailed_works_per_policy": 4,
+    "same_input_cards_per_policy": 162,
+    "fixed": "Chronological by card date then ID, taking the first four distinct works.",
+    "directed": "Alternate recorded G4 pass/fail starting with pass. Within each verdict prefer a color/colour-code term in title, then in catalog coreIdea, then no term. Break ties by the same chronology. Never repeat a work.",
+    "term_priority": {
+      "0": "title",
+      "1": "coreIdea only",
+      "2": "no match"
+    },
+    "exposure": "Development. The motivating Shutty/Garner cases and platform hypothesis were known before the routing rule. G4 outcomes are routing inputs. No held-out effect estimate."
+  },
+  "census": {
+    "all_indexed_cards": 493,
+    "all_catalog_records": 607,
+    "register_count_check": {
+      "frozen_text": "G4 84 pass / 78 fail among 162 E-QEC cards",
+      "agrees_with_screen": true
+    },
+    "eqec_only_indexed_cards": 162,
+    "eqec_only_distinct_work_ids": 162,
+    "g4": {
+      "pass": 84,
+      "fail": 78
+    },
+    "action": {
+      "INCLUDE": 7,
+      "HOLD": 155
+    },
+    "color_terms": {
+      "pass": {
+        "2": 75,
+        "0": 3,
+        "1": 6
+      },
+      "fail": {
+        "2": 75,
+        "1": 2,
+        "0": 1
+      }
+    },
+    "review_version_unspecified": 155,
+    "catalog_aliases": {
+      "shutty-2026": "shutty-dense-color-2026",
+      "han-qldpc-2026": "han-qldpc-coherent-2026",
+      "tamiya-coherent-2026": "tamiya-2026"
+    },
+    "index_cards_linked_to_earlier_markdown": [
+      {
+        "index_id": "2026-09-22/shutty-dense-color-2026",
+        "earlier_card": "research/reviews/2026-09-21/shutty-2026.md",
+        "work_id": "shutty-dense-color-2026"
+      },
+      {
+        "index_id": "2026-09-22/han-qldpc-coherent-2026",
+        "earlier_card": "research/reviews/2026-09-21/han-qldpc-2026.md",
+        "work_id": "han-qldpc-coherent-2026"
+      }
+    ]
+  },
+  "policies": {
+    "fixed_chronological": {
+      "selected_works": 4,
+      "g4": {
+        "pass": 4
+      },
+      "color_term_works": 1,
+      "review_ids": [
+        "2026-09-20/shen-aspt-2026",
+        "rev-2026-09-20-tamiya",
+        "2026-09-21/hyperbolic-color",
+        "2026-09-22/baldelli-qd-qldpc-2026"
+      ]
+    },
+    "directed": {
+      "selected_works": 4,
+      "g4": {
+        "pass": 2,
+        "fail": 2
+      },
+      "color_term_works": 4,
+      "review_ids": [
+        "2026-09-21/hyperbolic-color",
+        "rev-2026-11-11-2611.00404",
+        "2026-09-22/shutty-dense-color-2026",
+        "rev-2026-10-06-2610.02310"
+      ]
+    }
+  },
+  "overlap_work_ids": [
+    "2609.16125"
+  ],
+  "selected_card_details": [
+    {
+      "review_id": "2026-09-20/shen-aspt-2026",
+      "review_date": "2026-09-20",
+      "work_id": "shen-aspt-2026",
+      "identifiers": [
+        "arxiv:2609.07831"
+      ],
+      "title": "Realization of decoherence-induced averaged symmetry-protected topological phases on quantum processors",
+      "g4": "pass",
+      "action": "INCLUDE",
+      "review_version_as_recorded": "DBE-0.1.2",
+      "catalog_arxiv_versions": [],
+      "review_card": null,
+      "indexed_duplicate_of": null,
+      "term_priority": 2
+    },
+    {
+      "review_id": "rev-2026-09-20-tamiya",
+      "review_date": "2026-09-20",
+      "work_id": "tamiya-2026",
+      "identifiers": [
+        "arxiv:2609.20708"
+      ],
+      "title": "Proof of a positive coherent-error threshold for topological quantum codes",
+      "g4": "pass",
+      "action": "INCLUDE",
+      "review_version_as_recorded": "DBE-0.1.1",
+      "catalog_arxiv_versions": [],
+      "review_card": "research/reviews/2026-09-20/tamiya-2026.md",
+      "indexed_duplicate_of": null,
+      "term_priority": 2
+    },
+    {
+      "review_id": "2026-09-21/hyperbolic-color",
+      "review_date": "2026-09-21",
+      "work_id": "2609.16125",
+      "identifiers": [
+        "arxiv:2609.16125"
+      ],
+      "title": "Hyperbolic color codes with constant rate and polynomial distance",
+      "g4": "pass",
+      "action": "INCLUDE",
+      "review_version_as_recorded": "DBE-0.1.3",
+      "catalog_arxiv_versions": [],
+      "review_card": null,
+      "indexed_duplicate_of": null,
+      "term_priority": 0
+    },
+    {
+      "review_id": "2026-09-22/baldelli-qd-qldpc-2026",
+      "review_date": "2026-09-22",
+      "work_id": "baldelli-qd-qldpc-2026",
+      "identifiers": [
+        "arxiv:2609.24201"
+      ],
+      "title": "High-Rate Quasi-Dyadic Quantum LDPC Codes",
+      "g4": "pass",
+      "action": "INCLUDE",
+      "review_version_as_recorded": "DBE-0.2.2",
+      "catalog_arxiv_versions": [],
+      "review_card": "research/reviews/2026-09-22/baldelli-qd-qldpc-2026.md",
+      "indexed_duplicate_of": null,
+      "term_priority": 2
+    },
+    {
+      "review_id": "2026-09-22/shutty-dense-color-2026",
+      "review_date": "2026-09-22",
+      "work_id": "shutty-dense-color-2026",
+      "identifiers": [
+        "arxiv:2609.21376"
+      ],
+      "title": "Denser Planar Color Codes",
+      "g4": "pass",
+      "action": "INCLUDE",
+      "review_version_as_recorded": "DBE-0.2.2",
+      "catalog_arxiv_versions": [],
+      "review_card": "research/reviews/2026-09-22/shutty-dense-color-2026.md",
+      "indexed_duplicate_of": "reviews/2026-09-21/shutty-2026.md",
+      "term_priority": 0
+    },
+    {
+      "review_id": "rev-2026-10-06-2610.02310",
+      "review_date": "2026-10-06",
+      "work_id": "2610.02310",
+      "identifiers": [
+        "arxiv:2610.02310"
+      ],
+      "title": "Homological Thresholds in Randomly Monitored Quantum Error-Correcting Codes",
+      "g4": "fail",
+      "action": "HOLD",
+      "review_version_as_recorded": null,
+      "catalog_arxiv_versions": [
+        1
+      ],
+      "review_card": "research/reviews/2026-10-06/2610.02310.md",
+      "indexed_duplicate_of": null,
+      "term_priority": 1
+    },
+    {
+      "review_id": "rev-2026-11-11-2611.00404",
+      "review_date": "2026-11-11",
+      "work_id": "2611.00404",
+      "identifiers": [
+        "arxiv:2611.00404"
+      ],
+      "title": "Early Fault-Tolerant Magic State Synthesis and Spacetime Efficient Analog Rotations with Color Code on a Superconducting Quantum Processor",
+      "g4": "fail",
+      "action": "HOLD",
+      "review_version_as_recorded": null,
+      "catalog_arxiv_versions": [
+        1
+      ],
+      "review_card": "research/reviews/2026-11-11/2611.00404.md",
+      "indexed_duplicate_of": null,
+      "term_priority": 0
+    }
+  ],
+  "supplemental_historical_pair": {
+    "selection": "Separately nominated investigation pair after development exposure; zero routing performance credit.",
+    "original_rule_blobs_identical": true,
+    "opposite_recorded_g4": true,
+    "same_recorded_action_and_score": true,
+    "cards": [
+      {
+        "work_id": "2610.06059",
+        "original_commit": "3d4fcbc833e52d6d88edf9ce4370ebb9b9aaaa16",
+        "date": "2026-10-07",
+        "original_review_path": "research/reviews/2026-10-07/2610.06059.md",
+        "original_review_blob": "586e1e6daf5104367759e3bc387e8f94236a1819",
+        "original_review_url": "https://github.com/pjrny/DBE_V0/blob/3d4fcbc833e52d6d88edf9ce4370ebb9b9aaaa16/research/reviews/2026-10-07/2610.06059.md",
+        "source_versions_in_original_card": [
+          "2610.06059v1"
+        ],
+        "rule_blobs": {
+          "research/OBSERVATORY_PROMPT.md": "226375bdc29fa23856dc38714f84b2fca90c5f1d",
+          "research/claims.json": "625ecdc139a2fe5902a0f555b2a076cd835a4808"
+        },
+        "original": {
+          "g4": "fail",
+          "action": "HOLD",
+          "score": "E-QEC C4 T3 D3 A3 stays"
+        },
+        "frozen_index_card_id": "rev-2026-10-07-2610.06059",
+        "frozen_index": {
+          "g4": "fail",
+          "action": "HOLD",
+          "score": "E-QEC C4 T3 D3 A3 stays"
+        },
+        "original_equals_frozen_index": true,
+        "selected_in_a_routing_arm": false
+      },
+      {
+        "work_id": "2610.26785",
+        "original_commit": "5c5c5673579eebde90aef0ca50084dac1f6b63f9",
+        "date": "2026-10-20",
+        "original_review_path": "research/reviews/2026-10-20/2610.26785.md",
+        "original_review_blob": "368f3d80c4985c63316c4d934d67c2edbb0dc0c7",
+        "original_review_url": "https://github.com/pjrny/DBE_V0/blob/5c5c5673579eebde90aef0ca50084dac1f6b63f9/research/reviews/2026-10-20/2610.26785.md",
+        "source_versions_in_original_card": [
+          "2610.26785v1"
+        ],
+        "rule_blobs": {
+          "research/OBSERVATORY_PROMPT.md": "226375bdc29fa23856dc38714f84b2fca90c5f1d",
+          "research/claims.json": "625ecdc139a2fe5902a0f555b2a076cd835a4808"
+        },
+        "original": {
+          "g4": "pass",
+          "action": "HOLD",
+          "score": "E-QEC C4 T3 D3 A3 stays"
+        },
+        "frozen_index_card_id": "rev-2026-10-20-2610.26785",
+        "frozen_index": {
+          "g4": "pass",
+          "action": "HOLD",
+          "score": "E-QEC C4 T3 D3 A3 stays"
+        },
+        "original_equals_frozen_index": true,
+        "selected_in_a_routing_arm": false
+      }
+    ]
+  },
+  "limits": "A term can refer to a comparator or a simulation. Opposite verdicts can follow a legitimate change of scope or measured endpoint. Neither a hit nor a miss adjudicates consistency. No claim grades or policy changes follow automatically.",
+  "diagnostic_seconds": {
+    "whole_screen": 1.1565351000172086,
+    "fixed_selection_only": 1.3899989426136017e-05,
+    "directed_selection_only": 0.00013459997717291117
+  }
+}

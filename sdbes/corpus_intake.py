@@ -149,7 +149,9 @@ def _directory_entries(root: Path, budget: _Budget, issues: list[dict]) -> Itera
             path = Path(entry.path)
             relative = path.relative_to(root).as_posix()
             try:
-                info = entry.stat(follow_symlinks=False)
+                # Windows DirEntry.stat omits the device and file ID used below
+                # to confirm that the opened PDF is the file we inspected.
+                info = path.lstat() if os.name == "nt" else entry.stat(follow_symlinks=False)
                 if _is_link(info):
                     issues.append({"path": relative, "code": "LINK_OR_REPARSE_POINT_SKIPPED"})
                 elif stat.S_ISDIR(info.st_mode):

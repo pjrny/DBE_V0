@@ -1,6 +1,6 @@
 {
   "schema": "SDBES.FoundationLeads.1",
-  "status": "STAGED_UNVERIFIED_SOURCE_LEADS",
+  "status": "NINE_PRIMARY_METHOD_REFERENCES_REVIEWED",
   "scientific_promotions": 0,
   "method_records": [
     {
@@ -22,7 +22,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1023/A:1007413511361",
       "transfer_hypothesis": "Text classification baseline; correlated evidence not independent",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "perceptron",
@@ -43,7 +43,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1037/h0042519",
       "transfer_hypothesis": "Eligibility baseline; no scientific gate substitution",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "linear-regression",
@@ -64,7 +64,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
       "transfer_hypothesis": "Cost prediction; distinguish estimator and solver",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "knn",
@@ -85,7 +85,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1109/TIT.1967.1053964",
       "transfer_hypothesis": "Retrieval; similarity is not equivalence",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "neural-networks",
@@ -106,7 +106,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1038/323533a0",
       "transfer_hypothesis": "Candidate generation; independent verification required",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "pca",
@@ -128,7 +128,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1080/14786440109462720",
       "transfer_hypothesis": "Representation baseline; low variance does not justify deletion",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "svm",
@@ -149,7 +149,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1007/BF00994018",
       "transfer_hypothesis": "Boundary-based baseline; scope and calibration separate",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "gradient-descent",
@@ -170,7 +170,7 @@
       ],
       "primary_reference_lead": "https://doi.org/10.1214/aoms/1177729586",
       "transfer_hypothesis": "Optimization component; no universal convergence",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED"
     },
     {
       "id": "logistic-regression",
@@ -190,9 +190,10 @@
         "Nelder and Wedderburn (1972), Generalized Linear Models",
         "Jaakkola and Jordan (1997), A Variational Approach to Bayesian Logistic Regression Models and Their Extensions"
       ],
-      "primary_reference_lead": "https://doi.org/10.1111/j.2517-6161.1972.tb00292.x",
+      "primary_reference_lead": "https://doi.org/10.2307/2344614",
       "transfer_hypothesis": "Estimate scoped outcomes only after calibration",
-      "assessment_status": "NOT_ASSESSED"
+      "assessment_status": "PRIMARY_SOURCE_REVIEWED_TRANSFER_UNTESTED",
+      "superseded_primary_reference_lead": "https://doi.org/10.1111/j.2517-6161.1972.tb00292.x"
     }
   ],
   "integration_reference_leads": [
@@ -302,5 +303,6 @@
       "activation": "DEFERRED",
       "statement_verifier_status": "UNVERIFIED"
     }
-  ]
+  ],
+  "method_review_result": "V9_FOUNDATION_REPLAY_2026-12-07.json"
 }

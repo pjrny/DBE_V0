@@ -1,0 +1,596 @@
+{
+  "schema": "SDBES.FoundationReplay.1",
+  "as_of": "2026-12-07",
+  "baseline": "7034fbf5bd04da2453a79f9d24fb74e9006b2f04",
+  "plan": "V9_EXISTING_DOCUMENT_REPLAY_PLAN.json",
+  "exposure": "DEVELOPMENT",
+  "review": {
+    "method": "A reader inspected primary texts and pinned project artifacts for the 15 preselected cases. The prior contracts were visible. Each comparison refers to the frozen case with the same ID.",
+    "independence": "The reader did not reproduce the experiments, certify the proofs or blind the comparison. Linked revisions and repeated files share their original evidence lineage.",
+    "scientific_promotions": 0,
+    "second_reader": "V9_REPLAY_SECOND_REVIEW.json"
+  },
+  "sources": {
+    "N01": {
+      "url": "https://arxiv.org/pdf/2308.12301v1",
+      "sha256": "949d4db39c65a02a611f7e825864b635adb86287a84af69c721207928729042d",
+      "bytes": 861980
+    },
+    "C02": {
+      "url": "https://arxiv.org/pdf/1507.08780v2",
+      "sha256": "4bd1f582a92c5e1c99934652a1c75d2edde4b75ddd54138a461beb35a154b9b6",
+      "bytes": 3911654
+    },
+    "C09": {
+      "url": "https://arxiv.org/pdf/2012.06026v2",
+      "sha256": "60fc8f3f6b0c5e419725d04797bfc42a18fbaa2794d786b0b947674946103d80",
+      "bytes": 5184112
+    },
+    "I01": {
+      "url": "https://www.nature.com/articles/s41586-024-07024-9.pdf",
+      "sha256": "10ee1806dadb247e8e03b6662d01b6e8033c93637a585f89d31496a497181b53",
+      "bytes": 8421588
+    },
+    "I02": {
+      "url": "https://www.nature.com/articles/s41586-023-06735-9.pdf",
+      "sha256": "f1af6c92eda54f5bd84eb5012f3010d7bb9167dca337414cffca81623b4a535a",
+      "bytes": 3132539
+    },
+    "I03": {
+      "url": "https://www.nature.com/articles/s41586-023-06734-w.pdf",
+      "sha256": "574b5523f857b544ffdf4eff00dd742977636ba90bb09798d413237724542f7e",
+      "bytes": 10411037
+    },
+    "I03c": {
+      "url": "https://www.nature.com/articles/s41586-025-09992-y.pdf",
+      "sha256": "53fcfb4c5245cb5b5c1e649e54f5f7b25afa0860e53373078814c505ab067f14",
+      "bytes": 662048
+    },
+    "I04": {
+      "url": "https://www.nature.com/articles/s41586-024-08449-y.pdf",
+      "sha256": "cd7b0f78108bd6c30942af5b92ff65f49c92aa38f6f0bae245e4936c6571586c",
+      "bytes": 1181993
+    },
+    "I04c": {
+      "url": "https://www.nature.com/articles/s41586-026-10559-8.pdf",
+      "sha256": "a5f31306589679756b3a7610b4cdb91139c0fce340cfbb2520b7447e621f4e7a",
+      "bytes": 644939
+    },
+    "I07": {
+      "url": "https://arxiv.org/pdf/1112.3252v1",
+      "sha256": "7838f985c0b5bf93e1cc08d292f84246594c9c49fa8ddc474c20e82aebe5d9b2",
+      "bytes": 672514
+    },
+    "E03": {
+      "url": "https://arxiv.org/pdf/1410.2143v3",
+      "sha256": "811115214615646f066c698935741d5a2ac44b6de9c41598fb3b0f56e167d285",
+      "bytes": 806627
+    },
+    "E04": {
+      "url": "https://arxiv.org/pdf/0803.0348v6",
+      "sha256": "444851974124c7893b4dbfe1308c23556838deaa016c0c2fda4d0432564591a1",
+      "bytes": 204908
+    },
+    "naive-bayes": {
+      "url": "https://ics.uci.edu/~pazzani/Publications/mlj97-pedro.pdf",
+      "sha256": "66af35318eef00d6754ad09fc0e8cd45cb75e0a06795d7ff889db99f6b65aecf",
+      "bytes": 414835
+    },
+    "perceptron": {
+      "url": "https://homepages.math.uic.edu/~lreyzin/papers/rosenblatt58.pdf",
+      "sha256": "9c2228eeb866cd8ce4b45ad02ecdac9fcf34f196c12075a2eab0ba82bf995d37",
+      "bytes": 1628647
+    },
+    "linear-regression": {
+      "url": "https://www2.stat.duke.edu/courses/Spring06/sta395/tibshirani.pdf",
+      "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+      "bytes": 2048124
+    },
+    "knn": {
+      "url": "https://gwern.net/doc/ai/nn/retrieval/1967-cover.pdf",
+      "sha256": "eeb948565414e2f0bfad2424e52d53cbdd710456cbfe73cfa4702eef886f2785",
+      "bytes": 795824
+    },
+    "neural-networks": {
+      "url": "https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf",
+      "sha256": "d26997baf588222109d32545604a2a2ed400dc769a21fd49a5acdc4a955396ae",
+      "bytes": 485917
+    },
+    "pca": {
+      "url": "https://pca.narod.ru/pearson1901.pdf",
+      "sha256": "f6c1e233243517fb82c23196b9c5b8a76b9c2184d213e2c2af0f91ac6c155e19",
+      "bytes": 683737
+    },
+    "svm": {
+      "url": "https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf",
+      "sha256": "561361e49eb22df6f5e14f8c19d681c6b596891f07057fc43703394383233002",
+      "bytes": 2376602
+    },
+    "gradient-descent": {
+      "url": "https://www.columbia.edu/~ww2040/8100F16/RM51.pdf",
+      "sha256": "f042fb3c3d06c577ea7ee9164ff95e6125e3916e35e015594154c6663f1f5720",
+      "bytes": 761824
+    },
+    "logistic-regression": {
+      "url": "https://jhanley.biostat.mcgill.ca/bios601/Likelihood/NelderWedderburn1972.pdf",
+      "sha256": "8e18b2b72852800d35661cac37844249c4e0b12a88f734226a433c5f158f340f",
+      "bytes": 1227159
+    },
+    "E03c": {
+      "url": "https://arxiv.org/pdf/1911.12939v3",
+      "sha256": "e7ef92dd031a8961c0e41a1822825ef4cc1b8b59a7821ab55e7d2abfdb357663",
+      "bytes": 161889
+    },
+    "m2_output": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/phase8_industrial/m2_forensics.json",
+      "sha256": "b8bd0f57b879efcb2f7f95191ae2eab6d2d8864ab3f837f4de1fe7c7f4e4f8f5",
+      "bytes": 1283
+    },
+    "m2_script": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/phase8_industrial/m2_forensics.py",
+      "sha256": "93aa1c07bed3f7e93fb8ef7c3fe2bb599ba37a7bb284827f3728f21fc7332fec",
+      "bytes": 3324
+    },
+    "m2_availability": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/README.md",
+      "sha256": "78e65d917e798299e4a1ccd29a46f5777a2c6b5499beb7ce0ec05f2dcb01ba27",
+      "bytes": 5323
+    },
+    "versions": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/versions.json",
+      "sha256": "cd9992348eb97d86765d81156ec9974ecae03190056b361d77044c5d235f5ad1",
+      "bytes": 6959
+    },
+    "claims": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/claims.json",
+      "sha256": "4569f39206e20c15b8f84fdab9822e7751e79364b8a47523eafa55e08027d49a",
+      "bytes": 11746
+    },
+    "ledger": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/a1903d7f1e4baab3d35f4b0bb2f1ba35796bfbbb/research/ledger.json",
+      "sha256": "eedbc5a3f0787f18d4d66f770ec0d3ba6efa607db429e55f9bbdb905a527a456",
+      "bytes": 2912
+    },
+    "couple_spec": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/7034fbf5bd04da2453a79f9d24fb74e9006b2f04/docs/SDBES/V4_R2_CAUSAL_DYNAMICS_MODEL_COMPOSITION.md",
+      "sha256": "749feb696d486a32266b3878c734542a0bbe0977e41d0b43298b5d8c63e83106",
+      "bytes": 11275
+    },
+    "couple_code": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/7034fbf5bd04da2453a79f9d24fb74e9006b2f04/sdbes/v4.py",
+      "sha256": "7a38381436f342f5df2cc71375132317ebe6711dbdda09a7909afb8b8fa09227",
+      "bytes": 31894
+    },
+    "m2_manuscript": {
+      "owner_supplied": true,
+      "designation": "DBE-2.0, 9 October 2026; private manuscript",
+      "sha256": "c30970aefa553a94c45adb176134b7fa45537f318190144a23c0acdde388a076",
+      "bytes": 854025
+    },
+    "m2_public_register": {
+      "url": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/studies/2026-12-06-q1000-industrial/register_seed.py",
+      "sha256": "b76e160a39bc7455518ee804209de91905c1533992290308b1e413f0bb845872",
+      "bytes": 40537
+    }
+  },
+  "cases": [
+    {
+      "id": "N01",
+      "sources": [
+        "N01"
+      ],
+      "locator": "Hartwig et al., arXiv:2308.12301v1, PDF pp. 2 and 13, test results at peak conductor field; 10.1109/TASC.2023.3332613.",
+      "evidence_kind": "EMPIRICAL_COMPONENT",
+      "claim": "The team reports a tested representative-scale REBCO model coil at 20.1 T peak on the conductor and 40.5 kA terminal current.",
+      "limits": "The measurement concerns the test magnet under its campaign conditions. Complete plant operation requires component integration, operational duty and an electric balance.",
+      "next_test": "Trace the measured coil operating envelope to a specified load and integration test.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Empirical"
+      ]
+    },
+    {
+      "id": "C02",
+      "sources": [
+        "C02"
+      ],
+      "locator": "Smiet et al., arXiv:1507.08780v2, Fig. 1 and accompanying MHD relaxation discussion; 10.1103/PhysRevLett.115.095001.",
+      "evidence_kind": "NUMERICAL_MODEL",
+      "claim": "Initialized linked flux tubes relax in resistive magnetohydrodynamic simulations into long-lived localized structures on the simulated time scale.",
+      "limits": "The initial helicity and model determine the trajectories. Reactor transport performance and physical realization are separate premises.",
+      "next_test": "Compare independent model runs across initial configurations, then look for a measured observable in a matching regime.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Formal"
+      ]
+    },
+    {
+      "id": "C09",
+      "sources": [
+        "C09"
+      ],
+      "locator": "Quach et al., arXiv:2012.06026v2, Figs. 2–3 and discussion of transient absorption; 10.1126/sciadv.abk3160.",
+      "evidence_kind": "EMPIRICAL_WITH_MODEL",
+      "claim": "The molecular-dye microcavities show size-dependent ultrafast charging dynamics via pump–probe measurements and model-based stored-energy estimates.",
+      "limits": "A transient optical signature and a useful repeatable electrical storage cycle have different output measures.",
+      "next_test": "Request measured energy extracted under load and cycle losses for the same specimens.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Empirical",
+        "Formal"
+      ]
+    },
+    {
+      "id": "I01",
+      "sources": [
+        "I01"
+      ],
+      "locator": "Seo et al., Nature 626, 746–751; section Tearing-avoidance control in DIII-D, Fig. 3; 10.1038/s41586-024-07024-9.",
+      "evidence_kind": "EMPIRICAL_INTERVENTION",
+      "claim": "A learned controller was tested on DIII-D discharges to avoid tearing in the reported operating scenarios.",
+      "limits": "The target device, actuators, diagnostics and discharge trajectories define the comparison. Other devices and operating regimes require transfer evidence.",
+      "next_test": "Test on independent shots with a declared baseline and target-device constraints.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Empirical"
+      ]
+    },
+    {
+      "id": "I02",
+      "sources": [
+        "I02"
+      ],
+      "locator": "Merchant et al., Nature 624, 80–85, Fig. 1b,c and experimental structure matching; 10.1038/s41586-023-06735-9.",
+      "evidence_kind": "COMPUTATIONAL_WITH_EMPIRICAL_CROSSCHECK",
+      "claim": "GNoME proposes structures filtered by first-principles calculations. The authors report 736 structure matches to experimental records.",
+      "limits": "Computational hull stability and a structural match answer different questions from scalable synthesis or useful energy-device performance. Shared materials resources can overlap I03.",
+      "next_test": "Separate predicted, matched, prospectively synthesized and application-tested records; compare against an exposed-data-aware baseline.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Formal",
+        "Empirical"
+      ]
+    },
+    {
+      "id": "I03",
+      "sources": [
+        "I03",
+        "I03c"
+      ],
+      "locator": "Szymanski et al., corrected Nature 624, 86–91, Fig. 2; correction published 2026-01-19, 10.1038/s41586-025-09992-y.",
+      "evidence_kind": "EMPIRICAL_CORRECTED",
+      "claim": "The corrected campaign reports 36 realized targets out of 57. The correction describes four formerly claimed successes with inconclusive diffraction and removal of a training-data case.",
+      "limits": "Novelty concerns the prediction platform. The article and correction are one campaign; the reassessment does not supply an independent experiment.",
+      "next_test": "For an unresolved target, obtain discriminating structural measurements; track the denominator and training exposure before any comparative claim.",
+      "comparison": "CONSISTENT_WITH_CORRECTION",
+      "profile_dimensions": [
+        "Empirical"
+      ]
+    },
+    {
+      "id": "I04",
+      "sources": [
+        "I04",
+        "I04c"
+      ],
+      "locator": "Acharya et al., Nature 638, 920–926, abstract and Fig. 3a; April 28 correction, 10.1038/s41586-026-10559-8.",
+      "evidence_kind": "EMPIRICAL_CORRECTED",
+      "claim": "The authors report a distance-7 surface-code memory and a separate distance-5 memory with real-time decoding. The corrected figure labels the Fig. 3a axis as repetition-code distance and changes the legend.",
+      "limits": "Real-time decoding at distance five and memory scaling at distance seven apply to different reported configurations. Fig. 3a cannot be read as additional surface-code memory scaling.",
+      "next_test": "Match the code, distance and decoder configuration for each quantity before a transfer to logical gates or a workload.",
+      "comparison": "CONSISTENT_WITH_CORRECTION",
+      "profile_dimensions": [
+        "Empirical"
+      ]
+    },
+    {
+      "id": "I07",
+      "sources": [
+        "I07"
+      ],
+      "locator": "Bravyi and Haah, arXiv:1112.3252v1, abstract and Theorem 1 (PDF p. 7). Author manuscript title differs from the journal title (10.1103/PhysRevLett.111.200501).",
+      "evidence_kind": "FORMAL_AND_NUMERICAL",
+      "claim": "The authors derive a memory-time lower bound with Davies-form Markovian thermal noise and a restricted lattice-size range. Monte Carlo results test the model.",
+      "limits": "The analytic and numerical routes share the model. Extending the lower bound beyond its size condition or to measured device lifetime needs new evidence.",
+      "next_test": "Check noise-generator and finite-size hypotheses against the proposed target before applying the bound.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Formal"
+      ]
+    },
+    {
+      "id": "E03",
+      "sources": [
+        "E03",
+        "E03c"
+      ],
+      "locator": "Watanabe and Oshikawa, arXiv:1410.2143v3; Watanabe, Oshikawa and Koma, arXiv:1911.12939v3, introduction and Eqs. (4)–(7).",
+      "evidence_kind": "FORMAL_NEGATIVE_RESULT",
+      "claim": "The later paper supplies the complete Gibbs-state argument for time-independence of the specified macroscopic correlation at fixed time in the thermodynamic limit, under the locality conditions. It identifies a finite-temperature proof gap in the 2015 paper.",
+      "limits": "The early finite-time bound was applied over unbounded times. The later proof supplies provenance for that conclusion. The equilibrium hypothesis excludes using it to rule out driven Floquet order.",
+      "next_test": "When a proposed use supplies a drive or a different class of interaction, recheck the hypotheses against the precise correlation function.",
+      "comparison": "REFINED_PROOF_LINEAGE",
+      "profile_dimensions": [
+        "Formal"
+      ]
+    },
+    {
+      "id": "E04",
+      "sources": [
+        "E04"
+      ],
+      "locator": "Hotta, arXiv:0803.0348v6, abstract and spin-chain protocol/energy analysis; 10.1143/JPSJ.78.034001.",
+      "evidence_kind": "THEORETICAL_PROTOCOL",
+      "claim": "In the stated entangled spin-chain model, local operations and a classical message allow local energy extraction after energy is supplied to the system.",
+      "limits": "The protocol assumes a prepared state, measurements, operations and communication. A net delivered energy service also requires preparation, repeated operation and accounting at a defined boundary.",
+      "next_test": "Close one full preparation-to-reset cycle and measure useful output at the declared boundary.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Formal"
+      ]
+    },
+    {
+      "id": "M2_INTERNAL_BURN_CONTROL",
+      "sources": [
+        "m2_manuscript",
+        "m2_public_register",
+        "m2_output",
+        "m2_script",
+        "m2_availability"
+      ],
+      "locator": "Owner-supplied pinned manuscript, pp. 16–18, Table 12 and appendix p. 33. Public register_seed.py lines 87–92 and m2_forensics.json /success_counts; study README documents external sim/m2.",
+      "evidence_kind": "INTERNAL_SIMULATION_OUTPUT",
+      "claim": "The original 0-D study and the public register report 10/200 hybrid successes and 5/200 RL successes. This source-level result leaves M2 open. The published forensic summary matches the two numerators.",
+      "limits": "The public diagnostic describes a 40-episode rerun of classical controllers. That count is distinct from the 200-episode main result. The underlying simulator and original episode table were unavailable for an independent trajectory replay. The public historical assessment records a single learned training seed and excludes machine-level transfer.",
+      "next_test": "Recover the versioned simulator, original episode table and scoring rule to replay the saved-run result. Require separate external domain evidence to advance M2.",
+      "comparison": "CONSISTENT_ORIGINAL_MANUSCRIPT_LOCATED",
+      "profile_dimensions": [
+        "Formal"
+      ]
+    },
+    {
+      "id": "BUS_B_OFFLINE_COMPUTE",
+      "sources": [
+        "versions"
+      ],
+      "locator": "Pinned physics versions.json /buses entry id B, fields interface, target and metric; milestone M3.",
+      "evidence_kind": "APPLIED_INTERFACE_SPEC",
+      "claim": "The platform describes offline or near-online compute and a solution-quality comparison to classical high-performance computing at equal wall time.",
+      "limits": "A declared interface and milestone specify an evaluation. They provide no observation of a physical plant intervention.",
+      "next_test": "Replay a fixed workload against the named classical comparator, then trace any physical deployment to separate measured evidence.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Applied"
+      ]
+    },
+    {
+      "id": "S_L2_BARRIER_EVASION",
+      "sources": [
+        "claims",
+        "ledger"
+      ],
+      "locator": "Pinned physics claims.json /claims entry id S-L2 and ledger.json /layer2.",
+      "evidence_kind": "APPLIED_CLAIM_SCOPE",
+      "claim": "The recorded assessment holds the layer because competing models and reachable-regime assumptions leave its proposed applicability unresolved.",
+      "limits": "This replay verifies the project's recorded dependency and decision. The cited primary physics models were not replicated here. Combining incompatible model estimates would not resolve the disagreement.",
+      "next_test": "Request a scoped independent comparison on shared assumptions and consult the existing declared discriminating criterion.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Applied"
+      ]
+    },
+    {
+      "id": "Q_ENG_1000",
+      "sources": [
+        "claims",
+        "ledger"
+      ],
+      "locator": "Pinned physics ledger.json /northStar, /definitions id Q_eng and /terms; claims.json /claims id S-Q.",
+      "evidence_kind": "APPLIED_MISSING_PREMISE",
+      "claim": "The ledger defines the engineering gain at the electric plant boundary and treats the target value as a stress test. The source contains required terms and a decision, without a closed measured plant balance.",
+      "limits": "A plasma or fuel gain does not supply electrical input/output and conversion terms. No new gain measurement is admitted.",
+      "next_test": "Require time-aligned observations for every required boundary term before interpreting a numerical plant gain.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Applied"
+      ]
+    },
+    {
+      "id": "COMPONENT_COUPLING",
+      "sources": [
+        "couple_spec",
+        "couple_code"
+      ],
+      "locator": "V4 R2 specification section 5; sdbes/v4.py validate_coupling and validate_composition.",
+      "evidence_kind": "FORMAL_ENGINEERING_CONTRACT",
+      "claim": "The project defines validation for semantic compatibility, units, temporal support, domain overlap, ownership, and failure behavior at coupling boundaries.",
+      "limits": "This is a framework contract and its implementation. Independent empirical validation of a particular coupled physical system remains a separate task.",
+      "next_test": "Submit a coupling with mismatched timebase or missing semantic compatibility and inspect the rejection; require domain evidence for a real interface.",
+      "comparison": "CONSISTENT",
+      "profile_dimensions": [
+        "Formal",
+        "Applied"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "naive-bayes",
+      "sources": [
+        "naive-bayes"
+      ],
+      "doi": "10.1023/A:1007413511361",
+      "locator": "Domingos and Pazzani (1997), PDF pp. 1–3, abstract and simple Bayesian decision rule.",
+      "claim": "Factor class-conditional likelihoods, combine with the prior, and choose the largest score. Conditional independence suffices for the probability factorization; optimal classification under zero–one loss can hold more broadly.",
+      "benchmark": "Compare against majority-class routing on lineage-separated document families; report held-out log loss as well as classification errors.",
+      "limits": "A correct class ordering does not imply calibrated probabilities or independent evidence.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "perceptron",
+      "sources": [
+        "perceptron"
+      ],
+      "doi": "10.1037/h0042519",
+      "locator": "Rosenblatt (1958), PDF pp. 4–6, A-units, response units and reinforcement table.",
+      "claim": "The specified perceptron uses weighted signals, threshold responses and reinforcement. The original architectures and assumptions control the stated behavior.",
+      "benchmark": "Try a labeled, linearly separable toy set alongside a nonseparable control, then compare routing quality and reviewer cost.",
+      "limits": "A classification rule supplies no proof of source quality. Do not attribute a universal modern convergence guarantee to this citation.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "linear-regression",
+      "sources": [
+        "linear-regression"
+      ],
+      "doi": "10.1111/j.2517-6161.1996.tb02080.x",
+      "locator": "Tibshirani (1996), journal p. 268, section 2.1, Eq. (1).",
+      "claim": "For standardized predictors with independent observations or conditionally independent responses, the lasso fits an affine relation by minimizing squared residuals subject to a coefficient L1 bound.",
+      "benchmark": "Compare a fixed linear model for review cost against a median-cost estimate on unseen families; separate loss choice and solver cost.",
+      "limits": "Regularized estimation is one method within linear models. Prediction alone supplies neither causation nor cross-feed calibration.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "knn",
+      "sources": [
+        "knn"
+      ],
+      "doi": "10.1109/TIT.1967.1053964",
+      "locator": "Cover and Hart (1967), journal p. 21 abstract and introduction, and large-sample analysis.",
+      "claim": "With labeled samples in a stated metric and regularity conditions, the authors bound asymptotic error of one-nearest-neighbor classification relative to Bayes error.",
+      "benchmark": "Retrieve by a frozen representation and compare with identifier/title matching on predeclared near-duplicate and merely similar cases.",
+      "limits": "The one-neighbor limit is not a finite-sample guarantee for arbitrary k, embeddings or source identity.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "neural-networks",
+      "sources": [
+        "neural-networks"
+      ],
+      "doi": "10.1038/323533a0",
+      "locator": "Rumelhart, Hinton and Williams (1986), pp. 533–534, feed-forward network and error derivatives.",
+      "claim": "The described layered feed-forward network composes weighted sums and differentiable activations. Back-propagated derivatives permit adjustment of weights to reduce a training discrepancy.",
+      "benchmark": "Use a fixed source split and compare candidate yield per verified result with a simple generator, including rejected candidates.",
+      "limits": "Low training error neither verifies candidates nor establishes generalization.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "pca",
+      "sources": [
+        "pca"
+      ],
+      "doi": "10.1080/14786440109462720",
+      "locator": "Pearson (1901), journal p. 560, perpendicular-distance objective and comparison to vertical-residual fitting.",
+      "claim": "The closest line or plane minimizes the sum of squared perpendicular distances for the supplied Euclidean geometry. Scale and the variables treated as measurements matter.",
+      "benchmark": "Use a centered known-axis cloud with a rare low-variance class and check reconstruction plus retained class coverage.",
+      "limits": "Variance retained measures reconstruction under the selected geometry. It is not permission to discard rare evidence. The staged Jolliffe 1966 attribution remains unresolved.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "svm",
+      "sources": [
+        "svm"
+      ],
+      "doi": "10.1007/BF00994018",
+      "locator": "Cortes and Vapnik (1995), sections 2–3, optimal hyperplanes and soft margins.",
+      "claim": "Training constructs a separating hyperplane in a feature space; allowing margin violations trades errors against the margin under the selected optimization and kernel.",
+      "benchmark": "Freeze kernel and penalty before measuring class-specific decisions and abstentions against a linear threshold.",
+      "limits": "Margin size alone is neither a scientific probability nor an applicability certificate.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "gradient-descent",
+      "sources": [
+        "gradient-descent"
+      ],
+      "doi": "10.1214/aoms/1177729586",
+      "locator": "Robbins and Monro (1951), journal pp. 400–403, observation model, recursion and gain conditions.",
+      "claim": "The paper studies root-finding for an unknown monotone mean response using noisy observations and a suitably decaying gain sequence. This is a stochastic approximation result.",
+      "benchmark": "Use a known-root noisy scalar response and compare step schedules and total evaluations before using any stochastic update for allocation.",
+      "limits": "This source supplies a scoped stochastic approximation example, with no universal deterministic-gradient or discovery-scheduler convergence claim.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    },
+    {
+      "id": "logistic-regression",
+      "sources": [
+        "logistic-regression"
+      ],
+      "doi": "10.2307/2344614",
+      "locator": "Nelder and Wedderburn (1972), journal pp. 370–371 and PDF p. 11 (binomial/logit link).",
+      "claim": "The model family couples a linear systematic component to an exponential-family mean. A binomial logit link with likelihood fitting supplies a probabilistic response model.",
+      "benchmark": "Evaluate a frozen model's held-out calibration and log loss against a prevalence baseline on independent families.",
+      "limits": "For this reference the staged 1972 Series B DOI is erroneous. The Nelder/Wedderburn Series A DOI is shown here; Cox's separate 1958 paper uses 10.1111/j.2517-6161.1958.tb00292.x.",
+      "transfer_status": "PROPOSED_UNTESTED",
+      "legacy_claim_bindings": []
+    }
+  ],
+  "controls": [
+    {
+      "control": "duplicate underlying work",
+      "cases": [
+        "I01"
+      ],
+      "observation": "The downloaded publisher PDF has SHA-256 10ee1806dadb247e8e03b6662d01b6e8033c93637a585f89d31496a497181b53, matching both Seo rows of the prior local byte manifest.",
+      "decision": "ONE_WORK",
+      "locator": "v9_local_paper_intake/2026-12-06/exact-duplicate-files.csv"
+    },
+    {
+      "control": "revised source",
+      "cases": [
+        "I03",
+        "I04"
+      ],
+      "observation": "Read the updated articles together with both correction notices. The A-Lab correction revises counts; the Willow amendment corrects a figure label and key.",
+      "decision": "PRESERVE_SUPERSESSION"
+    },
+    {
+      "control": "unsupported transfer",
+      "cases": [
+        "I04",
+        "BUS_B_OFFLINE_COMPUTE"
+      ],
+      "observation": "A memory benchmark or an offline compute interface lacks a measured downstream plant intervention.",
+      "decision": "WITHHOLD_TRANSFER"
+    },
+    {
+      "control": "negative finding",
+      "cases": [
+        "E03"
+      ],
+      "observation": "The equilibrium no-go statement is conditional. The Gibbs-state follow-up provides corrected proof lineage.",
+      "decision": "RETAIN_SCOPED_NEGATIVE"
+    },
+    {
+      "control": "missing premise",
+      "cases": [
+        "Q_ENG_1000"
+      ],
+      "observation": "The target gain lacks a closed electrical plant ledger.",
+      "decision": "BLOCK_APPLICATION"
+    },
+    {
+      "control": "unbound mathematical method",
+      "cases": [
+        "pca"
+      ],
+      "observation": "The Euclidean fitting objective can enter the development inventory while the claim bindings remain empty.",
+      "decision": "CATALOG_METHOD_ONLY"
+    },
+    {
+      "control": "inaccessible full text",
+      "cases": [
+        "I03"
+      ],
+      "observation": "A diagnostic replay deliberately withholds the corrected article and disables retrieval. The verifier returns missing primary bytes. The source assessment is withheld for this control. This does not describe real-world access to I03.",
+      "decision": "UNASSESSED_WITHOUT_PRIMARY_BYTES"
+    }
+  ]
+}

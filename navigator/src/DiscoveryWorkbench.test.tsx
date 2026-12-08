@@ -5,6 +5,17 @@ import { App } from "./App";
 describe("Discovery Workbench", () => {
   beforeEach(() => window.history.replaceState(null, "", "/?surface=discovery"));
 
+  it.each(["discovery", "records"])("traces the W23 result from the %s view", (view) => {
+    window.history.replaceState(null, "", "/?surface=" + view);
+    render(<App/>);
+    const details = screen.getByText("W23 · Checked circuit preparation").closest("details")!;
+    details.open = true;
+    expect(within(details).getByRole("link", { name: "Primary circuit listing" }))
+      .toHaveAttribute("href", "https://arxiv.org/html/2611.18504v2#A4.SS4.SSS1");
+    expect(within(details).getByRole("link", { name: "Download checked decision" }))
+      .toHaveAttribute("download", "V9_W23_CHECKED_DECISION.json");
+  });
+
   it("opens the new surface with explicit illustrative and evidence boundaries", () => {
     render(<App/>);
     expect(screen.getByRole("heading", { name: "Find the next useful connection." })).toBeInTheDocument();

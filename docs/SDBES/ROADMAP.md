@@ -30,12 +30,12 @@ Steps with independent input work can proceed together. Scientific promotion and
 
 | Step | Depends on | Deliverable / quick cross-check questions | State |
 | --- | --- | --- | --- |
-| R1 integration | Approved scope | Can both intake and pilot histories be reproduced? Are C/X labels scoped to their original benchmark contract? | Combined draft tree and versioned outcome contract; CI passed at 6cdd2b4; final release handoff pending |
-| R2a foundation leads | R1 schema compatibility | Does each shared operation have one meaning and explicit assumptions? Can a method enter with zero legacy claim bindings? | Candidate catalogue staged; primary sources and exact assumptions not yet reconciled |
-| R2b upstream read | R1 schema compatibility | Does the parser detect changes, preserve source lineage and withhold scientific promotion? Does retry duplicate any review work? | Manual delta plus bounded local staging proposed; authenticated remote resolver, admission and cursor acknowledgement pending |
-| R3a contract regression | R1/R2 | Do existing V1–V8 conclusions still pass? Do changes retain scope and receipts? | V1–V7 checks and Navigator build/test passed at 6cdd2b4; rerun after changes |
-| R3b existing-document replay | R2 + reviewed source manifests | Can independent reviewers trace each fresh assessment to a source? Is agreement actually independent evidence? | Draft replay manifest; fresh assessment not run |
-| R4 reconstruction/resources | R3 + scoped checker adapters | Do incremental and full reevaluation agree? Are alternatives, budget exhaustion and protected records preserved? | Existing finite pilot only; additional families and metering pending |
+| R1 integration | Approved scope | Can both intake and pilot histories be reproduced? Are C/X labels scoped to their original benchmark contract? | Replayed the finite campaign and verified 286 local source files on the draft branch. [Handoff](FOUNDATION_INTAKE_HANDOFF.md) |
+| R2a foundation leads | R1 schema compatibility | Does each shared operation have one meaning and explicit assumptions? Can a method enter with zero legacy claim bindings? | Reviewed nine method records. Reconciled 50 bibliographic leads, with two unresolved. [Bibliography](data/V9_FOUNDATION_BIBLIOGRAPHY.json) |
+| R2b upstream read | R1 schema compatibility | Does the parser detect changes, preserve source lineage and withhold scientific promotion? Does retry duplicate any review work? | Authentic Human W23 passed manual remote intake, interrupted recovery and checked decision. [Decision](data/V9_W23_CHECKED_DECISION.json) |
+| R3a contract regression | R1/R2 | Do existing V1–V8 conclusions still pass? Do changes retain scope and receipts? | Foundation branch passed framework checks on three Python versions and the Navigator tests and build. [CI](https://github.com/pjrny/DBE_V0/actions/runs/47917242209) |
+| R3b existing-document replay | R2 + reviewed source manifests | Can independent reviewers trace each fresh assessment to a source? Is agreement actually independent evidence? | Fresh review of 15 cases with a second reader. Verified 32 source artifacts locally. [Replay](data/V9_FOUNDATION_REPLAY_2026-12-07.json) |
+| R4 reconstruction/resources | R3 + scoped checker adapters | Do incremental and full reevaluation agree? Are alternatives, budget exhaustion and protected records preserved? | Two development families agreed on all 40 decisions. Incremental evaluation performed 19 fresh checks. [Benchmark](data/v9_operational_demo/reconstruction_receipt.json) |
 | R5 manual/daily shadow read | R3/R4 + durable queue/admission + agreed limits | Can interruption recover without lost candidates or duplicate promotion? Is weekly review manageable? | Disabled pending gates |
 | R6/V9.3 | R5 results | Would this gap brief change a downstream decision? Are alternative AND/OR routes and exploratory opportunities retained? | Later |
 | V9.4–V9.6 | Verified trajectories + frozen evaluation families | Is a learned method worth its end-to-end cost; can redundant components retire safely? | Later |
@@ -43,6 +43,10 @@ Steps with independent input work can proceed together. Scientific promotion and
 At each join, check upstream inputs, downstream consumers, adverse evidence, and stop/reopen rules. A failing spot check reopens only dependent work; it does not authorize changes to scientific truth. Clarity, confidence coverage and creative exploration remain separate observations. The 60/20/20 preview allocation is a policy, not a measured quality score.
 
 ## Implementation and evidence references
+
+The first bottleneck run followed the green foundation checks. OI-046 remains open after two surface-code simulations revealed conflicting interpretations of the same platform rule. [Run and reopening condition](V9_OI046_BOTTLENECK.md)
+
+The [blinded pilot](V9_G4_PILOT.md) passed for rule 1.0. The canonical physics prompt change awaits human review. The [first proposed Goal 2 batch](V9_GOAL2_QUESTION.md) examines the 77 MW electrical-load assumption that can change a design's breakeven conclusion.
 
 - [Whole-system architecture](V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md)
 - [Operational execution plan](V9_OPERATIONAL_DISCOVERY_EXECUTION_PLAN.md) and [pilot result](V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md)
@@ -53,6 +57,8 @@ At each join, check upstream inputs, downstream consumers, adverse evidence, and
 The source-leads file is a staging inventory, not a second evidence ledger. The two historically named V9_13 documents have distinct roles; the canonical index uses their descriptive names instead of treating the number as a release.
 
 ## Manual Observatory preview
+
+Three independent upstreams are registered. For PoliSim, use the [manual first-read procedure](V9_POLISIM_FIRST_READ.md#repeat-the-manual-read) to verify the paper feed, policy and source directories at one upstream revision.
 
 Use a locally obtained, immutable catalogue file from the registered source and its resolved commit. This preview does not perform or verify network retrieval. Preserve the exact source bytes and commit/blob binding separately.
 
@@ -109,3 +115,7 @@ Historical finite pilot: all policies retained two synthetic targets; exhaustive
 5. R6/V9.3 send bounded requests for bottleneck breakers, discriminating evidence, surprises, counterexamples, alternative methods and pillar challenges. Upstreams choose their own search approach. V9.4–V9.6 compare reusable operators, reconstruction and representation experiments; simplify by ablation. Integrate Read/Discovery on these same contracts.
 
 No production deployment, scheduler change, scientific admission or fresh benchmark is claimed by this consolidation change.
+
+## Foundation development run from PR #31
+
+The [intake handoff](FOUNDATION_INTAKE_HANDOFF.md) records the W23 decision, historical regression, 15-case fresh replay, nine method assessments and two additional mathematical families. The [W23 receipt](data/V9_W23_CHECKED_DECISION.json) can be regenerated from the authenticated catalog and versioned primary paper. The stable publication and scheduled-reader decisions remain separate from this development run.

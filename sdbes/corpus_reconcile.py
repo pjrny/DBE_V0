@@ -204,7 +204,7 @@ def _read_rows(data: bytes, limits: ReconcileLimits) -> tuple[list[dict[str, str
         raise ValueError(f"Invalid UTF-8 CSV: {exc}") from exc
 
 
-def _catalog_records(data: bytes, limits: ReconcileLimits) -> list[dict[str, Any]]:
+def _catalog_records(data: bytes, limits: ReconcileLimits, *, records_array: bool = False) -> list[dict[str, Any]]:
     def reject_constant(value: str) -> None:
         raise ValueError(f"Nonfinite JSON constant: {value}")
 
@@ -218,12 +218,18 @@ def _catalog_records(data: bytes, limits: ReconcileLimits) -> list[dict[str, Any
         catalog = json.loads(data.decode("utf-8-sig"), parse_constant=reject_constant, parse_float=finite_float)
     except (ValueError, UnicodeError, RecursionError) as exc:
         raise ValueError("Invalid UTF-8 catalog JSON") from exc
-    if not isinstance(catalog, dict) or not isinstance(catalog.get("papers"), list):
-        raise ValueError("Catalog must be an object with a papers list")
-    if len(catalog["papers"]) > limits.max_catalog_records:
+    if records_array:
+        if not isinstance(catalog, list):
+            raise ValueError("Catalog must be a top-level list of records")
+        papers = catalog
+    else:
+        if not isinstance(catalog, dict) or not isinstance(catalog.get("papers"), list):
+            raise ValueError("Catalog must be an object with a papers list")
+        papers = catalog["papers"]
+    if len(papers) > limits.max_catalog_records:
         raise ValueError("Catalog exceeds record limit")
     records = []
-    for index, paper in enumerate(catalog["papers"], 1):
+    for index, paper in enumerate(papers, 1):
         if not isinstance(paper, dict):
             raise ValueError(f"Catalog record {index} must be an object")
         _checked_string(paper.get("id"), f"Catalog record {index} id", limits, empty=False)
@@ -283,12 +289,13 @@ def _catalog_records(data: bytes, limits: ReconcileLimits) -> list[dict[str, Any
     return records
 
 
-def inspect_catalog_bytes(data: bytes, limits: ReconcileLimits | None = None) -> list[dict[str, Any]]:
+def inspect_catalog_bytes(data: bytes, limits: ReconcileLimits | None = None, *,
+                          records_array: bool = False) -> list[dict[str, Any]]:
     """Shared bounded metadata parser; associations are not verified identity or evidence."""
     limits = limits or ReconcileLimits()
     if not isinstance(data, bytes) or len(data) > limits.max_catalog_bytes:
         raise ValueError("Catalog bytes exceed limit or are not bytes")
-    return _catalog_records(data, limits)
+    return _catalog_records(data, limits, records_array=records_array)
 
 
 def _version_result(hints: dict[str, Any], record: dict[str, Any]) -> tuple[str, dict[str, Any]]:

@@ -1,0 +1,206 @@
+{
+  "schema": "SDBES.V9.ReconstructionReceipt.1",
+  "exposure": "SYNTHETIC_DEVELOPMENT",
+  "python": "3.12.14",
+  "platform": "Windows",
+  "result": {
+    "state": "COMPLETE",
+    "tip": "75be69c0b606e8f75f09a5739da938b46c6379610613d5c8ff2470c63732406e",
+    "source_sha256": "92a2828d32ce873bfa9005895e5023e38c636d1cebfffe3c250ce2e6a01c0187",
+    "checker_sha256": "f78a5b2b16d8eb24441f05f4b82bb82820589f93a9761f0aee5646c2f340a288",
+    "runner_sha256": "12a3b159165a6ef24482eabc90fcf2ac30763e8efffc55205302d9428fe44e70",
+    "case_count": 80,
+    "mode_counts": {
+      "incremental": {
+        "calls": 19,
+        "cache_hits": 21,
+        "rejected_checks": 8
+      },
+      "full": {
+        "calls": 40,
+        "cache_hits": 0,
+        "rejected_checks": 18
+      }
+    },
+    "verified_revision_parity": {
+      "baseline": {
+        "families": {
+          "line_projection": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "fit-coefficient",
+              "fit-vector"
+            ]
+          },
+          "minimum_subset": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "search-alternative",
+              "search-first"
+            ]
+          }
+        },
+        "joint": "VERIFIED"
+      },
+      "new-observation": {
+        "families": {
+          "line_projection": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "fit-alternative"
+            ]
+          },
+          "minimum_subset": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "search-alternative",
+              "search-first"
+            ]
+          }
+        },
+        "joint": "VERIFIED"
+      },
+      "withdrawn-target": {
+        "families": {
+          "line_projection": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "fit-alternative"
+            ]
+          },
+          "minimum_subset": {
+            "status": "UNRESOLVED",
+            "verified_routes": []
+          }
+        },
+        "joint": "UNRESOLVED"
+      },
+      "revised-weights": {
+        "families": {
+          "line_projection": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "fit-alternative"
+            ]
+          },
+          "minimum_subset": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "search-alternative"
+            ]
+          }
+        },
+        "joint": "VERIFIED"
+      },
+      "restore-baseline": {
+        "families": {
+          "line_projection": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "fit-coefficient",
+              "fit-vector"
+            ]
+          },
+          "minimum_subset": {
+            "status": "VERIFIED",
+            "verified_routes": [
+              "search-alternative",
+              "search-first"
+            ]
+          }
+        },
+        "joint": "VERIFIED"
+      }
+    }
+  },
+  "slices": [
+    {
+      "check_budget": 3,
+      "wall_budget_s": 30,
+      "state": "CHECK_BUDGET_EXHAUSTED",
+      "finished": 3,
+      "cumulative_checker_calls": 3,
+      "resources": {
+        "wall_seconds": 0.03673679998610169,
+        "process_cpu_seconds": 0.03125,
+        "source_checker_and_payload_bytes_read": 21331,
+        "source_and_receipt_payload_bytes_written": 2169,
+        "sqlite_database_bytes_retained": 12288,
+        "sqlite_main_file_limit_bytes": 2097152,
+        "queue_length_at_entry": 80,
+        "receipt_rows_restored": 0
+      }
+    },
+    {
+      "check_budget": 20,
+      "wall_budget_s": 30,
+      "state": "CHECK_BUDGET_EXHAUSTED",
+      "finished": 20,
+      "cumulative_checker_calls": 20,
+      "resources": {
+        "wall_seconds": 0.03573309996863827,
+        "process_cpu_seconds": 0.015625,
+        "source_checker_and_payload_bytes_read": 23500,
+        "source_and_receipt_payload_bytes_written": 4085,
+        "sqlite_database_bytes_retained": 20480,
+        "sqlite_main_file_limit_bytes": 2097152,
+        "queue_length_at_entry": 77,
+        "receipt_rows_restored": 3
+      }
+    },
+    {
+      "check_budget": 1024,
+      "wall_budget_s": 30,
+      "state": "COMPLETE",
+      "finished": 80,
+      "cumulative_checker_calls": 59,
+      "resources": {
+        "wall_seconds": 0.06238109996775165,
+        "process_cpu_seconds": 0.03125,
+        "source_checker_and_payload_bytes_read": 27585,
+        "source_and_receipt_payload_bytes_written": 14612,
+        "sqlite_database_bytes_retained": 40960,
+        "sqlite_main_file_limit_bytes": 2097152,
+        "queue_length_at_entry": 60,
+        "receipt_rows_restored": 20
+      }
+    },
+    {
+      "check_budget": 1024,
+      "wall_budget_s": 30,
+      "state": "COMPLETE",
+      "finished": 80,
+      "cumulative_checker_calls": 59,
+      "resources": {
+        "wall_seconds": 0.030505200033076108,
+        "process_cpu_seconds": 0.03125,
+        "source_checker_and_payload_bytes_read": 42197,
+        "source_and_receipt_payload_bytes_written": 0,
+        "sqlite_database_bytes_retained": 40960,
+        "sqlite_main_file_limit_bytes": 2097152,
+        "queue_length_at_entry": 0,
+        "receipt_rows_restored": 80
+      }
+    }
+  ],
+  "campaign_cost": {
+    "wall_seconds": 0.9475585000473075,
+    "process_cpu_seconds": 0.25,
+    "peak_python_allocation_bytes": 181412,
+    "source_checker_and_payload_bytes_read": 114613,
+    "source_and_receipt_payload_bytes_written": 20866,
+    "peak_retained_database_bytes": 40960,
+    "maximum_queue_length": 80,
+    "runtime_generated_candidates": 0,
+    "runtime_network_requests": 0,
+    "runtime_api_cost_usd": 0,
+    "runtime_owner_review_seconds": 0,
+    "runtime_owner_review_budget_seconds": 0,
+    "os_process_io_and_memory": {
+      "read_transfer_bytes": 159576,
+      "write_transfer_bytes": 125056,
+      "lifetime_peak_resident_bytes": 29642752
+    }
+  },
+  "measurement_scope": "Single-process automated development replay, including restore and parity checks. Logical I/O counts fixture, checker and certificate payloads. OS counters on Windows/Linux count process I/O transfers (including journal traffic) and lifetime peak resident memory. Physical disk writes, report export and pre-run fixture design/review are outside these measures. A transaction interrupted before commit must be repeated; a crashed process cannot report its elapsed cost."
+}

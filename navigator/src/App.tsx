@@ -10,6 +10,9 @@ import { KnowledgeUniverse } from "./components/KnowledgeUniverse";
 import { DiscoveryWorkbench } from "./components/DiscoveryWorkbench";
 import { Icon } from "./icons";
 import { useNavigatorState } from "./useNavigatorState";
+import w23 from "../../docs/SDBES/data/V9_W23_CHECKED_DECISION.json";
+
+const w23ReceiptUrl = "data:application/json;charset=utf-8," + encodeURIComponent(JSON.stringify(w23, null, 2));
 
 export function App() {
   const state = useNavigatorState();
@@ -77,6 +80,13 @@ export function App() {
       <button aria-pressed={surface === "discovery"} onClick={() => changeSurface("discovery")}>Discovery workbench · V9 pilot</button>
       <span className="v8-switch-note">6 domains · 90 discovery concepts · evidence first</span>
     </div>
+    {surface !== "universe" && <details className="checked-receipt">
+      <summary>W23 · Checked circuit preparation</summary>
+      <p>{w23.assessment.verified_claim} Retained for method development. Larger circuits and fault enumeration remain author-reported. Hardware applicability is open.</p>
+      <p>Authentic Human lists W23 as {w23.admission.upstream_status}. This check uses arXiv v{w23.admission.primary_version}.</p>
+      <a href={`${w23.admission.primary_url}#${w23.assessment.locators[0]}`}>Primary circuit listing</a>
+      {" · "}<a href={w23ReceiptUrl} download="V9_W23_CHECKED_DECISION.json">Download checked decision</a>
+    </details>}
     {surface !== "discovery" && (state.query || filterCount > 0) && <div className="filter-caution"><Icon name="info"/><span>Current filters may hide relevant challenging or null records. Clear filters before interpreting the evidence set.</span><button onClick={() => { state.setQuery(""); state.setDomain("ALL"); state.setClassCode("ALL"); }}>Clear filters</button></div>}
     {surface === "discovery" ? <DiscoveryWorkbench/> : <><main className={`workspace ${surface === "universe" ? "v8-layout" : ""}`}>
       <div className={`filter-drawer ${filtersOpen ? "open" : ""}`}><Filters domain={state.domain} classCode={state.classCode} onDomain={state.setDomain} onClass={state.setClassCode} onClose={() => setFiltersOpen(false)}/></div>

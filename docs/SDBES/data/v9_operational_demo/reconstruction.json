@@ -1,0 +1,21 @@
+{
+  "schema": "SDBES.V9.Reconstruction.1",
+  "exposure": "SYNTHETIC_DEVELOPMENT",
+  "routes": [
+    {"id": "fit-coefficient", "family": "line_projection", "domain": "rational_euclidean", "witness": {"coefficient": [2, 1]}},
+    {"id": "fit-vector", "family": "line_projection", "domain": "rational_euclidean", "witness": {"vector": [2, 2]}},
+    {"id": "fit-alternative", "family": "line_projection", "domain": "rational_euclidean", "witness": {"coefficient": [3, 1]}},
+    {"id": "fit-off-axis", "family": "line_projection", "domain": "rational_euclidean", "witness": {"vector": [1, 2]}},
+    {"id": "fit-other-domain", "family": "line_projection", "domain": "modular", "witness": {"vector": [2, 2]}},
+    {"id": "search-first", "family": "minimum_subset", "domain": "finite_integer", "witness": {"indices": [2]}},
+    {"id": "search-alternative", "family": "minimum_subset", "domain": "finite_integer", "witness": {"indices": [3]}},
+    {"id": "search-nonminimal", "family": "minimum_subset", "domain": "finite_integer", "witness": {"indices": [0, 1]}}
+  ],
+  "revisions": [
+    {"id": "baseline", "set": {"axis": [1, 1], "point": [3, 1], "weights": [2, 3, 5, 5], "target": 5}},
+    {"id": "new-observation", "set": {"point": [5, 1]}},
+    {"id": "withdrawn-target", "set": {"target": null}},
+    {"id": "revised-weights", "set": {"target": 5, "weights": [2, 3, 6, 5]}},
+    {"id": "restore-baseline", "set": {"point": [3, 1], "weights": [2, 3, 5, 5]}}
+  ]
+}

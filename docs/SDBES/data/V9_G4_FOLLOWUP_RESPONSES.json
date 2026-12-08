@@ -1,0 +1,46 @@
+{
+  "schema": "SDBES.G4.PrimaryDetailFollowupReviews.1",
+  "rule": "G4-E-QEC 1.0",
+  "mapping": {
+    "F17": "C03",
+    "F42": "C01"
+  },
+  "readers": {
+    "C": [
+      {
+        "id": "F17",
+        "g4": "match",
+        "evidence": "simulation",
+        "endpoint": "other",
+        "hardware_scaling": "no",
+        "reason": "The decoders process identical simulated rotated-surface-code shots at distances 3, 5 and 7. The endpoint is failure probability per complete shot. Exposure varies with distance because each shot lasts d rounds. The roughly one-quarter reduction at distance 5 compares decoders at one distance."
+      },
+      {
+        "id": "F42",
+        "g4": "match",
+        "evidence": "analysis",
+        "endpoint": "other",
+        "hardware_scaling": "no",
+        "reason": "The design decodes surface-code syndromes. Its distance-19 throughput is an estimate derived from routed FPGA timing and cycles per round. The focal result supplies neither an on-board timing measurement nor a physical-qubit memory comparison across distances."
+      }
+    ],
+    "D": [
+      {
+        "id": "F17",
+        "g4": "match",
+        "evidence": "simulation",
+        "endpoint": "other",
+        "hardware_scaling": "no",
+        "reason": "The decoders process simulated rotated surface-code syndromes at distances 3, 5 and 7. The endpoint is logical failure probability per shot over d rounds, so exposure changes with distance. The reduction near distance 5 compares decoders on identical shots."
+      },
+      {
+        "id": "F42",
+        "g4": "match",
+        "evidence": "analysis",
+        "endpoint": "other",
+        "hardware_scaling": "no",
+        "reason": "The design decodes surface-code syndromes. Routed timing and cycles per round yield a throughput estimate at distance 19. The focal result supplies neither on-board timing measurements nor a quantum-device logical-memory comparison."
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema": "SDBES.G4.BlindPilotResult.1",
+  "rule": "G4-E-QEC 1.0",
+  "status": "pass",
+  "freeze_commits": {
+    "rule_and_protocol": "76259a66b9c4ba1c5a3789cf443854d63a8f4954",
+    "packet_and_key": "bb3eda01dec528edbf40953a7dc8cf80b367388c",
+    "both_reader_responses": "56e5b6fb85fd542a95dd4289e302ee0177e8fac3"
+  },
+  "frozen_inputs_sha256_lf": {
+    "research/rules/G4-E-QEC-1.0.md": "2bb639ef1c6c174322e6075760b0b699fe46f95e39f9aee4238ce9bc62ca4d86",
+    "docs/SDBES/V9_G4_BLIND_PROTOCOL.md": "7cd64655b30258b3e3d79b56a852f642332c92ecd5baec2f80bb8e36dc739f1e",
+    "docs/SDBES/data/V9_G4_BLIND_PACKET.json": "8aca922a5b71ca2eb24738a9acbd13fdd86b6cde77e8dfc4c7460ba03111e615",
+    "docs/SDBES/data/V9_G4_SAMPLE_KEY.json": "ab151a300990ccd504bf66b25e0985a08fdced9407a13bfb231fe4a73ff37427",
+    "docs/SDBES/data/V9_G4_READER_A.json": "be27be8710860ffa0c8dcb62ed64f3cd306be155b4451f7ed50fc2a4e3522cdb",
+    "docs/SDBES/data/V9_G4_READER_B.json": "c4ceb12946001477507633ea12044391715344f771314f006f4485bba851e96d"
+  },
+  "case_count": 10,
+  "historical_cards_in_sample": 9,
+  "matched_on_all_four_fields": 8,
+  "agreement": {
+    "g4": {
+      "matched": 10,
+      "total": 10,
+      "required_percent": 100,
+      "meets_threshold": true,
+      "reader_counts": {
+        "A": {
+          "match": 6,
+          "no_match": 2,
+          "undetermined": 2
+        },
+        "B": {
+          "match": 6,
+          "no_match": 2,
+          "undetermined": 2
+        }
+      },
+      "never_selected": [],
+      "never_selected_by_both_on_same_case": []
+    },
+    "hardware_scaling": {
+      "matched": 10,
+      "total": 10,
+      "required_percent": 100,
+      "meets_threshold": true,
+      "reader_counts": {
+        "A": {
+          "yes": 2,
+          "no": 8,
+          "unresolved": 0
+        },
+        "B": {
+          "yes": 2,
+          "no": 8,
+          "unresolved": 0
+        }
+      },
+      "never_selected": [
+        "unresolved"
+      ],
+      "never_selected_by_both_on_same_case": [
+        "unresolved"
+      ]
+    },
+    "evidence": {
+      "matched": 9,
+      "total": 10,
+      "required_percent": 80,
+      "meets_threshold": true,
+      "reader_counts": {
+        "A": {
+          "analysis": 1,
+          "simulation": 1,
+          "classical_device": 1,
+          "quantum_device": 7,
+          "unspecified": 0
+        },
+        "B": {
+          "analysis": 1,
+          "simulation": 1,
+          "classical_device": 0,
+          "quantum_device": 7,
+          "unspecified": 1
+        }
+      },
+      "never_selected": [],
+      "never_selected_by_both_on_same_case": [
+        "classical_device",
+        "unspecified"
+      ]
+    },
+    "endpoint": {
+      "matched": 9,
+      "total": 10,
+      "required_percent": 80,
+      "meets_threshold": true,
+      "reader_counts": {
+        "A": {
+          "memory": 4,
+          "other": 5,
+          "unspecified": 1
+        },
+        "B": {
+          "memory": 4,
+          "other": 6,
+          "unspecified": 0
+        }
+      },
+      "never_selected": [],
+      "never_selected_by_both_on_same_case": [
+        "unspecified"
+      ]
+    }
+  },
+  "disagreements": [
+    {
+      "case_id": "C01",
+      "field": "evidence",
+      "A": "classical_device",
+      "B": "unspecified"
+    },
+    {
+      "case_id": "C03",
+      "field": "endpoint",
+      "A": "unspecified",
+      "B": "other"
+    }
+  ],
+  "hardware_controls": [
+    {
+      "case_id": "C02",
+      "expected": "no",
+      "observed": {
+        "A": "no",
+        "B": "no"
+      },
+      "both_correct": true
+    },
+    {
+      "case_id": "C03",
+      "expected": "no",
+      "observed": {
+        "A": "no",
+        "B": "no"
+      },
+      "both_correct": true
+    },
+    {
+      "case_id": "C05",
+      "expected": "yes",
+      "observed": {
+        "A": "yes",
+        "B": "yes"
+      },
+      "both_correct": true
+    },
+    {
+      "case_id": "C08",
+      "expected": "yes",
+      "observed": {
+        "A": "yes",
+        "B": "yes"
+      },
+      "both_correct": true
+    },
+    {
+      "case_id": "C10",
+      "expected": "no",
+      "observed": {
+        "A": "no",
+        "B": "no"
+      },
+      "both_correct": true
+    }
+  ],
+  "hardware_prerequisite_flags": [],
+  "coverage_limits": [
+    "The two positive controls showed improved device memory at larger distance. Flat, adverse and mixed device/simulation scaling comparisons remain untested.",
+    "The pilot used anonymized focal arms on a purposive development sample. Agreement is not a population error rate or a held-out test of human reliability."
+  ],
+  "decision": "Eligible for human review of prospective use.",
+  "historical_grades": "No regrade is authorized. Review the primary source and obtain authorization before changing a historical card."
+}

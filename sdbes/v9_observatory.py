@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter, defaultdict
+import csv
 import hashlib
+import io
 import json
 from pathlib import Path
 import re
@@ -34,6 +36,40 @@ def _row_hash(row: dict[str, Any]) -> str:
                             allow_nan=False, separators=(",", ":")).encode("utf-8"))
 
 
+def _inspect(data: bytes, source_id: str, limits: ReconcileLimits | None):
+    if source_id == "polisim":
+        records = inspect_catalog_bytes(data, limits, records_array=True)
+        for item in records:
+            row = item["paper"]
+            if (row.get("evidenceClass") != "discovery"
+                    or not isinstance(row.get("title"), str) or not row["title"].strip()
+                    or not isinstance(row.get("status"), str) or not row["status"].strip()):
+                raise ValueError("PoliSim discovery record requires a title, status and discovery evidence class")
+            if row.get("qualityTier") not in (None, "A", "B", "C", "D", "U"):
+                raise ValueError("Invalid PoliSim quality tier")
+        return records
+    if source_id != "authentic-human":
+        return inspect_catalog_bytes(data, limits)
+    limits = limits or ReconcileLimits()
+    if len(data) > limits.max_catalog_bytes:
+        raise ValueError("Observatory TSV exceeds byte limit")
+    stream = io.StringIO(data.decode("utf-8-sig"), newline="")
+    reader = csv.DictReader(stream, delimiter="\t", strict=True)
+    columns = reader.fieldnames or []
+    if len(set(columns)) != len(columns) or not {"id", "title", "url", "status"} <= set(columns):
+        raise ValueError("Invalid Authentic Human TSV columns")
+    rows = []
+    for row in reader:
+        if None in row or any(v is None or len(v) > limits.max_field_chars for v in row.values()):
+            raise ValueError("Incomplete or oversize Authentic Human record")
+        if len(rows) >= limits.max_catalog_records:
+            raise ValueError("Authentic Human record cap exceeded")
+        rows.append(row)
+    # Delegate identifier and version handling to the existing corpus parser.
+    normalized = json.dumps({"papers": rows}, ensure_ascii=False).encode("utf-8")
+    return inspect_catalog_bytes(normalized, limits)
+
+
 def observe(data: bytes, source_id: str, pinned_commit: str,
             limits: ReconcileLimits | None = None) -> dict[str, Any]:
     """Inventory a complete supplied snapshot or raise without a checkpoint."""
@@ -41,7 +77,7 @@ def observe(data: bytes, source_id: str, pinned_commit: str,
         raise ValueError("Invalid registered source ID")
     if not isinstance(pinned_commit, str) or not _SHA.fullmatch(pinned_commit):
         raise ValueError("A pinned 40-character commit is required")
-    parsed = inspect_catalog_bytes(data, limits)
+    parsed = _inspect(data, source_id, limits)
     counts = Counter(item["paper"]["id"] for item in parsed)
     if any(n != 1 for n in counts.values()):
         raise ValueError("Duplicate source-local record IDs: inspect snapshot before staging")
@@ -64,6 +100,9 @@ def observe(data: bytes, source_id: str, pinned_commit: str,
             "has_legacy_binding": isinstance(legacy, list) and bool(legacy),
             "upstream_record": row,
         }
+        if source_id == "polisim":
+            # PoliSim displays U for rows without a tier; retain the original row separately.
+            records[key]["upstream_quality_tier"] = row.get("qualityTier") or "U"
     return {
         "schema": SCHEMA,
         "source_id": source_id,
@@ -130,6 +169,8 @@ def delta(current: dict[str, Any], previous: dict[str, Any] | None = None) -> di
             "scientific_promotion": False,
             "upstream_record": item["upstream_record"],
         })
+        if current["source_id"] == "polisim":
+            candidates[-1]["upstream_quality_tier"] = item["upstream_record"].get("qualityTier") or "U"
     return {
         "schema": DELTA_SCHEMA,
         "source_id": current["source_id"],
