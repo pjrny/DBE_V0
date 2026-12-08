@@ -8,6 +8,10 @@ Add Left to Solve's physics catalogue as an independent, read-only source lead. 
 
 This is an extension of [the V9 foundations roadmap](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md), not a new pillar, evidence ledger, version sequence, mathematical claim or production service. Do not change the independent physics Observatory or activate the daily scheduler. The current catalogue parser expects a DBE paper catalogue, not these upstream formats.
 
+## Research priority: foundational amplifiers, not problem completion
+
+Open problems serve as investigative probes. The primary objective is to discover and verify reusable mathematical structures, methods, invariants, proof techniques, bounds and computational instruments that amplify DBE capabilities or expose a previously unrecognized route. A checked partial result, failure regime or transferable method can be more valuable than a complete solution. The original problem's resolution is optional and separately assessed. Allocate bounded work by explicit target bottleneck, mechanism, transfer test, independent check, cost and downstream decision relevance, not difficulty or number of solved problems. See the [open research and amplifier library](research/README.md) and [machine-readable catalogue](research/catalog.json).
+
 ## Source leads
 
 Machine-readable staging: [V9_LEFT_TO_SOLVE_SOURCE_LEADS.json](data/V9_LEFT_TO_SOLVE_SOURCE_LEADS.json).
@@ -47,7 +51,7 @@ Example hypothesis: proof and control structures from nonlinear dynamics might b
 - V9.3: use decision-relevant gaps and bounded transfer tests to investigate emergent focus areas.
 - V9.5/V9.6: compare experimental graph/tensor representations against the simpler baseline; retain only mechanisms that justify their cost.
 
-Initial campaign proposal: review the Chirikov-map, Lieb–Oxford, SK spin-glass, quantum Golay and square-lattice Heisenberg targets, then trace reusable structures into other domains; do not presume priority, causality or successful solution. The first review is bounded to these examples; mathematics as a whole is a source of leads, not a mandate to import or solve the entire corpus.
+Initial campaign proposal: use the Chirikov-map, Lieb–Oxford, SK spin-glass, quantum Golay and square-lattice Heisenberg targets as bounded probes of reusable structures, starting with prior attempts and partial results. Investigate verified transfer before choosing whether a full solution merits resources; do not presume priority, causality or successful solution. The first review is bounded to these examples; mathematics as a whole is a source of leads, not a mandate to import or solve the entire corpus.
 
 ## Non-goals and current state
 
