@@ -239,3 +239,11 @@ td:last-child svg { width: 16px; color: var(--muted); }
 }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* Read is the lightweight default. Optional workspaces are loaded on selection. */
+.read-views { border-top: 0; }
+.read-views a { font-size: .82rem; text-decoration: underline; margin-left: auto; }
+.read-table-controls { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; padding: .65rem .8rem; font-size: .82rem; }
+.read-table-controls label { display: inline-flex; align-items: center; gap: .4rem; }
+.read-table-controls select { max-width: 100%; font: inherit; }
+.read-table-controls [role="note"] { opacity: .8; }

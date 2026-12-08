@@ -31,6 +31,7 @@ function DiscoveryRunIndex() {
     <summary>Discovery runs and methodological lessons</summary>
     <section aria-label="Discovery run index">
       <p>Read-only index of prior investigations. Pinned receipts remain authoritative. Development records are not new scientific assessments or evidence of general discovery superiority.</p>
+      <p><a href="https://github.com/pjrny/DBE_V0/blob/sdbes/v9-discovery-run-index/docs/SDBES/research/README.md" target="_blank" rel="noreferrer">Research library and contribution pilot ↗</a> · Manual reviewed submissions only.</p>
       <label htmlFor="v9-run-search">Search discovery runs</label>
       <input id="v9-run-search" type="search" value={search} onChange={e => setSearch(e.target.value)} placeholder="Method, phase or lesson"/>
       <label htmlFor="v9-run-status">Run record status</label>
