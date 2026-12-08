@@ -58,6 +58,8 @@ The source-leads file is a staging inventory, not a second evidence ledger. The 
 
 ## Manual Observatory preview
 
+Three independent upstreams are registered. For PoliSim, use the [manual first-read procedure](V9_POLISIM_FIRST_READ.md#repeat-the-manual-read) to verify the paper feed, policy and source directories at one upstream revision.
+
 Use a locally obtained, immutable catalogue file from the registered source and its resolved commit. This preview does not perform or verify network retrieval. Preserve the exact source bytes and commit/blob binding separately.
 
 ```bash

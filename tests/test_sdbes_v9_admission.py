@@ -1,10 +1,13 @@
 import json
+import os
 import sqlite3
+import subprocess
 import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import unquote
 
 from sdbes import v9_admission as admission
 from sdbes.v9_observatory import restore_local, stage_local
@@ -22,6 +25,78 @@ def feed(suffix="", title="Example"):
 
 def primary(work=PAPER + "v2"):
     return f'<div id="watermark-tr">\narXiv:{work} [quant-ph]</div>'.encode()
+
+
+class CatalogFileTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        tmp = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(tmp.cleanup)
+        repo = Path(tmp.name)
+        def git(*args):
+            return subprocess.run(["git", "-C", str(repo), *args], check=True,
+                                  capture_output=True, text=True).stdout.strip()
+        git("init", "-b", "main", "--quiet")
+        git("config", "user.name", "Fixture")
+        git("config", "user.email", "fixture@example.com")
+        git("config", "commit.gpgsign", "false")
+        (repo / "auxiliary").mkdir()
+        (repo / "feed.json").write_bytes(b"old")
+        (repo / "auxiliary/gates #1.json").write_bytes(b"metadata")
+        git("add", ".")
+        git("commit", "--quiet", "-m", "first")
+        cls.first = git("rev-parse", "HEAD")
+        (repo / "feed.json").write_bytes(b"new")
+        git("commit", "--quiet", "-am", "second")
+        cls.second = git("rev-parse", "HEAD")
+        cls.feed_blob = git("rev-parse", "HEAD:feed.json")
+        cls.source = {"repository": "test/fixture", "branch": "main", "catalog_path": "feed.json"}
+        env = patch.dict(os.environ, {
+            "GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": f"url.{repo.as_uri()}.insteadOf",
+            "GIT_CONFIG_VALUE_0": "https://github.com/test/fixture.git", "GIT_ALLOW_PROTOCOL": "file",
+        })
+        env.start()
+        cls.addClassCleanup(env.stop)
+
+    def test_multi_blob_snapshot_required_optional_and_legacy_wrapper(self):
+        path = "auxiliary/gates #1.json"
+        data = {"feed.json": b"new", path: b"metadata"}
+        prefix = f"https://raw.githubusercontent.com/test/fixture/{self.second}/"
+        def fetch(url, limit):
+            self.assertTrue(url.startswith(prefix))
+            return data[unquote(url[len(prefix):])]
+        with patch.object(admission, "_fetch", side_effect=fetch) as reader:
+            got = admission.resolve_catalog_files(self.source, self.second, self.first, ["feed.json"], [path, "missing"])
+            self.assertEqual(got, {p: (raw, admission._git_blob(raw)) for p, raw in data.items()})
+            self.assertEqual(reader.call_count, 2)
+            self.assertTrue(any("%20%231" in call.args[0] for call in reader.call_args_list))
+            self.assertEqual(admission.resolve_catalog(self.source, self.second, None), got["feed.json"])
+
+    def test_incomplete_tree_missing_paths_and_untrusted_or_backward_pins(self):
+        cases = [
+            (self.second, None, ["missing"], [], ValueError),
+            (self.second, None, ["feed.json"], ["auxiliary"], ValueError),
+            (self.feed_blob, None, ["feed.json"], [], ValueError),
+            (self.first, self.second, ["feed.json"], [], subprocess.CalledProcessError),
+            (self.second, "--all", ["feed.json"], [], ValueError),
+            (self.second, None, ["../unexpected"], [], ValueError),
+            (self.second, None, ["C:/unexpected"], [], ValueError),
+            (self.second, None, ["feed.json"], ["feed.json"], ValueError),
+        ]
+        with patch.object(admission, "_fetch") as reader:
+            for pin, previous, required, optional, error in cases:
+                with self.subTest(pin=pin, required=required, optional=optional), self.assertRaises(error):
+                    admission.resolve_catalog_files(self.source, pin, previous, required, optional)
+            reader.assert_not_called()
+
+    def test_all_bytes_must_match_individual_blobs_and_collective_limit(self):
+        with patch.object(admission, "_fetch", return_value=b"forgery"), self.assertRaisesRegex(ValueError, "Git blob"):
+            admission.resolve_catalog(self.source, self.second, None)
+        def fetch(url, limit):
+            return b"new" if url.endswith("feed.json") else b"metadata"
+        with patch.object(admission, "CATALOG_LIMIT", 10), patch.object(admission, "_fetch", side_effect=fetch):
+            with self.assertRaisesRegex(ValueError, "byte budget"):
+                admission.resolve_catalog_files(self.source, self.second, None, ["feed.json", "auxiliary/gates #1.json"])
 
 
 class AdmissionTests(unittest.TestCase):

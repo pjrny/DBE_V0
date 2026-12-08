@@ -10,6 +10,7 @@ import re
 import sqlite3
 import subprocess
 import tempfile
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 from .v9_observatory import _hash, _row_hash, _SHA, observe, restore_local, stage_local
@@ -43,11 +44,24 @@ def _git_blob(data):
     return hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
 
 
-def resolve_catalog(source, pin, previous_pin):
-    if not _SHA.fullmatch(pin):
+def resolve_catalog_files(source, pin, previous_pin, required, optional=()):
+    """Get exact blobs from one official branch snapshot within a shared byte budget."""
+    if not isinstance(pin, str) or not _SHA.fullmatch(pin):
         raise ValueError("A full immutable Git commit is required")
+    if previous_pin is not None and (not isinstance(previous_pin, str) or not _SHA.fullmatch(previous_pin)):
+        raise ValueError("A full previous Git commit is required")
+    if isinstance(required, str) or isinstance(optional, str):
+        raise ValueError("Expected collections of catalog paths")
+    required = tuple(required)
+    paths = (*required, *optional)
+    for path in paths:
+        if (not isinstance(path, str) or "\\" in path or re.match(r"^[A-Za-z]:", path)
+                or any(part in ("", ".", "..") for part in path.split("/"))
+                or any(ord(c) < 32 or ord(c) == 127 for c in path)):
+            raise ValueError("Expected safe repository-relative catalog paths")
+    if not paths or len(set(paths)) != len(paths):
+        raise ValueError("A nonempty collection of distinct catalog paths is required")
     repo = source["repository"]
-    path = source["catalog_path"]
     with tempfile.TemporaryDirectory() as tmp:
         def git(*args):
             return subprocess.run(["git", "-C", tmp, *args], capture_output=True, check=True,
@@ -58,18 +72,43 @@ def resolve_catalog(source, pin, previous_pin):
         git("fetch", "--quiet", "--no-tags", "--filter=tree:0", "origin",
             f"refs/heads/{source['branch']}")
         # Validate membership in the official branch and monotone cursor history.
+        if git("cat-file", "-t", pin) != "commit":
+            raise ValueError("Catalog pin is not a Git commit object")
         git("merge-base", "--is-ancestor", pin, "FETCH_HEAD")
-        if previous_pin and previous_pin != pin:
+        if previous_pin is not None and previous_pin != pin:
+            if git("cat-file", "-t", previous_pin) != "commit":
+                raise ValueError("Previous catalog pin is not a Git commit object")
             git("merge-base", "--is-ancestor", previous_pin, pin)
-        entry = git("ls-tree", pin, "--", path)
-        match = re.fullmatch(r"100(?:644|755) blob ([0-9a-f]{40})\t" + re.escape(path), entry)
-        if not match:
-            raise ValueError("Pinned catalog is not a regular Git blob")
-        blob = match[1]
-    data = _fetch(f"https://raw.githubusercontent.com/{repo}/{pin}/{path}", CATALOG_LIMIT)
-    if _git_blob(data) != blob:
-        raise ValueError("Catalog bytes differ from the Git blob at the resolved commit")
-    return data, blob
+        entries = git("--literal-pathspecs", "ls-tree", "-z", pin, "--", *paths)
+        blobs = {}
+        for entry in entries.split("\0"):
+            if not entry:
+                continue
+            meta, _, path = entry.partition("\t")
+            match = re.fullmatch(r"100(?:644|755) blob ([0-9a-f]{40})", meta)
+            if not match or path not in paths or path in blobs:
+                raise ValueError(f"Pinned catalog entry is not a regular requested blob: {path}")
+            blobs[path] = match[1]
+        missing = sorted(set(required) - blobs.keys())
+        if missing:
+            raise ValueError(f"Required catalog paths missing at the pinned commit: {missing}")
+
+    files = {}
+    remaining = CATALOG_LIMIT
+    for path, blob in blobs.items():
+        data = _fetch(f"https://raw.githubusercontent.com/{repo}/{pin}/{quote(path)}", remaining)
+        if len(data) > remaining:
+            raise ValueError("Catalog files exceed the shared byte budget")
+        if _git_blob(data) != blob:
+            raise ValueError(f"Catalog bytes differ from the Git blob at the resolved commit: {path}")
+        files[path] = (data, blob)
+        remaining -= len(data)
+    return files
+
+
+def resolve_catalog(source, pin, previous_pin):
+    path = source["catalog_path"]
+    return resolve_catalog_files(source, pin, previous_pin, [path])[path]
 
 
 def _tables(db):

@@ -23,6 +23,32 @@
       "role": "independent_upstream",
       "enabled_for_manual_preview": true,
       "automatic_read_enabled": false
+    },
+    {
+      "id": "polisim",
+      "repository": "pjrny/PoliSim-DBE-Game",
+      "branch": "main",
+      "catalog_path": "game/observatory/data/discovered_online.json",
+      "human_url": "https://github.com/pjrny/PoliSim-DBE-Game/tree/main/game/observatory",
+      "adapter": "polisim_discoveries",
+      "role": "independent_upstream",
+      "enabled_for_manual_preview": true,
+      "automatic_read_enabled": false,
+      "companion_paths": {
+        "quality_gates": "game/observatory/data/quality_gates.json",
+        "official_datasets": "game/observatory/data/official_datasets.json",
+        "repositories": "game/observatory/data/repositories.json",
+        "collector_state": "game/observatory/data/discovery_state.json",
+        "rejected_matches": "game/observatory/data/rejected_matches.json",
+        "historical_coverage": "game/observatory/data/historical_decision_coverage.json",
+        "research_program": "game/observatory/data/research_program.json",
+        "taxonomy": "game/observatory/data/taxonomy.json"
+      },
+      "additional_catalog_paths": [
+        "game/observatory/data/foundations.json",
+        "game/observatory/data/discovery_scholar.json",
+        "game/observatory/data/foundation_registry_snapshot.json"
+      ]
     }
   ],
   "central_weekly_scan": "DBE Discovery Scan",

@@ -37,6 +37,17 @@ def _row_hash(row: dict[str, Any]) -> str:
 
 
 def _inspect(data: bytes, source_id: str, limits: ReconcileLimits | None):
+    if source_id == "polisim":
+        records = inspect_catalog_bytes(data, limits, records_array=True)
+        for item in records:
+            row = item["paper"]
+            if (row.get("evidenceClass") != "discovery"
+                    or not isinstance(row.get("title"), str) or not row["title"].strip()
+                    or not isinstance(row.get("status"), str) or not row["status"].strip()):
+                raise ValueError("PoliSim discovery record requires a title, status and discovery evidence class")
+            if row.get("qualityTier") not in (None, "A", "B", "C", "D", "U"):
+                raise ValueError("Invalid PoliSim quality tier")
+        return records
     if source_id != "authentic-human":
         return inspect_catalog_bytes(data, limits)
     limits = limits or ReconcileLimits()
@@ -89,6 +100,9 @@ def observe(data: bytes, source_id: str, pinned_commit: str,
             "has_legacy_binding": isinstance(legacy, list) and bool(legacy),
             "upstream_record": row,
         }
+        if source_id == "polisim":
+            # PoliSim displays U for rows without a tier; retain the original row separately.
+            records[key]["upstream_quality_tier"] = row.get("qualityTier") or "U"
     return {
         "schema": SCHEMA,
         "source_id": source_id,
@@ -155,6 +169,8 @@ def delta(current: dict[str, Any], previous: dict[str, Any] | None = None) -> di
             "scientific_promotion": False,
             "upstream_record": item["upstream_record"],
         })
+        if current["source_id"] == "polisim":
+            candidates[-1]["upstream_quality_tier"] = item["upstream_record"].get("qualityTier") or "U"
     return {
         "schema": DELTA_SCHEMA,
         "source_id": current["source_id"],
