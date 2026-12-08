@@ -1,0 +1,56 @@
+{
+  "schema": "SDBES.G4.BlindPacket.1",
+  "unit": "One named focal result per record. Evaluate only the evidence stated for that result.",
+  "cases": [
+    {
+      "case_id": "C01",
+      "focal_arm": "Surface-code decoder throughput",
+      "evidence": "A streaming classical decoder is placed and routed for an FPGA. For the distance-19 surface-code configuration its reported throughput exceeds one syndrome round per microsecond. The quantum-side Z-memory records used for training and accuracy benchmarks come from simulated noisy circuits. The focal quantity is decoder processing time."
+    },
+    {
+      "case_id": "C02",
+      "focal_arm": "Memory lifetime of an oscillator encoding",
+      "evidence": "A superconducting resonator holds a finite-energy GKP state. A coupled circuit performs repeated, measurement-free corrections. The experiment compares the lifetime of the encoded state with and without the correction protocol and reports a factor of 1.59 in the improvement. The tested memory is a standalone bosonic oscillator code."
+    },
+    {
+      "case_id": "C03",
+      "focal_arm": "Logical failures of a circuit-level decoder",
+      "evidence": "Monte Carlo shots from noisy rotated surface-code circuits are decoded using a neural decoder and correlated minimum-weight matching. The authors compare the number of logical failures across distances three, five and seven at the tested physical error rates. The reported reduction around distance five is about one quarter relative to the matching decoder."
+    },
+    {
+      "case_id": "C04",
+      "focal_arm": "Cultivated state before transfer",
+      "evidence": "On a superconducting processor the focal stage prepares a T state in a seven-data-qubit distance-three Steane color code. Repeated projections and syndrome checks select accepted shots. Tomography estimates the preparation error among those shots and compares cultivation with injection alone at the same angle. The subsequent transfer into a larger surface-code patch occurs after this measurement."
+    },
+    {
+      "case_id": "C05",
+      "focal_arm": "Repeated memory rounds at different protected distances",
+      "evidence": "A superconducting processor runs rectangular rotated surface-code memories with the same optimized syndrome schedule. Holding the orthogonal distance at three, the protected distance increases from three to six. Logical Z-memory error per round falls from 0.53% to 0.24%, and X-memory error from 0.52% to 0.22%, under maximum-likelihood decoding. The patches occupy partly different qubits, and the distance advantage weakens in long runs."
+    },
+    {
+      "case_id": "C06",
+      "focal_arm": "Effect of excluding defective components on memory",
+      "evidence": "A superconducting processor runs a dynamic compass code derived from heavy-hex gauge measurements. The layout uses two- and four-body checks and changes its instantaneous stabilizers throughout a repeating schedule. In the full-device memory run the authors compare treatments of defective components, decoder calibration and leakage filtering. They report logical errors per round for these treatments on the device."
+    },
+    {
+      "case_id": "C07",
+      "focal_arm": "Proposed preparation on the output patch",
+      "evidence": "The authors derive a logical measurement circuit for merging and separating group surface-code patches along a shared boundary. In the focal construction several patches with different finite groups are used to produce a T state in an ordinary binary surface-code output patch. The result is an algebraic protocol for state preparation."
+    },
+    {
+      "case_id": "C08",
+      "focal_arm": "Logical error per repeated correction cycle",
+      "evidence": "A superconducting-qubit experiment compares one distance-five surface-code patch against an ensemble of distance-three patches over the same 25-cycle protocol. The larger patch averages 2.914% logical error per cycle and the smaller patches 3.028%, with reported uncertainties of 0.016 and 0.023 percentage points. The comparison is between those finite sizes and their average behavior."
+    },
+    {
+      "case_id": "C09",
+      "focal_arm": "Time-like stability as patch size changes",
+      "evidence": "A superconducting processor runs a surface-code stability experiment that detects temporal fault chains. Going from three-by-three to seven-by-seven patches yields a time-like block suppression factor of 1.47 with uncertainty 0.25. The focal result concerns the consistency of repeated measurement outcomes in the stability protocol."
+    },
+    {
+      "case_id": "C10",
+      "focal_arm": "State preservation with different pulse schedules",
+      "evidence": "The experiment applies competing dynamical-decoupling pulse sequences to a superconducting processor. Colors label groups of sites on its coupling graph to schedule the control pulses. The authors compare state preservation at the same protection time and examine how robust pulse design affects the result."
+    }
+  ]
+}

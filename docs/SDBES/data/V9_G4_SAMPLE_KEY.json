@@ -1,0 +1,290 @@
+{
+  "schema": "SDBES.G4.SampleKey.1",
+  "upstream_commit": "d012c0b6af180e72d7691c80250bd7070203d52d",
+  "upstream_index_url": "https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/reviews.json",
+  "sampling": "Purposive coverage sample. The curator inspected the titles of the 162 distinct E-QEC-only works, then read candidate primary sources. Nine works were chosen by their reported study design, code family and endpoint. One external device experiment adds a second positive control. No historical G4, action or grade field was used to choose the works or construct the packets. This is a development stress test and supports no population-level accuracy or error-rate estimate.",
+  "exclusions": "The seven papers exposed in the prior routing arms, the October matched pair, the November color-schedule comparison, the October processor benchmark and Authentic Human W23 were excluded. Each work contributes a single focal arm.",
+  "blinding": "Case order and IDs were manually assigned. The packet contains paraphrases and necessary design details. It omits source identity, authorship, catalog metadata, historical verdicts and expected directions. Source content can still be recognizable to a specialist. The reviewers are asked not to identify or search the sources.",
+  "version_policy": "A versioned primary source is selected for this test. Some presentations may have since changed. The index links identify historical works, not necessarily the exact source revision read then.",
+  "controls": "The curator fixed the expected hardware-endpoint decisions before reviewer assignment. Controls test interpretation of empirical memory error or lifetime versus code distance, and do not adjudicate a physics grade.",
+  "cases": [
+    {
+      "case_id": "C01",
+      "primary_id": "arXiv:2611.26447v1",
+      "title": "Scaling classical hardware for accurate real-time quantum error correction",
+      "primary_document_url": "https://arxiv.org/html/2611.26447v1",
+      "retrieved_bytes_sha256": "808d260049fbf964e5273c806f4927101285a1b1e252b3f90f09ab78695dcdf3",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2611.26447v1#Sx1",
+          "locator": "Results"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.26447v1#Sx5.SSx1",
+          "locator": "Training"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.26447v1#Sx5.SSx5",
+          "locator": "Evaluation"
+        }
+      ],
+      "evidence_basis": "The routed FPGA configurations provide the speed estimates. The training section identifies the memory and noise simulator, and the evaluation section defines the accuracy statistic.",
+      "sampling_stratum": "Classical decoder electronics and synthetic quantum syndromes.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2611.26447",
+        "card_id": "rev-2026-12-02-2611.26447",
+        "date": "2026-12-02",
+        "g4": "pass",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": null
+    },
+    {
+      "case_id": "C02",
+      "primary_id": "arXiv:2609.26880v1",
+      "title": "Bosonic Error Correction with Fluxonium",
+      "primary_document_url": "https://arxiv.org/html/2609.26880v1",
+      "retrieved_bytes_sha256": "170265cd4073e5ddae087b9b958641a725970aa2e046ec4cd91b129d18e59888",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2609.26880v1#S2",
+          "locator": "II Preparation of GKP Codewords"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.26880v1#S3",
+          "locator": "III Measurement-Free Quantum Error Correction"
+        }
+      ],
+      "evidence_basis": "The abstract reports the lifetime improvement. Sections II and III identify the physical encoding and the experimental correction protocol.",
+      "sampling_stratum": "Device memory with a different encoding.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2609.26880",
+        "card_id": "2026-09-27/2609.26880",
+        "date": "2026-09-27",
+        "g4": "fail",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": false
+    },
+    {
+      "case_id": "C03",
+      "primary_id": "arXiv:2610.01683v1",
+      "title": "A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model",
+      "primary_document_url": "https://arxiv.org/html/2610.01683v1",
+      "retrieved_bytes_sha256": "2093f300e516a95f14fbe897b009bb20a9db80cbc87d68d658412b28f13f8234",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2610.01683v1#S2.SS3",
+          "locator": "II.3 Noise models"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01683v1#S4.SS2",
+          "locator": "IV.2 Surface code under circuit-level noise"
+        }
+      ],
+      "evidence_basis": "Section IV.2 and Figure 1(b) compare the two decoders under modeled circuit noise. The input is a generated detection-error model.",
+      "sampling_stratum": "Simulated multi-distance decoder comparison.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2610.01683",
+        "card_id": "rev-2026-10-04-2610.01683",
+        "date": "2026-10-04",
+        "g4": "fail",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": false
+    },
+    {
+      "case_id": "C04",
+      "primary_id": "arXiv:2611.22035v1",
+      "title": "Magic state cultivation with lattice-surgery escape on superconducting hardware",
+      "primary_document_url": "https://arxiv.org/html/2611.22035v1",
+      "retrieved_bytes_sha256": "8d6c2fd517e1a583ce6a1ce41d3519df302d7f00e6079e752897feaa5cc340c9",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2611.22035v1#S2",
+          "locator": "II Magic state cultivation"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.22035v1#S3.SS1",
+          "locator": "III.1 Cultivated TT state"
+        }
+      ],
+      "evidence_basis": "Section II identifies the two encodings and separates the stages. Section III.1 reports the conditioned tomography endpoint before escape.",
+      "sampling_stratum": "Mixed-code device study with stage attribution and postselection.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2611.22035",
+        "card_id": "rev-2026-11-25-2611.22035",
+        "date": "2026-11-25",
+        "g4": "pass",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": null
+    },
+    {
+      "case_id": "C05",
+      "primary_id": "arXiv:2610.23840v1",
+      "title": "Demonstration of Logical Error Suppression in a Surface Code Memory on a Cloud-Accessible IBM Superconducting Processor",
+      "primary_document_url": "https://arxiv.org/html/2610.23840v1",
+      "retrieved_bytes_sha256": "5ea7d816406d85d6ed35cd9fe5179ba8ac1284aeb87d239f8548a3e99b936c6a",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2610.23840v1#Sx2.SS5",
+          "locator": ".5 Circuit optimization, scaling and post-selection"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.23840v1#Sx2.SS6",
+          "locator": ".6 Long-memory performance"
+        }
+      ],
+      "evidence_basis": "Figures 6 and 7, section .5 and the abstract give measured per-round error and interval estimates for the fixed-orthogonal-distance comparison. Section .6 identifies long-run limits.",
+      "sampling_stratum": "Device memory with distance scaling.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2610.23840",
+        "card_id": "rev-2026-10-20-2610.23840",
+        "date": "2026-10-20",
+        "g4": "pass",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": true
+    },
+    {
+      "case_id": "C06",
+      "primary_id": "arXiv:2610.11658v1",
+      "title": "Error-Corrected Memory and Logic on a Heavy-Hex Superconducting-Qubit Processor",
+      "primary_document_url": "https://arxiv.org/html/2610.11658v1",
+      "retrieved_bytes_sha256": "7a2bb59379dba82fcd11d436720ff29df6b1ab132d43868199197a8862850601",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2610.11658v1#S2.SS1",
+          "locator": "II.1 Dynamic Compass Code for a Heavy-Hex Qubit Array Excluding Defective Components"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.11658v1#S2.SS2",
+          "locator": "II.2 Memory Experiments"
+        }
+      ],
+      "evidence_basis": "Section II.1 describes the time-dependent gauge schedule and low-weight stabilizers. Section II.2 distinguishes the fixed full-device memory comparisons from other experiments in the paper.",
+      "sampling_stratum": "Dynamic-code family boundary and a fixed-layout comparison.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2610.11658",
+        "card_id": "rev-2026-10-09-2610.11658",
+        "date": "2026-10-09",
+        "g4": "fail",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": null
+    },
+    {
+      "case_id": "C07",
+      "primary_id": "arXiv:2610.27556v1",
+      "title": "Hybrid Lattice Surgery between Smooth Boundaries",
+      "primary_document_url": "https://arxiv.org/html/2610.27556v1",
+      "retrieved_bytes_sha256": "fd8e85ccce2acd6fbf7ebaa4c6afd0271a756077abf979f80437aac1200c0e6b",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2610.27556v1#S4.SS1",
+          "locator": "IV.1 Measurement Circuits and Tensor Network Representation"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.27556v1#S5.SS2",
+          "locator": "V.2 TT magic state and TT gate"
+        }
+      ],
+      "evidence_basis": "Section IV.1 derives the measurement circuit. Section V.2 specifies the encoding of the desired output and the joint protocol.",
+      "sampling_stratum": "Mixed-code design with an explicit destination.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2610.27556",
+        "card_id": "rev-2026-10-28-2610.27556",
+        "date": "2026-10-28",
+        "g4": "pass",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": null
+    },
+    {
+      "case_id": "C08",
+      "primary_id": "arXiv:2207.06431v1",
+      "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+      "primary_document_url": "https://arxiv.org/abs/2207.06431v1",
+      "retrieved_bytes_sha256": "1375c6788bc76528b420c323cc75622ed6c325a14a0d0f6c92130243f60e4939",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/abs/2207.06431v1",
+          "locator": "Primary abstract, comparison of distance-five with distance-three over 25 cycles."
+        }
+      ],
+      "evidence_basis": "The primary abstract gives both rates, uncertainties, size comparator and duration. The separate repetition-code experiment is outside the focal result.",
+      "sampling_stratum": "External device-memory calibration control.",
+      "frozen_eqec_only_card": null,
+      "expected_hardware_eligible_control": true
+    },
+    {
+      "case_id": "C09",
+      "primary_id": "arXiv:2611.21578v1",
+      "title": "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction",
+      "primary_document_url": "https://arxiv.org/html/2611.21578v1",
+      "retrieved_bytes_sha256": "6386d50ae177736ed88c05e89161301eeb010637ecaa365c1c5354bdba37560b",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2611.21578v1#S2",
+          "locator": "II Stability experiment regimes"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.21578v1#S3",
+          "locator": "III Behavior in the Pauli regime"
+        }
+      ],
+      "evidence_basis": "Sections II and III distinguish stability from ordinary memory and define the block suppression observable. The abstract reports the size range and fitted suppression.",
+      "sampling_stratum": "Measured size-dependent stability observable.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2611.21578",
+        "card_id": "rev-2026-11-25-2611.21578",
+        "date": "2026-11-25",
+        "g4": "pass",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": null
+    },
+    {
+      "case_id": "C10",
+      "primary_id": "arXiv:2609.30175v1",
+      "title": "Trading Circuit Depth for Pulse Sparsity in Chromatic Dynamical Decoupling",
+      "primary_document_url": "https://arxiv.org/html/2609.30175v1",
+      "retrieved_bytes_sha256": "886584d6aeb6fc96ad8b6ccb8e3585ef29043c6bde35fc4f1667e23658d6c0bb",
+      "primary_locators": [
+        {
+          "url": "https://arxiv.org/html/2609.30175v1#S2.SS1",
+          "locator": "II.1 Graph Coloring"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30175v1#S4.SS1",
+          "locator": "IV.1 Experimental Setup"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30175v1#S4.SS2",
+          "locator": "IV.2 State Preservation at C=3C=3"
+        }
+      ],
+      "evidence_basis": "Section II.1 defines hardware graph coloring. Section IV compares physical protection schedules and their pulse densities on the processor.",
+      "sampling_stratum": "Graph coloring and physical state preservation.",
+      "frozen_eqec_only_card": {
+        "catalog_work_id": "2609.30175",
+        "card_id": "2026-09-26/2609.30175",
+        "date": "2026-09-26",
+        "g4": "fail",
+        "action": "HOLD",
+        "score": "E-QEC C4 T3 D3 A3 stays"
+      },
+      "expected_hardware_eligible_control": false
+    }
+  ],
+  "packet_sha256": "8aca922a5b71ca2eb24738a9acbd13fdd86b6cde77e8dfc4c7460ba03111e615"
+}
