@@ -1,4 +1,4 @@
-name: Publish SDBES V8 Navigator to project Pages
+name: Publish stable SDBES Navigator to project Pages
 
 on:
   push:
@@ -15,13 +15,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish-v8:
+  publish-stable:
     runs-on: ubuntu-latest
     steps:
       - name: Check out scientific SDBES source
         uses: actions/checkout@v4
         with:
-          ref: SDBES
+          ref: bc671606e0a17813ece994c2a8fc39f0c9ad1abd
           path: sdbes-source
           persist-credentials: false
 
@@ -39,7 +39,7 @@ jobs:
           cache: npm
           cache-dependency-path: sdbes-source/navigator/package-lock.json
 
-      - name: Install, test, and build V8 for GitHub Pages path
+      - name: Install, test, and build pinned stable Navigator for GitHub Pages path
         working-directory: sdbes-source/navigator
         run: |
           npm ci
@@ -52,7 +52,9 @@ jobs:
           set -euo pipefail
           mkdir -p pages-source/navigator
           find pages-source/navigator -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+          test "$(git -C sdbes-source rev-parse HEAD)" = 'bc671606e0a17813ece994c2a8fc39f0c9ad1abd'
           cp -R sdbes-source/navigator/dist/. pages-source/navigator/
+          printf '%s\n' '{"schema":"SDBES.NavigatorRelease.1","source_commit":"bc671606e0a17813ece994c2a8fc39f0c9ad1abd","source_branch":"SDBES","scope":"supported framework and read-only discovery preview","discovery_records":10,"scientific_promotions":0}' > pages-source/navigator/release.json
           test -s pages-source/navigator/index.html
           grep -q '/DBE_V0/navigator/assets/' pages-source/navigator/index.html
           cd pages-source
@@ -60,6 +62,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add navigator
           if ! git diff --cached --quiet; then
-            git commit -m "Publish verified SDBES V8 static navigator"
+            git commit -m "Publish verified stable SDBES Navigator bc67160"
             git push origin HEAD:feature/research-grade-physics
           fi
