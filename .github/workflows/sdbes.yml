@@ -33,6 +33,8 @@ jobs:
         run: python tests/sdbes_v3_core_logic_checks.py
       - name: Verify foundation replay inventory and adverse controls
         run: python scripts/verify_foundation_replay.py
+      - name: Verify the frozen G4 blinded pilot
+        run: python scripts/verify_g4_blind_pilot.py
       - name: Replay OI-046 against the original physics reviews
         if: matrix.python-version == '3.12'
         run: |

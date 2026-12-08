@@ -46,6 +46,8 @@ At each join, check upstream inputs, downstream consumers, adverse evidence, and
 
 The first bottleneck run followed the green foundation checks. OI-046 remains open after two surface-code simulations revealed conflicting interpretations of the same platform rule. [Run and reopening condition](V9_OI046_BOTTLENECK.md)
 
+The [blinded pilot](V9_G4_PILOT.md) passed for rule 1.0. The canonical physics prompt change awaits human review. The [first proposed Goal 2 batch](V9_GOAL2_QUESTION.md) examines the 77 MW electrical-load assumption that can change a design's breakeven conclusion.
+
 - [Whole-system architecture](V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md)
 - [Operational execution plan](V9_OPERATIONAL_DISCOVERY_EXECUTION_PLAN.md) and [pilot result](V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md)
 - [Corpus reconciliation](V9_12_LOCAL_CORPUS_RECONCILIATION.md), [byte audit](V9_13_LOCAL_PDF_BYTE_AUDIT.md), [revision reviews](V9_14_ARXIV_REVISION_REVIEW.md), [direct conversion review](V9_15_DIRECT_CONVERSION_SOURCE_REVIEW.md), [intake checklist](V9_16_EXECUTION_CHECKLIST.md)

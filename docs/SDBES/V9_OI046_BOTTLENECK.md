@@ -1,5 +1,9 @@
 # OI-046 · What does a platform match establish?
 
+**December 7 follow-up.** G4-E-QEC 1.0 passed the predeclared blinded development pilot. The live-rule proposal is in [physics PR #33](https://github.com/pjrny/DBE_V0/pull/33). The upstream issue awaits the owner's prospective adoption decision. [Locked reviews, source checks and limits](V9_G4_PILOT.md)
+
+## First run on the historical cards
+
 **Decision.** Keep OI-046 open for a versioned rubric clarification. The audit found two comparable surface-code simulation studies whose cards applied different tests to G4. Both cards retained HOLD and the existing C4 confidence grade. The finding concerns consistency of the gate and the routing that depends on it. It supplies no measurement of hardware performance.
 
 The run began after foundation commit `88693b9f8710dec10dd12bca7755d840637581e9` passed all three framework jobs and the Navigator job. The register and review inventory came from the independent physics branch at `d012c0b6af180e72d7691c80250bd7070203d52d`. The case, Shutty and Garner were already known to the reviewers. This is a development investigation. [Foundation checks](https://github.com/pjrny/DBE_V0/actions/runs/47917242209) · [Issue register](https://github.com/pjrny/DBE_V0/blob/d012c0b6af180e72d7691c80250bd7070203d52d/research/OPEN_ISSUES.md)
