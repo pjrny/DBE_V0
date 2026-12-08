@@ -1,0 +1,164 @@
+{
+  "id": "run-2026-12-08-manual",
+  "kind": "lookback",
+  "startedAt": "2026-12-08T10:31:00-06:00",
+  "finishedAt": "2026-12-08T10:50:00-06:00",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-08",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 3,
+      "returned": 3,
+      "new": 3,
+      "ms": 0,
+      "error": "Three id_list lookups, one request each, 3.5 s apart, User-Agent DBE-Observatory/2.0. All three resolved: 2605.27549v1, 2612.02481v1, 2512.08027v3. Manual add approved by Oscar; not a keyword harvest."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 3,
+      "returned": 3,
+      "new": 0,
+      "ms": 0,
+      "error": "GetRecord for the three ids. Every record had the arXiv non-exclusive licence. 2605.27549 carries doi 10.1088/1361-6587/ae9eea and a journal-ref; the other two carry neither."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "partial",
+      "http": 200,
+      "requests": 3,
+      "returned": 3,
+      "new": 0,
+      "ms": 0,
+      "error": "Three single-record DOI lookups (CENTAUR, SF-Plant, Helios), no mailto because DBE_CONTACT_EMAIL is unset, so these ran in the public pool. All three are journal-articles with titles matching the arXiv records."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "partial",
+      "http": 200,
+      "requests": 9,
+      "returned": 9,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset. Single-ID arXiv-DOI and DOI lookups only, no list calls. They linked the SF-Plant and Helios arXiv records to their journal DOIs and gave the citation counts used for popularity (CENTAUR 2, SF-Plant 0, Helios 31)."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Manual add, not a daily or weekly harvest."
+    }
+  ],
+  "counts": {
+    "harvested": 3,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 3,
+    "scored": 3,
+    "unscored": 0,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 3,
+    "newPillar": 0,
+    "reject": 0
+  },
+  "paperIds": [
+    "2605.27549",
+    "2612.02481",
+    "2512.08027"
+  ],
+  "unscoredIds": [],
+  "fieldCounts": {
+    "plasma": 3
+  },
+  "gateMisses": {
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "A4": 3,
+    "A5": 0,
+    "A6": 0,
+    "A7": 3,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 1,
+    "G5": 3,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed (also run locally: tests/test_lab.py, test_discoveries.py, test_open_issues.py, validate_discoveries.py: 40 passed in total, 0 errors)"
+  },
+  "branch": "observatory/manual-2026-12-08-magnets",
+  "pr": null,
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2605.27549",
+      "bind": "S-Q",
+      "cliBind": "S-Q",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "PASS",
+      "stdoutTail": "BIND S-Q (CUT C1/T2/D0/A0) | ACTION HOLD  PAPER 2605.27549  VENUE Plasma Phys. Control. Fusion | A5 venue is not a bare preprint (still confirm journal or replicated hardware) | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: |   | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not inc"
+    },
+    {
+      "paper": "2612.02481",
+      "bind": "S-Q",
+      "cliBind": "S-Q",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "PASS",
+      "stdoutTail": "BIND S-Q (CUT C1/T2/D0/A0) | ACTION HOLD  PAPER 2612.02481  VENUE IEEE Transactions on Applied Superconductivity | A5 venue is not a bare preprint (still confirm journal or replicated hardware) | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: |   | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling"
+    },
+    {
+      "paper": "2512.08027",
+      "bind": "S-Q",
+      "cliBind": "S-Q",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "PASS",
+      "stdoutTail": "BIND S-Q (CUT C1/T2/D0/A0) | ACTION HOLD  PAPER 2512.08027  VENUE Fusion Engineering and Design | A5 venue is not a bare preprint (still confirm journal or replicated hardware) | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: |   | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not in"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Oscar-approved manual add of three 2026 plant and magnet design papers from the 2026-12-08 discovery pass, all bound to S-Q as ledger inputs (the same route sorbom-arc-2015 took). Three HOLDs, each a fresh A7 miss, no claim moved, no version bump, C unchanged. Full text read from the arXiv PDFs (CENTAUR v1, SF-Plant v1, Helios v3); no PDFs committed. The discovery pass called all three bare arXiv and unreviewed, but Crossref shows each has a journal version: CENTAUR in Plasma Phys. Control. Fusion 68, 095025; SF-Plant in IEEE Trans. Appl. Supercond.; Helios in Fusion Eng. Des. 232, 115999. They are therefore stored as journal rows (A5 passes) with the arXiv id kept; A1 still fails because S-Q is CUT. The discovery pass also compared on-axis fields with the 23 T beam. CENTAUR's on-axis field is 10.9 T but its coils peak at 23 T; Helios is 6 T on axis and 20 T on the coil; SF-Plant is 8.525 T on axis and 16.5 T on the coil. None needs a field above the 23 T beam, and none claims Q_eng near 1000. The Helios ledger closes to 438 MWe gross over 48 MW recirculating, about 9.1. No claim was bound to OI-011, OI-012 or the B^4 claims, because those are open issues in open_issues.json, not entries in claims.json; they are named in tags and card text only."
+}
