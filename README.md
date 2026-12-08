@@ -2,7 +2,7 @@
 
 SDBES is the common evidence, dependency, visualization and bounded discovery framework for research toward civilization beyond energy scarcity. Mathematics is a shared foundation, not a competing scientific pillar.
 
-**Start here: [canonical roadmap and phase index](docs/SDBES/ROADMAP.md).** This consolidated release candidate integrates the V1–V8 contracts, V9 bounded discovery and intake, mathematical trial archive, contributor preflight and Read/Discovery Navigator. On December 8, 2026 the owner authorized stable publication of the supported framework after its release checks. This does not certify an unrestricted V1.0 research automation platform.
+**Start here: [canonical roadmap and phase index](docs/SDBES/ROADMAP.md).** This supported SDBES framework release integrates the V1–V8 contracts, V9 bounded discovery and intake, mathematical trial archive, contributor preflight and Read/Discovery Navigator. On December 8, 2026 the owner authorized stable publication of the supported framework after its release checks. This does not certify an unrestricted V1.0 research automation platform.
 
 ## Current release scope
 
@@ -38,3 +38,5 @@ Historical detailed README before consolidation: [pinned prior version](https://
 ## Publication and contribution boundary
 
 [Main project site](https://pjrny.github.io/DBE_V0/) · [Research library and submission instructions](docs/SDBES/research/README.md) · [Trial archive](docs/SDBES/research/trials/README.md). The SDBES branch is the canonical scientific-framework source; the independent physics branch hosts Pages and its own Observatory. The original simulator remains a separate contract. The owner-approved scope is public reading, local bounded methodology use and manually reviewed proposals, not hosted execution or automatic admission. No repository-wide license has been selected; publication does not grant a new license or rights to redistribute third-party artifacts. Stable release of the framework does not settle the original conjectures or establish physical validity, general performance superiority, or independent contributor validation.
+
+The [repository-wide compatibility diagnostic](https://github.com/pjrny/DBE_V0/actions/runs/48033308298) reported 156 passed, 9 failed and 40 subtests passed; all failures are in the unchanged original simulator API/tests, not the SDBES framework suite. The legacy workflow remains separately visible and unmodified in its assertions. Do not infer simulator stability from the SDBES release. The original default `main` branch is held at its prior pin pending that compatibility decision.

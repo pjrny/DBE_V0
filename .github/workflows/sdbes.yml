@@ -111,18 +111,3 @@ jobs:
         working-directory: navigator
         run: npm run build
 
-  legacy-compatibility:
-    # Diagnostic for the independent original simulator/default branch contract.
-    # No xfail or ignored tests; a legacy failure remains visible.
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Install test runner
-        run: python -m pip install pytest
-      - name: Run original repository-wide pytest contract
-        run: python -m pytest -q
