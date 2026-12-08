@@ -56,11 +56,57 @@ def test_index_references_and_boundaries():
             assert blob_at(artifact) == artifact["git_blob"]
 
 
-def test_open_trial_pending_artifacts():
+def test_open_trial_archive_is_linked_once():
     runs = {r["id"]: r for r in load()["runs"]}
     assert len(runs) >= 8
     trial = runs["open-problem-trial-001"]
-    # Change this regression explicitly when the original trial is reconciled.
-    assert trial["status"] == "AWAITING_ARTIFACTS"
-    assert trial["handoff"]["required_filenames"] == [
-        "dbe_shadow_trial.py", "dbe_shadow_trial_results.json"]
+    assert trial["source_trial_id"] == "DBE-SHADOW-001"
+    assert trial["status"] == "RECORDED_DEVELOPMENT_RECEIPT"
+    assert trial["exposure"] == "DEVELOPMENT"
+    assert sum(r.get("source_trial_id") == "DBE-SHADOW-001" for r in runs.values()) == 1
+    assert {Path(a["path"]).name for a in trial["artifacts"]} >= {
+        "manifest.json", "dbe_shadow_trial.py", "dbe_shadow_trial_results.json",
+        "dbe_shadow_trial_replay.json", "automation_receipt.json"}
+
+
+def test_shadow_original_replay_and_finite_counts():
+    # Inspect data only; never execute submitted archive code in privileged CI.
+    folder = ROOT / "docs/SDBES/research/trials/DBE-SHADOW-001"
+    original = json.loads((folder / "dbe_shadow_trial_results.json").read_text(encoding="utf-8"))
+    replay = json.loads((folder / "dbe_shadow_trial_replay.json").read_text(encoding="utf-8"))
+    volatile = {"python", "wall_seconds", "process_cpu_seconds", "peak_rss_kib_linux"}
+    assert original.keys() == replay.keys()
+    assert all(original[k] == replay[k] for k in original if k not in volatile)
+    cases = original["pruning"]
+    assert len(cases) == 4
+    assert sum(c["oracle_leaves"] for c in cases) == 1024
+    assert sum(c["leaf_evaluations"] for c in cases) == 299
+    assert sum(c["prune_receipts"] for c in cases) == 41
+    assert sum(c["audited_descendants"] for c in cases) == 725
+    assert sum(c["bound_checks"] for c in cases) == 676
+    for c in cases:
+        assert c["optimum"] == sum(max(w, 0) for w in c["weights"])
+        assert c["optimal_ties"] == 2 ** c["weights"].count(0)
+        assert c["false_prunes"] == 0 and c["retained_all_optima"]
+        assert c["leaf_evaluations"] + c["audited_descendants"] == c["oracle_leaves"]
+    eq = original["equivalence"]
+    # Independent matrix composition on binary row masks.
+    matrices = {(1, 2, 4)}
+    layer = [(1, 2, 4)]
+    total = 1
+    for _ in range(3):
+        next_layer = []
+        for matrix in layer:
+            for control in range(3):
+                for target in range(3):
+                    if control != target:
+                        new = list(matrix)
+                        new[target] ^= new[control]
+                        next_layer.append(tuple(new))
+        matrices.update(next_layer)
+        total += len(next_layer)
+        layer = next_layer
+    assert total == eq["circuits"] == 259
+    assert len(matrices) == eq["distinct_transformations"] == 82
+    assert total - len(matrices) == eq["redundant_representations"] == 177
+    assert eq["false_merges"] == eq["false_splits"] == 0

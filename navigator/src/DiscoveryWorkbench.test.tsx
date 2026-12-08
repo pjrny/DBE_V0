@@ -25,19 +25,20 @@ describe("Discovery Workbench", () => {
     expect(screen.getByText("Dimensions Beyond Energy Scarcity")).toBeInTheDocument();
   });
 
-  it("filters discovery run records and preserves the pending trial boundary", () => {
+  it("filters discovery run records and retains the archived trial's limits", () => {
     render(<App/>);
     const section = screen.getByText("Discovery runs and methodological lessons").closest("details")!;
     section.open = true;
     expect(within(section).getByText("8 of 8 run records")).toBeInTheDocument();
     fireEvent.change(within(section).getByLabelText("Run record status"), { target: { value: "AWAITING_ARTIFACTS" } });
+    expect(within(section).getByText("0 of 8 run records")).toBeInTheDocument();
+    fireEvent.change(within(section).getByLabelText("Run record status"), { target: { value: "RECORDED_DEVELOPMENT_RECEIPT" } });
+    fireEvent.change(within(section).getByLabelText("Search discovery runs"), { target: { value: "DBE-SHADOW-001" } });
     expect(within(section).getByText("1 of 8 run records")).toBeInTheDocument();
-    expect(within(section).queryByText(/Finite polynomial discovery —/)).not.toBeInTheDocument();
-    const pending = within(section).getByText(/Open mathematics and physics — Trial 001/).closest("details")!;
-    pending.open = true;
-    expect(within(pending).getByText(/No original trial result admitted/)).toBeInTheDocument();
-    fireEvent.change(within(section).getByLabelText("Search discovery runs"), { target: { value: "no such method" } });
-    expect(within(section).getByText("No matching run records.")).toBeInTheDocument();
+    const trial = within(section).getByText(/Open mathematics and physics — Trial 001/).closest("details")!;
+    trial.open = true;
+    expect(within(trial).getByText(/Standalone exposed development fixtures/)).toBeInTheDocument();
+    expect(within(trial).getByRole("link", { name: /original output: dbe_shadow_trial_results.json/ })).toHaveAttribute("href", "https://github.com/pjrny/DBE_V0/blob/219ed1820c20ab9d4b3fabe080cb5f05a10eaaef/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json");
   });
 
   it("updates preview policy and shareable URL without promoting evidence", () => {

@@ -241,38 +241,74 @@
     },
     {
       "id": "open-problem-trial-001",
-      "title": "Open mathematics and physics — Trial 001",
+      "title": "Open mathematics and physics — Trial 001 (DBE-SHADOW-001)",
       "kind": "discovery",
-      "status": "AWAITING_ARTIFACTS",
-      "exposure": "UNRECONCILED",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
       "methods": [
         "certified-pruning",
         "equivalence",
         "native-solver-selection",
-        "adversarial-checking"
+        "adversarial-checking (proposed)",
+        "GATES",
+        "AIRBD",
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
       ],
       "phases": [
         "V3",
         "V4",
+        "V9.0",
         "V9.1",
         "V9.2",
         "V9.3",
         "V9.4",
-        "V9.5",
         "V9.6"
       ],
-      "artifacts": [],
-      "finding": "The owner reports a completed pilot; original script and results are not present at the accepted pin.",
-      "limitation": "No numerical result, certificate, solved open problem, independent reproduction or method improvement admitted.",
-      "lesson": "Candidate lessons only: scoped certified elimination, checked equivalence, simpler native solvers, conditional allocation and adverse controls.",
-      "next_test": "Receive exact artifacts, verify source pins/checker/outcomes/exposure, inspect code before bounded replay, compare against existing methods, retain negative findings.",
-      "handoff": {
-        "directory": "docs/SDBES/data/v9_discovery_runs/open-problem-trial-001",
-        "required_filenames": [
-          "dbe_shadow_trial.py",
-          "dbe_shadow_trial_results.json"
-        ]
-      }
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/README.md",
+          "role": "report",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "7e608b5033a9adc48f8be7eacb34a4dcc025a639"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+          "role": "manifest",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "076e82aad023cde683857f24988f23389061ebfb"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+          "role": "original script",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "2250798381a612617d69d6a058eb74b08c40a721"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+          "role": "original output",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_replay.json",
+          "role": "archival replay",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "38a016df17efa1ce450aa304920602f38e44943e"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/automation_receipt.json",
+          "role": "automation receipt",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "0828ef101b47653f4c9615c68b7a4c4881ee5b0b"
+        }
+      ],
+      "finding": "Original and archival replay agree on deterministic fields. Four binary linear objectives: 1024 exhaustive leaves, 299 visited leaves, 41 prune decisions, 725 audited descendants, 676 bound checks; all optima retained and no observed false prune. Three-wire CNOT-only circuits: 259 representations, 82 transformations, 177 redundant representations; 2072 input comparisons with no observed false merges or splits. Independent review recalculated pruning counts and optima/ties and enumerated GF(2) matrices. Native sign-based solution is stronger on the separable objectives.",
+      "limitation": "Standalone exposed development fixtures, not execution of the integrated DBE engine or an upstream open-problem solution. Same original author wrote candidate and oracle; the separate count/matrix check is narrower than independent scientific verification. Raw retrieval trace and individual decision logs unavailable. Candidate counts and gate counts are not runtime improvements. All-tie case has no pruning gain. Phase-blind equivalence and incomplete descendant bounds are unsafe outside scope. Adversarial checker experiment not executed; no held-out or applied evidence.",
+      "lesson": "Retain exact strict descendant-complete pruning and scope-aware equivalence as existing V9 methods; consolidate rather than duplicate them. Require native baseline selection, explicit tie policy and context/consumer identity. Preserve original representations, costs and negative outcomes. Treat adversarial checking and cross-domain transfer as experiments, not verified advances.",
+      "next_test": "After integration review: constrained dependency fixtures with exact oracle and strong native solver; then two operator families with phase/context changes and malformed or misleading certificates. Freeze task, checks, resource limits and outcome definitions before execution. Review both contribution packets before public submission workflow is adopted.",
+      "source_trial_id": "DBE-SHADOW-001"
     }
   ]
 }
