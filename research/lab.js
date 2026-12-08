@@ -313,6 +313,7 @@ function renderEngine() {
   const hist = (VERS.history || []).slice().reverse().slice(0, 8).map((v) => "<article class=\"card\"><span class=\"tag acc\">" + esc(v.kind) + "</span> <span class=\"tag\">" + esc(v.action) + "</span><h3>" + esc(v.version) + " · " + esc(v.title) + "</h3><p class=\"meta\">" + esc(v.date) + "</p><p>" + esc(v.summary || "") + "</p></article>").join("");
   return "<p class=\"notice\">Same repo, same manuscripts. INCLUDE patches the bibliography. STRENGTHEN cannot raise C unless Auto-Gate passes. NEW PILLAR never auto-bumps.</p>"
     + "<div class=\"grid\"><article class=\"card\"><p class=\"kicker\">DBE " + esc(FREEZE.dbe) + "</p><h2>Dimensional Braid Engine</h2><p class=\"meta\">Modular quantum-topological processor + plasma controller</p><p>Post-cut stack: Bus A talks to a real plant. Bus B uses the anyon and QEC results we actually have. Bus C is a microphysics campaign, not a coupled engine.</p><button class=\"chip\" data-open=\"dbe-whitepaper\">Open current paper</button> <a class=\"chip\" href=\"papers/DBE-0.2.2.md\">Version note</a></article><article class=\"card\"><p class=\"kicker\">DBE-S " + esc(FREEZE.dbes) + "</p><h2>Dynamic Barrier Evasion</h2><p class=\"meta\">Floquet / laser-RF driven tunneling through the Coulomb barrier</p><p>L1–L4 as HOLD except L3 solvers KEEP. Q = 1000 is a stress test of the energy ledger, not an output of the current stack.</p><button class=\"chip\" data-open=\"dbe-s-revision\">Open current paper</button> <a class=\"chip\" href=\"papers/DBES-0.2.0.md\">Version note</a></article></div>"
+    + Disc.engineHtml(FREEZE.dbe, FREEZE.dbes)
     + "<h2>Load-bearing</h2><div class=\"grid\">" + keep.map(cardC).join("") + "</div>"
     + "<h2>Hold / watch</h2><div class=\"grid\">" + hold.map(cardC).join("") + "</div>"
     + "<h2>Removed from the paper</h2><div class=\"grid3\">" + cut.map(cardC).join("") + "</div>"
@@ -345,7 +346,7 @@ function renderLedger() {
   const terms = (LEDGER.terms || []).map((t) => "<article class=\"card\"><b>" + esc(t.id) + "</b> " + esc(t.name) + "<p class=\"meta\">" + esc(t.note) + "</p></article>").join("");
   const feeds = (CAT.feeds || []).map((f) => "<article class=\"card\"><h3>" + esc(f.label) + "</h3><a href=\"" + esc(f.url) + "\" target=\"_blank\" rel=\"noreferrer\">" + esc(String(f.url).replace("https://", "")) + "</a></article>").join("");
   const runs = (CAT.runs || []).slice().sort((a, b) => String(b.startedAt || "").localeCompare(String(a.startedAt || ""))).slice(0, 6).map((r) => "<article class=\"card\"><span class=\"tag acc\">" + esc(r.kind) + "</span> <span class=\"meta\">" + esc(r.startedAt || "") + "</span><p>" + esc(r.notes || "") + "</p><p class=\"meta\">" + (r.paperIds || []).length + " papers · " + esc(r.windowStart || "") + " → " + esc(r.windowEnd || "") + "</p></article>").join("");
-  return "<p class=\"lede\">" + esc(LEDGER.northStar || "") + "</p><div class=\"grid3\">" + defs + "</div><h2>Required terms</h2>" + terms + "<h2>Feeds</h2><div class=\"grid\">" + feeds + "</div><h2>Ingest runs</h2>" + runs;
+  return "<p class=\"lede\">" + esc(LEDGER.northStar || "") + "</p><div class=\"grid\">" + Disc.ledgerHtml() + "</div><div class=\"grid3\">" + defs + "</div><h2>Required terms</h2>" + terms + "<h2>Feeds</h2><div class=\"grid\">" + feeds + "</div><h2>Ingest runs</h2>" + runs;
 }
 function render() {
   const main = document.getElementById("main");
@@ -358,6 +359,15 @@ function render() {
   else if (tab === "daily") main.innerHTML = renderDaily();
   else if (tab === "ledger") main.innerHTML = renderLedger();
   else Explorer.render();
+}
+function gotoTab(id, anchor) {
+  if (!TABS.some(([t]) => t === id)) return;
+  tab = id;
+  history.replaceState(null, "", "#" + tab);
+  [...document.getElementById("tabs").children].forEach((x) => x.classList.toggle("active", x.dataset.tab === id));
+  render();
+  const el = anchor && document.getElementById(anchor);
+  if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
 }
 function setup() {
   paintFreeze();
@@ -376,7 +386,11 @@ function setup() {
     const open = e.target.closest("[data-id], [data-open]");
     const apply = e.target.closest("[data-apply]");
     const prop = e.target.closest("[data-propose]");
-    if (apply) applyCard(apply.dataset.apply);
+    const dk = e.target.closest("[data-dkind]");
+    const go = e.target.closest("[data-gotab]");
+    if (dk) { const y = window.scrollY; Disc.setKind(dk.dataset.dkind); render(); window.scrollTo(0, y); }
+    else if (go) gotoTab(go.dataset.gotab, go.dataset.scroll);
+    else if (apply) applyCard(apply.dataset.apply);
     else if (prop) proposePaper(prop.dataset.propose);
     else if (open && !e.target.closest("a")) openPaper(open.dataset.id || open.dataset.open);
   });
@@ -396,8 +410,11 @@ Promise.all([
   fetch("versions.json").then((r) => r.json()).catch(() => ({ history: [] })),
   fetch("reviews.json").then((r) => r.json()).catch(() => ({ cards: [] })),
   fetch("ledger.json").then((r) => r.json()).catch(() => ({})),
-]).then(([cat, claims, versions, reviews, ledger]) => {
+  fetch("discoveries/discoveries.json").then((r) => (r.ok ? r.json() : { entries: [] })).catch(() => ({ entries: [] })),
+  fetch("open_issues.json").then((r) => (r.ok ? r.json() : { issues: [] })).catch(() => ({ issues: [] })),
+]).then(([cat, claims, versions, reviews, ledger, disc, issues]) => {
   CAT = cat; CLAIMS = claims; VERS = versions; REVIEWS = reviews; LEDGER = ledger;
+  Disc.load(disc, issues);
   if (cat.generatedAt) NOW = new Date(cat.generatedAt);
   FREEZE = loadFreeze();
   Explorer.connect(() => ({ CAT, CLAIMS, REVIEWS, FREEZE, tab, autoGate }));

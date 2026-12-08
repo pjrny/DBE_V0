@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "updated": "2026-12-09",
+  "entries": [
+    {"id": "D-20261209-01", "date": "2026-12-09", "paper": "DBE", "section": "exhaust beam", "kind": "discovery",
+     "title": "FIXTURE dbe discovery <b>x</b>", "summary_plain": "Fixture plain summary for DBE.", "detail": "Fixture technical detail for DBE.",
+     "evidence_tier": "CONDITIONAL", "test": null,
+     "sources": [{"title": "Fixture source", "url": "https://example.org/a"}], "openIssues": ["OI-001"],
+     "fastestPath": "Fixture path.", "status": "proposed"},
+    {"id": "D-20261209-02", "date": "2026-12-09", "paper": "DBE-S", "section": "Q ledger", "kind": "test",
+     "title": "FIXTURE dbes test", "summary_plain": "Fixture plain summary for DBE-S.", "detail": "Detail.",
+     "evidence_tier": "OPEN", "test": {"hypothesis": "H fixture", "null": "N fixture", "kill": "K fixture", "result": ""},
+     "sources": [], "openIssues": [], "fastestPath": "", "status": "proposed"},
+    {"id": "D-20261209-03", "date": "2026-12-09", "paper": "both", "section": "OI-002", "kind": "discovery",
+     "title": "FIXTURE both-papers discovery", "summary_plain": "Fixture plain summary for both.", "detail": "Detail.",
+     "evidence_tier": "PROVED", "test": null,
+     "sources": [{"title": "Fixture proof", "url": "https://example.org/proof"}], "openIssues": ["OI-002"],
+     "fastestPath": "Fixture.", "status": "accepted"},
+    {"id": "D-20261208-01", "date": "2026-12-08", "paper": "general", "section": "math", "kind": "significant-candidate",
+     "title": "FIXTURE general candidate", "summary_plain": "Fixture plain summary for general candidate.", "detail": "Detail.",
+     "evidence_tier": "SEMANTICALLY UNVERIFIED", "test": null,
+     "sources": [{"title": "Fixture lean", "url": "https://example.org/lean"}], "openIssues": [], "fastestPath": "Fixture.", "status": "proposed"},
+    {"id": "D-20261208-02", "date": "2026-12-08", "paper": "DBE-S", "section": "OI-003", "kind": "failure",
+     "title": "FIXTURE dbes failure", "summary_plain": "Fixture plain summary for failure.", "detail": "Detail.",
+     "evidence_tier": "OPEN", "test": {"hypothesis": "H2", "null": "N2", "kill": "K2", "result": "Killed: fixture result."},
+     "sources": [], "openIssues": ["OI-003"], "fastestPath": "Fixture.", "status": "killed"}
+  ]
+}
