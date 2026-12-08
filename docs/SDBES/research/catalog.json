@@ -594,23 +594,37 @@
     "path": "docs/SDBES/research/README.md",
     "allowed_status": "PROPOSED_FOR_REVIEW",
     "required": [
-      "task_id_and_revision",
-      "source_and_assumptions",
+      "schema",
+      "task_id",
+      "attempt_id",
+      "run_id",
+      "catalog_commit",
+      "source_revisions",
       "exact_statement",
-      "method_and_artifact",
-      "checker_and_environment",
-      "cost_vector",
-      "negative_results_and_limitations",
-      "F_E_A_scope",
-      "independent_review_pending",
       "candidate_amplifier_and_mathematical_mechanism",
       "target_bottleneck_or_unserved_capability",
       "transfer_test_and_baseline",
-      "original_problem_solution_status_separate"
+      "original_problem_solution_status",
+      "domain_and_assumptions",
+      "method_and_artifact_paths",
+      "checker_recipe_and_environment",
+      "verification_receipts",
+      "cost_vector",
+      "resource_limits",
+      "negative_results_and_limitations",
+      "formal_empirical_applied_scope",
+      "exposure",
+      "parent_run_ids",
+      "contributor_credit",
+      "rights",
+      "status",
+      "independent_review"
     ],
     "run_index": "docs/SDBES/data/V9_DISCOVERY_RUNS.json",
     "trial_archive": "docs/SDBES/research/trials/",
-    "review_boundary": "Contributor artifacts are proposals; only a maintainer-reviewed admission can update the canonical run index or scientific ledger. No hosted execution is provided."
+    "review_boundary": "Preflight checks packet structure, trusted catalogue task and artifact bytes only; independent human review and existing evidence/transfer gates own admission. No execution or promotion.",
+    "schema": "SDBES.DiscoveryContribution.1",
+    "preflight": "python -m sdbes.v9_submission"
   },
   "research_policy": {
     "primary_objective": "Discover, characterize, verify and reuse mathematical structures, methods, invariants, proof techniques and computational instruments that can remove DBE bottlenecks or amplify research capabilities, including unexpected capabilities.",
@@ -638,5 +652,23 @@
     "evaluation": "Record target bottleneck or unserved capability, exact mathematical mechanism, provenance, assumptions and limitations, independent check, explicit transfer test, matched-resource baseline when applicable, downstream decision changed and total cost. Do not equate source problem difficulty, completion, proof count or graph connectivity with DBE utility.",
     "stop_rule": "Stop or defer original-problem pursuit when marginal decision-relevant value is insufficient under the declared resource budget. Preserve reusable partial results and negative findings; reopen when scope, capabilities or evidence change.",
     "promotion": "Use existing V1-V4 evidence and transfer gates and V5/V6 candidate staging; no automatic scientific or pillar promotion."
-  }
+  },
+  "staged_math_source_pins": [
+    {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "599cfdfc8758de33186b134b3da34563305b7e9c",
+      "path": "FormalConjectures/GreensOpenProblems/39.lean",
+      "git_blob": "4643635bcee3551096e93fa78aff16d8ebafa3d7",
+      "status": "READ_ONLY_TRIAL_SOURCE",
+      "activation": false
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "64eeefc69e4afd73a9d56aa26f72e54bbb370e52",
+      "path": "data/sources/curated.json",
+      "git_blob": "493f2649310adfb04e2b5faf94b8cff2858d9057",
+      "status": "READ_ONLY_TRIAL_SOURCE",
+      "activation": false
+    }
+  ]
 }

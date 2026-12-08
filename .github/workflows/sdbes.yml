@@ -80,6 +80,7 @@ jobs:
           tests/test_sdbes_v9_w23.py
           tests/test_sdbes_v9_reconstruction.py
           tests/test_sdbes_v9_run_index.py
+          tests/test_sdbes_v9_submission.py
 
   navigator:
     runs-on: ubuntu-latest
@@ -92,6 +93,14 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: navigator/package-lock.json
+      - name: Replay maintainer-curated shadow fixtures (not contributor code)
+        if: github.event_name == 'push'
+        run: |
+          for id in DBE-SHADOW-002 DBE-SHADOW-003; do
+            dir=docs/SDBES/research/trials/$id
+            (ulimit -t 60; timeout 90s node --max-old-space-size=128 "$dir/runner.mjs") > /tmp/$id.json
+            cmp "$dir/results.json" /tmp/$id.json
+          done
       - name: Install navigator dependencies
         working-directory: navigator
         run: npm ci

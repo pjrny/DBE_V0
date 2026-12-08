@@ -110,3 +110,12 @@ def test_shadow_original_replay_and_finite_counts():
     assert len(matrices) == eq["distinct_transformations"] == 82
     assert total - len(matrices) == eq["redundant_representations"] == 177
     assert eq["false_merges"] == eq["false_splits"] == 0
+
+
+def test_shadow_followup_runs_indexed():
+    runs = {r["source_trial_id"]: r for r in load()["runs"] if "source_trial_id" in r}
+    for trial in ("DBE-SHADOW-002", "DBE-SHADOW-003"):
+        r = runs[trial]
+        assert r["status"] == "RECORDED_DEVELOPMENT_RECEIPT"
+        assert r["exposure"] == "DEVELOPMENT"
+        assert len(r["artifacts"]) == 3

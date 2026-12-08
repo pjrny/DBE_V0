@@ -309,6 +309,98 @@
       "lesson": "Retain exact strict descendant-complete pruning and scope-aware equivalence as existing V9 methods; consolidate rather than duplicate them. Require native baseline selection, explicit tie policy and context/consumer identity. Preserve original representations, costs and negative outcomes. Treat adversarial checking and cross-domain transfer as experiments, not verified advances.",
       "next_test": "After integration review: constrained dependency fixtures with exact oracle and strong native solver; then two operator families with phase/context changes and malformed or misleading certificates. Freeze task, checks, resource limits and outcome definitions before execution. Review both contribution packets before public submission workflow is adopted.",
       "source_trial_id": "DBE-SHADOW-001"
+    },
+    {
+      "id": "open-problem-trial-002",
+      "title": "DBE-SHADOW-002 · Certified cyclic-cover search",
+      "kind": "discovery",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "source_trial_id": "DBE-SHADOW-002",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "certified pruning",
+        "native-solver selection",
+        "context invalidation",
+        "GATES",
+        "AIRBD"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.3",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/plan.json",
+          "role": "frozen plan",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "4603d4b649808afd47b32a3ac6d6287473aee8ac"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/runner.mjs",
+          "role": "executed runner",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "426a5b39f7ffe125f7ba0b5079b16cbebcb31bab"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/results.json",
+          "role": "original results",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "2d4af205126d098b23150c90ddb57a442b9d3afd"
+        }
+      ],
+      "finding": "530 source-derived finite sets reproduced the three expected counts (21/35, 55/165, 55/330). All 16 weighted/restricted fixtures agreed on optima and ties; 631 prune receipts audited without observed false prunes; one stale prune excludes the optimum under a changed objective.",
+      "limitation": "Exposed bounded finite fixtures; original conjecture not solved; separate algorithms by same author, independent review pending. Enumeration, branch and DP operation counts are not timing or full-system performance.",
+      "lesson": "Retain strict certified bounds and all ties; use native finite-cover solvers where applicable; bind exclusions to objective, feasible set, costs and assumptions. An objective change requires reassessment.",
+      "next_test": "Apply the scoped certificate and recovery contract to a real V9 dependency campaign, measure end-to-end costs against native and fixed policies, independently review and hold out a new family."
+    },
+    {
+      "id": "open-problem-trial-003",
+      "title": "DBE-SHADOW-003 · Scoped equivalence and adversarial certificates",
+      "kind": "discovery",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "source_trial_id": "DBE-SHADOW-003",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "context-scoped equivalence",
+        "native orbit search",
+        "state reuse",
+        "adversarial checking",
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V9.0",
+        "V9.1",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/plan.json",
+          "role": "frozen plan",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "8e95cd9537794f18ab2632e5026dda3af2781f8f"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/runner.mjs",
+          "role": "executed runner",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "b0e395f8ce8094e570a6844afb60f210230b73c0"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/results.json",
+          "role": "original results",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "242547055f06265f645349f286e2741cd9c739b9"
+        }
+      ],
+      "finding": "All 1024 five-vertex graphs classified into 34 unrooted and 90 root-preserving classes with agreement of canonical and orbit partitions. Bounded matrix words: 127 words map to 7 products in one family and 127 in the other. All 12 invalid certificates rejected and 4 valid controls accepted.",
+      "limitation": "Exposed finite graph/matrix domains; no solution of general isomorphism or mortality, no Lean proof or actual quantum-phase result. Same author wrote both algorithms and certificate controls. No end-to-end timing, resource or production transfer evidence.",
+      "lesson": "Preserve the consumer context; choose a native orbit/state representation only when it earns its cost. Reject coarse invariants as equivalence witnesses; retain a no-compression family and validate adversarial certificates.",
+      "next_test": "Independent checker review on new operator families and adversarial context changes; compare native representations and actual DBE reuse under matched budgets."
     }
   ]
 }

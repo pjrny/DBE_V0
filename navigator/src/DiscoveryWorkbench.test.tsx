@@ -29,12 +29,12 @@ describe("Discovery Workbench", () => {
     render(<App/>);
     const section = screen.getByText("Discovery runs and methodological lessons").closest("details")!;
     section.open = true;
-    expect(within(section).getByText("8 of 8 run records")).toBeInTheDocument();
+    expect(within(section).getByText("10 of 10 run records")).toBeInTheDocument();
     fireEvent.change(within(section).getByLabelText("Run record status"), { target: { value: "AWAITING_ARTIFACTS" } });
-    expect(within(section).getByText("0 of 8 run records")).toBeInTheDocument();
+    expect(within(section).getByText("0 of 10 run records")).toBeInTheDocument();
     fireEvent.change(within(section).getByLabelText("Run record status"), { target: { value: "RECORDED_DEVELOPMENT_RECEIPT" } });
     fireEvent.change(within(section).getByLabelText("Search discovery runs"), { target: { value: "DBE-SHADOW-001" } });
-    expect(within(section).getByText("1 of 8 run records")).toBeInTheDocument();
+    expect(within(section).getByText("1 of 10 run records")).toBeInTheDocument();
     const trial = within(section).getByText(/Open mathematics and physics — Trial 001/).closest("details")!;
     trial.open = true;
     expect(within(trial).getByText(/Standalone exposed development fixtures/)).toBeInTheDocument();

@@ -8,6 +8,9 @@
 | --- | --- | --- | --- |
 | DBE-SHADOW-001 | Completed standalone development trial; deterministic archival replay passed | [Report](DBE-SHADOW-001/README.md), [manifest](DBE-SHADOW-001/manifest.json), [original script](DBE-SHADOW-001/dbe_shadow_trial.py), [original results](DBE-SHADOW-001/dbe_shadow_trial_results.json), [replay](DBE-SHADOW-001/dbe_shadow_trial_replay.json), [automation receipt](DBE-SHADOW-001/automation_receipt.json) | Establish incremental value against strongest applicable native baseline on constrained or previously unseen families; verify checker soundness. |
 
+| DBE-SHADOW-002 | Executed finite development fixtures; independent review pending | [Plan](DBE-SHADOW-002/plan.json), [runner](DBE-SHADOW-002/runner.mjs), [results](DBE-SHADOW-002/results.json), [submission packet](DBE-SHADOW-002/manifest.json) | Scope certified pruning, recover when objectives change, compare native solver. |
+| DBE-SHADOW-003 | Executed finite development fixtures; independent review pending | [Plan](DBE-SHADOW-003/plan.json), [runner](DBE-SHADOW-003/runner.mjs), [results](DBE-SHADOW-003/results.json), [submission packet](DBE-SHADOW-003/manifest.json) | Scope equivalence by consumers and assess native representation/verification cost. |
+
 ## Integration handoff
 
 Read [the received Trial 001 handoff](AMPLIFIER_TRIAL_HANDOFF.md) and the [contributor pilot boundary](../README.md#contributor-pilot-boundary-draft-for-two-controlled-trials) before incorporating a result into the foundation branch. Use the [agent library](../README.md), [task catalogue](../catalog.json), and [canonical roadmap](../../ROADMAP.md). Preserve old trial IDs and raw receipts. Future results should have a distinct immutable run ID, exposure history and explicit parent/reference to previous work. A repeated finding is not a new amplifier.

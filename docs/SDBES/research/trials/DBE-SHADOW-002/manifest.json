@@ -1,0 +1,70 @@
+{
+  "schema": "SDBES.DiscoveryContribution.1",
+  "task_id": "DBE-M002",
+  "attempt_id": "DBE-SHADOW-002",
+  "run_id": "DBE-SHADOW-002",
+  "catalog_commit": "543eef25260849ca8b64c1d2b1ccf6e7cde6c0df",
+  "source_revisions": [
+    {
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/GreensOpenProblems/39.lean",
+      "revision": "599cfdfc8758de33186b134b3da34563305b7e9c",
+      "git_blob": "4643635bcee3551096e93fa78aff16d8ebafa3d7",
+      "role": "Exact upstream statement and three finite known-answer controls; no theorem execution"
+    }
+  ],
+  "exact_statement": "In the declared finite cyclic-cover fixtures, the exhaustive optimum sets, DP optimum and tie count, and strict-bound branch optimum sets agree; each discarded prefix is infeasible or has a verified lower bound strictly greater than a feasible incumbent.",
+  "candidate_amplifier_and_mathematical_mechanism": "Retain strict certified bounds and all ties; use native finite-cover solvers where applicable; bind exclusions to objective, feasible set, costs and assumptions. An objective change requires reassessment.",
+  "target_bottleneck_or_unserved_capability": "Find certified reductions of constrained cover search, preserve optimal ties, detect stale pruning on objective change and compare native DP.",
+  "transfer_test_and_baseline": "Apply the scoped certificate and recovery contract to a real V9 dependency campaign, measure end-to-end costs against native and fixed policies, independently review and hold out a new family.",
+  "original_problem_solution_status": "NOT_CLAIMED",
+  "domain_and_assumptions": [
+    "All three known finite proportions and all 16 complete optimum sets/counts agree, every prune audited; stale-context example demonstrated; record native DP and all adverse cases.",
+    "Development exposure; positive integer finite data; source-inspired scoped test, not upstream proof."
+  ],
+  "method_and_artifact_paths": [
+    "plan.json",
+    "runner.mjs",
+    "results.json"
+  ],
+  "checker_recipe_and_environment": "Inspect original plan and source. For this maintainer-curated finite runner only, execute node runner.mjs offline with bounded resources and compare JSON to results.json. Independent author review pending.",
+  "verification_receipts": [
+    "results.json"
+  ],
+  "cost_vector": {
+    "source_sets": 530,
+    "fixtures": 16,
+    "oracle_subsets": 8889,
+    "branch_nodes": 1788,
+    "completed_candidates": 271,
+    "prune_decisions": 631,
+    "bound_checks": 1517,
+    "native_dp_transitions": 2384,
+    "wall_seconds": null,
+    "cpu_seconds": null,
+    "peak_memory_mib": null
+  },
+  "resource_limits": {
+    "network": "none",
+    "scope": "{\"fixture_count\":16,\"source_sets\":530,\"max_p\":11,\"network\":\"none\",\"runtime\":\"bounded finite loops; hosted replay wall and heap caps; local CPU and memory unmeasured\"}",
+    "wall_seconds": null,
+    "cpu_seconds": null,
+    "memory_mib": null
+  },
+  "negative_results_and_limitations": [
+    "Exposed bounded finite fixtures; original conjecture not solved; separate algorithms by same author, independent review pending. Enumeration, branch and DP operation counts are not timing or full-system performance.",
+    "Four infeasible fixtures retained; stale objective exclusion shown unsafe."
+  ],
+  "formal_empirical_applied_scope": {
+    "formal": "Scoped elementary argument; no machine-checked general theorem.",
+    "empirical": "Executed deterministic finite software fixtures.",
+    "applied": "DBE production transfer and physical applicability unassessed."
+  },
+  "exposure": "DEVELOPMENT",
+  "parent_run_ids": [
+    "DBE-SHADOW-001"
+  ],
+  "contributor_credit": "DBE internal development pilot; not an external or independent contributor.",
+  "rights": "Original development code and outputs; linked upstream material only. Repository licensing and rights review pending.",
+  "status": "PROPOSED_FOR_REVIEW",
+  "independent_review": "PENDING"
+}

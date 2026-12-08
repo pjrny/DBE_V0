@@ -49,34 +49,29 @@ The [LTS mathematics library](https://wiki.lefttosolve.com/library) is a source 
 4. Return an artifact and verification recipe. For formal proofs, review statement fidelity, pin toolchain and dependencies, prohibit placeholder proofs or unauthorized axioms, and record an axiom audit. For computational bounds, use exact endpoints and reviewed error analysis, not floating-point output alone. For empirical performance claims, follow the matched-budget [benchmark protocol](../V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md).
 5. Submit a candidate contribution for human review with the fields below, including failures and uncertainty. Do not modify scientific assessment statuses, create pillars, execute unbounded searches, or promote results from this catalogue. Existing V1–V4 evidence/transfer gates own those decisions.
 
-## Minimum contribution manifest
+## Submit a discovery run — manual preflight
 
-A proposed contribution should use a unique artifact path under `docs/SDBES/research/contributions/<task-id>/<attempt-id>/` on its own reviewed branch. Include a manifest and linked proof, checker, experiment or counterexample artifacts as applicable. No automatic acceptance, hosted API, public write endpoint or live worker is provided here.
+Use one pinned task catalogue and one contribution directory. The authoritative packet contract is SDBES.DiscoveryContribution.1 in [catalog.json](catalog.json), enforced by the maintainer-authored data-only preflight. No API, service, separate ledger or automatic admission.
 
-```json
-{
-  "task_id": "DBE-M001",
-  "attempt_id": "contributor-unique-attempt",
-  "catalog_commit": "<resolved SHA>",
-  "source_revisions": [],
-  "exact_statement": "",
-  "candidate_amplifier_and_mathematical_mechanism": "",
-  "target_bottleneck_or_unserved_capability": "",
-  "transfer_test_and_baseline": "",
-  "original_problem_solution_status": "NOT_CLAIMED",
-  "domain_and_assumptions": [],
-  "method_and_artifact_paths": [],
-  "checker_recipe_and_environment": "",
-  "verification_receipts": [],
-  "cost_vector": {},
-  "negative_results_and_limitations": [],
-  "formal_empirical_applied_scope": {},
-  "status": "PROPOSED_FOR_REVIEW",
-  "independent_review": "PENDING"
-}
+1. Choose a task from the catalogue and resolve its exact published/authorized development commit. Work locally in an isolated fork, with no production credentials. Before broad external use, repository licensing/rights and branch protection require maintainer approval.
+2. Create a packet using the trusted checkout:
+
+```sh
+python -m sdbes.v9_submission prepare DBE-M002 my-attempt --catalog-commit <40-character-DBE-catalogue-commit>
 ```
 
-An attempt may report incomplete, counterexample, scoped formal result, certified computation, experimental outcome, or a reusable instrument without an original-problem solution. Record original-problem solution status separately from amplifier verification and transfer status. It does not itself establish scientific applicability. Protect checked artifacts, failed routes and negative results; reuse stable IDs and revisioned evidence owners rather than creating another ledger.
+3. Fill the generated manifest, add the original bounded method and result artifacts, source locators/revisions, assumptions, exact statement, native baseline, verification receipts, resource scope, adverse findings, F/E/A scope and credit. Use null for unknown resource measurements; do not assert a solved original problem or self-approve. Preserve an immutable run ID and parent references; corrections are new attempts.
+4. Run data-only preflight from the trusted checkout (no network retrieval or submitted code execution):
+
+```sh
+python -m sdbes.v9_submission check docs/SDBES/research/contributions/DBE-M002/my-attempt --catalog-commit <same-trusted-commit>
+```
+
+5. Open one reviewed PR changing only your unique contribution directory. The reviewer checks the PR diff and reruns the trusted preflight on a static isolated copy, then checks source fidelity/rights, assumptions, code safety, verification, actual costs, independent review and transfer scope. Hash receipts identify bytes, not validity. No submitted code is executed automatically by the preflight. Only maintainers update the canonical run index, ledger, methods, production code, schedules or release configuration. Propose core changes separately.
+
+Examples: [Trial 002 packet](trials/DBE-SHADOW-002/manifest.json) and [Trial 003 packet](trials/DBE-SHADOW-003/manifest.json). These are internal development fixtures, not independent contributor successes. The archive directories are maintainer-owned; external attempts use the contribution directory.
+
+An attempt may be incomplete, a counterexample, a scoped formal result, certified computation, experiment, or reusable instrument. Preserve negative and incomplete outcomes; original-problem resolution and amplifier applicability remain independent questions.
 
 ## Research ordering
 
@@ -93,8 +88,10 @@ Public read/use, submitting a proposed run, admitting a result, changing the sci
 
 Use the current minimum contribution manifest above rather than another submission system. A run ID is immutable, with unique new attempts and linked corrections, not overwritten outputs. Archive the original script/results and review receipts once. Include finite limits (wall time, CPU, memory, candidate count, bytes and network access as applicable); distinguish declared limits and measured costs; missing cost is unknown. Test strong native baselines and preserve ties, invalid bounds, context changes and adverse examples. Do not run arbitrary fork-provided scripts in a privileged CI job or give submitted code credentials, host access or write access. Review before any bounded isolated execution; disable network by default, use read-only inputs and capped outputs, and do not automatically publish raw logs. This draft is not a hosted submission or execution API.
 
-**Trial 002 — constrained dependency search (proposed, not executed).** Use the existing M002/GATES/AIRBD contracts: at most 16 small constrained finite cases, fixed before evaluation, including AND/OR obligations, ties, misleading partial scores and changed objectives. Compare exhaustive oracle, strongest relevant native solver and bounded policy; include verification, retention and restore costs. Use a 60 CPU-second ceiling plus explicit wall/memory/output caps; stop incomplete rather than discard unresolved routes. Submit one complete contribution packet; a different reviewer checks the oracle and disposition. Measure what required clarification or needless work during submission.
+**Trial 002 — constrained search (executed development fixture; external contributor review pending).** Use the existing M002/GATES/AIRBD contracts: at most 16 small constrained finite cases, fixed before evaluation, including AND/OR obligations, ties, misleading partial scores and changed objectives. Compare exhaustive oracle, strongest relevant native solver and bounded policy; include verification, retention and restore costs. Use a 60 CPU-second ceiling plus explicit wall/memory/output caps; stop incomplete rather than discard unresolved routes. Submit one complete contribution packet; a different reviewer checks the oracle and disposition. Measure what required clarification or needless work during submission.
 
-**Trial 003 — scoped equivalence and adversarial verification (proposed, not executed).** Use M001/M008/M010 and EQUIV/REUSE/BENCHMARK: two finite operator families, phase-sensitive or consumer/context-change cases, and at most 12 deliberately malformed/misleading certificates. Compare native representation against proposed reuse, checking cost and recovery. Freeze acceptance/falsifiers and finite budgets before running; use at most 60 CPU seconds per declared test and cap wall/memory/output too. An independently authored checker or exact property oracle must reject any invalid certificate. Use a fresh contributor following only the documented contract, then review independently. Do not label exploratory outcomes held-out or use exposed fixtures for an evaluation claim.
+**Trial 003 — scoped equivalence and adversarial verification (executed development fixture; external contributor review pending).** Use M001/M008/M010 and EQUIV/REUSE/BENCHMARK: two finite operator families, phase-sensitive or consumer/context-change cases, and at most 12 deliberately malformed/misleading certificates. Compare native representation against proposed reuse, checking cost and recovery. Freeze acceptance/falsifiers and finite budgets before running; use at most 60 CPU seconds per declared test and cap wall/memory/output too. An independently authored checker or exact property oracle must reject any invalid certificate. Use a fresh contributor following only the documented contract, then review independently. Do not label exploratory outcomes held-out or use exposed fixtures for an evaluation claim.
 
 The two trials test the interaction model as well as discovery. Record submission errors, review disagreements, time to reproducibility, missing fields, false admissions, failed attempts and any extra process overhead; simplify the contract only where the evidence justifies it. Keep this pilot manual. Wider public participation is gated on a deliberate licensing/rights decision, maintainer responsibilities, branch protection, review policy and an approved sandbox. No scheduler, public worker, release, or new subsystem is authorized here.
+
+Actual trial plans and receipts live in the [trial archive](trials/README.md). Earlier proposed budgets are not claims of enforced or measured resources for these executions. The two executed packets test format and deterministic local computations; independent user experience, time/cost accounting, and production-engine transfer remain open. Do not silently upgrade them to held-out evidence.
