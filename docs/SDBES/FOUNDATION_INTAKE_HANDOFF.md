@@ -31,6 +31,10 @@ The foundation work uses manual intake. DBE Physics, Authentic Human and the Pol
 
 The local R1 replay also re-read the 286 PDFs named in the pinned manifest. All sizes and SHA-256 values matched, with 281 unique byte sequences. R2 reconciled 50 bibliographic candidates to 48 distinct works and two unresolved references. The underspecified Hoerl–Kennard reference and the Jolliffe attribution have explicit holds. They contribute zero scientific admissions. R3 verified exact bytes and lengths for all 32 pinned artifacts in local custody. [Bibliographic decisions](data/V9_FOUNDATION_BIBLIOGRAPHY.json)
 
+## Intake-layer boundary and integration pin
+
+The [canonical roadmap's intake definitions and integration baseline](ROADMAP.md#intake-layer-definitions-and-integration-baseline) map V0/V0.1 to the existing upstream acquisition and central staging/admission contracts, separate from V1–V4 scientific assessment. They identify the current proposed development pin, the earlier receipt pins, and the still-required acceptance decision. No new scientific ledger or release numbering is introduced. This clarification leaves the open-problem pilot outside the foundation handoff.
+
 ## Public build and release status
 
 The December 7 preflight checked the live Navigator HTML and both referenced JavaScript and CSS files against the exact bytes at physics commit `d012c0b6af180e72d7691c80250bd7070203d52d`. All three matched. The known-good Navigator subtree is `99f4b322312238ae3982156f0bd3aa3fec0f8a2d`. The stable SDBES source is `6f721bdef3cd2e24d9db4c2049352ed62c98282d`. The foundation branch still requires a human release review. At release, verify the published candidate and rehearse restoration of the scoped Navigator subtree. The live comparison here verifies the existing rollback target. [Current deployment](https://github.com/pjrny/DBE_V0/actions/runs/47851946535) · [Known-good files](https://github.com/pjrny/DBE_V0/tree/d012c0b6af180e72d7691c80250bd7070203d52d/navigator)
