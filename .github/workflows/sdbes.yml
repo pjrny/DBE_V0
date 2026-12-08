@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [SDBES]
 
+# Framework checks do not grant admission or execute archived contribution scripts.
+permissions:
+  contents: read
+
 jobs:
   framework:
     runs-on: ubuntu-latest
@@ -14,6 +18,8 @@ jobs:
         python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -79,6 +85,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22

@@ -10,7 +10,7 @@
 
 ## Integration handoff
 
-Read [contributor pilot boundary and handoff](../README.md#contributor-pilot-boundary-draft-for-two-controlled-trials) before incorporating a result into the foundation branch. Use the [agent library](../README.md), [task catalogue](../catalog.json), and [canonical roadmap](../../ROADMAP.md). Preserve old trial IDs and raw receipts. Future results should have a distinct immutable run ID, exposure history and explicit parent/reference to previous work. A repeated finding is not a new amplifier.
+Read [the received Trial 001 handoff](AMPLIFIER_TRIAL_HANDOFF.md) and the [contributor pilot boundary](../README.md#contributor-pilot-boundary-draft-for-two-controlled-trials) before incorporating a result into the foundation branch. Use the [agent library](../README.md), [task catalogue](../catalog.json), and [canonical roadmap](../../ROADMAP.md). Preserve old trial IDs and raw receipts. Future results should have a distinct immutable run ID, exposure history and explicit parent/reference to previous work. A repeated finding is not a new amplifier.
 
 ## Learning between cycles
 
