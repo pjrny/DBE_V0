@@ -22,7 +22,7 @@ describe("Discovery Workbench", async () => {
     expect(screen.getByRole("heading", { name: "Find the next useful connection." })).toBeInTheDocument();
     expect(screen.getByText("Source papers are real. These campaign inputs are illustrative.")).toBeInTheDocument();
     expect(screen.getByText("Scientific transfer status: UNKNOWN")).toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: "Read", exact: true }));
+    fireEvent.click(screen.getByRole("button", { name: "Read" }));
     fireEvent.click(screen.getByRole("button", { name: "Knowledge universe · V8" }));
     expect(await screen.findByText("Dimensions Beyond Energy Scarcity")).toBeInTheDocument();
   });

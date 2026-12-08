@@ -82,10 +82,10 @@ describe("SDBES Research Navigator", async () => {
     expect(screen.getByRole("button", { name: "Read" })).toHaveAttribute("aria-pressed", "true");
     expect(screen.queryByRole("navigation", { name: "Knowledge visualization lenses" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Find the next useful connection." })).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: "Discovery", exact: true }));
+    fireEvent.click(screen.getByRole("button", { name: "Discovery" }));
     await screen.findByRole("heading", { name: "Find the next useful connection." });
     expect(screen.queryByRole("navigation", { name: "Read view" })).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: "Read", exact: true }));
+    fireEvent.click(screen.getByRole("button", { name: "Read" }));
     expect(screen.getByRole("heading", { name: "Evidence Workbench" })).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Knowledge universe · V8" }));
     await screen.findByRole("navigation", { name: "Knowledge visualization lenses" });
