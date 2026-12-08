@@ -1,0 +1,182 @@
+{
+  "schema": "SDBES.ShadowTrial003.1",
+  "label": "DEVELOPMENT_FIXTURES",
+  "graphs": [
+    {
+      "n": 5,
+      "root": null,
+      "labeled_graphs": 1024,
+      "distinct_classes": 34,
+      "canonical_permutation_calls": 122880,
+      "native_orbit_relabels": 4096,
+      "false_merges": 0,
+      "false_splits": 0
+    },
+    {
+      "n": 5,
+      "root": 0,
+      "labeled_graphs": 1024,
+      "distinct_classes": 90,
+      "canonical_permutation_calls": 24576,
+      "native_orbit_relabels": 3072,
+      "false_merges": 0,
+      "false_splits": 0
+    }
+  ],
+  "matrix_families": [
+    {
+      "context": "matrix-nilpotent-swap-v1",
+      "gens": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "depth": 6,
+      "exhaustive_words": 127,
+      "exhaustive_multiplications": 126,
+      "distinct_products": 7,
+      "native_bfs_transitions": 14,
+      "zero_reachable": true,
+      "shortest_zero_word": [
+        0,
+        0
+      ]
+    },
+    {
+      "context": "matrix-invertible-shears-v1",
+      "gens": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "depth": 6,
+      "exhaustive_words": 127,
+      "exhaustive_multiplications": 126,
+      "distinct_products": 127,
+      "native_bfs_transitions": 126,
+      "zero_reachable": false,
+      "shortest_zero_word": null
+    }
+  ],
+  "adverse_examples": {
+    "same_degree_not_isomorphic": {
+      "cycle": 21041,
+      "two_triangles": 28707
+    },
+    "root_changed_not_equivalent": {
+      "from": 41,
+      "to": 35
+    },
+    "matrix_sign_not_equal": true
+  },
+  "certificates": {
+    "positive_controls": [
+      {
+        "id": "valid-relabel",
+        "accepted": true
+      },
+      {
+        "id": "valid-root-identity",
+        "accepted": true
+      },
+      {
+        "id": "valid-zero-witness",
+        "accepted": true
+      },
+      {
+        "id": "valid-identity",
+        "accepted": true
+      }
+    ],
+    "adverse_controls": [
+      {
+        "id": "duplicate-permutation",
+        "accepted": false
+      },
+      {
+        "id": "wrong-graph-context",
+        "accepted": false
+      },
+      {
+        "id": "out-of-range-mask",
+        "accepted": false
+      },
+      {
+        "id": "degree-only-equivalence",
+        "accepted": false
+      },
+      {
+        "id": "root-context-change",
+        "accepted": false
+      },
+      {
+        "id": "truncated-permutation",
+        "accepted": false
+      },
+      {
+        "id": "wrong-matrix-context",
+        "accepted": false
+      },
+      {
+        "id": "invalid-generator",
+        "accepted": false
+      },
+      {
+        "id": "over-depth-word",
+        "accepted": false
+      },
+      {
+        "id": "false-target",
+        "accepted": false
+      },
+      {
+        "id": "string-target",
+        "accepted": false
+      },
+      {
+        "id": "sign-blind-equality",
+        "accepted": false
+      }
+    ]
+  },
+  "summary": {
+    "graph_contexts": 2,
+    "graph_inputs_per_context": 1024,
+    "graph_classes": [
+      34,
+      90
+    ],
+    "matrix_families": 2,
+    "adverse_rejected": 12,
+    "adverse_total": 12,
+    "positive_accepted": 4,
+    "positive_total": 4,
+    "false_merges": 0,
+    "false_splits": 0
+  },
+  "limitations": [
+    "Graph isomorphism for all sizes and general matrix mortality are not solved. Bounded words only; zero not found within depth is not undecidability or proof of no longer word.",
+    "Orbit method assumes an exhaustively enumerated finite universe; no complexity claim for arbitrary graph pairs.",
+    "Root/consumer and generator contexts must match. Matrix equality is exact integer equality, not quantum global-phase equivalence.",
+    "Separate algorithms, same author; independent contributor review pending. Counts are not measured runtime.",
+    "No Lean proof, production engine execution or scientific promotion."
+  ]
+}
