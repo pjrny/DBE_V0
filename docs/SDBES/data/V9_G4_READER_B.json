@@ -1,0 +1,82 @@
+[
+  {
+    "id": "C01",
+    "g4": "match",
+    "evidence": "unspecified",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "The decoder processes distance-19 surface-code syndromes. Its throughput exceeds one round per microsecond. The packet describes FPGA placement and routing but leaves open whether that figure came from on-board timing or a design estimate."
+  },
+  {
+    "id": "C02",
+    "g4": "no_match",
+    "evidence": "quantum_device",
+    "endpoint": "memory",
+    "hardware_scaling": "no",
+    "reason": "Repeated correction increased the measured lifetime of a standalone GKP oscillator memory by a factor of 1.59. The code falls outside the eligible families, and the comparison varies correction at one encoding."
+  },
+  {
+    "id": "C03",
+    "g4": "match",
+    "evidence": "simulation",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "Monte Carlo shots exercise rotated surface-code decoding at distances three, five and seven. The reported quarter reduction compares decoder failure counts at distance five. No per-round exposure is given."
+  },
+  {
+    "id": "C04",
+    "g4": "undetermined",
+    "evidence": "quantum_device",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "Tomography measures T-state preparation error among shots that passed syndrome checks at distance three. The seven-qubit Steane instance alone leaves the family’s scaling properties open. Surface-code transfer follows tomography."
+  },
+  {
+    "id": "C05",
+    "g4": "match",
+    "evidence": "quantum_device",
+    "endpoint": "memory",
+    "hardware_scaling": "yes",
+    "reason": "With the same syndrome schedule and orthogonal distance three, increasing protected distance from three to six lowered per-round Z error from 0.53% to 0.24% and X error from 0.52% to 0.22%. The patches used partly different qubits, and the advantage weakened over longer runs."
+  },
+  {
+    "id": "C06",
+    "g4": "undetermined",
+    "evidence": "quantum_device",
+    "endpoint": "memory",
+    "hardware_scaling": "no",
+    "reason": "The device reports logical errors per round for different defect, calibration and filtering treatments. Two- and four-body gauge checks on this layout leave the dynamic code’s family-level qLDPC bounds open. The focal comparison varies treatment on the full device."
+  },
+  {
+    "id": "C07",
+    "g4": "match",
+    "evidence": "analysis",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "The algebraic construction uses logical boundary measurements to prepare a T state in a binary surface-code output patch. Its result is a protected preparation protocol."
+  },
+  {
+    "id": "C08",
+    "g4": "match",
+    "evidence": "quantum_device",
+    "endpoint": "memory",
+    "hardware_scaling": "yes",
+    "reason": "Over the same 25 cycles, the distance-five patch averaged 2.914% logical error per cycle versus 3.028% for the distance-three ensemble. The reported uncertainties are 0.016 and 0.023 percentage points, respectively."
+  },
+  {
+    "id": "C09",
+    "g4": "match",
+    "evidence": "quantum_device",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "The surface-code experiment detects temporal fault chains. Its suppression factor of 1.47 ± 0.25 across patch sizes measures consistency of repeated measurement outcomes in the stability protocol."
+  },
+  {
+    "id": "C10",
+    "g4": "no_match",
+    "evidence": "quantum_device",
+    "endpoint": "other",
+    "hardware_scaling": "no",
+    "reason": "The processor compares state preservation at a fixed protection time under dynamical-decoupling pulse sequences. The colors schedule physical qubits on the coupling graph. The focal operation uses no eligible error-correcting code."
+  }
+]
