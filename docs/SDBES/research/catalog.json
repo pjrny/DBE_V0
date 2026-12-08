@@ -3,7 +3,7 @@
   "status": "DRAFT_STAGING_ONLY",
   "date": "2026-12-07",
   "canonical_roadmap": "docs/SDBES/ROADMAP.md",
-  "scope": "Mathematics is a cross-pillar discovery substrate; open tasks are not evidence or new pillars.",
+  "scope": "Mathematics is the cross-pillar discovery substrate. Open problems are investigative probes for finding foundational amplifiers of DBE objectives; solving the original problem is optional. Research leads are not evidence or new pillars.",
   "scientific_promotions": 0,
   "automatic_execution": false,
   "phase_index": [
@@ -160,7 +160,9 @@
       },
       "acceptance": "Independent proof review, scoped finite-domain witness tests, differing-consumer and context-change counterexamples, cost comparison.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M002",
@@ -186,7 +188,9 @@
       },
       "acceptance": "Proof review; exhaustive small oracle; reject current-node-only bounds and invalid incumbents; zero false certified prunes in tested scope.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M003",
@@ -213,7 +217,9 @@
       },
       "acceptance": "Proof review and full-versus-incremental oracle across AND/OR examples; reject or separately handle topology changes and cycles.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M004",
@@ -239,7 +245,9 @@
       },
       "acceptance": "Proof review; verify model assumptions and error propagation; compare fidelity and cost; reopen on tighter tolerance.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M005",
@@ -262,7 +270,9 @@
       "starter": null,
       "acceptance": "Preregister held-out families, margins and endpoints; record overhead, missed complementary bundles and negative results.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M006",
@@ -285,7 +295,9 @@
       "starter": null,
       "acceptance": "Independent source and target checks, counterexample or failure-regime audit, native baseline and all transfer costs.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M007",
@@ -308,7 +320,9 @@
       "starter": null,
       "acceptance": "Document distinct capability, alternatives, exact mechanism, discriminating test and maintenance scope; stage candidate, never auto-promote.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M008",
@@ -332,7 +346,9 @@
       "starter": null,
       "acceptance": "Independent semantic equivalence or bounded approximation check; held-out cost and coverage comparison; retain original primitive route.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M009",
@@ -355,7 +371,9 @@
       "starter": null,
       "acceptance": "Checked mapping/reconstruction, adversarial gate cases, matched resource comparison and human interpretability; retire if no net benefit.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     },
     {
       "id": "DBE-M010",
@@ -380,7 +398,9 @@
       "starter": null,
       "acceptance": "Preregister and run paired held-out experiments and ablations; include failures, false promotions, storage/replay, owner-time and cost.",
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "DBE_BOTTLENECK_DIRECTED_AMPLIFIER_RESEARCH",
+      "success_requires_original_external_problem_solution": false
     }
   ],
   "external_physics_targets": [
@@ -409,7 +429,15 @@
         "V9.3"
       ],
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "AMPLIFIER_DISCOVERY_PROBE",
+      "original_problem_solution_required": false,
+      "amplifier_hypothesis": {
+        "structure": "Invariant circles, interval enclosures, twist-map and converse-KAM arguments",
+        "probe": "Review rigorous transport-barrier certificates and their failure regimes; test whether a restricted certificate transfers to a declared magnetic field-line model or a general nonlinear-system stability test.",
+        "possible_amplifier": "Certified stability and transport-barrier analysis"
+      },
+      "upstream_verification_contract_note": "Original-problem acceptance applies only to a claimed upstream solution. A DBE amplifier contribution has its own scoped statement, verification and transfer criteria."
     },
     {
       "id": "DBE-P002",
@@ -436,7 +464,15 @@
         "V9.3"
       ],
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "AMPLIFIER_DISCOVERY_PROBE",
+      "original_problem_solution_required": false,
+      "amplifier_hypothesis": {
+        "structure": "Variational principles, energy-landscape structure, finite approximation and rigorous bounds",
+        "probe": "Extract computable lower/upper bounding and landscape-search methods; compare bounded search against native baselines on a small declared optimization family.",
+        "possible_amplifier": "Certified optimization and adaptive search"
+      },
+      "upstream_verification_contract_note": "Original-problem acceptance applies only to a claimed upstream solution. A DBE amplifier contribution has its own scoped statement, verification and transfer criteria."
     },
     {
       "id": "DBE-P003",
@@ -463,7 +499,15 @@
         "V9.3"
       ],
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "AMPLIFIER_DISCOVERY_PROBE",
+      "original_problem_solution_required": false,
+      "amplifier_hypothesis": {
+        "structure": "Functional inequalities, admissible density constraints and extremal bounds",
+        "probe": "Investigate reusable bound construction and representation constraints; test rigorously on a specified functional or materials-model subproblem without assuming improved DFT accuracy.",
+        "possible_amplifier": "Certified uncertainty reduction and functional-bound construction"
+      },
+      "upstream_verification_contract_note": "Original-problem acceptance applies only to a claimed upstream solution. A DBE amplifier contribution has its own scoped statement, verification and transfer criteria."
     },
     {
       "id": "DBE-P004",
@@ -490,7 +534,15 @@
         "V9.3"
       ],
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "AMPLIFIER_DISCOVERY_PROBE",
+      "original_problem_solution_required": false,
+      "amplifier_hypothesis": {
+        "structure": "Stabilizer symmetries, combinatorial synthesis, circuit equivalence and resource trade-offs",
+        "probe": "Identify independently checkable equivalence and rewrite rules for restricted circuits; compare proof/cost overhead and depth with a native synthesis baseline.",
+        "possible_amplifier": "Verified operator simplification and symmetry-aware synthesis"
+      },
+      "upstream_verification_contract_note": "Original-problem acceptance applies only to a claimed upstream solution. A DBE amplifier contribution has its own scoped statement, verification and transfer criteria."
     },
     {
       "id": "DBE-P005",
@@ -517,7 +569,15 @@
         "V9.3"
       ],
       "initial_claim_bindings": [],
-      "scientific_promotion": false
+      "scientific_promotion": false,
+      "investigation_role": "AMPLIFIER_DISCOVERY_PROBE",
+      "original_problem_solution_required": false,
+      "amplifier_hypothesis": {
+        "structure": "Many-body energy bounds, locality, finite-size scaling and tensor/network representations",
+        "probe": "Extract error-certified approximations or representation techniques; test on a small declared many-body or analogous mathematical problem with an independent checker.",
+        "possible_amplifier": "Scalable representations and certified approximation"
+      },
+      "upstream_verification_contract_note": "Original-problem acceptance applies only to a claimed upstream solution. A DBE amplifier contribution has its own scoped statement, verification and transfer criteria."
     }
   ],
   "submission_contract": {
@@ -532,7 +592,38 @@
       "cost_vector",
       "negative_results_and_limitations",
       "F_E_A_scope",
-      "independent_review_pending"
+      "independent_review_pending",
+      "candidate_amplifier_and_mathematical_mechanism",
+      "target_bottleneck_or_unserved_capability",
+      "transfer_test_and_baseline",
+      "original_problem_solution_status_separate"
     ]
+  },
+  "research_policy": {
+    "primary_objective": "Discover, characterize, verify and reuse mathematical structures, methods, invariants, proof techniques and computational instruments that can remove DBE bottlenecks or amplify research capabilities, including unexpected capabilities.",
+    "external_problem_role": "INVESTIGATIVE_PROBE_NOT_SOLVE_QUEUE",
+    "original_problem_solution_required": false,
+    "eligible_outcomes": [
+      "reusable_lemma",
+      "certified_bound",
+      "counterexample",
+      "failure_regime",
+      "invariant",
+      "representation",
+      "algorithm",
+      "proof_technique",
+      "verified_operator",
+      "capability_bridge",
+      "candidate_new_focus_area",
+      "original_problem_solution_optional"
+    ],
+    "triad": {
+      "clarity": "Explicit mechanism, assumptions, target bottleneck and alternatives.",
+      "confidence": "Independent verification in scope and separate formal/empirical/applied assessments.",
+      "creativity": "Search for unfamiliar cross-domain mechanisms and retain bounded exploratory leads."
+    },
+    "evaluation": "Record target bottleneck or unserved capability, exact mathematical mechanism, provenance, assumptions and limitations, independent check, explicit transfer test, matched-resource baseline when applicable, downstream decision changed and total cost. Do not equate source problem difficulty, completion, proof count or graph connectivity with DBE utility.",
+    "stop_rule": "Stop or defer original-problem pursuit when marginal decision-relevant value is insufficient under the declared resource budget. Preserve reusable partial results and negative findings; reopen when scope, capabilities or evidence change.",
+    "promotion": "Use existing V1-V4 evidence and transfer gates and V5/V6 candidate staging; no automatic scientific or pillar promotion."
   }
 }
