@@ -1,0 +1,16 @@
+{
+  "schema": "SDBES.G4.PrimaryDetailFollowup.1",
+  "unit": "Apply G4-E-QEC 1.0 to the named result in each record.",
+  "cases": [
+    {
+      "case_id": "F17",
+      "focal_arm": "Circuit-level comparison of decoders",
+      "evidence": "Numerical shots model a memory-Z experiment in rotated surface codes at distances 3, 5 and 7. Each shot runs d rounds of syndrome extraction for code distance d. Figure 1(b) compares the decoders on identical shots using the logical error probability over the whole experiment. Around distance five the neural decoder has roughly one quarter fewer logical failures than the matching decoder. The cited comparison reports a probability per shot with d rounds; it gives no separately normalized per-cycle probability."
+    },
+    {
+      "case_id": "F42",
+      "focal_arm": "Projected decoder throughput for a placed and routed digital design",
+      "evidence": "The authors implement a streaming decoder for surface-code syndromes in a hardware description language and use a vendor tool to map the design to a particular FPGA. The stated throughput for distance 19 is derived from that routed design’s timing and cycles per round. The reported throughput comparison provides no on-board timing trace. Accuracy benchmarks on simulated syndrome records are a separate arm."
+    }
+  ]
+}
