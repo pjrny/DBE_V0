@@ -5,6 +5,7 @@ import {
   OBJECTIVE_LABELS, planDiscovery, type Action, type Objective, type Policy,
 } from "../v9Discovery";
 import { DISCOVERY_ROUTES, DISCOVERY_SOURCES } from "../v9Routes";
+import runIndex from "../../../docs/SDBES/data/V9_DISCOVERY_RUNS.json";
 import "../v9.css";
 
 const ACTION_LABELS: Record<Action, string> = { EXPAND: "Expand", SIMPLIFY: "Simplify", SUSPEND: "Suspend", RECOVER: "Recover" };
@@ -14,6 +15,51 @@ const inputState = () => {
   return { policy: decodePolicy(params), selected: DISCOVERY_ROUTES.some(r => r.id === selected) ? selected! : "adaptive-control" };
 };
 const format = (n: number) => n.toFixed(2).replace(/\.00$/, "");
+
+
+function DiscoveryRunIndex() {
+  const [search, setSearch] = useState("");
+  const [status, setStatus] = useState("ALL");
+  const visible = runIndex.runs.filter(run =>
+    (status === "ALL" || status === run.status) &&
+    [run.id, run.title, run.kind, ...run.methods, ...run.phases, run.finding, run.lesson, run.limitation]
+      .join(" ").toLowerCase().includes(search.trim().toLowerCase())
+  );
+  const statusLabel = (value: string) => value === "AWAITING_ARTIFACTS" ? "Awaiting original artifacts" :
+    value === "ARCHIVED_REPORT" ? "Archived development report" : "Recorded development receipt";
+  return <details className="v9-method-notes">
+    <summary>Discovery runs and methodological lessons</summary>
+    <section aria-label="Discovery run index">
+      <p>Read-only index of prior investigations. Pinned receipts remain authoritative. Development records are not new scientific assessments or evidence of general discovery superiority.</p>
+      <label htmlFor="v9-run-search">Search discovery runs</label>
+      <input id="v9-run-search" type="search" value={search} onChange={e => setSearch(e.target.value)} placeholder="Method, phase or lesson"/>
+      <label htmlFor="v9-run-status">Run record status</label>
+      <select id="v9-run-status" value={status} onChange={e => setStatus(e.target.value)}>
+        <option value="ALL">All records</option>
+        <option value="ARCHIVED_REPORT">Archived development reports</option>
+        <option value="RECORDED_DEVELOPMENT_RECEIPT">Recorded development receipts</option>
+        <option value="AWAITING_ARTIFACTS">Awaiting original artifacts</option>
+      </select>
+      <p aria-live="polite">{visible.length} of {runIndex.runs.length} run records</p>
+      {visible.map(run => <details className="v9-method-notes" key={run.id}>
+        <summary>{run.title} — {statusLabel(run.status)}</summary>
+        <div>
+          <p><strong>Methods:</strong> {run.methods.join(" · ")}</p>
+          <p><strong>Phases:</strong> {run.phases.join(" · ")}. <strong>Exposure:</strong> {run.exposure}</p>
+          <p><strong>Recorded finding:</strong> {run.finding}</p>
+          <p><strong>Limit:</strong> {run.limitation}</p>
+          <p><strong>Methodological lesson:</strong> {run.lesson}</p>
+          <p><strong>Next test:</strong> {run.next_test}</p>
+          {run.artifacts.length > 0 && <ul>{run.artifacts.map(a => <li key={a.path}>
+            <a href={`https://github.com/pjrny/DBE_V0/blob/${a.commit}/${a.path}`} target="_blank" rel="noreferrer">{a.role}: {a.path.split("/").at(-1)} ↗</a>
+          </li>)}</ul>}
+          {run.status === "AWAITING_ARTIFACTS" && <p>No original trial result admitted. See the <a href="https://github.com/pjrny/DBE_V0/tree/sdbes/v9-discovery-run-index/docs/SDBES/data/v9_discovery_runs/open-problem-trial-001">handoff instructions</a>.</p>}
+        </div>
+      </details>)}
+      {visible.length === 0 && <p>No matching run records.</p>}
+    </section>
+  </details>;
+}
 
 function AffineLab() {
   const [slope, setSlope] = useState(1.5);
@@ -162,6 +208,7 @@ export function DiscoveryWorkbench() {
         <h3>Source methods to inspect</h3><ul className="v9-source-list">{selected.sources.map(s => <li key={s.id}><span>SOURCE_REPORTED</span><a href={s.url} target="_blank" rel="noreferrer">{s.title} ↗</a><small>{s.id}</small></li>)}</ul>
       </section>
     </div>
+    <DiscoveryRunIndex/>
     <GateLab/>
     <AffineLab/>
     <details className="v9-method-notes"><summary>How this preview makes decisions</summary><div><p>This is a deterministic planning example, limited to 128 routes. Every planned test reserves positive research and checking work. Exploration is considered first within its separate reserve, with older routes first; directed work follows a declared objective order. Ties use route IDs. Unspent reserves do not migrate silently.</p><p>Objective changes recommend reassessment. Dormant routes recommend recovery when enabled. The simplification threshold changes whether to extend an audit or test a reversible substitution. Any unfunded work is suspended with a reopen condition; it is never called false.</p><p>Sliders and exported plans cannot issue certificates, run scientific models, modify the source ledger, or claim a discovery advantage. A real executor, measured resource accounting, domain verifiers and held-out evaluation are later integration gates.</p><p>The logic and affine panels are separate educational sandboxes. Their controls do not enter the campaign planner and are not included in the exported plan.</p></div></details>

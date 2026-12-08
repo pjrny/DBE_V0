@@ -12,7 +12,7 @@ Scope approved December 6, 2026, with O's federated Observatory correction. The 
 
 ## Intake-layer definitions and integration baseline
 
-**December 8, 2026 — proposed explicit handoff clarification for review.** V0 and V0.1 name logical responsibilities ahead of the V1 ledger, not new scientific release numbers, databases, or replacements for the V9.0–V9.6 roadmap. The following contract maps the existing implementation; any broader adapter or admission behavior still needs a scoped test.
+**December 8, 2026 — clarified and accepted for development.** V0 and V0.1 name logical responsibilities ahead of the V1 ledger, not new scientific release numbers, databases, or replacements for the V9.0–V9.6 roadmap. The following contract maps the existing implementation; any broader adapter or admission behavior still needs a scoped test.
 
 | Layer | Responsibility | Existing contracts and implementation |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Compatibility and handoff rules:
 - Reuse the existing versioned receipt schemas and V1/V2 owners. Breaking semantics require an explicit schema version, migration or read adapter, preservation of prior receipts, and compatibility tests; unknown input must not be silently admitted. Do not introduce a competing ledger. V0/V0.1 are architectural labels; their scope is implemented across the existing V9.0–V9.2 code.
 - The acknowledged cursor in the manual arXiv path denotes the durably staged inventory plus the selected admission transaction, not review of every record. The documented W23 recovery case and staged PoliSim read do not establish general unattended multi-format admission. Daily ingestion, broader primary-source adapters, and scientific promotion have separate gates.
 
-**Proposed pinned development integration baseline:** [PR #32 at 24b4ff20bda19360053bae9d22ca508d297c0f70](https://github.com/pjrny/DBE_V0/commit/24b4ff20bda19360053bae9d22ca508d297c0f70), with [all four CI jobs passing](https://github.com/pjrny/DBE_V0/actions/runs/47968248760). This supersedes the earlier screenshot's `b83bc7a32f387fd5c218c31edfb8f6bdc8858e31` as the proposed integration starting point; the prior receipts stay pinned to their own commits. The [foundation handoff](FOUNDATION_INTAKE_HANDOFF.md) documents the R1–R4 development evidence and residual scope, including two unresolved bibliographic references. Accept this exact development pin (or a reviewed descendant) explicitly before incorporating the separate open-problem pilot and PR #34. Do not infer that those branches are already integrated. Do not equate a green CI run or a documentation clarification with owner acceptance, stable release, deployment, or scheduled-operation approval. The stable SDBES source and independent upstream schedules remain unchanged.
+**Accepted development integration baseline (December 8, 2026):** the owner's instruction to proceed accepts the clarified foundation at [PR #35 commit d276e1fb8f203de6654e09f7075d89fd35edfbc8](https://github.com/pjrny/DBE_V0/commit/d276e1fb8f203de6654e09f7075d89fd35edfbc8), with [successful CI](https://github.com/pjrny/DBE_V0/actions/runs/48022441463), built on PR #32 at 24b4ff20bda19360053bae9d22ca508d297c0f70. Earlier receipts retain their own pins. This accepts the isolated development starting point, not stable release, merging stacked PRs, scientific promotion, deployment or scheduler activation. The foundation handoff records R1–R4 evidence and remaining scope. PR #34 and the separate open-problem trial still require artifact reconciliation.
 
 ## Phase index
 
@@ -66,6 +66,13 @@ Steps with independent input work can proceed together. Scientific promotion and
 At each join, check upstream inputs, downstream consumers, adverse evidence, and stop/reopen rules. A failing spot check reopens only dependent work; it does not authorize changes to scientific truth. Clarity, confidence coverage and creative exploration remain separate observations. The 60/20/20 preview allocation is a policy, not a measured quality score.
 
 ## Implementation and evidence references
+
+### Discovery runs and methodological feedback
+
+The [Discovery Runs index](data/V9_DISCOVERY_RUNS.json) points to existing V4 research tests and V9 campaign, reconstruction, intake and bottleneck receipts, with exposure, findings, limits, lessons, affected phases and next tests. No competing evidence ledger is introduced. The existing Discovery Workbench exposes a small searchable, collapsible read-only view. V9.1 owns execution, V9.2 resources and retention, V9.3 bottlenecks, V9.4 procedural learning, V9.5 experimental mathematics, and V9.6 comparative validation/simplification. V0/V0.1 and V1/V2 retain intake and evidence ownership.
+
+Open-problem Trial 001 is reserved as AWAITING_ARTIFACTS, without admitted metrics. See its [handoff slot](data/v9_discovery_runs/open-problem-trial-001/README.md). Preserve original scripts/results, input/source and checker versions, exposure, budgets, negative findings and resource receipts. Compare proposed amplifiers with existing methods before changing code; classify retain, consolidate, extend, experiment or suspend. Check scoped pruning/merging, native baselines, adversarial controls, cost and recoverability. Exclude pilot-exposed families from frozen evaluation. No automatic claim or pillar promotion.
+
 
 The first bottleneck run followed the green foundation checks. OI-046 remains open after two surface-code simulations revealed conflicting interpretations of the same platform rule. [Run and reopening condition](V9_OI046_BOTTLENECK.md)
 

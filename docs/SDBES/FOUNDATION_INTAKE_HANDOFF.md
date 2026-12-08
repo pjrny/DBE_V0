@@ -33,7 +33,7 @@ The local R1 replay also re-read the 286 PDFs named in the pinned manifest. All 
 
 ## Intake-layer boundary and integration pin
 
-The [canonical roadmap's intake definitions and integration baseline](ROADMAP.md#intake-layer-definitions-and-integration-baseline) map V0/V0.1 to the existing upstream acquisition and central staging/admission contracts, separate from V1–V4 scientific assessment. They identify the current proposed development pin, the earlier receipt pins, and the still-required acceptance decision. No new scientific ledger or release numbering is introduced. This clarification leaves the open-problem pilot outside the foundation handoff.
+The [canonical roadmap's intake definitions and integration baseline](ROADMAP.md#intake-layer-definitions-and-integration-baseline) map V0/V0.1 to the existing upstream acquisition and central staging/admission contracts, separate from V1–V4 scientific assessment. The owner has authorized proceeding from the CI-passing clarification at d276e1fb8f203de6654e09f7075d89fd35edfbc8 as the isolated development pin. Original receipts retain their earlier pins; stable-release acceptance remains separate. No new scientific ledger or release numbering is introduced. This clarification leaves the open-problem pilot outside the foundation handoff.
 
 ## Public build and release status
 
