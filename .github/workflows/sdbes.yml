@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [SDBES]
 
+# Framework checks do not grant admission or execute archived contribution scripts.
+permissions:
+  contents: read
+
 jobs:
   framework:
     runs-on: ubuntu-latest
@@ -14,6 +18,8 @@ jobs:
         python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -73,16 +79,28 @@ jobs:
           tests/test_sdbes_v9_admission.py
           tests/test_sdbes_v9_w23.py
           tests/test_sdbes_v9_reconstruction.py
+          tests/test_sdbes_v9_run_index.py
+          tests/test_sdbes_v9_submission.py
 
   navigator:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: navigator/package-lock.json
+      - name: Replay maintainer-curated shadow fixtures (not contributor code)
+        if: github.event_name == 'push'
+        run: |
+          for id in DBE-SHADOW-002 DBE-SHADOW-003; do
+            dir=docs/SDBES/research/trials/$id
+            (ulimit -t 60; timeout 90s node --max-old-space-size=128 "$dir/runner.mjs") > /tmp/$id.json
+            cmp "$dir/results.json" /tmp/$id.json
+          done
       - name: Install navigator dependencies
         working-directory: navigator
         run: npm ci
@@ -92,3 +110,4 @@ jobs:
       - name: Build navigator
         working-directory: navigator
         run: npm run build
+

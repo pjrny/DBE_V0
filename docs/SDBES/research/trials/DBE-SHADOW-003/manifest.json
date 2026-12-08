@@ -1,0 +1,68 @@
+{
+  "schema": "SDBES.DiscoveryContribution.1",
+  "task_id": "DBE-M001",
+  "attempt_id": "DBE-SHADOW-003",
+  "run_id": "DBE-SHADOW-003",
+  "catalog_commit": "543eef25260849ca8b64c1d2b1ccf6e7cde6c0df",
+  "source_revisions": [
+    {
+      "locator": "https://github.com/lefttosolve2/open-math-agents/blob/64eeefc69e4afd73a9d56aa26f72e54bbb370e52/data/sources/curated.json",
+      "revision": "64eeefc69e4afd73a9d56aa26f72e54bbb370e52",
+      "git_blob": "493f2649310adfb04e2b5faf94b8cff2858d9057",
+      "role": "Catalogue leads; finite tests are independent development analogues, not statements of new solutions"
+    }
+  ],
+  "exact_statement": "In the declared finite domains, full relabeling and generator-orbit partitions agree, exhaustive matrix words and shortest-state search agree on products and depths, and the declared invalid/valid witness controls are rejected/accepted.",
+  "candidate_amplifier_and_mathematical_mechanism": "Preserve the consumer context; choose a native orbit/state representation only when it earns its cost. Reject coarse invariants as equivalence witnesses; retain a no-compression family and validate adversarial certificates.",
+  "target_bottleneck_or_unserved_capability": "Test exact quotient equivalence, native orbit/shortest-state reuse, context invalidation and adversarial certificates.",
+  "transfer_test_and_baseline": "Independent checker review on new operator families and adversarial context changes; compare native representations and actual DBE reuse under matched budgets.",
+  "original_problem_solution_status": "NOT_CLAIMED",
+  "domain_and_assumptions": [
+    "Partition equivalence in both graph contexts; same bounded reachable products and shortest depths under both methods; all 12 adverse certificates rejected and four valid controls accepted.",
+    "Development exposure; positive integer finite data; source-inspired scoped test, not upstream proof."
+  ],
+  "method_and_artifact_paths": [
+    "plan.json",
+    "runner.mjs",
+    "results.json"
+  ],
+  "checker_recipe_and_environment": "Inspect original plan and source. For this maintainer-curated finite runner only, execute node runner.mjs offline with bounded resources and compare JSON to results.json. Independent author review pending.",
+  "verification_receipts": [
+    "results.json"
+  ],
+  "cost_vector": {
+    "graphs_per_context": 1024,
+    "unrooted_classes": 34,
+    "rooted_classes": 90,
+    "matrix_words_per_family": 127,
+    "adverse_controls": 12,
+    "positive_controls": 4,
+    "wall_seconds": null,
+    "cpu_seconds": null,
+    "peak_memory_mib": null
+  },
+  "resource_limits": {
+    "network": "none",
+    "scope": "{\"graph_inputs_per_context\":1024,\"graph_contexts\":2,\"max_graph_vertices\":6,\"matrix_families\":2,\"max_word_depth\":6,\"adverse_controls\":12,\"network\":\"none\",\"runtime\":\"bounded finite loops; hosted replay wall and heap caps; local CPU and memory unmeasured\"}",
+    "wall_seconds": null,
+    "cpu_seconds": null,
+    "memory_mib": null
+  },
+  "negative_results_and_limitations": [
+    "Exposed finite graph/matrix domains; no solution of general isomorphism or mortality, no Lean proof or actual quantum-phase result. Same author wrote both algorithms and certificate controls. No end-to-end timing, resource or production transfer evidence.",
+    "Invertible shear family has no product-state reduction."
+  ],
+  "formal_empirical_applied_scope": {
+    "formal": "Scoped elementary argument; no machine-checked general theorem.",
+    "empirical": "Executed deterministic finite software fixtures.",
+    "applied": "DBE production transfer and physical applicability unassessed."
+  },
+  "exposure": "DEVELOPMENT",
+  "parent_run_ids": [
+    "DBE-SHADOW-001"
+  ],
+  "contributor_credit": "DBE internal development pilot; not an external or independent contributor.",
+  "rights": "Original development code and outputs; linked upstream material only. Repository licensing and rights review pending.",
+  "status": "PROPOSED_FOR_REVIEW",
+  "independent_review": "PENDING"
+}

@@ -1,0 +1,406 @@
+{
+  "schema": "SDBES.DiscoveryRunIndex.1",
+  "purpose": "Read-only cross-reference of recorded investigations and scoped methodological lessons. Original receipts and V1/V2 assessments remain authoritative.",
+  "foundation_development_pin": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+  "scientific_promotions": 0,
+  "runs": [
+    {
+      "id": "finite-factorization-pilot",
+      "title": "Finite polynomial discovery",
+      "kind": "discovery",
+      "status": "ARCHIVED_REPORT",
+      "exposure": "SYNTHETIC_DEVELOPMENT",
+      "methods": [
+        "independent-checking",
+        "adaptive-routing",
+        "recovery",
+        "shared-premise-reuse"
+      ],
+      "phases": [
+        "V4",
+        "V9.1",
+        "V9.2",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md",
+          "git_blob": "1f9bfad904326dbfeda9e8be98400feee9ecab65",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "report"
+        }
+      ],
+      "finding": "All policies retained two verified synthetic targets. Frozen heuristic: 6 work units and 5 runtime checks; adaptive: 9 and 6; exhaustive: 15 and 7. Adaptive recovered a route but cost more than the fixed heuristic.",
+      "limitation": "Historical development report; raw event ledgers not linked here. Synthetic work units, known targets; no general discovery advantage.",
+      "lesson": "Retain recovery and alternative routes but select the simpler adequate policy. Separate useful recovery from efficiency.",
+      "next_test": "Reproduce with the report's command; compare on new families under matched end-to-end budgets."
+    },
+    {
+      "id": "r4-reconstruction-replay",
+      "title": "Exact reconstruction and incremental checking",
+      "kind": "method-validation",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "SYNTHETIC_DEVELOPMENT",
+      "methods": [
+        "incremental-checking",
+        "equivalence",
+        "reconstruction",
+        "recovery"
+      ],
+      "phases": [
+        "V3",
+        "V4",
+        "V9.1",
+        "V9.2",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/v9_operational_demo/reconstruction_receipt.json",
+          "git_blob": "58bb54f84a0914f66d882e22ea05a7d8d104515f",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        }
+      ],
+      "finding": "All 40 route-revision decisions matched full recomputation. Incremental: 19 fresh checks, 21 reused receipts; full: 40 fresh checks. All 80 route receipts retained.",
+      "limitation": "Known-answer development families. Checker-call reduction is not end-to-end speedup; fixture design and interrupted transaction costs are outside recorded scope.",
+      "lesson": "Reuse receipts only with matched relevant inputs, context and checker identity. Preserve adverse outcomes and invalidation paths.",
+      "next_test": "Add unseen families and measure cold/warm cost, storage, changed verifier and stale context behavior."
+    },
+    {
+      "id": "w23-checked-preparation",
+      "title": "W23 ideal circuit preparation",
+      "kind": "transfer-test",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "source-integrity",
+        "independent-checking",
+        "transfer",
+        "recovery"
+      ],
+      "phases": [
+        "V0.1",
+        "V1",
+        "V2",
+        "V4",
+        "V9.0",
+        "V9.1"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/V9_W23_CHECKED_DECISION.json",
+          "git_blob": "67754d35a3642b824d0be0a138555ac053c8f7f2",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        }
+      ],
+      "finding": "Recorded check verifies ideal distance-three logical-zero preparation with 27 CNOTs; retained for method development.",
+      "limitation": "No device evidence from this check. Larger distances, fault enumeration and search performance remain source-reported.",
+      "lesson": "Separate source integrity, computational correctness and physical applicability.",
+      "next_test": "Verify additional circuits and an appropriate noise or device model before extending scope."
+    },
+    {
+      "id": "foundation-source-replay",
+      "title": "Foundation source and method replay",
+      "kind": "evidence-validation",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "source-integrity",
+        "independent-review",
+        "adverse-controls",
+        "method-cataloguing"
+      ],
+      "phases": [
+        "V0.1",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V9.0"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/V9_FOUNDATION_REPLAY_2026-12-07.json",
+          "git_blob": "d89a11aecb9a35c7106c132b66e046db087b19f9",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        }
+      ],
+      "finding": "Recorded review covers 15 cases, nine methods and seven adverse controls; separate review is documented in the foundation handoff.",
+      "limitation": "Assessment replay is not an independent physical experiment or evidence of new mathematics. Two bibliographic leads remain unresolved.",
+      "lesson": "Retain disagreement and missing assumptions; avoid counting duplicate work or reader agreement as independent evidence.",
+      "next_test": "Resolve bibliographic holds and test source-complete adverse cases."
+    },
+    {
+      "id": "oi046-bottleneck-screen",
+      "title": "OI-046 evidence-rule bottleneck",
+      "kind": "bottleneck",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "bottleneck-discovery",
+        "counterexample",
+        "rule-reconstruction"
+      ],
+      "phases": [
+        "V2",
+        "V3",
+        "V4",
+        "V9.3"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/V9_OI046_SCREEN.json",
+          "git_blob": "4139ee3824f170512f80e861626dba32e4422c22",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        },
+        {
+          "path": "docs/SDBES/V9_OI046_BOTTLENECK.md",
+          "git_blob": "04f031803f772f7162bc8bfe2d09c4b818d91256",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "report"
+        }
+      ],
+      "finding": "Two surface-code simulation reviews interpreted G4 differently under identical rule and claims files; both retained HOLD/C4.",
+      "limitation": "Known cases; matched pair found outside the two four-paper selections. No discovery-efficiency or hardware-performance result.",
+      "lesson": "Separate platform match, evidence origin and measured endpoint. Reopen affected rules without automatic claim regrading.",
+      "next_test": "Apply the revised rule to blinded cases including adverse or unresolved hardware outcomes."
+    },
+    {
+      "id": "g4-blind-review-pilot",
+      "title": "G4-E-QEC 1.0 blinded review",
+      "kind": "method-validation",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "blinded-review",
+        "source-completeness",
+        "adverse-controls",
+        "rule-validation"
+      ],
+      "phases": [
+        "V2",
+        "V4",
+        "V9.3",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/V9_G4_PILOT_RESULT.json",
+          "git_blob": "e6c594ca85fbc0c5f816fdb03664f50bc24fc062",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        },
+        {
+          "path": "docs/SDBES/V9_G4_PILOT.md",
+          "git_blob": "9898411b9b6e491c0a740ff02239d6918fa935c9",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "report"
+        }
+      ],
+      "finding": "10/10 agreement on platform and hardware eligibility; 9/10 on evidence origin and endpoint; all five controls passed. Source-complete follow-up resolved two disagreements.",
+      "limitation": "Small purposive sample, shared model lineage, no unresolved/null/adverse hardware comparison. Prospective adoption remains separate.",
+      "lesson": "Preserve frozen input, independent reader responses and follow-up; treat missing source detail as a failure mode.",
+      "next_test": "Extend controls and evaluate prospective use separately from historical grades."
+    },
+    {
+      "id": "polisim-manual-read",
+      "title": "PoliSim Observatory manual intake",
+      "kind": "intake-validation",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "source-integrity",
+        "federated-intake",
+        "cross-domain-transfer"
+      ],
+      "phases": [
+        "V0",
+        "V0.1",
+        "V9.0",
+        "V9.3"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/data/V9_POLISIM_FIRST_READ.json",
+          "git_blob": "5f73f213ee20e077af1057fb2a63322685f181b5",
+          "commit": "d276e1fb8f203de6654e09f7075d89fd35edfbc8",
+          "role": "receipt"
+        }
+      ],
+      "finding": "16 paper rows staged; 17 dataset/agency pointers and three repository pointers recorded; two fiscal leads identified.",
+      "limitation": "Metadata leads only; missing supplemental catalogs; no direct design-specific measurement of the 77 MW residual.",
+      "lesson": "Record missing sources and scope mismatch instead of treating aggregate statistics as plant evidence.",
+      "next_test": "Resolve supplemental catalogs and seek a design-specific phase-matched electrical balance."
+    },
+    {
+      "id": "open-problem-trial-001",
+      "title": "Open mathematics and physics — Trial 001 (DBE-SHADOW-001)",
+      "kind": "discovery",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "certified-pruning",
+        "equivalence",
+        "native-solver-selection",
+        "adversarial-checking (proposed)",
+        "GATES",
+        "AIRBD",
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V4",
+        "V9.0",
+        "V9.1",
+        "V9.2",
+        "V9.3",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/README.md",
+          "role": "report",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "7e608b5033a9adc48f8be7eacb34a4dcc025a639"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+          "role": "manifest",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "076e82aad023cde683857f24988f23389061ebfb"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+          "role": "original script",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "2250798381a612617d69d6a058eb74b08c40a721"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+          "role": "original output",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_replay.json",
+          "role": "archival replay",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "38a016df17efa1ce450aa304920602f38e44943e"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-001/automation_receipt.json",
+          "role": "automation receipt",
+          "commit": "219ed1820c20ab9d4b3fabe080cb5f05a10eaaef",
+          "git_blob": "0828ef101b47653f4c9615c68b7a4c4881ee5b0b"
+        }
+      ],
+      "finding": "Original and archival replay agree on deterministic fields. Four binary linear objectives: 1024 exhaustive leaves, 299 visited leaves, 41 prune decisions, 725 audited descendants, 676 bound checks; all optima retained and no observed false prune. Three-wire CNOT-only circuits: 259 representations, 82 transformations, 177 redundant representations; 2072 input comparisons with no observed false merges or splits. Independent review recalculated pruning counts and optima/ties and enumerated GF(2) matrices. Native sign-based solution is stronger on the separable objectives.",
+      "limitation": "Standalone exposed development fixtures, not execution of the integrated DBE engine or an upstream open-problem solution. Same original author wrote candidate and oracle; the separate count/matrix check is narrower than independent scientific verification. Raw retrieval trace and individual decision logs unavailable. Candidate counts and gate counts are not runtime improvements. All-tie case has no pruning gain. Phase-blind equivalence and incomplete descendant bounds are unsafe outside scope. Adversarial checker experiment not executed; no held-out or applied evidence.",
+      "lesson": "Retain exact strict descendant-complete pruning and scope-aware equivalence as existing V9 methods; consolidate rather than duplicate them. Require native baseline selection, explicit tie policy and context/consumer identity. Preserve original representations, costs and negative outcomes. Treat adversarial checking and cross-domain transfer as experiments, not verified advances.",
+      "next_test": "After integration review: constrained dependency fixtures with exact oracle and strong native solver; then two operator families with phase/context changes and malformed or misleading certificates. Freeze task, checks, resource limits and outcome definitions before execution. Review both contribution packets before public submission workflow is adopted.",
+      "source_trial_id": "DBE-SHADOW-001"
+    },
+    {
+      "id": "open-problem-trial-002",
+      "title": "DBE-SHADOW-002 · Certified cyclic-cover search",
+      "kind": "discovery",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "source_trial_id": "DBE-SHADOW-002",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "certified pruning",
+        "native-solver selection",
+        "context invalidation",
+        "GATES",
+        "AIRBD"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.3",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/plan.json",
+          "role": "frozen plan",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "4603d4b649808afd47b32a3ac6d6287473aee8ac"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/runner.mjs",
+          "role": "executed runner",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "426a5b39f7ffe125f7ba0b5079b16cbebcb31bab"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-002/results.json",
+          "role": "original results",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "2d4af205126d098b23150c90ddb57a442b9d3afd"
+        }
+      ],
+      "finding": "530 source-derived finite sets reproduced the three expected counts (21/35, 55/165, 55/330). All 16 weighted/restricted fixtures agreed on optima and ties; 631 prune receipts audited without observed false prunes; one stale prune excludes the optimum under a changed objective.",
+      "limitation": "Exposed bounded finite fixtures; original conjecture not solved; separate algorithms by same author, independent review pending. Enumeration, branch and DP operation counts are not timing or full-system performance.",
+      "lesson": "Retain strict certified bounds and all ties; use native finite-cover solvers where applicable; bind exclusions to objective, feasible set, costs and assumptions. An objective change requires reassessment.",
+      "next_test": "Apply the scoped certificate and recovery contract to a real V9 dependency campaign, measure end-to-end costs against native and fixed policies, independently review and hold out a new family."
+    },
+    {
+      "id": "open-problem-trial-003",
+      "title": "DBE-SHADOW-003 · Scoped equivalence and adversarial certificates",
+      "kind": "discovery",
+      "status": "RECORDED_DEVELOPMENT_RECEIPT",
+      "source_trial_id": "DBE-SHADOW-003",
+      "exposure": "DEVELOPMENT",
+      "methods": [
+        "context-scoped equivalence",
+        "native orbit search",
+        "state reuse",
+        "adversarial checking",
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V9.0",
+        "V9.1",
+        "V9.4",
+        "V9.6"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/plan.json",
+          "role": "frozen plan",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "8e95cd9537794f18ab2632e5026dda3af2781f8f"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/runner.mjs",
+          "role": "executed runner",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "b0e395f8ce8094e570a6844afb60f210230b73c0"
+        },
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-003/results.json",
+          "role": "original results",
+          "commit": "0e67b0e1b72d696779c797aedfe4fbebb88a0cde",
+          "git_blob": "242547055f06265f645349f286e2741cd9c739b9"
+        }
+      ],
+      "finding": "All 1024 five-vertex graphs classified into 34 unrooted and 90 root-preserving classes with agreement of canonical and orbit partitions. Bounded matrix words: 127 words map to 7 products in one family and 127 in the other. All 12 invalid certificates rejected and 4 valid controls accepted.",
+      "limitation": "Exposed finite graph/matrix domains; no solution of general isomorphism or mortality, no Lean proof or actual quantum-phase result. Same author wrote both algorithms and certificate controls. No end-to-end timing, resource or production transfer evidence.",
+      "lesson": "Preserve the consumer context; choose a native orbit/state representation only when it earns its cost. Reject coarse invariants as equivalence witnesses; retain a no-compression family and validate adversarial certificates.",
+      "next_test": "Independent checker review on new operator families and adversarial context changes; compare native representations and actual DBE reuse under matched budgets."
+    }
+  ]
+}
