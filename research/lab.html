@@ -165,6 +165,25 @@
     .topics-bar { flex-wrap:nowrap; overflow-x:auto; padding-bottom:0.2rem; }
     .topics-bar .chip { flex:none; }
   }
+
+  /* Q=1000 discoveries (Engine tab, Q ledger tab) */
+  #discoveries { scroll-margin-top:3.5rem; }
+  .dgrid { align-items:start; }
+  .dpanel { min-width:0; display:grid; gap:0.6rem; align-content:start; margin-top:0.25rem; }
+  .dpanel > h3 { font-size:1.05rem; margin:0.1rem 0 0; }
+  .dpanel > .kicker { margin:0; }
+  .dpanel .count { font-size:0.75rem; color:var(--subtle); font-weight:400; margin-left:0.25rem; }
+  .dkinds { margin:0.6rem 0 0.4rem; }
+  .dentry h3 { margin:0.4rem 0 0.2rem; }
+  .dentry p { margin:0.2rem 0; }
+  .dtop { display:flex; flex-wrap:wrap; align-items:center; gap:0.1rem; }
+  .dtop .meta { margin-right:0.4rem; }
+  .dmore { margin-top:0.4rem; }
+  .dmore > summary { cursor:pointer; color:var(--acc); font-size:0.82rem; padding:0.2rem 0; }
+  .dh { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--subtle); font-weight:500; margin:0.7rem 0 0.15rem; }
+  .dtest { grid-template-columns:1fr; margin:0.2rem 0; }
+  .dsrc { margin:0.2rem 0; padding-left:1.1rem; }
+  .dempty { margin:0.4rem 0; font-size:0.9rem; }
   @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
 </style>
 </head>
@@ -182,6 +201,7 @@
   <div id="main">Loading catalog, claims, versions, reviews, and ledger…</div>
 </div>
 <script src="lab-explorer.js"></script>
+<script src="lab-discoveries.js"></script>
 <script src="lab.js"></script>
 </body>
 </html>
