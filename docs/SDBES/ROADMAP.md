@@ -10,10 +10,33 @@ Scope approved December 6, 2026, with O's federated Observatory correction. The 
 - The physics Observatory branch feature/research-grade-physics remains independent; no change to its prompt, scoring, schedule, or catalogue.
 - main and dimensions-beyond-energy remain distinct research/simulation tracks. They are not SDBES release numbers.
 
+## Intake-layer definitions and integration baseline
+
+**December 8, 2026 — proposed explicit handoff clarification for review.** V0 and V0.1 name logical responsibilities ahead of the V1 ledger, not new scientific release numbers, databases, or replacements for the V9.0–V9.6 roadmap. The following contract maps the existing implementation; any broader adapter or admission behavior still needs a scoped test.
+
+| Layer | Responsibility | Existing contracts and implementation |
+| --- | --- | --- |
+| V0 — upstream acquisition | Register independent sources, fetch or accept a pinned snapshot, retain exact bytes and upstream identity, compare revisions and report omissions. Independent Observatories own their collection policies. | `SDBES.ObservatorySources.1`, `SDBES.ObservatorySnapshot.1`, `SDBES.ObservatoryDelta.1`; `v9_observatory.py`, Git commit/blob resolution in `v9_admission.py`, `v9_polisim.py` |
+| V0.1 — central intake and staging | Normalize identity candidates, stage and restore exact source batches, record source observations separately from work versions, admit selected verified artifacts, and acknowledge the staged inventory only under the implemented transaction contract. | `SDBES.ObservatoryLocalStage.1`, `SDBES.ManualArxivAdmission.1`; bounded local staging and selected versioned arXiv admission. PoliSim DOI and directory records remain staged leads, not admitted primary artifacts. |
+| V1–V4 — scientific foundation | Register typed evidence and scoped claims, assess evidence and dependencies, authorize research tests and models. | Frozen V1–V4 R2 contracts remain the authority; an intake receipt is not itself an evidence assessment or proof of applicability. |
+| V5–V8 and V9 — views and discovery | Read existing records; propose, execute and check bounded investigations using those contracts. | V9.0–V9.2 implement or extend the above intake and execution interfaces; V9.3+ consume them rather than creating another catalogue or claim system. |
+
+Compatibility and handoff rules:
+
+- Preserve immutable source identity, source-local record ID, pinned commit, blob and snapshot hash where verified, source row, work/version identity, and provenance. Offline caller-supplied pins are explicitly unverified until the remote-resolution path checks them.
+- An upstream status, tag, importance, review, or absence of a legacy claim binding is not a scientific grade. Missing records, inaccessible sources and unrecognized schemas are unresolved or require review; no automatic refutation or promotion follows.
+- Work/version identity and source observation are distinct. Do not equate a DOI candidate, an unversioned arXiv lead, a source row, or an exact-byte duplicate with a verified scientific claim. Preserve the exact raw source and its lineage when normalizing.
+- Reuse the existing versioned receipt schemas and V1/V2 owners. Breaking semantics require an explicit schema version, migration or read adapter, preservation of prior receipts, and compatibility tests; unknown input must not be silently admitted. Do not introduce a competing ledger. V0/V0.1 are architectural labels; their scope is implemented across the existing V9.0–V9.2 code.
+- The acknowledged cursor in the manual arXiv path denotes the durably staged inventory plus the selected admission transaction, not review of every record. The documented W23 recovery case and staged PoliSim read do not establish general unattended multi-format admission. Daily ingestion, broader primary-source adapters, and scientific promotion have separate gates.
+
+**Proposed pinned development integration baseline:** [PR #32 at 24b4ff20bda19360053bae9d22ca508d297c0f70](https://github.com/pjrny/DBE_V0/commit/24b4ff20bda19360053bae9d22ca508d297c0f70), with [all four CI jobs passing](https://github.com/pjrny/DBE_V0/actions/runs/47968248760). This supersedes the earlier screenshot's `b83bc7a32f387fd5c218c31edfb8f6bdc8858e31` as the proposed integration starting point; the prior receipts stay pinned to their own commits. The [foundation handoff](FOUNDATION_INTAKE_HANDOFF.md) documents the R1–R4 development evidence and residual scope, including two unresolved bibliographic references. Accept this exact development pin (or a reviewed descendant) explicitly before incorporating the separate open-problem pilot and PR #34. Do not infer that those branches are already integrated. Do not equate a green CI run or a documentation clarification with owner acceptance, stable release, deployment, or scheduled-operation approval. The stable SDBES source and independent upstream schedules remain unchanged.
+
 ## Phase index
 
 | Phase | Canonical reference | Integration responsibility |
 | --- | --- | --- |
+| V0 | [Upstream acquisition and compatibility](#intake-layer-definitions-and-integration-baseline) | Independent source snapshots and provenance |
+| V0.1 | [Central intake and staging](#intake-layer-definitions-and-integration-baseline) | Identity candidates, durable staging and scoped artifact admission |
 | V1 | [Typed ledger](V1_TYPED_EVIDENCE_DEPENDENCY_LEDGER.md) | Source/method identity and provenance |
 | V2 | [Claim evaluation](V2_CLAIM_EVALUATION_RULES.md) | Scoped evidence and assessment |
 | V3 | [Structural semantics](V3_DEPENDENCY_MATHEMATICS_STRUCTURAL_SEMANTICS.md) | Joint premises, alternative routes, reassessment |
@@ -74,7 +97,9 @@ Review all metadata deltas; stage them durably before cursor acknowledgement. A 
 The previously reproduced 18-test polynomial pilot and its negative adaptive-cost result are still historical evidence. The new integration must have its own CI and fresh document-review receipts. No source-lead inventory, metadata comparison or test fixture proves original discovery or scientific applicability.
 
 
-## Consolidation and deployment review — December 7, 2026
+## Consolidation and deployment review — December 7, 2026 (historical checkpoint)
+
+The paragraphs in this checkpoint describe the PR #31 stage, before the later PR #32 implementation and its source replay. Use the current execution tree, foundation handoff, and pinned baseline above for present readiness.
 
 Audited integrated draft [6cdd2b4](https://github.com/pjrny/DBE_V0/commit/6cdd2b4770d952875495c1d1eb520ebeda5ae9cd), with PR #25 as a merge parent and PR #26 in its ancestry. [CI 47748514839](https://github.com/pjrny/DBE_V0/actions/runs/47748514839) passed the Python 3.10/3.11/3.12 framework jobs (V1–V7 checks and V9 adapters) and Navigator test/build. Contract verification is not fresh document assessment; the 15-case replay and nine method records remain staged. PR #27 is draft. Preserve the local PDF audit and unresolved identities/versions, not just successful matches.
 
