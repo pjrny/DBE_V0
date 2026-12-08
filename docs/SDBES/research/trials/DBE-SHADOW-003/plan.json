@@ -1,0 +1,40 @@
+{
+  "schema": "SDBES.ShadowTrialPlan.1",
+  "trial_id": "DBE-SHADOW-003",
+  "parent_run": "DBE-SHADOW-001",
+  "foundation_pin": "543eef25260849ca8b64c1d2b1ccf6e7cde6c0df",
+  "task_ids": [
+    "DBE-M001",
+    "DBE-M008",
+    "DBE-M010"
+  ],
+  "methods": [
+    "EQUIV",
+    "REUSE",
+    "BENCHMARK"
+  ],
+  "source": {
+    "repository": "lefttosolve2/open-math-agents",
+    "commit": "64eeefc69e4afd73a9d56aa26f72e54bbb370e52",
+    "path": "data/sources/curated.json",
+    "git_blob": "493f2649310adfb04e2b5faf94b8cff2858d9057",
+    "ids": [
+      "wpc-graph-isomorphism-in-p",
+      "wpc-mortality-2x2"
+    ],
+    "role": "Catalogue leads; finite tests are independent development analogues, not statements of new solutions"
+  },
+  "objective": "Test exact quotient equivalence, native orbit/shortest-state reuse, context invalidation and adversarial certificates.",
+  "limits": {
+    "graph_inputs_per_context": 1024,
+    "graph_contexts": 2,
+    "max_graph_vertices": 6,
+    "matrix_families": 2,
+    "max_word_depth": 6,
+    "adverse_controls": 12,
+    "network": "none",
+    "runtime": "bounded finite loops; hosted replay wall and heap caps; local CPU and memory unmeasured"
+  },
+  "acceptance": "Partition equivalence in both graph contexts; same bounded reachable products and shortest depths under both methods; all 12 adverse certificates rejected and four valid controls accepted.",
+  "exposure": "DEVELOPMENT"
+}

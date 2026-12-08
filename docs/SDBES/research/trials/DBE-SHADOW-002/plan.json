@@ -1,0 +1,33 @@
+{
+  "schema": "SDBES.ShadowTrialPlan.1",
+  "trial_id": "DBE-SHADOW-002",
+  "parent_run": "DBE-SHADOW-001",
+  "foundation_pin": "543eef25260849ca8b64c1d2b1ccf6e7cde6c0df",
+  "task_ids": [
+    "DBE-M002",
+    "DBE-M003",
+    "DBE-M005"
+  ],
+  "methods": [
+    "GATES",
+    "AIRBD",
+    "BENCHMARK"
+  ],
+  "source": {
+    "repository": "google-deepmind/formal-conjectures",
+    "commit": "599cfdfc8758de33186b134b3da34563305b7e9c",
+    "path": "FormalConjectures/GreensOpenProblems/39.lean",
+    "git_blob": "4643635bcee3551096e93fa78aff16d8ebafa3d7",
+    "role": "Exact upstream statement and three finite known-answer controls; no theorem execution"
+  },
+  "objective": "Find certified reductions of constrained cover search, preserve optimal ties, detect stale pruning on objective change and compare native DP.",
+  "limits": {
+    "fixture_count": 16,
+    "source_sets": 530,
+    "max_p": 11,
+    "network": "none",
+    "runtime": "bounded finite loops; hosted replay wall and heap caps; local CPU and memory unmeasured"
+  },
+  "acceptance": "All three known finite proportions and all 16 complete optimum sets/counts agree, every prune audited; stale-context example demonstrated; record native DP and all adverse cases.",
+  "exposure": "DEVELOPMENT"
+}
