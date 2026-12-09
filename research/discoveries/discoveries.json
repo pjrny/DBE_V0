@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -73,6 +73,98 @@
       "title": "First run: no new Observatory merges since 3 Dec; targeted arXiv queries for exhaust, burn control and Lean returned nothing new",
       "summary_plain": "The Observatory has merged nothing new since its 2 Dec batch, and my searches for helium exhaust, burn control and Lean-plus-fusion papers found nothing recent. This run only has two honest results, so I am logging the gap rather than padding.",
       "detail": "Last catalog change in the clone: Observatory 2026-12-02 (#24, merged 3 Dec). Open Observatory PRs are drafts (#27, #31, #33-36). arXiv API (title/abstract keyword match, newest first): 'helium exhaust' newest hit June 2025; 'burn control' newest 2021; Lean4+plasma/fusion no hits. Keyword search is weak: the catalog already holds the Berger 2026 burn-control paper (2611.32647) that the 'burn control' query did not surface, so a null here does not mean nothing exists. Tooling note: reading catalog.json (1.4 MB) through shell stdout overflowed; use grep or a file. OSTI/IAEA, GitHub release and Lean Zulip/mathlib sources were not searched this run. Next run should add them.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv API",
+          "url": "https://info.arxiv.org/help/api/index.html"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-038",
+        "OI-048"
+      ],
+      "fastestPath": "n/a (negative result)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261209-01",
+      "date": "2026-12-09",
+      "paper": "DBE",
+      "section": "Q ledger, burn control (OI-002)",
+      "kind": "test",
+      "title": "At Q = 1000 a 1% change in Q needs only a 0.005-point change in self-heating; control is ~9x tighter than at Q = 100",
+      "summary_plain": "Near Q = 1000 the plasma sits on a knife edge: a tiny wobble in how much of the heating comes from the plasma itself moves Q a lot. A controller would have to hold self-heating steady to about five parts in a hundred thousand to keep Q within 1%. At Q = 100 that is about nine times easier.",
+      "detail": "From Q = 5f/(1-f): dQ/Q = df/(f(1-f)). So df = (dQ/Q) f(1-f). Q=1000: f=0.995025, f(1-f)=0.004950, df for 1% = 4.95e-5. Q=100: f=0.952381, f(1-f)=0.04535, df = 4.54e-4. Ratio 9.2. Pure 0-D arithmetic; it ignores profiles, fast-ion losses and actuator noise, and says nothing about whether real burn control can reach this precision.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "Required control precision on f for a 1% Q band scales as f(1-f) and is at least 5x tighter at Q=1000 than at Q=100.",
+        "null": "Ratio of required df (Q=100 over Q=1000) is below 5.",
+        "kill": "Ratio below 5 would mean the knife-edge claim in OI-002 is overstated.",
+        "result": "Ratio = 9.2 (4.54e-4 / 4.95e-5). Hypothesis holds; arithmetic only, not a plasma test."
+      },
+      "sources": [
+        {
+          "title": "Repo Q=1000 industrial dossier",
+          "url": "https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/studies/2026-12-06-q1000-industrial"
+        }
+      ],
+      "openIssues": [
+        "OI-002",
+        "OI-013"
+      ],
+      "fastestPath": "Differentiating the Q definition, under 1 minute.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261209-02",
+      "date": "2026-12-09",
+      "paper": "DBE",
+      "section": "Observatory intake: magnets and AI control",
+      "kind": "discovery",
+      "title": "Observatory scored the three magnet papers and 15 carry-overs: all HOLD or REJECT, no claim moved; one DIII-D real-time RL controller preprint is worth re-reading",
+      "summary_plain": "The Observatory scored the three compact-magnet design papers from yesterday plus fifteen older papers. None changed a claim or earned a version bump. The one worth watching is a preprint reporting a reinforcement-learning controller run in real time on the DIII-D tokamak; it is not peer reviewed yet, so it does not count as evidence for Q = 1000.",
+      "detail": "Observatory PRs #39 and #41 (merged 9 Dec): the three magnet papers 2605.27549, 2612.02481 and 2512.08027 are held; of the 15 carry-overs 10 are HOLD (7 E-QEC, 2 E-RL, 1 S-L3) and 5 REJECT; no version bump. 2611.39335 (offline RL profile controller, DIII-D deployment, NeurIPS 2026) fails gate A5 (bare preprint) and A4 (no numerical bound); E-RL stays C4. Nine carry-overs and 25 newer candidates are still unscored (cap of 15 cards per run). Read from the run log and cards only; papers not independently read in full.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Re-read 2611.39335 when a proceedings version appears and check it reports a quantitative tracking error that bounds profile-control precision.",
+        "null": "The final version gives no quantitative tracking error.",
+        "kill": "No numerical tracking error in the published version means it cannot inform the burn-control precision in D-20261209-01 and is dropped.",
+        "result": "Not yet run; no published version yet."
+      },
+      "sources": [
+        {
+          "title": "Observatory PR 41",
+          "url": "https://github.com/pjrny/DBE_V0/pull/41"
+        },
+        {
+          "title": "arXiv 2611.39335",
+          "url": "https://arxiv.org/abs/2611.39335"
+        },
+        {
+          "title": "arXiv 2605.27549",
+          "url": "https://arxiv.org/abs/2605.27549"
+        }
+      ],
+      "openIssues": [
+        "OI-011",
+        "OI-038",
+        "OI-047"
+      ],
+      "fastestPath": "Read the Observatory run log research/runs/2026-12-09.json; under 2 minutes.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261209-03",
+      "date": "2026-12-09",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "arXiv API rate-limited (HTTP 429) on three of five searches; OSTI, IAEA, GitHub-release and Lean searches still not done",
+      "summary_plain": "The arXiv search service refused three of my five queries today for sending too many requests, so exhaust, burn-control and Lean-plus-plasma searches came back empty for a technical reason, not because nothing exists. The two that ran found nothing new relevant to Q = 1000.",
+      "detail": "Queries for divertor/helium exhaust, burn control and Lean4+plasma returned 429; 'fusion gain target' newest hit 2610.24962 (Oct 2026, indirect-drive target design, already older than the window) and 'REBCO high field' newest hits were 2609.03879 and 2605.27549 (already known). Next run: space queries by several seconds, add OSTI, IAEA and Lean Zulip/mathlib sources. A null is not evidence of absence.",
       "evidence_tier": "OPEN",
       "test": null,
       "sources": [
