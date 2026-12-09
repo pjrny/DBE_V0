@@ -1,6 +1,120 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-08",
   "cards": [
+    {
+      "id": "rev-2026-12-08-2605.27549",
+      "paperId": "2605.27549",
+      "date": "2026-12-08",
+      "bind": [
+        "S-Q"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "fail",
+        "G6": "pass",
+        "note": "G1 passes: MW, T, m, MW/m2 and Q = 40 MW / 30 MW close. G2 passes: Q_sci = P_fus / P_ICH = 1.33 and the SOL power (9.3 MW) and radiated power (23 MW core, 5.4 MW SOL) are accounted for. No recirculating ledger is closed. G3 passes: the field enters only through the stated design point; no one-parameter scaling is claimed. G4 passes: a tokamak power balance is the platform the S-Q ledger is stated on (ledger input, as for ARC). G5 fails: no CENTAUR hardware, and no 10.9 T / 23 T-on-coil machine, will run this year or quarter. G6 passes: Q_sci = 1.3 is stated, and no Q_eng is claimed."
+      },
+      "gateNote": "G1 passes: MW, T, m, MW/m2 and Q = 40 MW / 30 MW close. G2 passes: Q_sci = P_fus / P_ICH = 1.33 and the SOL power (9.3 MW) and radiated power (23 MW core, 5.4 MW SOL) are accounted for. No recirculating ledger is closed. G3 passes: the field enters only through the stated design point; no one-parameter scaling is claimed. G4 passes: a tokamak power balance is the platform the S-Q ledger is stated on (ledger input, as for ARC). G5 fails: no CENTAUR hardware, and no 10.9 T / 23 T-on-coil machine, will run this year or quarter. G6 passes: Q_sci = 1.3 is stated, and no Q_eng is claimed.",
+      "score": "S-Q C1 T2 D0 A0 stays (CUT as output; ledger stress test)",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A predicted Q_sci = 1.3 at H98 = 0.54 from 0-D and 1.5-D codes is not a measurement, and the core impurity transport is left for future work. It shows what 10.9 T buys, not that Q = 1000 is reachable. The 23 T figure is coil peak, not on-axis field. S-Q stays a ledger stress test.",
+      "ledger": "Q_sci = 40 MW / 30 MW = 1.33 (stated 1.3). B0 = 10.9 T on axis, 23 T peak on the TF coils. No Q_eng, no recirculating power. Conservative direction only.",
+      "plain": {
+        "core": "A Columbia/Princeton design study for a compact negative-triangularity REBCO tokamak: R0 = 2 m, a = 0.72 m, B0 = 10.9 T on axis with 23 T peak on the TF coils, 9.6 MA, 10 s D-T pulses. It predicts P_fus = 40 MW with 30 MW of ICRH coupled, so Q_sci = 40/30 = 1.3, at H98,y2 = 0.54. Heat load on the tungsten divertor plates is 7.9 MW/m2 against a 10 MW/m2 limit, and a 12 cm B4C shield keeps coil heating below the quench limit.",
+        "why": "S-Q ledger input only. It is the reality check on the low-gain end: a fully worked 10.9 T machine reaches Q_sci 1.3, 770 times below the target, and its own core-impurity transport is left for future work (argon sets Zeff 1.43). Its coils use 23 T peak, the ARC level in OI-011, against 20.1 T demonstrated by the SPARC TFMC; the central solenoid peaks at 25.8 T, above the cable test field. So the earlier comparison of its 10.9 T with 23 T mixed an on-axis field with a coil peak. Not a gain or a size anchor for Q = 1000.",
+        "limit": "Design study with 0-D and 1.5-D codes (its acknowledgements credit members of a Columbia graduate course, APPH 9142), not hardware. Q = 1.3 is predicted, not measured, with the confinement multiplier H98 = 0.54. Core impurity transport is deferred, and the 10 s pulse has no recirculating-power ledger. Binds S-Q, which is CUT as an output; ledger input only. Full text read: arXiv v1 (the journal version of record was not read)."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: S-Q is CUT. A2 miss (G5). A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published bound tightens. A5 pass: journal (Plasma Phys. Control. Fusion 68, 095025). A6 pass. A7 miss: one more HOLD. A8 pass. Oscar-approved bibliography / ledger-input row. Bibliography only: no claims.json edit, no versions.json bump.",
+      "autoGate": "miss A1, A2, A3, A4, A7",
+      "scoreHeuristic": {
+        "importance": 80,
+        "confidence": 78,
+        "popularity": 12
+      },
+      "math": "Table 1: P_fus 40 MW, P_ICH 30 MW, Q 1.3, R0 2 m, a 0.72 m, B0 10.9 T, Ip 9.6 MA, H98,y2 0.54, H_NT 0.87, tau_E 0.41 s, fGW 0.61, Zeff 1.43, P_SOL 9.3 MW, peak divertor flux 7.9 MW/m2 (limit 10). Section 4: TF peak 23 T (4.1), central solenoid peak 25.8 T. arXiv:2605.27549v1, 2026-05-26, physics.plasm-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/; Crossref VoR licence CC BY 4.0. DOI 10.1088/1361-6587/ae9eea. journal-ref Plasma Phys. Control. Fusion 68 095025. Comment: 47 pages, 24 figures, 8 tables, submitted to Plasma Physics and Controlled Fusion."
+    },
+    {
+      "id": "rev-2026-12-08-2612.02481",
+      "paperId": "2612.02481",
+      "date": "2026-12-08",
+      "bind": [
+        "S-Q"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "fail",
+        "G6": "pass",
+        "note": "G1 passes: T, m, MW, MPa and A are consistent. G2 passes: no plant ledger is closed and none is claimed (Table I gives P_fus 2000 MW and P_el 845 MWe with no heating or recirculating terms). G3 passes: the field effect on fusion power is qualitative; no scaling law is asserted. G4 fails: this is a coil winding-pack sizing paper, not a plasma or plant power balance. G5 fails: the SF-Plant is a concept with no hardware this year or quarter. G6 passes: no Q is stated."
+      },
+      "gateNote": "G1 passes: T, m, MW, MPa and A are consistent. G2 passes: no plant ledger is closed and none is claimed (Table I gives P_fus 2000 MW and P_el 845 MWe with no heating or recirculating terms). G3 passes: the field effect on fusion power is qualitative; no scaling law is asserted. G4 fails: this is a coil winding-pack sizing paper, not a plasma or plant power balance. G5 fails: the SF-Plant is a concept with no hardware this year or quarter. G6 passes: no Q is stated.",
+      "score": "S-Q C1 T2 D0 A0 stays (CUT as output; ledger stress test)",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "The Table I plant numbers are inputs from a separate system code, not results of this paper, and no Q or recirculating power is stated. A coil that can be sized on paper at 16.5 T is not a plant. S-Q stays a ledger stress test.",
+      "ledger": "Inputs only: R0 6.00 m, a 1.65 m, B0 8.525 T, P_fus 2000 MW, P_el 845 MWe; coil B_max 16.5 T, max Tresca 968 MPa (twisted) / 959 MPa (stacked). No Q_eng. Conservative direction only.",
+      "plain": {
+        "core": "A 0-D method (MADMACS, from CEA-IRFM) for sizing the HTS winding pack of the toroidal field coils, applied to the French SF-Plant concept: R0 = 6.00 m, a = 1.65 m, B0 = 8.525 T, P_fus = 2000 MW, 845 MWe net. The coils peak at 16.5 T, run at 20 K in a bucking layout, and a twisted-tape cable gives a maximum Tresca stress of 968 MPa. Its main finding for method users is that assuming a 90-degree field angle on stacked tapes badly mispredicts the critical current.",
+        "why": "S-Q ledger input only, weak. The plasma side is only a table of baseline values from a system code (D0FUS); the paper states no Q, no heating power and no recirculating power. What it does supply is a coil-engineering anchor for the B^4 and minimum-machine claims: an 8.5 T, 6 m machine at 2 GW is buildable on paper with 16.5 T coils and a 1000 MPa steel, so 23 T is not needed. It cites Federici et al. and a Creely et al. comment on the field-versus-size relation, which are worth reading for the B^4 discussion.",
+        "limit": "0-D coil sizing, not a plasma or plant study. The Table I plant values (P_fus, P_el, B0, R0) come from a separate baseline, not derived here. Binds S-Q, which is CUT as an output; ledger input only. The SF-Plant system-code reference is a conference poster (SOFT, Sept. 2026) that was not read. Full text read: arXiv v1; the IEEE version was not read."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: S-Q is CUT. A2 miss (G4, G5). A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published bound tightens. A5 pass: journal (IEEE Trans. Appl. Supercond., 2026). A6 pass. A7 miss: one more HOLD. A8 pass. Oscar-approved bibliography / ledger-input row. Bibliography only: no claims.json edit, no versions.json bump.",
+      "autoGate": "miss A1, A2, A3, A4, A7",
+      "scoreHeuristic": {
+        "importance": 66,
+        "confidence": 72,
+        "popularity": 9
+      },
+      "math": "Table I: a 1.65 m, R0 6.00 m, A 3.65, B0 8.525 T, P_fus 2000 MW, P_el 845 MWe. Table II: 20 coils, max field 16.5 T, 20 K, 5 K margin. Table III: twisted 252 tapes / stacked 208 tapes, steel 54.8% / 52.5%, radial stress 563 / 471 MPa, max Tresca 968 / 959 MPa, hotspot 248 / 251 K. arXiv:2612.02481v1, 2026-11-24, physics.plasm-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI 10.1109/tasc.2026.3758171 from Crossref (arXiv entry has none). journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-08-2512.08027",
+      "paperId": "2512.08027",
+      "date": "2026-12-08",
+      "bind": [
+        "S-Q"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "fail",
+        "G6": "pass",
+        "note": "G1 passes: MW, T, m and keV are consistent. G2 passes: the plant ledger closes. 80% of 958 MW is neutrons (766 MW) plus 135 MW from tritium breeding plus 192 MW of alpha power gives 1,093 MW, against 1,094 MW stated. 460 MWe generated minus 22 MW pumping is 438 MWe gross, minus 48 MW facility load is 390 MWe net. G3 passes: no one-parameter scaling; the 20 T and 25 T cases are stated as separate design points. G4 passes: a plant power balance is the platform the S-Q ledger is stated on. G5 fails: no ignited stellarator or Helios hardware will run this year or quarter. G6 passes: the paper states no Q. P_fus / P_ECRH = 958 / 1 is plasma-side arithmetic, and the plant-level ratio is 438/48 = 9.1, so no Q_eng near 1000 is claimed."
+      },
+      "gateNote": "G1 passes: MW, T, m and keV are consistent. G2 passes: the plant ledger closes. 80% of 958 MW is neutrons (766 MW) plus 135 MW from tritium breeding plus 192 MW of alpha power gives 1,093 MW, against 1,094 MW stated. 460 MWe generated minus 22 MW pumping is 438 MWe gross, minus 48 MW facility load is 390 MWe net. G3 passes: no one-parameter scaling; the 20 T and 25 T cases are stated as separate design points. G4 passes: a plant power balance is the platform the S-Q ledger is stated on. G5 fails: no ignited stellarator or Helios hardware will run this year or quarter. G6 passes: the paper states no Q. P_fus / P_ECRH = 958 / 1 is plasma-side arithmetic, and the plant-level ratio is 438/48 = 9.1, so no Q_eng near 1000 is claimed.",
+      "score": "S-Q C1 T2 D0 A0 stays (CUT as output; ledger stress test)",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Ignition at P_aux below 1 MW rests on H_ISS04 = 1.4, parabolic profiles, an assumed dilution fraction and a density limit exceeded by up to 10%, all in one design. The 1 MW of ECRH is for impurity expulsion, not a tested burn controller, and the plant-level gain is about 9. Do not read 958 as a demonstrated Q. S-Q stays a ledger stress test.",
+      "ledger": "P_fus = 958 MW, alpha 192 MW (13 MW lost to the wall), thermal 1,094 MW, generated 460 MWe, pumping 22 MW, gross 438 MWe, facility 48 MW, net 390 MWe. Q_sci arithmetic 958 / 1 = 958 (paper states none); gross/recirculating 438/48 = 9.1; pumping 22/1,094 = 2.0% of thermal. Conservative direction only.",
+      "plain": {
+        "core": "Thea Energy's preconceptual power plant: an 8 m, aspect-ratio 4.5 quasi-axisymmetric stellarator with planar HTS coils, B0 = 6 T on axis and 20 T maximum on the coil (the level the paper says large-bore HTS coils have reached). Design point: P_fus = 958 MW, 1.1 GW thermal, 390 MWe net, with 10 MW of ECRH at startup and about 1 MW once the plasma is ignited. Transport is assumed ISS04 x 1.4, checked with gyrokinetic runs.",
+        "why": "S-Q ledger input only. It is the one design in this batch whose plasma is ignited, so the Q_sci arithmetic is 958 MW / 1 MW = 958, close to the Q = 1000 target; the paper itself states no Q. Its plant ledger closes (192 MW alpha, 1,094 MW thermal, 460 MWe gross, 22 MW pumping, 48 MW recirculating, 390 MWe net), which gives gross/recirculating = 438/48 = 9.1, not 1000. R = 8 m at B0 = 6 T and about 1 GW is a second, independent point near the exhaust-limited minimum machine (Phase 2: R about 6.7 m, about 6.3 T on axis), and it needs no field above the 20 T coil cap, so it does not support the 23 T beam either. Magnets: 6 T on axis, not 23 T.",
+        "limit": "Preconceptual design, not hardware. H_ISS04 = 1.4 is an assumption (the paper says W7-X reached it), parabolic profiles, an assumed impurity/ash dilution fraction, density limit exceeded by up to 10%. 1 MW ECRH is for control and impurity expulsion, not a tested burn controller. Binds S-Q, which is CUT as an output, so it can never be an ADD; ledger input only. Full text read: arXiv v3. The journal version of record was not read."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: S-Q is CUT. A2 miss (G5). A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published bound tightens. A5 pass: journal (Fusion Eng. Des. 232, 115999). A6 pass. A7 miss: one more HOLD. A8 pass. Oscar-approved bibliography / ledger-input row. Bibliography only: no claims.json edit, no versions.json bump.",
+      "autoGate": "miss A1, A2, A3, A4, A7",
+      "scoreHeuristic": {
+        "importance": 88,
+        "confidence": 80,
+        "popularity": 40
+      },
+      "math": "Table 1: R 8 m, A 4.5, a 1.8 m, B0 6 T, P_aux 10 MW startup / <1 MW ignited, <beta>_V 2.7%, H_ISS04 1.4, tau_E 1.8 s, ne0 2.1e20 m^-3, Ti0 20 keV, V 500 m3, P_fus 958 MW, P_therm 1.1 GW, eta 40%, P_net,e 390 MWe, B_max on-coil 20 T, plasma-coil gap 1.2 m, TBR 1.3. Design-point discussion: at 25 T on-tape the paper gives B0 7.5 T, P_fus 2.3 GW, 1.0 GW net. Power-flow section (Figure 11): 192 MW alpha, 13 MW lost, 1,094 MW thermal, 460 MWe, 22 MW pumping, 438 MWe gross, 48 MW facility load, 2.5 MW budget for ECRH (1 MW nominal), 390 MWe net. arXiv:2512.08027v3, first posted 2025-12-08, updated 2026-01-05, physics.plasm-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/; Crossref VoR licence CC BY 4.0. DOI 10.1016/j.fusengdes.2026.115999 from Crossref (arXiv entry has none). journal-ref none."
+    },
     {
       "id": "rev-2026-12-02-2611.23759",
       "paperId": "2611.23759",
