@@ -1,0 +1,68 @@
+{
+  "schema": "SDBES.ObservatoryIncoming.1",
+  "source_id": "dbe-physics",
+  "repository": "pjrny/DBE_V0",
+  "branch": "feature/research-grade-physics",
+  "catalog_path": "research/catalog.json",
+  "binding": "REMOTE_RESOLVER_CHECKED_GIT_BLOB_AT_PIN",
+  "coverage": "COMPLETE_REGISTERED_CATALOG_FILE_ONLY",
+  "comparison": "PINNED_DELTA",
+  "current": {
+    "commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "blob": "1a514511d8b860c3d65b1fcbe1c327bf8d156b17",
+    "sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "bytes": 1373391
+  },
+  "previous": {
+    "commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "blob": "1a514511d8b860c3d65b1fcbe1c327bf8d156b17",
+    "sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "bytes": 1373391
+  },
+  "stage": {
+    "schema": "SDBES.ObservatoryLocalStage.1",
+    "batch_id": "fb7948ab3961ab870980b2412cc41e693179f37a70fb1b9ee9c7dfe57caeb570",
+    "source_id": "dbe-physics",
+    "pinned_commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "previous_commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "catalog_sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "previous_catalog_sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "delta_sha256": "01dc1f8ec5111dddf555232d70a508ae048c3b1791905579e1b128e0278cbcad",
+    "counts": {
+      "current": 607,
+      "added": 0,
+      "changed": 0,
+      "unchanged": 607,
+      "missing": 0,
+      "without_legacy_binding": 150
+    },
+    "commit_binding": "CALLER_SUPPLIED_NOT_VERIFIED_HERE",
+    "cursor_status": "STAGED_NOT_ACKNOWLEDGED",
+    "scientific_promotions": 0
+  },
+  "delta": {
+    "schema": "SDBES.ObservatoryDelta.1",
+    "source_id": "dbe-physics",
+    "pinned_commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "catalog_sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "previous_commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+    "previous_catalog_sha256": "55c581da864114f379e2f24952dd786d02b20f89db090d179f348da8a0bce558",
+    "counts": {
+      "current": 607,
+      "added": 0,
+      "changed": 0,
+      "unchanged": 607,
+      "missing": 0,
+      "without_legacy_binding": 150
+    },
+    "missing_source_ids": [],
+    "identity_collisions": {},
+    "candidates": [],
+    "cursor_status": "PREVIEW_NOT_ACKNOWLEDGED",
+    "scientific_promotions": 0
+  },
+  "cursor_status": "STAGED_NOT_ACKNOWLEDGED",
+  "scientific_promotions": 0,
+  "admissions": 0,
+  "resource_measurements": null
+}
