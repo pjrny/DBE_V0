@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:50:00-06:00",
+  "generatedAt": "2026-12-09T05:57:22-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -26362,9 +26362,1134 @@
           "source": "Crossref single-record lookup (journal-article, issued 2026-11, 41 authors, CC BY 4.0 VoR) and OpenAlex arXiv-DOI lookup. The arXiv API and OAI entries for v3 carry no doi or journal-ref. No mailto sent: DBE_CONTACT_EMAIL unset."
         }
       ]
+    },
+    {
+      "id": "2611.33590",
+      "arxiv": "2611.33590",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "A scalable dense silicon qubit architecture with logical operations",
+      "authors": [
+        "Masahiro Tadokoro",
+        "Tetsuo Kodera"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.33590",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 70,
+      "confidence": 63,
+      "popularity": 12,
+      "coreIdea": "Proposes a dense silicon spin-qubit architecture: rotated-surface-code memories, one-dimensional spin-shuttling lanes, and cross junctions that implement transversal logical CNOTs. Using published silicon spin-qubit parameters, it estimates a code distance of at least 21 for logical error below 10^-10 per syndrome cycle, and more than 120,000 logical qubits on a 100 mm x 100 mm chip under optimistic wiring efficiency.",
+      "whyItMatters": "E-QEC only. A surface-code architecture study on a platform that is not the E-QEC reference hardware. It is still a bare preprint, so C4 does not move.",
+      "limitation": "Bare arXiv. Simulated logical error rates from device parameters, not a device run. The chip count assumes optimised wiring efficiency.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.33590v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.33665",
+      "arxiv": "2611.33665",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Amatlas: A 2D Array Architecture for Union-Find Decoding Without Global Coordination",
+      "authors": [
+        "Takuya Kasamura",
+        "Leo Itoh",
+        "Seita Tsuboi",
+        "Hidetsugu Irie",
+        "Junichiro Kadomoto"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.33665",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 60,
+      "popularity": 10,
+      "coreIdea": "Amatlas is a two-dimensional array of processing elements for Union-Find decoding of the surface code with no central controller. One element sits on each stabilizer and holds all measurement rounds locally. The RTL fits a VCU129 FPGA up to distance 25, with an average of 462 ns per round at p=0.1% and a threshold of 0.72% against 0.78% reported for Union-Find under the same noise model.",
+      "whyItMatters": "E-QEC only. A real-time decoder architecture for the surface code. Decoder hardware is not a logical-error threshold of a device, and the threshold it quotes is lower than the reference. C4 does not move.",
+      "limitation": "Bare arXiv (the comment says accepted at DATE 2027, which was not verified). FPGA RTL, circuit-level noise simulation only. Threshold is 0.06 points below plain Union-Find.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.33665v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.34481",
+      "arxiv": "2611.34481",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "High-Throughput GPU Decoding of Quantum Bivariate Bicycle Codes under Circuit-Level Noise",
+      "authors": [
+        "Aditya Sodhani",
+        "Keshab K. Parhi"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.34481",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 70,
+      "confidence": 64,
+      "popularity": 12,
+      "coreIdea": "A parallel-window GPU decoder for bivariate bicycle codes runs min-sum with Relay-BP recovery. On an RTX 5090 it keeps pace with one syndrome round per microsecond on all four codes tested, up to [[144,12,12]], with median commit delays of 63 to 144 microseconds. Checking neighbouring rounds before accepting a result cuts failures by up to 65%, and at p=0.002 it reaches 7.58e-6 failures per round, 36% below the published BP with syndrome flipping.",
+      "whyItMatters": "E-QEC only. A real-time decoding throughput result for qLDPC codes under circuit-level noise. Decoder throughput is not a device threshold. C4 does not move.",
+      "limitation": "Bare arXiv. Simulated circuit-level noise on one GPU. The licence is CC BY-NC-ND, so the PDF stays out of the public repo. The decoding rate is a software throughput figure, not a device run.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.34481v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.34717",
+      "arxiv": "2611.34717",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
+      "authors": [
+        "Malamas Tsagkaridis",
+        "Ben Dudson",
+        "Mike Kryjak",
+        "Nami Li",
+        "Xueqiao Xu"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2611.34717",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 36,
+      "popularity": 8,
+      "coreIdea": "A two-dimensional BOUT++/Hermes-3 fluid model for detached divertor plasmas, with fluid neutrals and fixed-fraction nitrogen radiation. The report compares sparse-solver preconditioners for the steady-state solver and finds STRUMPACK as an ILU preconditioner about five times faster than HYPRE-based setups. The solver is applied to DIII-D shot #174287 at 4000 ms, with a separatrix density scan that shows a target ion saturation current rollover.",
+      "whyItMatters": "No KEEP or HOLD claim. A transport-code solver and divertor detachment study. It is not a controller, so E-RL is not bound, and it is not a closed energy ledger. Reading list.",
+      "limitation": "Bare arXiv. Steady-state fluid model with cross-field transport tuned to one shot. No control loop and no Q.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.34717v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.34891",
+      "arxiv": "2611.34891",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Neural Network Decoders For Qubit Loss",
+      "authors": [
+        "J. Wilson Staples",
+        "Winston Fu",
+        "Yihe Dong",
+        "Jeff D. Thompson"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.34891",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 76,
+      "confidence": 66,
+      "popularity": 14,
+      "coreIdea": "A loss-aware convolutional neural-network decoder, trained with a fast sampler for circuits with Pauli noise and qubit loss. On the surface code with loss it matches a most-likely-error decoder at lower latency. For the [[144,12,12]] Gross code with a walking syndrome circuit, it reports more than a 1000-fold lower logical error for pure loss than pure Pauli noise at p below 1%, and better sub-threshold scaling.",
+      "whyItMatters": "E-QEC only. Loss-resolved decoding of a high-rate qLDPC code, which sets a simulation baseline for neutral-atom style loss. Not a device run, so C4 does not move.",
+      "limitation": "Bare arXiv. Simulated loss and Pauli models on the Gross code. The 1000-fold figure compares two noise models, not two hardware runs.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.34891v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.35323",
+      "arxiv": "2611.35323",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Complementary-gap post-selection in the surface code under depolarizing noise",
+      "authors": [
+        "Tushar Pandey"
+      ],
+      "year": 2026,
+      "date": "2026-11-25",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.35323",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 56,
+      "popularity": 8,
+      "coreIdea": "For the rotated surface code under code-capacity depolarizing noise, the complementary gap of independent X and Z matching at distance 11 and half acceptance leaves a failure rate 310 times the optimum at p=0.08, 51 times at p=0.11, and about 1300 times at p=0.05. Every class posterior is computed by boundary matrix-product-state contraction. The matching decision is within 1.2% of optimal, so the loss sits in the ranking of syndromes.",
+      "whyItMatters": "E-QEC only. A bound on how much post-selection by matching gap gives up against the optimum under depolarizing noise. It is code-capacity noise, so it is not a device threshold. C4 does not move.",
+      "limitation": "Bare arXiv. Code-capacity noise, not circuit-level noise. The gap ratios are decoder-quality ratios, not a logical error rate on hardware.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.35323v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.35663",
+      "arxiv": "2611.35663",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
+      "authors": [
+        "JangWoo Choi",
+        "Hyungkeun Nam",
+        "Jaemin Seo"
+      ],
+      "year": 2026,
+      "date": "2026-11-26",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2611.35663",
+      "fields": [
+        "plasma"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 72,
+      "confidence": 62,
+      "popularity": 10,
+      "coreIdea": "One reinforcement-learning policy jointly controls stored energy and safety factor in an integrated tokamak simulation, setting plasma current, heating power, and elongation. The trained policy still responds correctly to artificially introduced measurement biases and to changes in the underlying physics model. The authors suggest that a controller trained in simulation could be transferred to real tokamaks.",
+      "whyItMatters": "E-RL only. A multivariable RL controller with robustness tests, in simulation. A simulation is not a closed plant shot, so C4 does not move.",
+      "limitation": "Bare arXiv. Integrated-simulation environment only. The transfer to a real tokamak is a suggestion, not a result.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.35663v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.36156",
+      "arxiv": "2611.36156",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
+      "authors": [
+        "Xinxu Du",
+        "Xiao Wang",
+        "Xiang Gao",
+        "Qingquan Yang",
+        "Yaowei Wang",
+        "Yonghong Tian",
+        "Jin Tang",
+        "Guosheng Xu"
+      ],
+      "year": 2026,
+      "date": "2026-11-26",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2611.36156",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 38,
+      "popularity": 8,
+      "coreIdea": "UniPlasmaTurb is a single network for super-resolution, field completion, and forecasting of tokamak edge turbulence, built on a coupled four-field model (pressure, density, vorticity, effective potential). On simulated trajectories it gives lower reconstruction errors and higher strong-density-structure recall than the baselines. The dataset and code are promised at a public repository.",
+      "whyItMatters": "No KEEP or HOLD claim. Reconstruction and forecasting of simulated edge turbulence is diagnostics context. It issues no coil or heating command, so E-RL is not bound. Reading list.",
+      "limitation": "Bare arXiv. Simulated trajectories only, no machine data. No control loop. The code release is a promise, not a link that was checked.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.36156v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.38841",
+      "arxiv": "2611.38841",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder",
+      "authors": [
+        "Junichiro Kadomoto"
+      ],
+      "year": 2026,
+      "date": "2026-11-28",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.38841",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 72,
+      "confidence": 64,
+      "popularity": 10,
+      "coreIdea": "RingBP folds the automorphism group of a bivariate bicycle code into time for a partially parallel Relay-BP decoder ASIC. For the gross code, a 30k-edge Tanner graph is a free Z6 x Z12 lift of a 426-edge base graph. In 22 nm CMOS synthesis the decoder takes 0.36 to 1.02 mm^2 for folding factor 1 to 12, which is 9 to 24% of the fully parallel design. At P=12 one iteration takes 7.4 ns at 0.50 W, a syndrome stream is decoded under a 32 microsecond deadline, and the logical error rate is on par with floating-point Relay-BP up to p of 0.4%.",
+      "whyItMatters": "E-QEC only. A compact real-time decoder for qLDPC codes, which lowers the hardware cost of the decoding layer. It is synthesis, not silicon, and not a device threshold. C4 does not move.",
+      "limitation": "Bare arXiv. Logic synthesis in a commercial 22 nm process, not a fabricated chip. Three BB codes, circuit-level noise simulation.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.38841v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.39335",
+      "arxiv": "2611.39335",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control",
+      "authors": [
+        "Rohit Sonker",
+        "Xiaoyan Hu",
+        "Hiro Josep Farre Kaga",
+        "Andrew Rothstein",
+        "Jiayu Chen",
+        "Egemen Kolemen",
+        "Jeff Schneider"
+      ],
+      "year": 2026,
+      "date": "2026-11-29",
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2611.39335",
+      "fields": [
+        "plasma"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 80,
+      "confidence": 66,
+      "popularity": 14,
+      "coreIdea": "An offline RL framework for tracking tokamak electron temperature and rotation profiles. The policy conditions on a latent context from a trained plasma dynamics model, and a learned converter maps offline reconstructed diagnostics to their real-time observable counterparts. The abstract reports better tracking and robustness across many discharges offline, and real-time deployment results on DIII-D under challenging actuator conditions. The comment says NeurIPS 2026.",
+      "whyItMatters": "E-RL only. This is the closest carry-over to a plant shot, because it reports a DIII-D deployment. Still a bare preprint with the venue taken from the author comment, so A5 fails and C4 does not move. No numerical bound is quoted in the abstract.",
+      "limitation": "Bare arXiv. The NeurIPS acceptance is from the comment and was not checked against the proceedings. The abstract gives feasibility, not a tracking error number. Single facility.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.39335v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.40557",
+      "arxiv": "2611.40557",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "On the kinetic continuous spectrum in toroidal plasmas",
+      "authors": [
+        "Fulvio Zonca",
+        "Liu Chen",
+        "Matteo V. Falessi",
+        "Ruirui Ma",
+        "Zhiyong Qiu",
+        "Guangyu Wei"
+      ],
+      "year": 2026,
+      "date": "2026-11-30",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2611.40557",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 45,
+      "confidence": 40,
+      "popularity": 10,
+      "coreIdea": "A linear gyrokinetic theory of the shear-Alfven and slow-sound continuous spectra in toroidal plasmas, valid for arbitrary axisymmetric equilibria. An extended Bloch-Floquet formulation gives the renormalised plasma response, including Landau damping and finite Larmor radius and drift-orbit-width effects. The theory explains why energetic particles preferentially excite Alfvenic polarization. It is a workshop contribution (Varenna-Lausanne, September 2026).",
+      "whyItMatters": "No KEEP or HOLD claim. Landau damping appears, but the paper is toroidal Alfven-spectrum theory, not hole-burning, SRS, or SBS methods, so S-L3 is not bound. It is not a reactivity and not a Q. Reading list.",
+      "limitation": "Bare arXiv. Linear theory with no experiment and no ledger term. Workshop proceedings.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.40557v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.40936",
+      "arxiv": "2611.40936",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Efficient Single-Stage Stellarator Optimization via a Modified Alternating Direction Method of Multipliers",
+      "authors": [
+        "Junzhe Liu",
+        "Haotian Chen",
+        "Xishuo Wei"
+      ],
+      "year": 2026,
+      "date": "2026-11-30",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2611.40936",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 35,
+      "confidence": 34,
+      "popularity": 8,
+      "coreIdea": "A single-stage stellarator optimisation algorithm using a modified alternating direction method of multipliers. It splits the problem into an equilibrium subproblem and a coil subproblem coupled by constraints on boundary normal field error and plasma-coil separation, so existing solvers can be reused. Applications to quasi-isodynamic design show a trade-off among physical constraints, coil complexity, and cost.",
+      "whyItMatters": "No KEEP or HOLD claim. Stellarator coil design is an offline design optimiser. It has no feedback loop, so E-RL is not bound. Reading list.",
+      "limitation": "Bare arXiv. Design-time optimisation only. No plasma shot and no ledger term.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.40936v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2611.41716",
+      "arxiv": "2611.41716",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
+      "authors": [
+        "Christopher Erickson",
+        "Annie Ray",
+        "Aleksei V. Ivanov",
+        "Jonathan Kunjummen",
+        "Andreas Juul Bay-Smidt",
+        "Joonas Majaniemi",
+        "Marius Bothe",
+        "Christoph Sünderhauf",
+        "Marco Radaelli",
+        "Modesto Orozco-Ruiz",
+        "Róbert Izsák",
+        "Erik G. C. P. van Loon",
+        "Ophelia Crawford",
+        "Earl T. Campbell",
+        "Nick S. Blunt"
+      ],
+      "year": 2026,
+      "date": "2026-11-30",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2611.41716",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 64,
+      "confidence": 58,
+      "popularity": 10,
+      "coreIdea": "A lattice-surgery resource estimate for a Trotterised Hubbard-model simulation at the MegaQuOp scale. With superconducting qubits, the planar surface code, the partially fault-tolerant STAR architecture, and magic state cultivation, it estimates about 4.5 million quantum operations at code distance 15 with 77,000 physical qubits and 0.55 s per shot, or distance 11 with 43,000 qubits under more optimistic assumptions.",
+      "whyItMatters": "E-QEC only. A surface-code resource count for a condensed-matter workload. It is an operations count and a benchmark definition, not a device. C4 does not move.",
+      "limitation": "Bare arXiv. A software resource estimate that rests on an assumed p of 1e-3 and on optimistic Trotter-error assumptions. No hardware run.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2611.41716v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.00815",
+      "arxiv": "2612.00815",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Benchmarking Neural Moment Closures for Landau Damping across Physical Conditions",
+      "authors": [
+        "Xinxu Du",
+        "Xiao Wang",
+        "Yangyi Fan",
+        "Chengyue Zhao",
+        "Wentan Yan",
+        "Ge Wang",
+        "Jin Tang"
+      ],
+      "year": 2026,
+      "date": "2026-12-01",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.00815",
+      "fields": [
+        "plasma"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 58,
+      "popularity": 10,
+      "coreIdea": "A benchmark of neural moment closures for one-dimensional Vlasov-Poisson Landau damping, from 326 kinetic simulation cases that vary amplitude, wavenumber, mode composition, and background distribution. The proposed Analytic-Residual Memory Closure adds a learned Fourier-feature and memory correction to the Hammett-Perkins response. On the 32 core cases that ARMC and a history-based baseline both completed, ARMC lowers the median field-energy log10-RMSE by 21.4%, and ARMC finishes all 36 core and 28 extension trajectories.",
+      "whyItMatters": "S-L3 only. A closure benchmark for Vlasov-Poisson, which is the S-L3 methods layer. A 21.4% error reduction on a benchmark is a method score, not a reactivity or a rate. C4 does not move.",
+      "limitation": "Bare arXiv. One-dimensional Landau damping only, no hole-burning, SRS, or SBS. Dataset and code are promised, not checked.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.00815v1",
+      "claimIds": [
+        "S-L3"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.01410",
+      "arxiv": "2612.01410",
+      "arxivVersion": "v2",
+      "doi": null,
+      "title": "Global propagation of momentum moments for the relativistic Vlasov--Poisson system",
+      "authors": [
+        "Zhaopeng Wang"
+      ],
+      "year": 2026,
+      "date": "2026-12-01",
+      "venue": "arXiv math.AP",
+      "url": "https://arxiv.org/abs/2612.01410",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-09",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 30,
+      "confidence": 34,
+      "popularity": 6,
+      "coreIdea": "Extends Lions-Perthame moment propagation to the three-dimensional repulsive relativistic Vlasov-Poisson system. For every k above 1, nonnegative bounded integrable data with finite k-th moment admit a global weak solution whose moment stays bounded on every finite interval, unique for generic data. The proof combines heat-kernel estimates with the relative motion of particle pairs.",
+      "whyItMatters": "No KEEP or HOLD claim. A pure existence and uniqueness theorem for the relativistic Vlasov-Poisson system. It gives no rate and no numerical bound, so S-L3 is not bound. Reading list.",
+      "limitation": "Bare arXiv. Mathematical analysis with no simulation, no experiment, and no ledger term. Fetched as v2, while the carry-over note read v1, so the text may have changed after the earlier note.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.01410v2",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-09-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-09T05:52:00-06:00",
+      "finishedAt": "2026-12-09T05:57:22-06:00",
+      "windowStart": "2026-12-02",
+      "windowEnd": "2026-12-09",
+      "sources": [
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 15,
+          "new": 15,
+          "ms": 0,
+          "error": "The first fifteen run-2026-12-02 unscoredIds, oldest first. All fifteen resolved. All are v1 except 2612.01410, which is v2."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 11,
+          "returned": 81,
+          "new": null,
+          "ms": 0,
+          "error": "Seven ingest.py QUERIES plus four keep-style queries (qldpc-surface, tokamak-control, vlasov-srs, anyon-braid-fusion), submittedDate 202612020000 to 202612091200, max 40, one request per 3.2 seconds, sorted by submission date. ingest-0 4 of 4; ingest-1 5 of 5; ingest-2 1 of 1; ingest-3 5 of 5; ingest-4 22 of 22; ingest-5 5 of 5; ingest-6 0 of 0; keep-qldpc-surface 19 of 19; keep-tokamak-control 1 of 1; keep-vlasov-srs 19 of 19; keep-anyon-braid-fusion 0 of 0. 78 distinct ids, none already in the catalog. ingest.py and fetch_arxiv.py were not executed (no inter-request sleep; fetch_arxiv.py writes stubs). The category-window and fetch_arxiv searches of the previous run were not repeated."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 15,
+          "returned": 15,
+          "new": 0,
+          "ms": 0,
+          "error": "GetRecord for the 15 scored ids. Every record had a licence. None had a DOI or a journal-ref."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Wednesday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 78,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 34,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 10,
+        "newPillar": 0,
+        "reject": 5
+      },
+      "paperIds": [
+        "2611.33590",
+        "2611.33665",
+        "2611.34481",
+        "2611.34717",
+        "2611.34891",
+        "2611.35323",
+        "2611.35663",
+        "2611.36156",
+        "2611.38841",
+        "2611.39335",
+        "2611.40557",
+        "2611.40936",
+        "2611.41716",
+        "2612.00815",
+        "2612.01410"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.01428",
+          "reason": "2026-12-01 Contextuality is not sufficient for magic-state distillation. E-QEC. Not a device. Over the cap."
+        },
+        {
+          "id": "2612.01535",
+          "reason": "2026-12-01 Consensus matching decoder for qLDPC codes under circuit-level noise. E-QEC. Over the cap."
+        },
+        {
+          "id": "2612.01694",
+          "reason": "2026-12-01 Bayesian sector decoupling for correlated decoding. E-QEC. Over the cap."
+        },
+        {
+          "id": "2612.01751",
+          "reason": "2026-12-01 Integrated transport and plasma-wall interaction with a D-T gain statement above the Greenwald density. Score against the ledger next time. S-Q stays CUT. Do not read a gain sentence as Q_eng. Over the cap."
+        },
+        {
+          "id": "2612.01819",
+          "reason": "2026-12-01 Pellet disruption-mitigation radiation on ADITYA-U. E-RL context. Not an M2 baseline. Over the cap."
+        },
+        {
+          "id": "2612.01970",
+          "reason": "2026-12-01 Magic-state distillation with a two-qubit stabilizer code. E-QEC. Over the cap."
+        },
+        {
+          "id": "2612.02133",
+          "reason": "2026-12-01 Self-correcting CSS qLDPC memories in D at least 3. Do not reverse the E-FR cut. Score as a code, not as hardware memory. Over the cap."
+        },
+        {
+          "id": "2612.02250",
+          "reason": "2026-12-01 Scaling laws for neural quantum-error decoders. E-QEC. The low-noise mutual-information term is not a fusion law. Over the cap."
+        },
+        {
+          "id": "2612.02257",
+          "reason": "2026-12-01 Real-time BP+OSD on Quantinuum Helios for Bring's [[30,8,3]] code. E-QEC. A bare preprint cannot raise C. Over the cap."
+        },
+        {
+          "id": "2612.04075",
+          "reason": "2026-12-02 Frequency-selective initial-value calculation of Alfven eigenmodes with arbitrary fast-ion distributions. Plasma theory, not a controller. Likely reading list. New this window. Over the cap."
+        },
+        {
+          "id": "2612.05901",
+          "reason": "2026-12-03 Exact maximum-likelihood decoding of the gross code through a PEPS representation. E-QEC. Check whether it states a threshold or only a decoder. New this window. Over the cap."
+        },
+        {
+          "id": "2612.06400",
+          "reason": "2026-12-03 Cluster Decoders Part I: near-optimality on the surface code. E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+        },
+        {
+          "id": "2612.06457",
+          "reason": "2026-12-03 Stochastic decoding of quantum LDPC codes. E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+        },
+        {
+          "id": "2612.06533",
+          "reason": "2026-12-03 Spectral hole burning in Tm3+:LiTaO3. Materials hole burning, not the S-L3 plasma method. G4 is likely to fail. New this window. Over the cap."
+        },
+        {
+          "id": "2612.07454",
+          "reason": "2026-12-04 Hardware-aware scheduling and resource estimates for qLDPC codes on neutral-atom arrays. E-QEC. A resource count. New this window. Over the cap."
+        },
+        {
+          "id": "2612.07481",
+          "reason": "2026-12-04 Gate-based Majorana braiding: quantum simulation and top-transmon proposal. E-MZM is WATCH, so A1 fails. Do not bind E-S3. New this window. Over the cap."
+        },
+        {
+          "id": "2612.08202",
+          "reason": "2026-12-04 LoPi spin-shuttling latticeworks toward utility-scale quantum computing. E-QEC. An architecture proposal. New this window. Over the cap."
+        },
+        {
+          "id": "2612.08578",
+          "reason": "2026-12-05 Classical communication area laws and rate-exponent trade-offs in modular QEC. E-QEC. Scaling-law claim, check G3. New this window. Over the cap."
+        },
+        {
+          "id": "2612.08685",
+          "reason": "2026-12-05 MDG-Net recovers disrupted plasma density signals on EAST. E-RL context, not a controller. New this window. Over the cap."
+        },
+        {
+          "id": "2612.09607",
+          "reason": "2026-12-06 Increasing the distance of qLDPC codes using time vortices. E-QEC. A code construction. Do not read it as a fusion measurement. New this window. Over the cap."
+        },
+        {
+          "id": "2612.09728",
+          "reason": "2026-12-06 PLASMAFLOW: data-driven simulation of tokamak plasma diagnostics. E-RL context, not a controller. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10090",
+          "reason": "2026-12-06 Real-time controller-decoder demonstration for early logical non-Clifford circuits. E-QEC. Possible hardware result. Score first next run and check venue. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10417",
+          "reason": "2026-12-07 BOUT++-K: a kinetic-fluid hybrid extension of BOUT++. S-L3 context or off-path. Not a reactivity. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10436",
+          "reason": "2026-12-07 Low-latency decoding of qLDPC codes by pruning degenerate faults. E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10464",
+          "reason": "2026-12-07 A high-rate qLDPC code encoding 970 logical qubits. E-QEC. Code construction. Check for any hardware claim. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10466",
+          "reason": "2026-12-07 Removing a distance bound of lifted qLDPC codes through homological torsion. E-QEC. A code-theory result. New this window. Over the cap."
+        },
+        {
+          "id": "2612.10733",
+          "reason": "2026-12-07 Linear response of machine-learning closures for the Vlasov-Poisson system. S-L3 methods. Compare against the 2612.00815 card. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11514",
+          "reason": "2026-12-07 Ultra-high-rate qLDPC codes with static qubits. E-QEC. Code construction. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11609",
+          "reason": "2026-12-07 Improving weighted Union-Find decoding toward MWPM for the surface code. E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11630",
+          "reason": "2026-12-07 Certified training removes low-weight failures of neural QEC decoders. E-QEC. Decoder. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11713",
+          "reason": "2026-12-07 Online neural postselection of fault-tolerant quantum resources. E-QEC. Compare against the 2611.35323 card. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11714",
+          "reason": "2026-12-07 Low-overhead quantum memories with higher-weight stabilizers. E-QEC. Code construction. New this window. Over the cap."
+        },
+        {
+          "id": "2612.11822",
+          "reason": "2026-12-04 Universal fault-tolerant computation on 3D layer codes at optimal distance. E-QEC. Code theory. New this window. Over the cap."
+        },
+        {
+          "id": "2612.12458",
+          "reason": "2026-12-08 Quantum LDPC code optimisation through adversarial games. E-QEC. Search method. New this window. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "tqc": 7,
+        "plasma": 8
+      },
+      "gateMisses": {
+        "A1": 5,
+        "A2": 5,
+        "A3": 15,
+        "A4": 15,
+        "A5": 15,
+        "A6": 0,
+        "A7": 10,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 5,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-09",
+      "pr": "https://github.com/pjrny/DBE_V0/pull/41",
+      "suspiciousContent": [],
+      "scoreRoutes": [
+        {
+          "paper": "2611.33590",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.33590  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.33665",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.33665  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.34481",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.34481  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.34717",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION REJECT  PAPER 2611.34717  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative d"
+        },
+        {
+          "paper": "2611.34891",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.34891  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.35323",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.35323  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.35663",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.35663  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative dir"
+        },
+        {
+          "paper": "2611.36156",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION REJECT  PAPER 2611.36156  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative d"
+        },
+        {
+          "paper": "2611.38841",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.38841  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2611.39335",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.39335  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative dir"
+        },
+        {
+          "paper": "2611.40557",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION REJECT  PAPER 2611.40557  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative d"
+        },
+        {
+          "paper": "2611.40936",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-RL (KEEP C4/T3/D3/A3) | ACTION REJECT  PAPER 2611.40936  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative d"
+        },
+        {
+          "paper": "2611.41716",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND E-QEC (KEEP C4/T3/D3/A3) | ACTION HOLD  PAPER 2611.41716  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative di"
+        },
+        {
+          "paper": "2612.00815",
+          "bind": "S-L3",
+          "cliBind": "S-L3",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION HOLD  PAPER 2612.00815  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative dir"
+        },
+        {
+          "paper": "2612.01410",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL",
+          "stdoutTail": "BIND S-L3 (KEEP C4/T2/D2/A3) | ACTION REJECT  PAPER 2612.01410  VENUE arxiv | A5 FAIL bare arXiv/preprint venue: cannot pass A5 or raise C | ROUTE QUEUE | NOTE heuristic gauges must not move C. Auto-Gate: | A1 one KEEP/HOLD claim ID | A2 G1–G6 pass | A3 STRENGTHEN or INCLUDE | A4 new C ≥ 4, or C unchanged and a published bound tightens | A5 journal or replicated hardware (bare arXiv cannot raise C) | A6 no new mechanism/bus/fuel/coupling | A7 does not increase HOLD count | A8 ledger moves only in the conservative d"
+        }
+      ],
+      "possibleDuplicates": [],
+      "notes": "Scored the first fifteen of the 24 unscored ids carried from run-2026-12-02, oldest first. The cap is 15 cards, so the nine remaining carry-overs and 25 newer candidates from this window are listed in unscoredIds and none was scored. Ten HOLDs (seven E-QEC, two E-RL, one S-L3) and five REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. 2611.39335 reports a DIII-D real-time deployment of an offline RL profile controller. It is a bare preprint, so A5 fails, and the abstract gives no numerical bound, so A4 fails. E-RL stays C4. It is the first card to re-read when a journal or proceedings version appears. 2611.34481 is CC BY-NC-ND, so its PDF stays out of the public repo (no PDF is cached for any card). 2612.01410 was fetched as v2 and the earlier note was written against an earlier version. The five REJECTs (2611.34717, 2611.36156, 2611.40557, 2611.40936, 2612.01410) bind no KEEP or HOLD claim and fail G4: they are divertor-solver, turbulence-reconstruction, toroidal-spectrum, stellarator-design and existence-theory papers. OpenAlex, Crossref and Unpaywall were skipped because their keys or contact email were unset. The window search used the ingest and keep-style arXiv queries only; the previous run's category windows and fetch_arxiv searches were not repeated, so coverage of this week is narrower than on 2026-12-02. Nothing in the fetched text tried to change the rules."
+    },
     {
       "id": "run-2026-12-08-manual",
       "kind": "lookback",
