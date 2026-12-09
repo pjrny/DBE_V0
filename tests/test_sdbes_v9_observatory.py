@@ -201,5 +201,105 @@ class LocalStageTests(unittest.TestCase):
         self.assertFalse(self.path.exists())
 
 
+
+class IncomingTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.db = Path(self.tmp.name) / "incoming.sqlite"
+
+    def test_pinned_delta_replay_and_no_admission(self):
+        from unittest.mock import patch
+        from sdbes.v9_admission import _git_blob
+        from sdbes.v9_incoming import receive
+        prior = b'{"papers":[{"id":"missing"},{"id":"x","arxiv":"2610.12345v1"}]}'
+        current = b'{"papers":[{"id":"x","arxiv":"2610.12345v2"},{"id":"new","claimIds":[],"confidence":99}]}'
+        raws = {A: prior, B: current}
+
+        def resolve(source, pin, ancestor):
+            self.assertEqual(source["id"], "dbe-physics")
+            self.assertEqual(ancestor, A if pin == B else None)
+            return raws[pin], _git_blob(raws[pin])
+
+        with patch("sdbes.v9_incoming.resolve_catalog", side_effect=resolve):
+            report = receive(self.db, "dbe-physics", B, A)
+            self.assertEqual(receive(self.db, "dbe-physics", B, A), report)
+        self.assertEqual(report["schema"], "SDBES.ObservatoryIncoming.1")
+        self.assertEqual(report["current"]["blob"], _git_blob(current))
+        self.assertEqual(report["previous"]["blob"], _git_blob(prior))
+        self.assertEqual(report["delta"]["missing_source_ids"], ["missing"])
+        self.assertEqual(report["delta"]["counts"]["changed"], 1)
+        self.assertEqual(report["delta"]["counts"]["added"], 1)
+        self.assertTrue(all(c["assessment_status"] == "NOT_ASSESSED"
+                            and not c["scientific_promotion"] for c in report["delta"]["candidates"]))
+        self.assertEqual(report["cursor_status"], "STAGED_NOT_ACKNOWLEDGED")
+        self.assertEqual(report["stage"]["commit_binding"], "CALLER_SUPPLIED_NOT_VERIFIED_HERE")
+        with closing(sqlite3.connect(self.db)) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM obs_batches").fetchone()[0], 1)
+            self.assertEqual(db.execute("SELECT count(*) FROM obs_snapshots").fetchone()[0], 2)
+            self.assertEqual(db.execute("SELECT count(*) FROM sqlite_master WHERE name LIKE 'admit_%'").fetchone()[0], 0)
+
+    def test_same_pin_replay_is_no_change(self):
+        from unittest.mock import patch
+        from sdbes.v9_admission import _git_blob
+        from sdbes.v9_incoming import receive
+        raw = b"id\ttitle\turl\tstatus\nW23\tMethod\thttps://arxiv.org/abs/2611.18504v2\tpending\n"
+        with patch("sdbes.v9_incoming.resolve_catalog", return_value=(raw, _git_blob(raw))) as resolve:
+            report = receive(self.db, "authentic-human", A, A)
+        resolve.assert_called_once()
+        self.assertEqual(report["delta"]["candidates"], [])
+        self.assertEqual(report["delta"]["counts"]["unchanged"], 1)
+        self.assertEqual(report["scientific_promotions"], 0)
+
+    def test_cross_feed_identity_not_independent_credit(self):
+        from unittest.mock import patch
+        from sdbes.v9_admission import _git_blob
+        from sdbes.v9_incoming import receive
+        raws = {
+            "dbe-physics": b'{"papers":[{"id":"p","url":"https://arxiv.org/abs/2611.18504v2"}]}',
+            "authentic-human": b"id\ttitle\turl\tstatus\nW23\tMethod\thttps://arxiv.org/abs/2611.18504v2\tpending\n",
+        }
+        def resolve(source, pin, ancestor):
+            raw = raws[source["id"]]
+            return raw, _git_blob(raw)
+        with patch("sdbes.v9_incoming.resolve_catalog", side_effect=resolve):
+            a = receive(self.db, "dbe-physics", A)
+            b = receive(self.db, "authentic-human", A)
+        self.assertNotEqual(a["stage"]["batch_id"], b["stage"]["batch_id"])
+        self.assertEqual(a["delta"]["candidates"][0]["identity_candidates"],
+                         b["delta"]["candidates"][0]["identity_candidates"])
+        self.assertEqual(a["admissions"] + b["admissions"], 0)
+
+    def test_missing_prior_blob_mismatch_and_unsupported_fail_before_stage(self):
+        from unittest.mock import patch
+        from sdbes.v9_admission import _git_blob
+        from sdbes.v9_incoming import receive
+        raw = b'{"papers":[{"id":"x"}]}'
+        with patch("sdbes.v9_incoming.resolve_catalog",
+                   side_effect=[(raw, _git_blob(raw)), ValueError("missing prior")]):
+            with self.assertRaisesRegex(ValueError, "missing prior"):
+                receive(self.db, "dbe-physics", B, A)
+        with patch("sdbes.v9_incoming.resolve_catalog", return_value=(raw, "0" * 40)):
+            with self.assertRaisesRegex(ValueError, "blob mismatch"):
+                receive(self.db, "dbe-physics", A)
+        with patch("sdbes.v9_incoming.resolve_catalog") as resolve:
+            for source in ("unknown", "polisim"):
+                with self.assertRaises(ValueError):
+                    receive(self.db, source, A)
+            resolve.assert_not_called()
+        self.assertFalse(self.db.exists())
+
+    def test_budget_exhaustion_preserves_staged_batch(self):
+        from unittest.mock import patch
+        from sdbes.v9_admission import _git_blob
+        from sdbes.v9_incoming import receive
+        raw = b'{"papers":[{"id":"x"}]}'
+        with patch("sdbes.v9_incoming.resolve_catalog", return_value=(raw, _git_blob(raw))):
+            first = receive(self.db, "dbe-physics", A, max_batches=1)
+            with self.assertRaisesRegex(ValueError, "STAGING_CAP_EXHAUSTED"):
+                receive(self.db, "dbe-physics", B, A, max_batches=1)
+            self.assertEqual(receive(self.db, "dbe-physics", A, max_batches=1), first)
+
+
 if __name__ == "__main__":
     unittest.main()
