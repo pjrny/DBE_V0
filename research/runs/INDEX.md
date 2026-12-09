@@ -26,6 +26,7 @@ Runs from 2026-09-23 through 2026-10-03 were committed directly to `feature/rese
 
 | Date | PR | Holds | Rejects | Carry-overs queued | Run file | Review cards |
 | --- | --- | ---: | ---: | ---: | --- | --- |
+| 2026-12-09 | [#41](https://github.com/pjrny/DBE_V0/pull/41) | 10 | 5 | 34 | [`research/runs/2026-12-09.json`](2026-12-09.json) | [`research/reviews/2026-12-09/`](../reviews/2026-12-09/) (15) |
 | 2026-12-02 | [#24](https://github.com/pjrny/DBE_V0/pull/24) | 14 | 1 | 24 | [`research/runs/2026-12-02.json`](2026-12-02.json) | [`research/reviews/2026-12-02/`](../reviews/2026-12-02/) (15) |
 | 2026-11-25 | [#23](https://github.com/pjrny/DBE_V0/pull/23) | 13 | 2 | 15 | [`research/runs/2026-11-25.json`](2026-11-25.json) | [`research/reviews/2026-11-25/`](../reviews/2026-11-25/) (15) |
 | 2026-11-18 | [#22](https://github.com/pjrny/DBE_V0/pull/22) | 13 | 2 | 15 | [`research/runs/2026-11-18.json`](2026-11-18.json) | [`research/reviews/2026-11-18/`](../reviews/2026-11-18/) (15) |
