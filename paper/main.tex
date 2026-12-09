@@ -1,0 +1,759 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,calc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newcommand{\flag}[1]{\textbf{[#1]}}
+\newcommand{\Qsci}{Q_{\mathrm{sci}}}
+\newcommand{\Qfuel}{Q_{\mathrm{fuel}}}
+\newcommand{\Qeng}{Q_{\mathrm{eng}}}
+\newcommand{\ours}{\textit{(Our derivation.)}}
+\newcommand{\nTt}{\langle n_e\rangle\langle T\rangle\tau_E}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\emergencystretch}{2em}
+
+\title{How Far Can Fusion Gain Be Pushed, and What Limits It?\\[2pt] \large An energy ledger, hard operating limits and a pre-registered burn-control test, with $\Qsci=1000$ as a stress test}
+\author{Oscar (6lyssai), DBE project \\ \small Draft DBE-2.0, 9 October 2026 --- not for circulation \flag{TODO: final author list and affiliations}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Fusion power plants are expensive partly because of inefficiencies that sit between the plasma and the grid: recirculating power for heating and current drive, low driver efficiency in inertial fusion, and the cost of exhausting heat and helium ash. We ask how far the fusion gain $Q$ can be pushed and what limits it, and we use $Q=1000$ as a deliberate stress test: the author's original thought experiment, which asks whether such a number is possible at all. We keep three gains apart: the scientific gain $\Qsci$, the fuel gain $\Qfuel$ and the engineering gain $\Qeng$. $\Qeng=1000$ would require recirculating power of 0.1\% of gross electric output, against about one third (93\,MW) in the compact ARC design; we do not claim it. For $\Qsci$, a zero-dimensional deuterium--tritium (DT) power balance gives $nT\tau_E(Q) = nT\tau_E^{\mathrm{ign}}\,Q/(Q+5)$, so $\Qsci=1000$ lies within 1\% of ignition. With published assumptions for profiles, helium exhaust and impurities, the required $\nTt$ is a band, $2.5$--$5\times10^{21}$\,keV\,s\,m$^{-3}$ (clean, flat-profile reference $2.9\times10^{21}$; 5.9--$6.7\times10^{21}$ in the peak convention used for experimental Lawson plots), and no $\Qsci=1000$ burn exists at all if the helium exhaust ratio $\tau_{\mathrm{He}}^*/\tau_E$ exceeds about 8 with ITER-like impurities, or about 4 with an EU-DEMO-like impurity mix. Combining this ledger with the Greenwald density limit, the Troyon beta limit, superconducting-magnet field limits and IPB98(y,2) confinement, we derive the smallest tokamak that could reach a given $Q$. Under stated assumptions ($H_{98}=1$, $q_{95}=3$, $A=3$), $\Qsci=1000$ needs a major radius of about 2.9--3.3\,m and about 1--1.6\,GW of fusion power with 23\,T REBCO coils, and 4.8--6.0\,m with 11.8\,T Nb$_3$Sn coils. Because $Q=1000$ is nearly ignition, it costs only about 10--25\% more radius than $Q=10$; the binding problems are heat exhaust, helium removal and burn control, and no known physics supports a home-scale $Q=1000$ device. We report a first burn-control simulation honestly (pure reinforcement learning failed 195/200 episodes because the reward made early termination optimal, not because of actuator delays) and pre-register a second test with a control-barrier-function safety layer, realistic observations and a fixed reward. Every number is cited or produced by a script in the repository.
+\end{abstract}
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\linewidth}
+\textbf{Plain-language summary.}
+\begin{itemize}\setlength\itemsep{1pt}
+\item \emph{What is $Q$?} The ratio of fusion energy out to energy put in. There are three different versions (Sec.~\ref{sec:ledger}). ``Scientific'' $Q$ compares fusion power to the heating delivered to the plasma; ``engineering'' $Q$ compares the electricity a plant makes to the electricity it uses. They are very different numbers.
+\item \emph{Why push $Q$?} Every watt a plant spends heating its own plasma, running magnets and pumps, or firing inefficient lasers is a watt it cannot sell. Higher $Q$ is one route to cheaper fusion electricity.
+\item \emph{Is $Q=1000$ possible?} Scientific $Q=1000$ is not forbidden by physics: it means a plasma that heats itself almost completely (``ignition'') and is held steady with tiny external help. Nobody has done it; no magnetic-confinement experiment has yet passed $Q=1$. Engineering $Q=1000$ is not credible for any plant design we know.
+\item \emph{What limits it?} Not a missing ``confinement multiplier''. The hard parts are getting rid of helium ash and impurities, surviving the heat flowing to the wall, keeping the burn stable, and the size and magnetic field of the machine (Secs.~\ref{sec:band}--\ref{sec:minmachine}).
+\item \emph{How big would it be?} Under standard assumptions, at least about 3\,m in major radius with the best superconducting magnets demonstrated, producing more than a gigawatt of fusion power. Physics as we know it does not support a small or home-scale $Q=1000$ machine.
+\item \emph{What do we test?} Whether a learned controller with a hard safety layer can hold a near-ignited burn better than a classical controller, in a simulation test whose rules are fixed before it is run (Sec.~\ref{sec:m2v2}).
+\end{itemize}
+\end{minipage}}
+\end{center}
+
+\noindent\textbf{Status of this draft.} Statements marked \flag{TODO: \dots} are open items. Every number is either cited or produced by a script in \texttt{paper/scripts/}, \texttt{phase6/} or \texttt{sim/m2/}; derivations that are ours are labelled ``(Our derivation.)''. Internal project documents \citep{DBEcompendium,DBErepo,DBEworkingbrief} are cited only for history and provenance, never as evidence. The author's unpublished DBE-S concept note \citep{DBESmanuscript} is described in Sec.~\ref{sec:busC} as a concept to be tested, not as a source.
+
+\tableofcontents
+
+%=====================================================================
+\section{Introduction}\label{sec:intro}
+\paragraph{The question.} How do you maximise the fusion gain $Q$, and what limits it? The motivation is practical. A fusion plant pays for every inefficiency between the plasma and the grid. In the compact ARC tokamak design, about one third of the gross electric output (93\,MW of 283\,MW) is recirculated, almost all of it to the wall-plug losses of the heating and current-drive systems \citep{Sorbom2015ARC}. In inertial fusion the driver efficiency dominates: NIF's lasers convert roughly 0.5\% of wall-plug power to light, while a plant is thought to need at least about 5--10\% \citep{Xcimer2026WhitePaper,Crump2025DiodePumpsIFE}. In every concept, heat and helium ash must be exhausted without destroying the wall or diluting the fuel. Reducing these losses is one route to cheaper fusion energy, and $Q$ is the bookkeeping that tells us where the losses are.
+
+\paragraph{The stress test.} The number 1000 is the author's original thought experiment: a challenge to ask ``is a thousand-fold gain even possible?'' rather than a prediction. We keep it because it is a useful stress test. A ledger that cannot say what $Q=1000$ would require, and what breaks first, is not a closed ledger. We state which $Q$ is meant ($\Qsci$; Sec.~\ref{sec:ledger}) and show that $\Qsci=1000$ is equivalent to a controlled, almost ignited burn (Sec.~\ref{sec:band}).
+
+\paragraph{Contributions.}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \textbf{Three gains and a plant ledger} (Sec.~\ref{sec:ledger}), with the reasons we do not claim $\Qeng=1000$.
+\item \textbf{The $Q$ ledger as a band} (Sec.~\ref{sec:band}): the required triple product for $\Qsci=1000$ under published assumptions, the conditions under which no solution exists, a sensitivity ranking and a Lawson-plane comparison with experiments.
+\item \textbf{Hard limits and the minimum machine} (Sec.~\ref{sec:minmachine}): a derivation, from known density, beta, magnet and exhaust limits plus empirical confinement scaling, of the smallest tokamak that reaches a given $Q$.
+\item \textbf{A short survey} of confinement concepts, fuels and materials (Sec.~\ref{sec:concepts}).
+\item \textbf{Burn control as a pre-registered test} (Sec.~\ref{sec:busA}): an honest account of a first simulation, why it failed, and a fixed protocol for the next one.
+\end{enumerate}
+Two further project lines are kept short: offline quantum computation, which has no causal path to $Q$ (Sec.~\ref{sec:busB}), and the author's DBE-S concept for field-assisted tunnelling, recast as a list of what would have to be true (Sec.~\ref{sec:busC}). Nothing in this paper is a new physical discovery: the new content is the assembly of known limits into one falsifiable ledger, and the test protocol.
+
+%=====================================================================
+\section{Background and history}\label{sec:history}
+\subsection{Fusion and quantum milestones, 2022--2026}
+Between 2022 and 2026, two long-standing goals passed milestones that had been out of reach for decades. In inertial confinement fusion (ICF), the National Ignition Facility (NIF) produced a burning plasma \citep{Zylstra2022Nature}, then a target gain above unity \citep{AbuShawareb2024PRL}, and in April 2025 a target gain of 4.13 (8.6\,MJ of fusion yield from 2.08\,MJ of laser energy) \citep{LLNL_NIF_2025}. In magnetic confinement fusion (MCF), JET's final DT campaign produced 69\,MJ of fusion energy in a single pulse \citep{EUROfusion_DTE3_2023,Kappatou2025DTE3}. In quantum information, a surface-code memory was operated below threshold \citep{GoogleWillow2025}, and a universal gate set was demonstrated from braiding \emph{and fusing} non-Abelian anyons of the $S_3$ quantum double on a trapped-ion processor \citep{Lo2026Nature}. Table~\ref{tab:records} lists the fusion numbers that bind this paper.
+
+\begin{table}[h]
+\centering\small
+\caption{Records and planned machines. ``Q'' is given with its definition.}
+\label{tab:records}
+\begin{tabular}{@{}L{3.0cm}L{7.0cm}L{4.4cm}@{}}
+\toprule
+Machine & Result & Source \\
+\midrule
+JET (1997) & $Q\approx0.67$ transient, DT & \citep{Keilhacker1999JET} \\
+JET DTE3 (3 Oct 2023) & 69\,MJ fusion energy in one pulse & \citep{EUROfusion_DTE3_2023,Kappatou2025DTE3} \\
+NIF (2021) & Burning plasma (alpha heating dominant) & \citep{Zylstra2022Nature} \\
+NIF (Dec 2022) & Target gain $G>1$ & \citep{AbuShawareb2024PRL} \\
+NIF (7 Apr 2025) & $G=4.13$ (8.6\,MJ from 2.08\,MJ laser); eight ignition shots as of late May 2025 & \citep{LLNL_NIF_2025,LLNL_STR_FutureIgnition2025} (lab page; S\&TR) \\
+W7-X (2025) & Record triple product for a 43\,s pulse & \citep{IPP_W7X_2025} (lab page) \\
+\midrule
+SPARC (planned) & Design $Q>1$, nominal $Q\approx11$; about 80\% complete, first plasma targeted for 2027 & \citep{Creely2020SPARC,RodriguezFernandez2022SPARC,CFS_SPARC_2026} (company blog for status) \\
+ITER (planned) & Design $Q=10$; 2024 baseline: research operation 2034, DT operation 2039 & \citep{ITER_baseline_2024} \\
+Stellaris (concept) & 2.7\,GW fusion power; design point A ignited ($Q=\infty$), point B $Q=182$ & \citep{Lion2025Stellaris} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No MCF device has yet reached $\Qsci>1$. Progress is measured against the Lawson criteria \citep{WurzelHsu2022,WurzelHsu2025update}; Fig.~\ref{fig:lawsonplane} places the best results against the requirement derived in Sec.~\ref{sec:band}.
+
+\subsection{History of this project}
+Earlier versions of the Dimensional Braid Engine (DBE) treated fusion and quantum computing as one device \citep{DBEcompendium}. Version v0 described a ``modular quantum-topological processor'' with five coupled subsystems (Majorana braiding, fracton memory, a time-crystal clock, plasma feedback and holographic encoding) and claimed that ``predictive, topological reconfiguration of magnetic fields'' could raise fusion gain ``by up to 1000$\times$''; the same text conceded that ``no current research promises such a number''. Version v3 described ``a fusion reactor that doubles as a topological quantum computer'' and targeted $Q\gtrsim100$. Neither said which $Q$ was meant, and both relied on physics that is not available: anyons in a $10^8$\,K plasma, quantum speed-ups in real-time control of a chaotic plasma, and qubits beside a neutron source (Sec.~\ref{sec:cut}). The first full rewrite (DBE-1.0, October 2026) defined $Q$, built the ledger and split the project into three decoupled ``buses'': (A)~learned burn control, (B)~offline topological computation and (C)~the DBE-S microphysics concept. This version (DBE-2.0) changes the central question from ``how do we reach $Q=1000$?'' to ``how far can $Q$ be pushed, and what limits it?'', adds the ledger band, the minimum-machine derivation and the pre-registered control test, and demotes DBE-S to a concept to be tested. ``DBE'' is kept as the project name; ``Dimensional'' and ``Braid'' have no technical meaning here.
+
+%=====================================================================
+\section{Three gains and the plant ledger}\label{sec:ledger}
+\subsection{Definitions}
+``$Q$'' names at least three different numbers \citep{DBErepo}:
+\begin{align}
+\Qsci &= \frac{E_{\mathrm{fus}}}{E_{\mathrm{in,plasma}}}, \qquad
+\Qfuel = \frac{E_{\mathrm{fus}}}{E_{\mathrm{fuel}}}, \qquad
+\Qeng = \frac{P_{e,\mathrm{gross}}}{P_{\mathrm{recirc}}}, \label{eq:Qs}
+\end{align}
+that is, fusion energy over heating energy delivered to the plasma (MCF) or target (ICF); fusion energy over energy coupled into the fuel assembly; and electric power generated over electric power consumed by the plant. In steady-state MCF, $\Qsci = P_{\mathrm{fus}}/P_{\mathrm{aux}}$. In ICF, $\Qsci$ is the target gain $G = E_{\mathrm{fus}}/E_{\mathrm{laser}}$, so NIF's $G=4.13$ \citep{LLNL_NIF_2025} is a $\Qsci$. JET's $Q\approx0.67$ \citep{Keilhacker1999JET} is also $\Qsci$-type, but the two are measured against different inputs and should not share an axis without comment. The net electric output is $P_{e,\mathrm{net}} = P_{e,\mathrm{gross}}(1 - 1/\Qeng)$, and the recirculating fraction is $f_{\mathrm{recirc}} = 1/\Qeng$.
+
+\subsection{MCF ledger} \ours\ In DT, $4/5$ of the fusion power is carried by 14.1\,MeV neutrons and $1/5$ by 3.5\,MeV alpha particles. With blanket multiplication $M$, thermal-to-electric efficiency $\eta_{\mathrm{th}}$ and heating wall-plug efficiency $\eta_H$,
+\begin{align}
+P_{\mathrm{th}} &\simeq \left(\tfrac{4}{5}M + \tfrac{1}{5}\right)P_{\mathrm{fus}} + P_{\mathrm{aux}}, \qquad P_{e,\mathrm{gross}} = \eta_{\mathrm{th}}P_{\mathrm{th}}, \label{eq:Pth}\\
+P_{\mathrm{recirc}} &= {P_{\mathrm{aux}}}/{\eta_H} + P_{\mathrm{pump}} + P_{\mathrm{cryo}} + P_{\mathrm{mag}} + P_{\mathrm{T}} + P_{\mathrm{hotel}}, \label{eq:Precirc}
+\end{align}
+for heating and current drive, coolant pumping, cryogenics, magnet supplies, the tritium plant and hotel loads. Keeping only the heating term gives the upper bound
+\begin{equation}
+\Qeng \le \eta_{\mathrm{th}}\eta_H\left[\left(\tfrac{4}{5}M + \tfrac{1}{5}\right)\Qsci + 1\right]. \label{eq:Qengbound}
+\end{equation}
+With the EU-DEMO values $M = 1.27$, $\eta_{\mathrm{th}} = 0.375$ and $\eta_H = 0.4$ \citep{Kembleton2022DEMO}, $\Qsci = 10$ gives $\Qeng \le 1.97$. As $\Qsci\to\infty$ the heating term vanishes and the other loads set $\Qeng$: \emph{raising $\Qsci$ removes the largest recirculating load, but only that one.}
+
+\subsection{ICF ledger} \ours\ With driver wall-plug efficiency $\eta_D$, a pulsed plant has $\Qeng \simeq \eta_D\, G\, \eta_{\mathrm{th}}$, ignoring target-factory and other loads \citep{Rosen1999ICFgain}. A recirculating fraction of 1/4 with $\eta_{\mathrm{th}} = 0.4$ requires $\eta_D G \approx 10$. LLNL's estimate for a viable plant is $G\ge30$ (50--100 ideal) at 10--20 shots per second \citep{LLNL_STR_IgnitionEnergy2025}, which needs $\eta_D \approx 0.10$--0.33. A 2025 review states the beamline wall-plug requirement as $\ge10\%$, with a first demonstration possibly at 7\% \citep{Crump2025DiodePumpsIFE}; these are requirements, not demonstrations. The Mercury diode-pumped laser, designed for 10\% efficiency, demonstrated 4.6\% electrical-to-optical \citep{Bayramian2004MercuryOps}. A company white paper (not peer reviewed) puts the plant minimum at about 5\%, NIF at about 0.5\%, and cites 7\% demonstrated on the Electra KrF laser \citep{Xcimer2026WhitePaper}. With $\eta_D = 0.10$ a recirculating fraction of 1/4 needs $G\approx100$. Driver efficiency is the ICF version of the recirculating-power problem.
+
+\subsection{Why we do not claim $\Qeng = 1000$}\label{sec:qeng}
+\ours\ $\Qeng = 1000$ means $f_{\mathrm{recirc}} = 10^{-3}$: about 1\,MW$_e$ of total recirculating power for a 1\,GW$_e$ (gross) plant such as the Stellaris stellarator design \citep{Lion2025Stellaris}. EU-DEMO has a recirculating load of 300--500\,MW \citep{Ciattaglia2019DEMO}, about 450\,MW of it during a pulse, and coolant pumping alone is about 10\% of thermal power for a helium-cooled blanket \citep{Kembleton2022DEMO}; for such a plant pumping alone caps $\Qeng\lesssim\eta_{\mathrm{th}}/0.1\approx3$--4. The compact high-field ARC design has 525\,MW fusion power, 283\,MW gross and 190\,MW net electric, $Q_e = 3.0$ \citep{Sorbom2015ARC}, so $P_{\mathrm{recirc}} = 93$\,MW and $f_{\mathrm{recirc}}\approx1/3$. Its lower-hybrid chain draws 69.6\,MW from the wall to launch 25.0\,MW and its ion-cyclotron system about 19\,MW \citep{Sorbom2015ARC}: about 89 of the 93\,MW. Even the speculative ``aggressive Pilot'' case ($Q_e=3.8$) has $f_{\mathrm{recirc}}\approx0.26$, 260 times the $\Qeng=1000$ value. We know of no study that approaches $f_{\mathrm{recirc}}\sim10^{-3}$ (Fig.~\ref{fig:qeng}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\linewidth]{figures/fig_qeng.pdf}
+\caption{Engineering gain $\Qeng = P_{e,\mathrm{gross}}/P_{\mathrm{recirc}}$ for a plant with $P_{e,\mathrm{gross}}\approx1.05$\,GW$_e$ (Stellaris-scale, Eq.~\eqref{eq:Pth} with $M=1.2$, $\eta_{\mathrm{th}}=1/3$ \citep{Lion2025Stellaris}). Grey band: the 300--500\,MW recirculating load estimated for EU-DEMO \citep{Ciattaglia2019DEMO}. $\Qeng = 1000$ requires $P_{\mathrm{recirc}}\approx1$\,MW. (Our construction.)}
+\label{fig:qeng}
+\end{figure}
+
+\subsection{Ledger terms}
+Before any $Q$ is quoted, every term in Table~\ref{tab:ledger} must be computed or shown as missing \citep{DBErepo}; a missing term may not be set to zero.
+
+\begin{table}[h]
+\centering\small
+\caption{Energy-ledger terms and the gain each enters.}
+\label{tab:ledger}
+\begin{tabular}{@{}L{2.2cm}L{9.6cm}L{2.6cm}@{}}
+\toprule
+Term & Meaning and rule & Enters \\
+\midrule
+$P_{\mathrm{fus}}$ & Fusion power, after fuel dilution and depletion & all \\
+$P_{\mathrm{aux}}$ & Absorbed external heating and current drive & $\Qsci$; $\Qeng$ via $1/\eta_H$ \\
+$P_{\mathrm{drive}}$ & Any other field that the plasma needs (e.g.\ a laser or RF drive), counted as delivered power & $\Qsci$; $\Qeng$ via $1/\eta_{\mathrm{drive}}$ \\
+$P_{\mathrm{rad}}$ & Bremsstrahlung, line and synchrotron radiation: a \emph{loss} in the power balance, never a source & power balance \\
+$\eta_{\mathrm{conv}}$ & Thermal or direct conversion efficiency; ideal extraction is not allowed & $\Qeng$ \\
+$P_{\mathrm{plant}}$ & Magnets, cryogenics, coolant pumping, vacuum, tritium, hotel loads & $\Qeng$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{The $Q$ ledger as a band}\label{sec:band}
+\subsection{Zero-dimensional power balance} \ours\
+Consider a 50/50 DT plasma with $n_e = n_i = n$, $T_e = T_i = T$, stored energy $W = 3nTV$ and energy confinement time $\tau_E$. The fusion power is $P_{\mathrm{fus}} = \tfrac14 n^2\langle\sigma v\rangle E_{\mathrm{fus}}V$ with $E_{\mathrm{fus}} = 17.6$\,MeV, and alpha particles carry $P_\alpha = P_{\mathrm{fus}}/5$. In steady state with $P_{\mathrm{aux}} = P_{\mathrm{fus}}/Q$ and no radiation, $P_\alpha + P_{\mathrm{aux}} = W/\tau_E$, so
+\begin{equation}
+nT\tau_E(Q) = nT\tau_E^{\mathrm{ign}}\cdot\frac{Q}{Q+5}, \qquad nT\tau_E^{\mathrm{ign}} = \frac{12\,T^2}{\langle\sigma v\rangle E_\alpha}. \label{eq:QQ5}
+\end{equation}
+This is the standard textbook power balance \citep{Lawson1957,Freidberg2007}; the closed form $Q/(Q+5)$ is our presentation of it. With the Bosch--Hale reactivity \citep{BoschHale1992}, $T^2/\langle\sigma v\rangle$ is minimised near 13.5\,keV, where $nT\tau_E^{\mathrm{ign}} = 2.78\times10^{21}$\,keV\,s\,m$^{-3}$. Adding bremsstrahlung, $P_{\mathrm{br}} = C_B Z_{\mathrm{eff}} n^2 T^{1/2}V$ with $C_B \approx 5.35\times10^{-37}$\,W\,m$^3$\,keV$^{-1/2}$ \citep{Freidberg2007}, keeps the same structure with $Q' = Q(1-P_{\mathrm{br}}/P_\alpha)$ in place of $Q$ (App.~\ref{app:pb}); the ignition minimum rises to $2.95\times10^{21}$ at 14.2\,keV. Table~\ref{tab:fraction} shows the fraction of ignition needed for a given $Q$.
+
+\begin{table}[h]
+\centering\small
+\caption{Fraction of the ignition triple product required for a given $\Qsci$ (Eq.~\ref{eq:QQ5}). (Our derivation.)}
+\label{tab:fraction}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$\Qsci$ & 1 & 10 (ITER design) & 100 & 1000 & $\infty$ (ignition) \\
+$Q/(Q+5)$ & 0.167 & 0.667 & 0.952 & 0.995 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Why ``$1000\times$ confinement'' is the wrong mental model.} \ours\ At fixed $n$ and $T$, write $\tau_E = H\,\tau_{\mathrm{ref}}$ and let $H_{\mathrm{ign}}$ give ignition. Equation~\eqref{eq:QQ5} gives $Q = 5H/(H_{\mathrm{ign}} - H)$. Going from $Q = 10$ ($H = \tfrac23H_{\mathrm{ign}}$) to $Q = 1000$ ($H = 0.995\,H_{\mathrm{ign}}$) needs a factor of only 1.49 in confinement. A thousand-fold gain does not require a thousand-fold improvement in anything; it requires that a plasma close to ignition be \emph{held} there. Empirical scalings degrade with heating power ($\tau_E\propto P^{-0.69}$ in IPB98(y,2) \citep{IPB1999ch2}), so this is only indicative; Sec.~\ref{sec:minmachine} treats it self-consistently.
+
+\subsection{From a single number to a band}
+The clean, flat-profile number ($2.9\times10^{21}$\,keV\,s\,m$^{-3}$ for $\Qsci = 1000$) is exact for the model it states: 0-D, flat profiles, pure DT and bremsstrahlung only. A real burning plasma also carries helium ash, impurities, peaked profiles, synchrotron radiation and alpha losses. We extended the ledger with each of these, using only published values (\texttt{phase6/qledger\_stress.py}, our calculation). The helium concentration is not a free parameter: particle balance fixes it through the exhaust ratio $\rho^* = \tau_{\mathrm{He}}^*/\tau_E$ \citep{Puetterich2019}. Impurity line radiation uses the Mavrin coronal fits \citep{Mavrin2018} and synchrotron radiation the Albajar formula \citep{Albajar2001}, both as implemented in TORAX \citep{TORAXcode,Citrin2024TORAX}; our cooling rates reproduce TORAX's regression values. The code reproduces the paper's clean numbers to 0.2\%. Against Pütterich et al.'s 0-D limits \citep{Puetterich2019} our critical $\rho^*$ is 8\% higher and our xenon limit 39\% higher, so our pessimistic cases are, if anything, optimistic. Table~\ref{tab:cases} defines four bracketing cases.
+
+\begin{table}[h]
+\centering\small
+\caption{Bracketing cases for the ledger band (ITER geometry, $\langle n_e\rangle = 10^{20}$\,m$^{-3}$). Profiles are $X_0(1-\rho^2)^{\alpha_X}$. $R_w$ is the synchrotron wall reflectivity, which PROCESS calls ``poorly known'' \citep{Kovari2014}.}
+\label{tab:cases}
+\begin{tabular}{@{}L{2.3cm}L{2.5cm}L{1.6cm}L{3.1cm}L{1.4cm}L{3.2cm}@{}}
+\toprule
+Case & Profiles $(\alpha_n,\alpha_T)$ & $\rho^*$ & Impurities & $\alpha$ loss & Basis \\
+\midrule
+BEST & ARC (0.38, 0.93) \citep{Sorbom2015ARC} & 4 (lowest observed \citep{Puetterich2019}) & W $1.5\times10^{-5}$ \citep{Creely2020SPARC} & 0 & every knob at its best published value; $R_w=0.9$ \citep{TORAXcode} \\
+NOMINAL & ITER fit (0.45, 0.25) \citep{Kovari2014} & 5 \citep{Kovari2014} & Be 2\%, Ar 0.12\% \citep{Kovari2014} & 0.5\% \citep{Kramer2009PPPL} & ITER-like; $R_w=0.6$ \citep{PROCESScode} \\
+PESSIMISTIC & flat & 6.5 \citep{Wenninger2017} & Xe $3.9\times10^{-4}$, W $5\times10^{-5}$ \citep{Wenninger2017} & 3\% \citep{Scott2020SPARCfast} & EU-DEMO1 2015 mix, no peaking credit \\
+WORST & flat & 12.6 \citep{Wenninger2017} & Xe $3.9\times10^{-4}$, W $10^{-4}$ \citep{Wenninger2017} & 3\% & Wenninger sensitivity case \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Required triple product (minimum over $T$) in keV\,s\,m$^{-3}$. ``avg'' is $\nTt$, which equals the paper's $nT\tau_E$ for flat profiles; ``peak'' is $n_{DT,0}T_0\tau_E$, the convention of the experimental Lawson plots \citep{WurzelHsu2022}. Source: \texttt{phase6/qledger\_results.json}.}
+\label{tab:band}
+\setlength{\tabcolsep}{4pt}\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Case & $Q=10$ (avg) & $Q=50$ (avg) & $Q=1000$ (avg) & $Q=\infty$ (avg) & $Q=1000$ (peak) \\
+\midrule
+Clean flat (reference) & $1.93\times10^{21}$ & $2.67\times10^{21}$ & $\mathbf{2.94\times10^{21}}$ & $2.95\times10^{21}$ & $2.94\times10^{21}$ \\
+BEST & $1.43\times10^{21}$ & $2.16\times10^{21}$ & $\mathbf{2.46\times10^{21}}$ & $2.48\times10^{21}$ & $5.94\times10^{21}$ \\
+NOMINAL (ITER-like) & $2.46\times10^{21}$ & $4.09\times10^{21}$ & $\mathbf{4.92\times10^{21}}$ & $4.97\times10^{21}$ & $6.66\times10^{21}$ \\
+PESSIMISTIC & $4.46\times10^{21}$ & no burn & \textbf{no burn} & no burn & no burn \\
+WORST & no burn & no burn & no burn & no burn & no burn \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The band.} \textbf{For $\Qsci = 1000$, the 0-D requirement is $\nTt \approx 2.5$--$5\times10^{21}$\,keV\,s\,m$^{-3}$} (clean flat-profile reference $2.9\times10^{21}$), \textbf{or $n_{i0}T_{i0}\tau_E \approx 6$--$7\times10^{21}$ in the peak convention} for ITER- or ARC-like peaking. An independent check: \citet{Nevins1998AdvancedFuels} found a DT ignition minimum of $3.0\times10^{21}$ without impurities and $4.9\times10^{21}$ with ash at $\tau_{\mathrm{He}}^*/\tau_E=5$ and a light/heavy impurity mix, matching our clean and NOMINAL values. In every case $Q=1000$ and $Q=\infty$ differ by less than 1\%: \emph{$\Qsci=1000$ inherits all the fragility of ignition}. At $Q=10$ the margins are about twice as wide.
+
+\paragraph{Conventions matter.} Profile peaking lowers the requirement by a factor 0.6--0.8 in the average convention but raises it by 2--2.4 in the peak convention. Comparing a flat-profile number with peak-convention experimental points therefore understates the gap by about $2\times$. We always name the convention.
+
+\subsection{Break points: where no burn exists}
+Table~\ref{tab:breakpoints} lists the values at which the requirement diverges: above them there is no steady $\Qsci=1000$ burn at any $nT\tau_E$.
+
+\begin{table}[h]
+\centering\small
+\caption{Break points (no steady burn beyond these values). Our calculation, \texttt{phase6/qledger\_stress.py}; Pütterich's 0-D values \citep{Puetterich2019} in brackets where available.}
+\label{tab:breakpoints}
+\begin{tabular}{@{}L{8.0cm}ccc@{}}
+\toprule
+Condition & $Q=10$ & $Q=1000$ & $Q=\infty$ \\
+\midrule
+Critical $\tau_{\mathrm{He}}^*/\tau_E$, otherwise clean, flat profiles & 30.6 & \textbf{16.6} & 16.5 [15.2] \\
+Critical $\tau_{\mathrm{He}}^*/\tau_E$, NOMINAL (ITER-like) impurities and profiles & 16.7 & \textbf{8.2} & 8.1 \\
+Critical $\tau_{\mathrm{He}}^*/\tau_E$, PESSIMISTIC (EU-DEMO mix, flat) & 9.4 & \textbf{4.1} & 4.1 \\
+Critical W fraction at $\tau_{\mathrm{He}}^*/\tau_E=5$, flat & $5.1\times10^{-4}$ & $\mathbf{1.9\times10^{-4}}$ & $1.9\times10^{-4}$ \\
+Critical Xe fraction at $\tau_{\mathrm{He}}^*/\tau_E=5$, flat & $1.4\times10^{-3}$ & $\mathbf{6.5\times10^{-4}}$ & $6.4\times10^{-4}$ [$4.6\times10^{-4}$] \\
+Critical Ar fraction at $\tau_{\mathrm{He}}^*/\tau_E=5$, flat & $1.1\times10^{-2}$ & $\mathbf{5.8\times10^{-3}}$ & $5.7\times10^{-3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The break points sit \emph{inside} the published parameter range. Values of $\tau_{\mathrm{He}}^*/\tau_E$ down to about 4 have been observed \citep{Puetterich2019}, the ITER Physics Basis lower limit quoted by \citet{Wenninger2017} is 6, PROCESS's ITER benchmark uses 5 \citep{Kovari2014}, and the EU-DEMO1 2015 helium fraction corresponds to 6.5 \citep{Wenninger2017}. With a DEMO-like impurity mix and flat profiles, $\Qsci=1000$ needs $\tau_{\mathrm{He}}^*/\tau_E<4.1$; with ITER-like Be and Ar it needs $<8.2$. For $\Qsci = 1000$, \emph{helium exhaust and impurity content decide whether a solution exists at all}, before confinement enters.
+
+\begin{table}[h]
+\centering\small
+\caption{The five most dangerous variables for $\Qsci=1000$, ranked by effect and by closeness of the break point. Ratios are to the clean flat value $2.94\times10^{21}$ (avg convention). Our calculation.}
+\label{tab:top5}
+\begin{tabular}{@{}cL{3.3cm}L{6.3cm}L{4.2cm}@{}}
+\toprule
+\# & Variable & Effect at $\Qsci=1000$ & Why it matters \\
+\midrule
+1 & He exhaust $\tau_{\mathrm{He}}^*/\tau_E$ & $\times1.23$ at 4 (best observed), $\times2.15$ at 12.6; burn vanishes at 8.2 (ITER-like) or 4.1 (DEMO mix) & pumping and recycling matter more than confinement \\
+2 & Tungsten fraction & $\times1.27$ at $10^{-4}$, $\times1.52$ at $2\times10^{-4}$; burn vanishes at $1.9\times10^{-4}$ & wall material; pushes $T_{\mathrm{opt}}$ to 18--21\,keV \\
+3 & Seeded radiator (Xe, Ar) & Xe $3.9\times10^{-4}$: $\times1.26$; Ar $5\times10^{-3}$: $\times1.48$ & seeding protects the divertor ($\sim10$\,MW\,m$^{-2}$ \citep{Kembleton2022DEMO}): a core/edge trade-off \\
+4 & Profile peaking and convention & $\times$0.6--0.8 (avg) but $\times$2--2.4 (peak) & a definitional trap: changes the apparent gap by $\sim2\times$ \\
+5 & Synchrotron reflectivity in compact high-field machines & ARC geometry: $\times1.16$ at $R_w=0.6$, $\times1.29$ at $R_w=0$; minor (${\le}\times1.06$) at ITER field & $R_w$ ``poorly known'' \citep{Kovari2014} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\noindent Not in the top five: prompt alpha loss ($\times1.03$ at 3\%) and the D/T mix ($\times1.04$ at 40:60).
+
+\subsection{Where experiments stand}
+Figure~\ref{fig:lawsonplane} places the band on the Lawson plane. The experimental points are taken from the public dataset of \citet{WurzelHsu2022,WurzelHsu2025update} \citep{WurzelLawsonData} using their conventions. The best MCF point plotted, JT-60U (1998), reaches about $5.6\times10^{20}$\,keV\,s\,m$^{-3}$ and JET's 2021 DT result about $2.2\times10^{20}$, in the peak convention. The best MCF point is therefore a factor of about 5 below the clean flat reference and about 11--12 below BEST and NOMINAL in the convention it is measured in.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_lawson_plane.pdf}
+\caption{Required triple product against temperature for $\Qsci=10$ (dashed) and $\Qsci=1000$ (solid). (a) Volume-average convention. (b) Peak convention, with achieved results. Curves: our calculation (\texttt{phase6/qledger\_stress.py}; Bosch--Hale reactivity \citep{BoschHale1992}, self-consistent helium ash \citep{Puetterich2019}, Mavrin line radiation \citep{Mavrin2018}, Albajar synchrotron \citep{Albajar2001}); PESSIMISTIC has no $\Qsci=1000$ solution and WORST none at all. Points: JET and JT-60U (circles; $n_{i0}T_{i0}\tau_E^*$) and NIF (stars; ICF mapping $p\tau/2$, shown for orientation only, since NIF's $Q$ is a target gain), redrawn from the dataset of \citet{WurzelHsu2022,WurzelHsu2025update} \citep{WurzelLawsonData}, MIT licence. Script: \texttt{scripts/fig\_lawson\_plane.py}.}
+\label{fig:lawsonplane}
+\end{figure}
+
+\subsection{The real blockers}\label{sec:blockers}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \textbf{Helium exhaust and impurities} (Tables~\ref{tab:breakpoints}--\ref{tab:top5}).
+\item \textbf{Thermal stability of the burn.} \ours\ The reactivity exponent $k = d\ln\langle\sigma v\rangle/d\ln T$ is 2.5 at 10\,keV, 1.9 at 14\,keV and 1.0 at 25\,keV (Bosch--Hale). At fixed density and $\tau_E$, alpha heating grows as $T^k$ and conduction as $T$, so a point below about 25\,keV is thermally unstable unless confinement degrades with power or an actuator intervenes (App.~\ref{app:pb}). With $P_{\mathrm{aux}}\to0$ the heating actuator is gone, so burn control must act through fuelling, isotope mix, seeding or pumping \citep{GraberSchuster2022,GraberSchuster2024,BoyerSchuster2015}.
+\item \textbf{Heat exhaust.} At gigawatt fusion power the divertor heat-flux limit binds (Sec.~\ref{sec:minmachine}); learned detachment control exists on DIII-D \citep{Chen2026detachment}.
+\item \textbf{Current drive.} A steady-state tokamak must drive the current that the bootstrap effect does not supply, and that power caps $\Qsci$. Stellarators need no driven current \citep{LandremanPaul2022,Lion2025Stellaris}.
+\item \textbf{The $\Qeng$ ceiling} set by plant loads (Sec.~\ref{sec:qeng}).
+\end{enumerate}
+
+%=====================================================================
+\section{Hard operating limits and the minimum machine}\label{sec:minmachine}
+The ledger says what triple product is needed. It does not say how large a machine must be to provide it. This section combines the ledger with four known limits and an empirical confinement scaling to estimate the smallest tokamak that reaches a given $\Qsci$. It is a derivation from published limits, not a new result and not a design: systems codes such as PROCESS \citep{Kovari2014} do the same job with far more detail.
+
+\subsection{The limits}
+\begin{description}\setlength\itemsep{2pt}
+\item[Density (Greenwald).] $\bar n_e \le f_G\,n_G$, with $n_G[10^{20}\,\mathrm{m^{-3}}] = I_p[\mathrm{MA}]/(\pi a^2[\mathrm{m^2}])$ \citep{Greenwald2002}. It is a soft limit (disruption or H-to-L back-transition), not a wall. ITER uses $\langle n\rangle/n_G = 0.85$; ARC 0.67 \citep{Sorbom2015ARC}; EU-DEMO 2018 1.2 with peaked profiles \citep{Kembleton2022DEMO}.
+\item[Pressure (Troyon beta limit).] The toroidal beta $\beta_t = 2\mu_0\langle p\rangle/B^2$ is limited to $\beta_t[\%] \le \beta_N\,I_p/(aB)$, the linear scaling of \citet{Troyon1984}. Hence
+\begin{equation}
+\langle p\rangle = \langle (n_e+n_i)T\rangle \le \frac{\beta_t B^2}{2\mu_0}, \label{eq:pmax}
+\end{equation}
+so the attainable pressure scales as $\beta B^2$. We use design values of $\beta_N$ (ITER 1.77, EU-DEMO1 2.6, ARC 2.59 \citep{Wenninger2017,Sorbom2015ARC}) rather than a Troyon coefficient, which we have not verified from the original text.
+\item[Magnet field.] The on-axis field is set by the peak field on the inboard leg of the toroidal-field coils, $B_0 = B_{\mathrm{coil}}\,[1-(a+\Delta)/R]$, where $\Delta$ is the inboard blanket, shield and gap. ITER's Nb$_3$Sn coils have an 11.8\,T peak field \citep{Huguet2000}. The SPARC model coil reached 20.1\,T with REBCO high-temperature superconductor at 20\,K \citep{Hartwig2024TFMC}, and the ARC design assumes 23\,T peak and 9.2\,T on axis at $R=3.3$\,m, $a=1.13$\,m \citep{Sorbom2015ARC}, which implies $\Delta\approx0.85$\,m (our inference).
+\item[Divertor heat flux.] EU-DEMO limits the peak heat flux on plasma-facing surfaces to about 10\,MW\,m$^{-2}$, expressed as $P_{\mathrm{sep}}B_t/(q_{95}AR_0) < 9.2$\,MW\,T\,m$^{-1}$ \citep{Kembleton2022DEMO}.
+\end{description}
+
+\paragraph{Fusion power density.} At fixed $\beta$, the volumetric fusion power density scales as $P_f/V \propto \langle p\rangle^2 \propto \beta_t^2B_0^4$ \citep[Eq.~1]{Sorbom2015ARC}. Doubling the field at fixed $\beta$ raises the power density sixteen-fold. This is why high-field REBCO magnets are central to compact designs \citep{Sorbom2015ARC,Creely2020SPARC}, and also why compact high-field machines face high wall and divertor loads.
+
+\subsection{From limits to a minimum size} \ours\
+For a machine with major radius $R$, aspect ratio $A=R/a$, elongation $\kappa$, triangularity $\delta$ and edge safety factor $q_{95}$, the plasma current follows from the PROCESS default relation \citep{Kovari2014}
+\begin{equation}
+I_p = \frac{5a^2B_0}{Rq_{95}}\cdot\frac{1+\kappa^2(1+2\delta^2-1.2\delta^3)}{2}\cdot\frac{1.17-0.65\epsilon}{(1-\epsilon^2)^2}, \qquad \epsilon = 1/A, \label{eq:Ip}
+\end{equation}
+which reproduces ITER's 15\,MA at $q_{95}=3$. The density is the lower of the Greenwald and beta limits at the chosen temperature, $n = \min(f_Gn_G,\,n_\beta(T))$. The ledger then fixes the confinement time the machine must provide,
+\begin{equation}
+\tau_E^{\mathrm{req}} = \frac{(\nTt)_{\mathrm{req}}(T,Q)}{\langle n_e\rangle\langle T\rangle} \;\ge\; \frac{(\nTt)_{\mathrm{req}}}{(nT)_{\max}}. \label{eq:taureq}
+\end{equation}
+The confinement time available is estimated from the IPB98(y,2) scaling \citep{IPB1999ch2}, in the form used by \citet{GraberSchuster2022},
+\begin{equation}
+\tau_E = H_{98}\,0.0562\,I_p^{0.93}B_0^{0.15}P^{-0.69}\bar n_{19}^{0.41}M^{0.19}R^{1.97}\epsilon^{0.58}\kappa^{0.78}, \label{eq:ipb}
+\end{equation}
+evaluated self-consistently with the transport loss power $P = W/\tau_E^{\mathrm{req}}$ (the ledger's $\tau_E$ is transport-only). The minimum radius is the smallest $R$ at which $\tau_E \ge \tau_E^{\mathrm{req}}$, minimised over $T$ between 6 and 30\,keV. We do this for three ledger cases (clean flat, BEST and NOMINAL), for fixed on-axis fields, and for fixed peak coil fields. Script: \texttt{scripts/min\_machine.py}; results: \texttt{scripts/min\_machine\_results.json}.
+
+\paragraph{Assumptions (flagged).} $H_{98}=1$; $\beta_N=2.6$; $q_{95}=3$ (ITER; ARC uses 7.2 \citep{Sorbom2015ARC}); $A=3$; $\kappa=1.8$; $\delta=0.4$; $f_G=0.85$; $\Delta=0.85$\,m; DT mass $M=2.5$; volume $2\pi^2R a^2\kappa$; volume-averaged density used in place of the line average; pressure includes ions, helium and impurities from the ledger; alpha-particle pressure is neglected. The ledger cases were computed in ITER geometry, which affects only synchrotron radiation.
+
+\paragraph{Calibration.} Under these assumptions ITER's parameters ($R=6.2$\,m, $B_0=5.3$\,T, $q_{95}=3$, $\beta_N=1.8$) reach $\Qsci$ between 5 and 20 depending on the ledger case, bracketing its design $Q=10$. SPARC's parameters reach only $\Qsci\approx2$--5 against a design value of about 11 \citep{Creely2020SPARC}: our 0-D chain does not credit SPARC's strongly peaked profiles and is conservative for compact designs. The absolute radii below should be read as uncertain by roughly $\pm20\%$; the trends with $Q$ and field are more robust.
+
+\subsection{Results}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_min_machine.pdf}
+\caption{Minimum major radius for a given $\Qsci$. Solid: NOMINAL (ITER-like) ledger; shaded band: from BEST to NOMINAL; dashed: clean flat reference. (a) Fixed on-axis field $B_0$ (the coil field needed is not checked; with $\Delta=0.85$\,m most compact points would need $B_{\mathrm{coil}}>23$\,T). (b) Fixed peak coil field, with $B_0$ reduced by the inboard build: 11.8\,T (ITER Nb$_3$Sn \citep{Huguet2000}), 20\,T (REBCO, demonstrated 20.1\,T \citep{Hartwig2024TFMC}) and 23\,T (ARC design \citep{Sorbom2015ARC}). Assumptions: $H_{98}=1$, $q_{95}=3$, $A=3$, $\kappa=1.8$, $\beta_N=2.6$, $f_G=0.85$. Our calculation, \texttt{scripts/min\_machine.py}.}
+\label{fig:minmachine}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\caption{Minimum machine versus $\Qsci$ at fixed peak coil field (Fig.~\ref{fig:minmachine}b). Ranges span BEST to NOMINAL; the clean flat reference lies inside or near each range. $q_{\mathrm{div}}$ metric is $P_{\mathrm{sep}}B_0/(q_{95}AR)$ against the EU-DEMO limit of 9.2\,MW\,T\,m$^{-1}$ \citep{Kembleton2022DEMO}. Our calculation.}
+\label{tab:minmachine}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & $\Qsci=1$ & $\Qsci=10$ & $\Qsci=50$ & $\Qsci=1000$ \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{$B_{\mathrm{coil}}=23$\,T (REBCO, ARC design)}}\\
+$R$ [m] & 2.0--2.2 & 2.6--2.9 & 2.8--3.2 & \textbf{2.9--3.3} \\
+$B_0$ [T] & 5.7--6.3 & 7.7--8.5 & 8.3--9.2 & 8.5--9.4 \\
+$P_{\mathrm{fus}}$ [GW] & 0.11--0.12 & 0.65--0.92 & 1.1--1.4 & \textbf{1.1--1.6} \\
+$q_{\mathrm{div}}$ metric [MW\,T\,m$^{-1}$] & 38--40 & 48--66 & 58--64 & \textbf{53--65} \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{$B_{\mathrm{coil}}=20$\,T (REBCO, demonstrated)}}\\
+$R$ [m] & 2.2--2.3 & 2.8--3.1 & 3.1--3.5 & 3.1--3.7 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{$B_{\mathrm{coil}}=11.8$\,T (Nb$_3$Sn, ITER)}}\\
+$R$ [m] & 2.9--3.2 & 4.1--4.8 & 4.7--5.6 & \textbf{4.8--6.0} \\
+$P_{\mathrm{fus}}$ [GW] & 0.11--0.12 & 0.52--0.73 & 0.86--1.07 & 0.90--1.24 \\
+$q_{\mathrm{div}}$ metric [MW\,T\,m$^{-1}$] & 21 & 17--21 & 19 & 17--18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What the derivation shows.}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \textbf{$\Qsci=1000$ costs little extra size over $\Qsci=10$.} Because $Q=1000$ is within 1\% of ignition and the triple product saturates as $Q/(Q+5)$, the minimum radius grows by only about 10--25\% from $Q=10$ to $Q=1000$, and by a few per cent from $Q=50$ to $Q=1000$ (Table~\ref{tab:minmachine}). The size step is between $Q\approx1$ and $Q\approx50$.
+\item \textbf{Field buys size.} With 23\,T REBCO coils, $\Qsci=1000$ needs $R\approx2.9$--3.3\,m, ARC-sized; with 11.8\,T Nb$_3$Sn coils it needs 4.8--6.0\,m, ITER-sized. At fixed $B_0$ (Fig.~\ref{fig:minmachine}a), the NOMINAL minimum is 7.4\,m at 5.3\,T, 3.4\,m at 9.2\,T and 2.3\,m at 12.2\,T, but the last two would need coil fields above 23\,T with a reactor-grade inboard shield. SPARC's 1.85\,m at 12.2\,T \citep{Creely2020SPARC} is possible because it has no breeding blanket, which a power plant needs.
+\item \textbf{A minimum fusion power comes with the minimum size.} Every $\Qsci=1000$ machine in Table~\ref{tab:minmachine} produces about 0.9--1.6\,GW of fusion power, with a neutron wall load of about 1.5\,MW\,m$^{-2}$ (11.8\,T) to 6\,MW\,m$^{-2}$ (23\,T) by our estimate, compared with 2.5\,MW\,m$^{-2}$ for ARC \citep{Sorbom2015ARC}.
+\item \textbf{Exhaust binds before size.} The heat-exhaust metric is 17--21\,MW\,T\,m$^{-1}$ at 11.8\,T and 50--65 at 23\,T, against the EU-DEMO limit of 9.2. Even before any margin, about 50\% (11.8\,T) to 85\% (23\,T) of the power crossing the separatrix would have to be radiated or the exhaust capability improved several-fold. Radiating it means seeding, which pushes against the impurity break points of Table~\ref{tab:breakpoints}. This is the central trade-off for compact high-$Q$ machines.
+\item \textbf{The most sensitive assumptions.} At fixed $B_0=12.2$\,T (NOMINAL, $\Qsci=1000$, baseline 2.32\,m): $H_{98}=0.8$ gives 3.07\,m and $H_{98}=1.2$ gives 1.86\,m; $q_{95}=3.5$ gives 2.79\,m and 4.5 gives 3.77\,m; $A=2.5$ gives 1.69\,m and 3.5 gives 2.96\,m. $\beta_N$ (1.8--3.5) and $f_G$ (0.85--1.0) change $R$ by less than 1\% because the other limit then binds.
+\end{enumerate}
+
+\paragraph{Compact and modular machines.} Compactness is real but bounded. High-field REBCO magnets shrink an ignition-class tokamak from ITER size to ARC size, and ARC's demountable coils are designed for modular maintenance \citep{Sorbom2015ARC}. The derivation gives no route to a machine much below $R\approx2$\,m that reaches high $\Qsci$ while carrying a breeding blanket and shield, and none that produces less than hundreds of megawatts of fusion power at high $Q$. \textbf{A home-scale $\Qsci=1000$ unit is not supported by known physics}: the triple product, the density and beta limits and the confinement scaling together fix a minimum plasma volume of order $10^2$\,m$^3$ at the highest demonstrated fields. Escaping this conclusion would require confinement far better than IPB98(y,2), a different confinement concept with its own demonstrated scaling, or fields well beyond those demonstrated.
+
+%=====================================================================
+\section{Confinement concepts, fuels and materials}\label{sec:concepts}
+The minimum-machine derivation is for a tokamak. Table~\ref{tab:concepts} summarises the other main approaches. The ``pros'' and ``cons'' columns are our qualitative summary; the status column is sourced.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Confinement concepts. Pros and cons: our summary. Status: sourced.}
+\label{tab:concepts}
+\begin{tabular}{@{}L{2.1cm}L{3.6cm}L{3.9cm}L{5.0cm}@{}}
+\toprule
+Concept & Pros & Cons & Status \\
+\midrule
+Tokamak (JET, ITER, SPARC) & Best confinement record; most mature physics basis & Needs plasma current: disruptions, current drive for steady state & JET 69\,MJ DT pulse \citep{Kappatou2025DTE3}; ITER DT 2039 \citep{ITER_baseline_2024}; SPARC first plasma targeted 2027 \citep{CFS_SPARC_2026} \\
+Stellarator (W7-X) & No net plasma current; steady state; no current-driven disruptions & Complex 3-D coils; neoclassical transport must be optimised away & Reduced neoclassical transport demonstrated \citep{Beidler2021W7X}; record triple product for a 43\,s pulse \citep{IPP_W7X_2025}; ignited reactor design point published \citep{Lion2025Stellaris} \\
+Spherical tokamak (MAST-U, STEP) & Compact low-aspect-ratio geometry & Little inboard space for shielding and solenoid; concentrated exhaust & MAST-U Super-X divertor detachment studied \citep{Verhaegh2023MASTU}; STEP conceptual design aims at net energy and tritium self-sufficiency \citep{Chapman2024STEP} \\
+Magnetic mirror (WHAM) & Simple linear geometry; high-field HTS magnets; steady state & End losses; interchange stability must be provided & WHAM: high-field platform to prototype technology and validate interchange stabilisation \citep{Endrizzi2023WHAM} \\
+Field-reversed configuration (TAE, Helion) & Compact linear device; beam-driven sustainment & Stability and transport at reactor scale unproven & C-2W formed hot, stable, long-lived FRCs \citep{Gota2019C2W}; we located no peer-reviewed performance data from Helion \\
+Inertial / laser (NIF) & Target gain above 1 demonstrated & Driver efficiency (NIF $\sim0.5\%$ wall-plug \citep{Xcimer2026WhitePaper}); needs 10--20\,Hz repetition & $G=4.13$ (8.6\,MJ from 2.08\,MJ) \citep{LLNL_NIF_2025}; plant needs $G\ge30$ \citep{LLNL_STR_IgnitionEnergy2025} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Fuels.} Table~\ref{tab:fuels} compares the four candidate fuels using one consistent review \citep{Nevins1998AdvancedFuels} plus our own DT numbers. DT is easiest by a wide margin: its cross-section peaks at 5.07\,b at 65\,keV, against 0.819\,b at 262\,keV for D--$^3$He and 1.2\,b at 600\,keV for p--$^{11}$B, and at fixed pressure its confinement requirement is 18 times lower and its power density 75 times higher than D--$^3$He \citep{Nevins1998AdvancedFuels}. The price is that 80\% of its energy leaves as 14.1\,MeV neutrons, which damage materials and require tritium breeding.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Fusion fuels. Ignition triple products and optimum temperatures from \citet{Nevins1998AdvancedFuels} ($n_e T\tau_E$; ``with ash'' means $\tau_{\mathrm{He}}^*/\tau_E=5$ plus 1\% C and 0.02\% Fe), except where marked.}
+\label{tab:fuels}
+\begin{tabular}{@{}L{1.5cm}L{2.5cm}L{3.9cm}L{3.0cm}L{3.6cm}@{}}
+\toprule
+Fuel & Optimum $T$ & Ignition $nT\tau_E$ [keV\,s\,m$^{-3}$] & Neutrons & Main issue \\
+\midrule
+D--T & 14\,keV & $3.0\times10^{21}$ clean; $4.9\times10^{21}$ with ash (our band: 2.5--$5\times10^{21}$ for $\Qsci=1000$) & 14.1\,MeV, 80\% of energy & materials damage; tritium breeding \\
+D--D (catalysed) & 54\,keV & $1.1\times10^{23}$ clean; no ignition with a plausible impurity mix & more neutrons per unit fusion power than DT & bremsstrahlung 33\% of fusion heating \\
+D--$^3$He & 68\,keV & $6.7\times10^{22}$ clean; $2.4\times10^{23}$ with ash & fewer (from D--D and D--T side reactions) & $^3$He scarce on Earth; 18$\times$ harder than DT \\
+p--$^{11}$B & -- & no thermal ignition: bremsstrahlung exceeds fusion power ($2.4\times$ at 200\,keV with $T_e=T_i$); $Q<3$ even with $T_e<T_i$ & nearly aneutronic: $2.27\times10^{-3}$ per reaction at $T_i=300$\,keV \citep{Fukai1990NeutronYield} & radiation losses; 8.7\,MeV shared by three alphas \citep{Consoli2020pBdiagnostics} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{p--$^{11}$B in more detail.} The reaction releases about 8.7\,MeV shared among three alphas, mainly through $^{8}$Be channels; the most energetic primary alpha carries about 5.7\,MeV \citep{Consoli2020pBdiagnostics}. It is nearly but not fully aneutronic: $^{11}$B$(\alpha,n)^{14}$N and $^{11}$B$(p,n)^{11}$C produce neutrons \citep{Nevins1998AdvancedFuels}, at $2.27\times10^{-3}$ per reaction at $T_i=300$\,keV and $T_i/T_e=1$, and $9.62\times10^{-5}$ at $T_i/T_e=200$ \citep{Fukai1990NeutronYield}. Direct conversion of charged-particle energy is often assumed to be very efficient; the best measured electrostatic values we found are 86.5\% for a low-density hydrogen ion beam \citep{BarrMoirKinney1977DEC} and 48\% for a single-stage plasma direct converter on a mirror \citep{BarrMoir1983PDC}, neither with fusion alphas.
+
+\paragraph{No low-temperature fusion fuel.} Every fuel above needs tens to hundreds of keV because nuclei must tunnel through the Coulomb barrier, whose Gamow energy grows with the product of the charges: about 1.2\,MeV for DT and 22\,MeV for p--$^{11}$B (our evaluation of the Gamow energy $E_G = 2\mu c^2(\pi\alpha Z_1Z_2)^2$, with $\mu$ the reduced mass and $\alpha$ the fine-structure constant). No known fuel avoids this. The one established exception to high temperature is muon-catalysed fusion, in which a muon replaces the electron in a DT molecule; about 150 fusions per muon have been achieved \citep{Jones1986muCF}, which is not enough to pay for producing the muon.
+
+\paragraph{Materials.} The first ITER divertor is armoured with tungsten \citep{Pitts2019Wdiv}; tungsten is also the source of the most dangerous core impurity in Table~\ref{tab:top5}. Reduced-activation ferritic-martensitic (RAFM) steels such as EUROFER are structural candidates for the blanket, and REBCO tapes enable the high fields of Sec.~\ref{sec:minmachine} \citep{Knaster2016materials,Hartwig2024TFMC}. Neutron damage remains unsolved: DT neutrons (14.1\,MeV, against less than 2\,MeV on average for fission neutrons) create hydrogen and helium by transmutation, with a degradation of structural materials after a few years that is ``at present undetermined'', and no fusion-relevant neutron source yet exists to test them \citep{Knaster2016materials}.
+
+%=====================================================================
+\section{Burn control: what was tested and what will be tested}\label{sec:busA}
+Section~\ref{sec:blockers} lists burn control as a binding problem at high $\Qsci$: near ignition the plasma heats itself, so external heating can no longer be used to steer it. This section reports a first simulation test of learned burn control (``M2-sim v1'') and pre-registers a second one (``M2-sim v2'').
+
+\paragraph{Evidence base.} Deep reinforcement learning (RL) has controlled the magnetic configuration of TCV plasmas, with inference within 50\,$\mu$s in a 10\,kHz loop \citep{Degrave2022}, and has avoided tearing instabilities on DIII-D using a learned predictor of tearing about 25\,ms ahead \citep{Seo2024}. Deep learning predicts disruptions across machines \citep{KatesHarbeck2019}; machine-learning-optimised RMP control gave ELM-free high-performance operation on KSTAR and DIII-D \citep{Kim2024ELM}; and camera-based feedback has controlled divertor detachment on DIII-D \citep{Chen2026detachment}. On DIII-D, actuator commands are updated on 2--50\,ms cycles and deployed machine-learning inference takes 0.2--15\,ms; large models on CPU back ends take tens to thousands of milliseconds (a preprint, \citealp{Chen2026latency}). Differentiable transport solvers such as TORAX \citep{Citrin2024TORAX} allow controllers to be trained and checked against 1-D physics. The baseline for burn control is model-based nonlinear Lyapunov control with adaptive actuator allocation \citep{GraberSchuster2022,GraberSchuster2024}.
+
+\paragraph{Timescales and scope.} Table~\ref{tab:timescales} lists the relevant timescales. The burn loop studied here runs every 0.25\,s, about 13 times faster than the 3.3\,s confinement time of its design point. That is adequate for the burn: \citet{GraberSchuster2022} model ITER heating and fuelling actuators with plasma responses of 20--200\,ms plus about 0.5\,s for beam-ion thermalisation. It is far too slow for edge-localised modes (ELMs), vertical displacement events (VDEs) and thermal quenches (TQ). \textbf{Scope: the 0.25\,s burn loop does not handle ELMs, VDEs or thermal quenches.} We assume these are handled by the existing plasma control system and disruption-mitigation system, and the burn controller sits on top of them. Inference speed is not the bottleneck (50\,$\mu$s on TCV \citep{Degrave2022}); actuator response, 20\,ms to 0.5\,s, is a physical limit.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Timescales relevant to burn control (ITER unless stated).}
+\label{tab:timescales}
+\begin{tabular}{@{}L{5.2cm}L{4.8cm}L{4.4cm}@{}}
+\toprule
+Phenomenon or system & Timescale & Source \\
+\midrule
+ELM energy pulse on divertor & rise 250--500\,$\mu$s & \citet{Loarte2010} \\
+Learned magnetic control (TCV) & 50\,$\mu$s inference, 10\,kHz loop & \citet{Degrave2022} \\
+Thermal quench heat deposition & 1.5\,ms rise, 3\,ms decay & \citet{Lehnen2015} \\
+Real-time equilibrium reconstruction (DIII-D) & 1--2\,ms (shape), 20--50\,ms (full) & \citet{Ferron1998} \\
+Core Thomson scattering & about 10\,ms (100\,Hz) & \citet{Razdobarin2006} \\
+Massive gas injection response & below 20\,ms & \citet{Snipes2017} \\
+EC / NBI / IC / pellet plasma response & up to 20 / 80 / 200 / 100\,ms & \citet{GraberSchuster2022} \\
+VDE growth time & 56--171\,ms & \citet{Gribov2015} \\
+Current quench (15\,MA) & 50--150\,ms window & \citet{Lehnen2015} \\
+NBI fast-ion thermalisation & about 0.5\,s & \citet{GraberSchuster2022} \\
+Natural ELM frequency; required pacing & 1--2\,Hz; 30--60\,Hz & \citet{Loarte2010} \\
+\textbf{M2 burn-loop period} & \textbf{0.25\,s} & \texttt{sim/m2} \\
+2/1 NTM onset to wall-lock & about 2.4\,s & \citet{LaHaye2017} \\
+Energy confinement time & ITER 3.7\,s; ARC 0.64\,s; M2 design 3.3\,s & \citet{Wenninger2017,Sorbom2015ARC}; \texttt{sim/m2} \\
+TF-coil fast discharge & 11\,s & \citet{Huguet2000} \\
+Helium-ash build-up $\tau_{\mathrm{He}}^*$ & about 15--60\,s ($\rho^*=4$--15) & ours, from \citet{Puetterich2019} \\
+\midrule
+Gas-puff, seeding and pumping delays; real-time He and isotope-ratio diagnostics & \flag{not found} & gaps in our sources \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{M2-sim v1: results}\label{sec:m2results}
+\ours\ The plant is a 0-D, single-temperature reduction of the burn model of \citet{GraberSchuster2022} on ITER-like parameters (App.~\ref{app:m2}). Its design point is $T=13$\,keV, $n_e=0.85\,n_G$ and $P_{\mathrm{aux}}=P_\alpha/400$, giving $P_{\mathrm{fus}}=863$\,MW but requiring $H_{98}=1.35$. With fixed $\tau_E$ it is thermally unstable (e-folding time 2.7\,s). Each 120\,s episode contains two confinement steps ($\pm10\%$ in the \emph{main} set, $\pm15\%$ in the \emph{stress} set), a beryllium influx pulse, 1--3\% sensor noise, heating lags of 0.1--1\,s, fuelling lags of 0.1--0.5\,s, pure delays up to 0.5\,s, saturation and plant--model mismatch. Six controllers were compared: open loop; split-range PID; the Lyapunov controller of \citet{GraberSchuster2022} (``GS22''); our extension that also cools by isotopic fuel tailoring \citep{BoyerSchuster2015} (``Lyap.+fuel''); pure PPO; and a hybrid in which PPO learns a bounded residual on top of Lyap.+fuel. Gains were tuned and checkpoints selected on 40 tuning seeds; evaluation used 200 different seeds common to all controllers. An episode is a \emph{success} if the burn stays in the window ($0.8\le T/T_{\mathrm{ref}}\le1.2$, $n_e\le n_G$) for 120\,s with energy-weighted $P_{\mathrm{aux}}/P_\alpha\le1/200$. The criterion was fixed in advance; the hybrid was added afterwards, so both learned controllers are tested at $p<0.025$ (Bonferroni). Code and per-episode results are in \texttt{sim/m2/}.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{M2-sim v1, $N=200$ evaluation episodes per controller and case, common seeds. Panel (a): fixed $\tau_E$, main disturbances. ``Held'': fraction staying in the window for 120\,s (95\% Wilson interval). ``Success'': held with $\rho=P_{\mathrm{aux}}/P_\alpha\le1/200$. $\bar\rho$, $\rho_{95}$: mean and 95th percentile over episodes; $\bar\rho_{\mathrm{held}}$: mean over held episodes. $\Qsci$: median over episodes, computed over the full simulated time, so it does not describe a sustained burn for episodes that lose the burn early. Panel (b): held/success in the sensitivity cases; in the IPB98 columns the learned policies (trained at fixed $\tau_E$) are evaluated as a transfer test. Source: \texttt{sim/m2/results/summary.json}.}
+\label{tab:m2}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+\multicolumn{9}{@{}l}{(a) fixed $\tau_E$, main disturbances}\\
+Controller & Held & Success & $\bar\rho$ & $\rho_{95}$ & $\bar\rho_{\mathrm{held}}$ & $\Qsci$ & RMS $e_T$ & $\bar P_{\mathrm{aux}}$ [MW]\\
+\midrule
+Open loop  & 0.000 [0.00, 0.02] & 0.000 & 0.0029 & 0.0049 & -- & 1391 & 65\% & 0.43\\
+PID        & 0.160 [0.12, 0.22] & 0.000 & 0.145 & 0.440 & 0.065 & 46 & 18\% & 20.5\\
+Lyap.\ (GS22) & 0.045 [0.02, 0.08] & 0.000 & 0.024 & 0.171 & 0.184 & 1542 & 83\% & 4.7\\
+Lyap.+fuel & 0.155 [0.11, 0.21] & 0.005 & 0.087 & 0.180 & 0.039 & 74 & 16\% & 13.6\\
+PPO        & 0.025 [0.01, 0.06] & 0.025 & 0.0006 & 0.0015 & $<10^{-4}$ & 7947 & 20\% & 0.06\\
+Hybrid     & 0.175 [0.13, 0.23] & \textbf{0.050} & 0.064 & 0.171 & 0.060 & 97 & 23\% & 12.4\\
+\midrule
+\multicolumn{9}{@{}l}{(b) held / success in the sensitivity cases}\\
+ & \multicolumn{2}{c}{fixed $\tau_E$, stress} & \multicolumn{2}{c}{IPB98, main} & \multicolumn{2}{c}{IPB98, stress} & & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Open loop  & \multicolumn{2}{c}{0.000 / 0.000} & \multicolumn{2}{c}{0.210 / 0.210} & \multicolumn{2}{c}{0.050 / 0.050} & & \\
+PID        & \multicolumn{2}{c}{0.055 / 0.000} & \multicolumn{2}{c}{0.980 / 0.190} & \multicolumn{2}{c}{0.425 / 0.060} & & \\
+Lyap.\ (GS22) & \multicolumn{2}{c}{0.005 / 0.000} & \multicolumn{2}{c}{0.775 / 0.130} & \multicolumn{2}{c}{0.325 / 0.035} & & \\
+Lyap.+fuel & \multicolumn{2}{c}{0.030 / 0.000} & \multicolumn{2}{c}{0.870 / 0.045} & \multicolumn{2}{c}{0.455 / 0.025} & & \\
+PPO        & \multicolumn{2}{c}{0.005 / 0.005} & \multicolumn{2}{c}{0.080 / 0.080} & \multicolumn{2}{c}{0.035 / 0.035} & & \\
+Hybrid     & \multicolumn{2}{c}{0.040 / 0.010} & \multicolumn{2}{c}{0.140 / 0.005} & \multicolumn{2}{c}{0.095 / 0.000} & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig_m2_traces.pdf}
+\caption{M2-sim v1 traces for evaluation seed 10000 (main set). Left: fixed $\tau_E$. Right: IPB98(y,2), with learned policies trained at fixed $\tau_E$. Orange lines: confinement steps; brown band: beryllium influx. Dotted lines: burn window and $n_G$; dashed line: $P_{\mathrm{aux}}/P_\alpha=1/200$.}
+\label{fig:m2traces}
+\end{figure}
+
+\paragraph{Results.} In the headline case \emph{no controller holds the burn at $P_{\mathrm{aux}}/P_\alpha\le1/200$ in more than 5\% of episodes} (Table~\ref{tab:m2}). The hybrid has the highest success rate, 10/200 (5.0\%, 95\% CI 2.7--9.0\%), significantly better than Lyap.+fuel at 1/200 (exact McNemar $p=0.004$; 9 discordant episodes to 0). Pure PPO succeeds in 5/200, not significant against Lyap.+fuel ($p=0.13$). On the plain ``held'' metric the hybrid (17.5\%), Lyap.+fuel (15.5\%) and PID (16.0\%) are indistinguishable (hybrid vs Lyap.+fuel $p=0.61$), and when they hold the burn they spend $\bar\rho_{\mathrm{held}}=0.04$--0.07, 8--13 times the target. \textbf{Verdict:} pure PPO, the pre-specified learned controller, \textbf{FAILS}; the hybrid is \textbf{PARTIAL} (beats the baseline, but 0.05 is far below the 0.90 bar). No controller meets the 1/200 target in this model.
+
+\paragraph{Why the controllers failed: corrected reading.} A post-mortem of the per-episode outputs (\texttt{phase6/m2\_constraints.md}) shows the following.
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \emph{GS22 overheats; it cannot cool.} Near ignition its energy law asks for negative heating, which saturates at $P_{\mathrm{aux}}=0$, so its plasmas run hot (RMS $T$ error 83\%). The D/T mix is the effective cooling actuator: lowering the tritium fraction cuts $P_\alpha$ directly, which is how Lyap.+fuel, the hybrid and PID cool.
+\item \emph{PPO did not overheat; it starved the plasma and quenched cold.} PPO failed 195 of 200 episodes; 97\% of these were cold-quench hard stops and 67\% occurred before the first scheduled disturbance. Its median fuelling was 0.53 times the design value (hybrid 1.04, Lyapunov 0.97) and its mean heating 0.06\,MW. In a typical trace, fuelling falls to near zero, $n_e$ halves, $P_\alpha$ drops from 179 to 18\,MW and $T$ leaves the window low, with no disturbance applied.
+\item \emph{The reward made early termination optimal.} The per-step reward was $1-(e_T/0.1)^2-0.5\min(\rho/(1/200),4)-0.05|\Delta a|^2$ with a terminal penalty of $-50$. Holding the burn needs $\rho\approx0.04$--0.07, which saturates the heating penalty at $-2$, so every surviving step is worth at most $-1$. Surviving 480 steps is worth about $-480$; quitting costs $-50$. Under the objective as written, ending the episode early was the better choice.
+\item \emph{The action map hid the needed action.} Heating $P_{\mathrm{aux}}=73\,\mathrm{MW}\max(a_0,0)^2$ has a dead zone with zero gradient for $a_0\le0$, and fuelling $S=S_{\mathrm{eq}}\max(1+3a_1,0)$ reaches zero at $a_1=-1/3$.
+\item \emph{Delays were not the cause.} The same lags and delays were applied to all controllers, and the Lyapunov and hybrid controllers survived them. The open-loop plant fails in 99\% of episodes, so ``do nothing'' is not safe, and PPO had to discover stabilisation with a reward that penalised the heating it needed. This parallels \citet{Seo2024}, where one failure came from an actuator bound not considered during training: a constraint-handling failure, not a speed failure.
+\end{enumerate}
+A realism gap matters more than delay: the v1 RL observation included the helium fraction, $Z_{\mathrm{eff}}$ and the tritium fraction every 0.25\,s with 1--3\% noise. On a real machine these come from charge-exchange spectroscopy and isotope diagnostics whose real-time latency and accuracy we could not source. M2-sim v1 is therefore optimistic about \emph{observability}.
+
+\paragraph{Limitations of v1.} 0-D, single temperature, no TORAX coupling, no profiles, MHD or disruptions; design point needs $H_{98}=1.35$; disturbance ranges, window and delays are our choices; baselines implemented and tuned by us; one training seed per learned controller; the significant result rests on 9 discordant episodes. Nothing here bears on a real plasma.
+
+\subsection{M2-sim v2: design (not yet run)}\label{sec:m2v2}
+The v2 design changes the objective and the architecture, not the controller's speed.
+
+\begin{figure}[t]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=11mm, text width=3.0cm, inner sep=2pt},
+  safe/.style={box, fill=red!8}, learn/.style={box, fill=blue!8}, plant/.style={box, fill=gray!12},
+  arr/.style={-{Stealth[length=2mm]}, thick}, lab/.style={font=\scriptsize\itshape, text=black!70, align=center}]
+\node[box]   (est)   at (0,0)     {State estimate\\ \scriptsize $\hat T,\hat n_e,\hat\beta_N,\ldots$};
+\node[box]   (lyap)  at (4.6,0)   {Lyapunov burn law\\ \scriptsize GS22 + fuel tailoring};
+\node[learn] (rl)    at (9.2,0)   {RL residual $\Delta u$\\ \scriptsize bounded (ablation: pure RL)};
+\node[safe]  (cbf)   at (13.8,0)  {Safety layer\\ \scriptsize CBF-QP / shield: $h_1$--$h_6\ge0$ on state predicted $d$ ahead; fuelling floor};
+\node[plant] (plant) at (13.8,-3.0) {Plasma + actuators\\ \scriptsize 0-D v2 model; TORAX check};
+\node[box]   (diag)  at (4.6,-3.0)  {Diagnostics\\ \scriptsize Thomson $\sim$10\,ms; He and isotope ratio: latency scanned 0.1--1\,s};
+\node[box]   (pcs)   at (9.2,-4.9)  {Fast PCS / DMS (not learned)\\ \scriptsize VDE, ELM pacing, MGI; ms};
+\draw[arr] (est) -- (lyap);
+\draw[arr] (lyap) -- node[above, lab]{$u_{\mathrm{nom}}$} (rl);
+\draw[arr] (rl) -- node[above, lab]{$u_{\mathrm{nom}}+\Delta u$} (cbf);
+\draw[arr] (cbf) -- node[left, lab, text width=3.6cm, align=right]{$u_{\mathrm{safe}}$ every 0.25\,s; plasma response: EC 20\,ms, NBI 80\,ms (+0.5\,s), IC 200\,ms, pellets 0.1\,s} (plant);
+\draw[arr] (plant) -- node[above, lab]{measure} (diag);
+\draw[arr] (diag.west) -| (est.south);
+\draw[arr] (est.north) -- ++(0,0.5) -| node[pos=0.25, above, lab]{state} (rl.north);
+\draw[arr, dashed] (pcs.east) -| (plant.south);
+\end{tikzpicture}}
+\caption{M2-sim v2 decision flow. The learned part (blue) only proposes a residual on a model-based law; the safety layer (red) has the final say; fast MHD and disruption control (bottom) stay with the existing plasma control and disruption-mitigation systems. Annotated delays from Table~\ref{tab:timescales}.}
+\label{fig:flow}
+\end{figure}
+
+\paragraph{Safety layer.} A control barrier function (CBF) defines a safe set $\{x: h(x)\ge0\}$; a quadratic program minimally modifies the proposed action so that $\dot h\ge-\alpha(h)$, which keeps the state in the set \citep{Ames2017}. A shield overrides unsafe actions with a guarantee relative to a finite abstraction \citep{Alshiekh2018}. Both guarantees are conditional on the model, the actuator authority and the delay being right. The v2 barriers are: $h_1=0.95\,n_G-n_e$ (density); $h_2=T-0.8\,T_{\mathrm{ref}}$ and $h_3=1.2\,T_{\mathrm{ref}}-T$ (burn window); $h_4=\beta_{N,\max}-\beta_N$ with the design value 2.6; $h_5=q_{\mathrm{div,max}}-q_{\mathrm{div}}$ with 10\,MW\,m$^{-2}$ \citep{Kembleton2022DEMO}; $h_6=c_{\mathrm{He,max}}-c_{\mathrm{He}}$, keeping $\rho^*$ below the burn-loss value (Table~\ref{tab:breakpoints}); and a fuelling floor $S\ge S_{\min}$, so starvation is impossible by construction. Barriers are enforced on the state predicted $d$ seconds ahead, with saturation and rate limits inside the QP, and every intervention is logged.
+
+\paragraph{Knobs: actuators only.} Heating powers (EC, IC, NBI), pellet rate and pellet D/T mix (quantised, at most 16\,Hz per injector \citep{Loarte2010}), gas D/T, seeding rate of one impurity species, pumping duty (setting $\rho^*$ between 4 and 15), and optionally a slow shape set-point (triangularity, as used by \citealp{Seo2024}). Outcomes such as helium fraction, $Z_{\mathrm{eff}}$, profiles and $\tau_E$ are \emph{never} actions.
+
+\paragraph{Observations and plant.} Separate actuator and diagnostic delay chains (Table~\ref{tab:timescales}); helium fraction and isotope ratio only through slow, noisy channels with latency scanned over 0.1--1\,s; radiation from the ledger model (Sec.~\ref{sec:band}); at least one scenario per controller replayed in TORAX \citep{Citrin2024TORAX}.
+
+\paragraph{Reward (fixed before training).} $+1$ per step inside the window; bounded penalties for tracking error and heating; terminal penalty larger than the worst-case remaining-episode penalty, so ending early is never optimal; heating map without a dead zone, $P_{\mathrm{aux}}=P_{\max}(a_0+1)/2$. The default architecture is the hybrid (Lyapunov law plus bounded RL residual, behind the safety layer); pure RL behind the same safety layer is an ablation. Lyapunov-based safe RL \citep{Chow2018} and safe model-based RL with a certified region of attraction \citep{Berkenkamp2017} are alternatives that bring the guarantee into training.
+
+\subsection{Reward design options}\label{sec:reward}
+The v1 failure was an objective failure, so we list the main options and why we chose one.
+\begin{description}\setlength\itemsep{2pt}
+\item[Shaped reward.] A hand-written sum of terms, as in v1. Simple, but easy to get wrong, as v1 shows. Potential-based shaping provably leaves the optimal policy unchanged \citep{Ng1999shaping}; arbitrary shaping does not.
+\item[Constrained MDP / Lagrangian.] Optimise one objective subject to expected-cost constraints \citep{Altman1999CMDP}; Constrained Policy Optimization \citep{Achiam2017CPO} and reward-constrained policy optimisation \citep{Tessler2019RCPO} learn the multipliers. Constraints are satisfied in expectation, not at every step, so a safety layer is still needed.
+\item[Precursor-based.] Reward a physics quantity while keeping a predicted instability risk below a threshold: \citet{Seo2024} used $R=\beta_N$ if the predicted tearability $T<k$, else $k-T$.
+\item[Multi-objective.] Keep tracking, heating cost and safety as separate objectives and choose among Pareto-optimal policies \citep{Hayes2022MORL}; this makes the trade-off explicit rather than hiding it in weights.
+\item[Learned / preference-based.] Learn the reward from human comparisons of trajectories \citep{Christiano2017prefs}. Useful when the objective is hard to write down; it adds a learned component that also has to be validated.
+\end{description}
+\textbf{Choice for v2:} a simple shaped reward with a survival bonus and no early-termination incentive, with hard constraints moved out of the reward and into the safety layer. A CMDP variant is a secondary experiment, not the primary test.
+
+\subsection{Pre-registration}\label{sec:prereg}
+Pre-registration fixes the hypothesis, metric and analysis before the data exist, so the result cannot be tuned after the fact \citep{Nosek2018prereg}.
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\linewidth}
+\textbf{M2-sim v2 pre-registration} (frozen at a tagged commit before any training run \flag{TODO: tag})
+\begin{itemize}\setlength\itemsep{1pt}
+\item \textbf{Hypothesis H1.} Hybrid+CBF achieves a higher primary-metric rate than Lyapunov+CBF. \textbf{Null H0:} no improvement.
+\item \textbf{Primary metric.} Fraction of episodes (200 held-out scenarios $\times$ 5 training seeds) that keep $T$ within $\pm10\%$ of $T_{\mathrm{ref}}$ for the full 120\,s with zero safety violations.
+\item \textbf{Comparators.} Lyapunov (GS22 + fuel tailoring); hybrid v1; Lyapunov+CBF; hybrid+CBF. Ablation: pure RL+CBF. Same scenarios (seeds 20000--20199) for all; tuning on separate seeds.
+\item \textbf{Analysis.} Paired difference with a bootstrap 95\% CI over scenarios and seeds. \emph{PASS} if the lower CI bound is above 0 and the effect is positive in at least 4 of 5 seeds; otherwise \emph{FAIL}. One primary test only.
+\item \textbf{Secondary (no tests).} Mean $\rho=P_{\mathrm{aux}}/P_\alpha$; CBF interventions per episode; time-to-failure distribution.
+\item \textbf{TORAX check.} At least one scenario per controller replayed in TORAX; disagreement is reported, not tuned away.
+\item \textbf{Reporting.} All results are reported whichever way they fall, including all seeds; no seed selection.
+\end{itemize}
+\end{minipage}}
+\end{center}
+
+%=====================================================================
+\section{Offline computation (formerly Bus B)}\label{sec:busB}
+Earlier versions proposed topological quantum computation as part of the reactor. Quantum computing has real milestones: a surface-code memory below threshold \citep{GoogleWillow2025} and a universal gate set from braiding and fusing non-Abelian anyons of the $S_3$ quantum double on a trapped-ion processor \citep{Lo2026Nature}. But quantum algorithms for chaotic dynamics face resource lower bounds that grow with integration time \citep{Lewis2024Quantum}, practical advantage needs problems with small input and output and large compute \citep{Hoefler2023CACM}, an end-to-end fault-tolerant lattice-Boltzmann algorithm keeps only a modest advantage for selected observables \citep{Jennings2026PRXQ}, and reviews point to linear and kinetic subproblems run offline \citep{Novikau2024}. With control loops at 2--50\,ms (Sec.~\ref{sec:busA}), quantum computation has no place \emph{in} the loop. What remains is an offline benchmark, M3: compile one linear kinetic or wave kernel \citep{Novikau2024} with $S_3$ braid+fusion gates and with surface-code Clifford+$T$, and compare logical resources and solution quality against classical computing at fixed wall-clock time. \flag{TODO: M3 results} \textbf{This line has no causal path to $Q$} and is kept as a side project.
+
+%=====================================================================
+\section{DBE-S: what would have to be true for it to work}\label{sec:busC}
+DBE-S is the author's unpublished concept note \citep{DBESmanuscript}. It is not peer reviewed, contains no calculations or references, and \textbf{is not a source of evidence in this paper}. We ask instead what would have to be true for it to work, and how to test that.
+
+\paragraph{The idea.} Two nuclei fuse at keV energies by tunnelling through the Coulomb barrier; the low-energy cross-section is $\sigma(E)=S(E)E^{-1}\exp(-\sqrt{E_G/E})$, with Gamow energy $E_G\approx1.2$\,MeV for DT and 22\,MeV for p--$^{11}$B (Sec.~\ref{sec:concepts}). DBE-S proposes that a strong oscillating field (``dynamic barrier evasion'') changes the tunnelling problem enough to raise the thermal reactivity, then adds spin-polarisation/coherence, kinetic repopulation and cavity suppression of bremsstrahlung layers.
+
+\paragraph{What would have to be true.}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \emph{The field strength must be reachable.} Published calculations disagree by orders of magnitude, but all need very strong fields. A significant DT enhancement at 1\,keV needs $E\sim10^{15}$--$10^{16}$\,V\,m$^{-1}$ with $\hbar\omega\lesssim1$\,keV \citep{Lindsey2024PRC109}, that is $1.3\times10^{23}$--$1.3\times10^{25}$\,W\,cm$^{-2}$ (our conversion, $I=\tfrac12c\epsilon_0E_0^2$), at or above the highest focused intensity yet reported \citep{Yoon2021Optica}. A 7--70\% enhancement needs $10^{27}$--$10^{29}$\,W\,cm$^{-2}$ with 1\,eV photons \citep{Thomson2024PRC110}; about 10\% needs $5$--$8\times10^{16}$\,V\,m$^{-1}$ at 6\,keV \citep{Ryndyk2024PRR}; a more optimistic WKB/Volkov estimate gives a factor of about 90 at $6\times10^{22}$\,W\,cm$^{-2}$ \citep{Zheltikov2025PRA}; and for heavy-ion fusion femtosecond pulses reduce the quasistatic enhancement by orders of magnitude \citep{Thomson2025PRC112}. \textbf{The intensity gap:} the concept note's upper intensity in its EUV--X-ray band, $10^{18}$\,W\,cm$^{-2}$, is 5--7 orders of magnitude below the field scale of \citet{Lindsey2024PRC109} and 9--11 orders below \citet{Thomson2024PRC110} (our estimate).
+\item \emph{The enhancement must survive a real plasma.} Ion collisions occur every 0.3--1\,ns at $n_i=10^{20}$\,cm$^{-3}$ and 1\,keV (our estimate from the collision rate in \citealp{Huba2007NRLFormulary}), so any coherence must be pumped at GHz rates. Spin-polarised fuel (up to a factor 1.5 for DT) is a separate, established idea that does not need coherence \citep{Kulsrud1982}.
+\item \emph{The drive and repopulation power must be paid for.} Keeping a fusing plasma far from equilibrium typically costs more recirculating power than the fusion power \citep{Rider1997}. At $10^{17}$--$10^{18}$\,W\,cm$^{-2}$, 0.4\,MW of drive power, the note's own budget, illuminates only about $(6$--$20\,\mathrm{nm})^2$ (our estimate).
+\item \emph{Losses cannot be wished away.} Thermal bremsstrahlung at keV temperatures is X-ray emission; a cavity cut-off above 1\,keV would need sub-nanometre dimensions (our estimate), so cavity suppression can act only in the cyclotron band. Direct conversion above 90\% is unsourced; measured values are 48--86.5\% on beams and mirror plasma, not fusion alphas \citep{BarrMoirKinney1977DEC,BarrMoir1983PDC}.
+\item \emph{The ledger must be complete.} The note's ``$Q=1000$'' (900\,MW$_e$ from 0.9\,MW recirculating) is a $\Qeng$ target with no confinement scheme and no plant loads; none of its entries is a computed result.
+\end{enumerate}
+
+\paragraph{Tests.} \textbf{(T1) The intensity gap.} Any DBE-S operating point must state $(I,\hbar\omega,\text{pulse length})$ and show a net enhancement of at least $2\times$ the thermal rate after collisions and hole-burning, at an intensity within reach of existing or planned lasers. \textbf{(T2) M4 replication.} Reproduce \citet{Lindsey2024PRC109} for DT at 1\,keV with both finite-volume and Crank--Nicolson propagation; benchmark WKB/Volkov against the time-dependent Schr\"odinger equation at matched $(I,\hbar\omega,E_0)$ \citep{Zheltikov2025PRA}; add a femtosecond-to-picosecond pulse case \citep{Thomson2025PRC112}. If the replicated enhancement at reachable intensity is below $2\times$, the concept fails. \emph{Optional future work:} the preliminary DBE-S notebook could be released and scored, but nothing in this paper depends on it.
+
+%=====================================================================
+\section{Ideas considered and cut}\label{sec:cut}
+Earlier drafts \citep{DBEcompendium} contained the following, which we cut. Reversing a cut requires two independent strong sources \citep{DBEworkingbrief}.
+\begin{itemize}\setlength\itemsep{1pt}
+\item \emph{Plasma-hosted anyons and Majoranas.} Anyons are excitations of gapped quantum ground states far below the gap \citep{Kitaev2003,Nayak2008RMP}; a $10^8$\,K plasma has no such ground state.
+\item \emph{Quantum speed-up for real-time control.} Ruled out by the lower bounds and latencies of Sec.~\ref{sec:busB}.
+\item \emph{Qubits beside the plasma.} Ionising radiation causes correlated errors in superconducting qubits \citep{Vepsalainen2020,McEwen2022}; a DT neutron source makes this far worse.
+\item \emph{Fracton memory, time-crystal clock, holographic encoding.} Haah's code is at best partially self-correcting \citep{BravyiHaah2013}; equilibrium time crystals are ruled out \citep{WatanabeOshikawa2015}; holographic codes are toy models with no tokamak data map \citep{HaPPY2015}.
+\item \emph{Knotted-field confinement multiplier.} $\tau_E\sim(L/v_A)f_{\mathrm{topology}}$ has no derivation; simulated knotted fields are low-$\beta$ and laboratory scale \citep{Smiet2015}.
+\item \emph{Consciousness benchmark; five-way coupled engine.} Not defined tasks; not falsifiable.
+\end{itemize}
+
+%=====================================================================
+\section{Methods, reproducibility and milestones}\label{sec:milestones}
+\paragraph{Evidence rubric.} Claims are scored on four independent axes \citep{DBEworkingbrief}: C (physics evidence, 0--5), T (falsifiability, 0--3), D (buildability, 0--3) and A (adoption, 0--3). PASS needs C$\ge$3, T$\ge$2 and D$\ge$2; HOLD needs C$=$2 and T$\ge$2; CUT applies if T$=$0 or C$\le$1 after a distinguishing test. Simulations cannot raise C above 2. A bare preprint or internal note cannot raise C. App.~\ref{app:scorecard} lists the scores.
+
+{\sloppy\paragraph{Reproducibility.} Every number in this paper either has a citation or comes from a script: \texttt{scripts/power\_balance.py} (0-D balance, checked against $\langle\sigma v\rangle(10\,\mathrm{keV})=1.136\times10^{-22}$\,m$^3$\,s$^{-1}$ \citep{BoschHale1992}); \texttt{phase6/qledger\_stress.py} (ledger band, break points, sensitivities); \texttt{scripts/min\_machine.py} (Sec.~\ref{sec:minmachine}); \texttt{scripts/fig\_lawson\_plane.py} (Fig.~\ref{fig:lawsonplane}); and \texttt{sim/m2/run\_all.sh} (M2-sim v1). The earlier repository simulation code is not used for any number (its explicit transport solver was numerically unstable and its couplings were invented). \flag{TODO: data and code availability statement with a tagged release}\par}
+
+\begin{table}[h]
+\centering\small
+\caption{Milestones. Only M0 and M1 (this paper's ledger) are complete. \flag{TODO: owners and dates}}
+\label{tab:milestones}
+\begin{tabular}{@{}L{0.8cm}L{3.5cm}L{7.6cm}L{1.8cm}@{}}
+\toprule
+ID & Deliverable & PASS / FAIL & Area \\
+\midrule
+M0 & Rubric frozen & Done & -- \\
+M1 & Energy ledger & $\Qsci$, $\Qfuel$, $\Qeng$ reported separately; ledger band with break points (Secs.~\ref{sec:ledger}--\ref{sec:band}) & ledger \\
+M2 & Burn control & M2-sim v2 run exactly as pre-registered (Sec.~\ref{sec:prereg}); then a lab baseline on one disruption-relevant metric & control \\
+M3 & Offline compute bake-off & $S_3$ or surface-code compilation vs classical solver on a published problem & offline \\
+M4 & DBE-S replication & Reproduce \citet{Lindsey2024PRC109} with FV and CN; WKB/Volkov vs TDSE; finite pulses. FAIL if $<2\times$ at reachable intensity & DBE-S \\
+M5 & Minimum machine v2 & Replace 0-D chain with profile-resolved estimate; reproduce SPARC's design $Q$ within a factor 2 & limits \\
+M6 & Laser or XFEL shot & Only if M4 passes: a shot, or an official rejected proposal & DBE-S \\
+M7 & Coupled ledger & Only after M4 and M6 may DBE-S terms enter any $Q$ & DBE-S \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Conclusion}\label{sec:conclusion}
+How far can $Q$ be pushed? For the scientific gain, there is no hard ceiling: $\Qsci=1000$ is within 1\% of ignition, and an ignited plasma can in principle run at any $\Qsci$ if its burn is held stable with almost no external heating. What limits it is not a single number but a set of coupled limits. The ledger band (2.5--$5\times10^{21}$\,keV\,s\,m$^{-3}$) closes entirely if helium is not pumped out fast enough or tungsten and seeding impurities rise beyond the break points. The density, beta and field limits, combined with empirical confinement, set a minimum machine of roughly ARC size with 23\,T magnets and ITER size with 11.8\,T magnets, producing about a gigawatt of fusion power; pushing from $Q=10$ to $Q=1000$ costs only about 10--25\% in radius but makes heat exhaust and burn control harder. A home-scale $Q=1000$ device is not supported by known physics. For the engineering gain, recirculating power is the limit: $\Qeng=1000$ would need 0.1\% recirculation against about one third in ARC, and we do not claim it. Our first burn-control test failed for a fixable reason, a reward that made early termination optimal, and the second test is pre-registered so that its result, whichever way it falls, will mean something.
+
+\section*{Acknowledgments}
+\flag{TODO: acknowledgments}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+%=====================================================================
+\appendix
+\section{Power balance with radiation and dilution}\label{app:pb}
+\ours\ Start from $dW/dt = P_\alpha + P_{\mathrm{aux}} - W/\tau_E - P_{\mathrm{br}}$, with $W = 3nTV$. In steady state, write $a = \tfrac14\langle\sigma v\rangle E_{\mathrm{fus}}$ and $b = C_BZ_{\mathrm{eff}}T^{1/2}$. Then
+\[
+n\tau_E = \frac{3T}{a(\tfrac15+\tfrac1Q) - b}, \qquad
+\frac{n\tau_E(Q)}{n\tau_E(\infty)} = \frac{a/5 - b}{a/5 - b + a/Q} = \frac{Q'}{Q'+5}, \quad Q' = Q\Big(1-\frac{5b}{a}\Big) = Q\Big(1-\frac{P_{\mathrm{br}}}{P_\alpha}\Big).
+\]
+With helium fraction $f$, $n_{DT} = n_e(1-2f)$ and $W = \tfrac32Tn_e(2-f)$, so the ignition requirement scales as $(1-f/2)/(1-2f)^2$. Thermal stability at fixed $n$ and $\tau_E$ requires $\partial_T(P_\alpha - W/\tau_E - P_{\mathrm{br}}) < 0$, that is $k\,P_\alpha < W/\tau_E + \tfrac12P_{\mathrm{br}}$ with $k = d\ln\langle\sigma v\rangle/d\ln T$. At ignition $P_\alpha = W/\tau_E + P_{\mathrm{br}}$, so stability requires $k<1$ in the absence of other effects. This condition holds only above about 25\,keV.
+\section{M2 burn-control model and parameters}\label{app:m2}
+\ours\ This appendix specifies the simulation behind Sec.~\ref{sec:m2results}. Code, tuned gains, trained policies and per-episode results are in \texttt{sim/m2/} (\texttt{run\_all.sh}).
+
+\paragraph{Plant.} The model is a volume-averaged, single-temperature ($T_i=T_e=T$) reduction of the two-temperature model of \citet{GraberSchuster2022}. Its states are the thermal energy density $E$ and the densities $n_D$, $n_T$, $n_\alpha$ (helium ash) and $n_I$ (beryllium, $Z_I=4$). Quasi-neutrality gives $n_e=n_D+n_T+2n_\alpha+Z_In_I$, and $E=\tfrac32(n_e+n_D+n_T+n_\alpha+n_I)T$. The equations are
+\begin{align}
+\dot E &= -\frac{E}{\tau_E} + P_\alpha - P_{\mathrm{br}} + \frac{P_{\mathrm{aux}}}{V}, \label{eq:m2E}\\
+\dot n_D &= -\frac{n_D}{k_D\tau_E} - S_\alpha + S_D, \qquad
+\dot n_T = -\frac{n_T}{k_T\tau_E} - S_\alpha + S_T, \label{eq:m2DT}\\
+\dot n_\alpha &= -\frac{n_\alpha}{k_\alpha\tau_E} + S_\alpha, \qquad
+\dot n_I = -\frac{n_I}{k_I\tau_E} + f_{\mathrm{sp}}\frac{n}{k_I\tau_E} + S_{\mathrm{imp}}(t), \label{eq:m2aI}
+\end{align}
+with $S_\alpha=n_Dn_T\langle\sigma v\rangle(T)$ from the Bosch--Hale fit \citep{BoschHale1992}, $P_\alpha=3.52\,\mathrm{MeV}\times S_\alpha$, $P_{\mathrm{br}}=C_BZ_{\mathrm{eff}}n_e^2T^{1/2}$ with $C_B=5.35\times10^{-37}$\,W\,m$^3$\,keV$^{-1/2}$ (Sec.~\ref{sec:band}), $Z_{\mathrm{eff}}=(n_D+n_T+4n_\alpha+Z_I^2n_I)/n_e$ and $n=n_e+n_D+n_T+n_\alpha+n_I$. The energy confinement time is either held fixed (headline case) or given by IPB98(y,2) \citep{IPB1999ch2} in the form used by \citet{GraberSchuster2022}, evaluated with the instantaneous loss power $P=P_\alpha V+P_{\mathrm{aux}}-P_{\mathrm{br}}V$ and isotope mass $M=2+\gamma$ (sensitivity case). A disturbance multiplier $h(t)$ multiplies $\tau_E$ and, following \citet{GraberSchuster2022}, the particle confinement times $k_r\tau_E$. The tritium fraction is $\gamma=n_T/(n_D+n_T)$. The three actuators are $P_{\mathrm{aux}}\in[0,73]$\,MW (the total of ITER's IC, EC and two NBI systems, with a $\pm10$\,MW\,s$^{-1}$ rate limit \citep{GraberSchuster2022}) and $S_D,S_T\ge0$. The fuelling limit, $6.4\times10^{22}$\,s$^{-1}$ per species, is our conversion of the pellet limit of 120\,Pa\,m$^3$\,s$^{-1}$ in \citet{GraberSchuster2022}, assuming D$_2$ at 273\,K. Each actuator passes through saturation, a pure delay and a first-order lag. The equations are integrated with \texttt{scipy.integrate.solve\_ivp} (LSODA, relative tolerance $10^{-6}$) over each 0.25\,s control period.
+
+\paragraph{Design point.} \ours\ Table~\ref{tab:m2params} lists the parameters. The design point is solved for $T=13$\,keV (near the $T^2/\langle\sigma v\rangle$ minimum of Sec.~\ref{sec:band}), $n_e=0.85\,n_G$ with $n_G=I_p/(\pi a^2)$ \citep{Greenwald2002}, $\gamma=0.5$ and $P_{\mathrm{aux}}=P_\alpha/400$. The result is $\tau_E=3.32$\,s, which is $H_{98}=1.35$ times the IPB98(y,2) value at this point; $P_{\mathrm{fus}}=863$\,MW, $P_\alpha=173$\,MW, $P_{\mathrm{br}}=22$\,MW, $f_{\mathrm{He}}=n_\alpha/n_e=4.8\%$, $Z_{\mathrm{eff}}=1.32$ and $W=503$\,MJ. Linearized about this point with the actuators frozen, the fixed-$\tau_E$ plant has one unstable eigenvalue, $+0.37$\,s$^{-1}$ (e-folding time 2.7\,s), consistent with $k=d\ln\langle\sigma v\rangle/d\ln T=2.07>1$ (App.~\ref{app:pb}). With IPB98(y,2) power degradation every eigenvalue has a negative real part (the least damped is $-0.04$\,s$^{-1}$).
+
+\begin{table}[h]
+\centering\small
+\caption{M2 model parameters. GS22 is \citet{GraberSchuster2022}.}
+\label{tab:m2params}
+\begin{tabular}{@{}p{5.2cm}p{4.4cm}p{4.6cm}@{}}
+\toprule
+Quantity & Value & Source \\
+\midrule
+$R$, $a$, $\kappa$, $V$, $I_p$, $B_T$ & 6.2\,m, 2\,m, 1.7, 837\,m$^3$, 15\,MA, 5.3\,T & ITER values as quoted in GS22 \\
+$k_D$, $k_T$, $k_\alpha$, $k_I$; $f_{\mathrm{sp}}$; $Z_I$ & 3, 2, 4, 6; 0.01; 4 (Be) & GS22 Sec.~10 \\
+Actuator lags & heating 0.1--1.0\,s, fuelling 0.1--0.5\,s & GS22 Sec.~7 response times, up to $5\times$ \\
+Pure delay & 0, 1 or 2 control periods (0--0.5\,s) & our choice \\
+Design point & $T=13$\,keV, $n_e=0.85n_G$, $\gamma=0.5$, $P_{\mathrm{aux}}=P_\alpha/400$ & our choice \\
+Burn window & $0.8\le T/T_{\mathrm{ref}}\le1.2$ and $n_e\le n_G$ & our choice \\
+Episode, control period & 120\,s, 0.25\,s & our choice \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Disturbances and uncertainty.} Each episode draws all of the following from its seed. Two step changes of $h$ occur at $t_1\sim U[15,45]$\,s and $t_2\sim U[60,90]$\,s, with $h\sim U[0.90,1.10]$ (\emph{main} set) or $U[0.85,1.15]$ (\emph{stress} set). A beryllium influx pulse starts at $t\sim U[10,100]$\,s, lasts $U[1,5]$\,s, and injects $m\,n_{I,\mathrm{eq}}$, with $m\sim U[0.2,1.5]$ (main) or $U[0.5,3]$ (stress). Gaussian sensor noise with relative standard deviation $U[1\%,3\%]$ is applied independently to $T,n_D,n_T,n_\alpha,n_I$. Actuator lags and delays are as in Table~\ref{tab:m2params}. The true $k_\alpha\sim U[3,5]$ and $f_{\mathrm{sp}}\sim U[0.005,0.02]$ are unknown to the controllers, and $T$ and $n$ start within $\pm3\%$ of the design point. All controllers see the same noisy measurements. The feedback controllers, and the RL observation, apply the same 0.5\,s first-order filter.
+
+\paragraph{Controllers.} \emph{Open loop} holds the design-point actuators. \emph{PID} is a split-range PID on $T$: positive output commands $P_{\mathrm{aux}}$, negative output lowers a $\gamma$ reference, and a slow integral loop moves the density reference. \emph{Lyapunov (GS22)} is the single-temperature form of GS22 Eqs.~(19)--(23): $P_{\mathrm{aux}}=V(\hat\theta_1\bar E/\tau_E-P_\alpha+P_{\mathrm{br}})$ with the adaptive law $\dot{\hat\theta}_1=-\Gamma_1(\bar E/\tau_E)k^2\tilde E$, and feedback-linearizing fuelling laws that impose $\dot{\tilde n}_H=-K_N\tilde n_H$ and $\dot{\tilde\gamma}=-K_T\tilde\gamma$ ($n_H=n_D+n_T$, used here in place of GS22's total density) with an adaptive particle-loss estimate derived from the same Lyapunov function. \emph{Lyapunov + isotope/density (ext.)} is our extension, in the spirit of burn control by isotopic fuel tailoring \citep{BoyerSchuster2015}. It computes the same signed net-heating demand (with an added gain $K_E$). A positive demand is met with $P_{\mathrm{aux}}$. A negative demand is met by lowering $\gamma_{\mathrm{ref}}$ at fixed $n_H$, which reduces $P_\alpha\propto\gamma(1-\gamma)n_H^2$. A slow integral loop moves $n_{H,\mathrm{ref}}$ so that the steady state needs neither. GS22's actuator allocation layer, its two-temperature split and its recycling model are omitted. The classical gains were tuned by random search on 40 tuning seeds (500--539), separately for each $\tau_E$ mode: 80 (fixed $\tau_E$) or 60 (IPB98) log-uniform samples, then 40 log-normal perturbations of the best. The score was the mean of the held fraction and the in-window time fraction, minus $3\times$ the mean of $\min(P_{\mathrm{aux}}/P_\alpha,0.1)$.
+
+\paragraph{Learned controllers.} Both use proximal policy optimization (PPO) as implemented in Stable-Baselines3, with a $[128,128]$ multilayer perceptron, 3 parallel environments, rollouts of 512 steps, 10 epochs per update, learning rate $3\times10^{-4}$, discount 0.99 and initial log standard deviation $-2$. Training uses only fixed $\tau_E$ and the main disturbance set, on seeds $\ge10^6$. A curriculum scales the confinement steps and impurity pulses from zero to full size over the first 20--30\% of training. The 13 observations are the filtered and raw temperature errors, $dT/dt$, $n_e/n_G$, the margin to $n_G$, $\gamma$, $P_\alpha$, $Z_{\mathrm{eff}}$, $f_{\mathrm{He}}$, a leaky integral of the temperature error and the previous action. The reward per 0.25\,s step is $1-(e_T/0.1)^2-0.5\min(\rho/\rho^*,4)-0.05|\Delta a|^2$, with $e_T=T/T_{\mathrm{ref}}-1$, $\rho=P_{\mathrm{aux}}/P_\alpha$ and $\rho^*=1/200$, and a penalty of $-50$ with termination on leaving the window. \emph{Pure PPO} commands $P_{\mathrm{aux}}$, total fuelling (as a residual of up to $\pm2$ times the design rate) and the tritium fraction of the fuelling. Three configurations (up to 1.06\,M steps each) plateaued at a mean episode length of about 20\,s. \emph{Hybrid} adds a bounded residual to the commands of the Lyapunov + isotope/density controller, with base gains frozen at their stage-1 values: $\Delta P_{\mathrm{aux}}=73\,\mathrm{MW}\,\mathrm{sign}(a_0)a_0^2$, $\Delta S=S_{\mathrm{eq}}a_1$ and $\Delta\gamma_{\mathrm{fuel}}=0.5a_2$, so a zero residual reproduces the base exactly. It was trained for 2.5\,M steps (42\,min on the shared 8-core machine). For each learned controller the checkpoint with the best tuning-seed score was used: 1.0\,M steps in both cases. Evaluation seeds were never used for selection.
+
+\paragraph{Metrics and statistics.} An episode is \emph{held} if $0.8\le T/T_{\mathrm{ref}}\le1.2$ and $n_e\le n_G$ throughout the 120\,s. Its ratio $\rho$ is energy-weighted, $\int P_{\mathrm{aux}}dt/\int P_\alpha dt$, and $\Qsci=\int P_{\mathrm{fus}}dt/\int P_{\mathrm{aux}}dt$. Both are computed over the full simulated time, including any time after the window was left, up to a hard stop at $T<4$ or $T>40$\,keV. The RMS temperature error is $\langle e_T^2\rangle^{1/2}$. Actuator effort is the total variation of the commanded $P_{\mathrm{aux}}$ (MW) and of the fuelling rate (in units of its episode mean). A \emph{success} is a held episode with $\rho\le1/200$. All controllers see the same 200 evaluation seeds (10000--10199) in every case. Paired success and held outcomes are compared with an exact two-sided McNemar test, and confidence intervals are Wilson 95\% intervals.
+
+\paragraph{Limitations.} (i) The model is 0-D with a single temperature. It has no profiles, transport, MHD, sawteeth, ELMs or disruption physics; it is not coupled to TORAX \citep{Citrin2024TORAX}; and it omits ohmic heating, recycling and GS22's actuator-allocation layer. (ii) The design point requires $H_{98}=1.35$. The disturbance ranges, delays, burn window and density limit are our choices, not machine data. (iii) The fuelling limit rests on our unit conversion. (iv) We implemented and tuned all baselines ourselves with a modest budget. The GS22 controller is a single-temperature reduction without allocation, so it is a faithful but not an expert implementation. (v) The learned controllers were trained at fixed $\tau_E$ only, from one training seed each, with at most 2.5\,M environment steps, so variance across training seeds was not measured. (vi) The hybrid controller was added after the pre-registration and is treated as exploratory. (vii) Success counts are small (at most 10/200 on the headline case), so the significant difference rests on few discordant episodes. (viii) The RL observation includes $f_{\mathrm{He}}$, $Z_{\mathrm{eff}}$ and $\gamma$ every 0.25\,s with 1--3\% noise, which is optimistic about real-time diagnostics (Sec.~\ref{sec:m2results}). (ix) The reward and action maps contained the defects analysed in Sec.~\ref{sec:m2results}; they are fixed in the v2 design (Sec.~\ref{sec:m2v2}).
+
+
+\section{Claim scorecard}\label{app:scorecard}
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llllp{7.2cm}@{}}
+\toprule
+ID & C T D A & Status & Bus & Note \\
+\midrule
+E-S3 & 3 3 3 3 & KEEP & B & $S_3$ braid+fusion \citep{Lo2026Nature} \\
+E-QEC & 4 3 3 3 & KEEP & B & below threshold \citep{GoogleWillow2025} \\
+E-RL & 4 3 3 3 & KEEP & A & \citep{Degrave2022,Seo2024,Rothstein2026} \\
+S-L3 & 4 2 2 3 & KEEP (solvers) & C & coupling C1 \\
+E-MZM & 1 3 3 2 & WATCH & B & no milestone in DBE-2.0 \\
+S-L1 & 2 2 1 3 & HOLD & C & split proposed (Sec.~\ref{sec:busC}) \\
+S-L2 & 1 2 1 2 & HOLD & C & \citep{Lindsey2024PRC109,Thomson2024PRC110} \\
+S-L4 & 1 1 1 1 & HOLD & C & energy sink, not source \\
+E-TC & 1 2 1 2 & CUT as clock & -- & \citep{WatanabeOshikawa2015} \\
+E-FR & 2 2 1 2 & CUT as hardware & -- & \citep{BravyiHaah2013} \\
+E-HOL & 0 0 0 0 & CUT & -- & \citep{HaPPY2015} \\
+E-5 & 1 1 0 0 & CUT & -- & coupling starts at C1 \\
+S-Q & 1 2 0 0 & CUT as output & C & ledger stress test \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Audit of earlier claims}\label{app:audit}
+\begin{longtable}{@{}p{5.2cm}p{6.2cm}p{2.8cm}@{}}
+\toprule
+Earlier claim \citep{DBEcompendium} & Problem & Action \\
+\midrule\endhead
+Consciousness benchmark (v0) & Not a defined task (T0) & Delete \\
+``Up to 1000$\times$'' gain (v0) & $Q$ undefined; no mechanism & Redefined as $\Qsci$ (Sec.~\ref{sec:band}) \\
+Plasma-hosted anyons (v3) & No gapped ground state & Cut \\
+$\sigma_i^2 = \sigma_i$ (v3) & Wrong presentation of $B_n$ & Fixed in DBE-1.0 \\
+Majorana braiding ``provably'' universal (v0) & Ising braiding is Clifford-only; Microsoft result contested & WATCH \\
+Fracton ``quantum hard drive'' (v0) & Partial self-correction at best & Cut as hardware \\
+Time-crystal clock (v0) & No-go theorem; finite lifetimes & Cut \\
+Holographic compression (v0) & Toy models only & Cut \\
+Quantum real-time control advantage (v0, v3) & Chaos lower bounds; latency & Offline only \\
+Qubits near plasma (v3) & Radiation-induced correlated errors & Separated \\
+$\tau_E\sim(L/v_A)f_{\mathrm{topology}}$ (v3) & ``Pure speculation'' in v3 itself & Hypothesis only \\
+JET 0.67 vs NIF 1.5 on one axis (v3) & Different $Q$ definitions; stale numbers & Separated; updated \\
+$P_{\mathrm{fus}}\propto B^4$; ``40\% $\beta$'' (v3) & Holds only at fixed $\beta$; spherical-tokamak value & Conditions stated \\
+Business plan, duplicated text, LLM footer (v3) & Not research content & Removed \\
+DBE-S ``$Q = 1000$'' (DBE-S concept note) & A $\Qeng$ target with plant loads missing & CUT as output \\
+DBE-S cited as evidence (DBE-1.0) & Unpublished, uncalculated note & Demoted to tests (Sec.~\ref{sec:busC}) \\
+\bottomrule
+\end{longtable}
+
+\section{Glossary}\label{app:glossary}
+\begin{description}
+\item[$\Qsci$, $\Qfuel$, $\Qeng$] Scientific, fuel and engineering gain (Sec.~\ref{sec:ledger}).
+\item[Triple product] $nT\tau_E$; the Lawson figure of merit.
+\item[Ignition] $P_\alpha$ alone balances losses ($\Qsci\to\infty$).
+\item[IPB98(y,2)] ITER H-mode confinement scaling \citep{IPB1999ch2}.
+\item[Anyon] A quasiparticle in 2D whose exchange statistics are neither bosonic nor fermionic.
+\item[Quantum double $D(G)$] The topological order of Kitaev's lattice model for a finite group $G$.
+\item[Floquet theory] Theory of systems with a time-periodic Hamiltonian; solutions are quasi-energy states with photon sidebands.
+\item[C/T/D/A] Physics, falsifiability, buildability and adoption levels (Sec.~\ref{sec:milestones}).
+\item[Greenwald limit] Empirical density limit $n_G=I_p/(\pi a^2)$ \citep{Greenwald2002}.
+\item[$\beta$, $\beta_N$] Ratio of plasma pressure to magnetic pressure; $\beta_N=\beta_t[\%]\,aB/I_p$ \citep{Troyon1984}.
+\item[$q_{95}$] Edge safety factor; lower values mean more current for a given field.
+\item[$H_{98}$] Confinement relative to IPB98(y,2).
+\item[$\rho^*=\tau_{\mathrm{He}}^*/\tau_E$] Helium exhaust ratio; lower is better.
+\item[REBCO] Rare-earth barium copper oxide high-temperature superconductor.
+\item[CBF] Control barrier function: a function $h(x)$ whose non-negativity a safety filter enforces \citep{Ames2017}.
+\item[CMDP] Constrained Markov decision process \citep{Altman1999CMDP}.
+\item[Pre-registration] Fixing hypothesis, metric and analysis before data exist \citep{Nosek2018prereg}.
+\end{description}
+
+\end{document}
