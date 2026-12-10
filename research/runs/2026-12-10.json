@@ -1,0 +1,378 @@
+{
+  "id": "run-2026-12-10-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-10T05:51:00-06:00",
+  "finishedAt": "2026-12-10T05:57:04-06:00",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-10",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 15,
+      "new": 15,
+      "ms": 0,
+      "error": "The first fifteen run-2026-12-09 unscoredIds, oldest first (2612.01428 through 2612.07454). All fifteen resolved. All are v1 except 2612.01535, which is v2."
+    },
+    {
+      "id": "arxiv-window-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 7,
+      "returned": 62,
+      "new": null,
+      "ms": 0,
+      "error": "One category query (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th) with submittedDate 202612091200 to 202612101200, max 200, returned 62 entries, and six keep-style queries (qldpc-surface, tokamak, vlasov, anyon, mzm, fusion-Q) over the same window, one request per 3.5 seconds. 62 category-window ids, none already in the catalog. The keep-style queries mostly returned off-topic cs papers; the only on-path new ids were 2612.15295 (qLDPC decoder) and 2612.15077 (Proto-Lite helicon heat loading), both listed in unscoredIds. Earlier run windows used the seven ingest.py QUERIES; they were not repeated, and ingest.py and fetch_arxiv.py were not executed."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 15,
+      "returned": 15,
+      "new": 0,
+      "ms": 0,
+      "error": "GetRecord for the 15 scored ids. Every record had a licence. None had a DOI or a journal-ref."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Thursday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 62,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 21,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 6,
+    "newPillar": 0,
+    "reject": 9
+  },
+  "paperIds": [
+    "2612.01428",
+    "2612.01535",
+    "2612.01694",
+    "2612.01751",
+    "2612.01819",
+    "2612.01970",
+    "2612.02133",
+    "2612.02250",
+    "2612.02257",
+    "2612.04075",
+    "2612.05901",
+    "2612.06400",
+    "2612.06457",
+    "2612.06533",
+    "2612.07454"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.07481",
+      "reason": "2026-12-04 Gate-based Majorana braiding: quantum simulation and top-transmon proposal. E-MZM is WATCH, so A1 fails. Do not bind E-S3. Over the cap."
+    },
+    {
+      "id": "2612.08202",
+      "reason": "2026-12-04 LoPi spin-shuttling latticeworks toward utility-scale quantum computing. E-QEC. An architecture proposal. Over the cap."
+    },
+    {
+      "id": "2612.08578",
+      "reason": "2026-12-05 Classical communication area laws and rate-exponent trade-offs in modular QEC. E-QEC. Scaling-law claim, check G3. Over the cap."
+    },
+    {
+      "id": "2612.08685",
+      "reason": "2026-12-05 MDG-Net recovers disrupted plasma density signals on EAST. E-RL context, not a controller. Over the cap."
+    },
+    {
+      "id": "2612.09607",
+      "reason": "2026-12-06 Increasing the distance of qLDPC codes using time vortices. E-QEC. A code construction. Do not read it as a fusion measurement. Over the cap."
+    },
+    {
+      "id": "2612.09728",
+      "reason": "2026-12-06 PLASMAFLOW: data-driven simulation of tokamak plasma diagnostics. E-RL context, not a controller. Over the cap."
+    },
+    {
+      "id": "2612.10090",
+      "reason": "2026-12-06 Real-time controller-decoder demonstration for early logical non-Clifford circuits. E-QEC. Possible hardware result. Score first next run and check venue. Over the cap."
+    },
+    {
+      "id": "2612.10417",
+      "reason": "2026-12-07 BOUT++-K: a kinetic-fluid hybrid extension of BOUT++. S-L3 context or off-path. Not a reactivity. Over the cap."
+    },
+    {
+      "id": "2612.10436",
+      "reason": "2026-12-07 Low-latency decoding of qLDPC codes by pruning degenerate faults. E-QEC. Decoder, not a device threshold. Over the cap."
+    },
+    {
+      "id": "2612.10464",
+      "reason": "2026-12-07 A high-rate qLDPC code encoding 970 logical qubits. E-QEC. Code construction. Check for any hardware claim. Over the cap."
+    },
+    {
+      "id": "2612.10466",
+      "reason": "2026-12-07 Removing a distance bound of lifted qLDPC codes through homological torsion. E-QEC. A code-theory result. Over the cap."
+    },
+    {
+      "id": "2612.10733",
+      "reason": "2026-12-07 Linear response of machine-learning closures for the Vlasov-Poisson system. S-L3 methods. Compare against the 2612.00815 card. Over the cap."
+    },
+    {
+      "id": "2612.11514",
+      "reason": "2026-12-07 Ultra-high-rate qLDPC codes with static qubits. E-QEC. Code construction. Over the cap."
+    },
+    {
+      "id": "2612.11609",
+      "reason": "2026-12-07 Improving weighted Union-Find decoding toward MWPM for the surface code. E-QEC. Decoder, not a device threshold. Over the cap."
+    },
+    {
+      "id": "2612.11630",
+      "reason": "2026-12-07 Certified training removes low-weight failures of neural QEC decoders. E-QEC. Decoder. Over the cap."
+    },
+    {
+      "id": "2612.11713",
+      "reason": "2026-12-07 Online neural postselection of fault-tolerant quantum resources. E-QEC. Compare against the 2611.35323 card. Over the cap."
+    },
+    {
+      "id": "2612.11714",
+      "reason": "2026-12-07 Low-overhead quantum memories with higher-weight stabilizers. E-QEC. Code construction. Over the cap."
+    },
+    {
+      "id": "2612.11822",
+      "reason": "2026-12-04 Universal fault-tolerant computation on 3D layer codes at optimal distance. E-QEC. Code theory. Over the cap."
+    },
+    {
+      "id": "2612.12458",
+      "reason": "2026-12-08 Quantum LDPC code optimisation through adversarial games. E-QEC. Search method. Over the cap."
+    },
+    {
+      "id": "2612.15295",
+      "reason": "2026-12-09 Guided Frontier: BP-guided dynamic-programming decoding of qLDPC codes (Gross, BB288). E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+    },
+    {
+      "id": "2612.15077",
+      "reason": "2026-12-09 Proto-Lite helicon device: magnetic-field-dependent end-plate heat loading and transport. Plasma-wall context, not a controller. Likely reading list. New this window. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "tqc": 11,
+    "plasma": 4
+  },
+  "gateMisses": {
+    "A1": 9,
+    "A2": 9,
+    "A3": 15,
+    "A4": 15,
+    "A5": 15,
+    "A6": 0,
+    "A7": 6,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 2,
+    "G4": 8,
+    "G5": 1,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-10",
+  "pr": "https://github.com/pjrny/DBE_V0/pull/44",
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2612.01428",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.01535",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.01694",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.01751",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.01819",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.01970",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.02133",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.02250",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.02257",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.04075",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.05901",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.06400",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.06457",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.06533",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.07454",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Scored the first fifteen of the 34 unscored ids carried from run-2026-12-09, oldest first. The cap is 15 cards, so the 19 remaining carry-overs and two newer candidates from this window (2612.15295, 2612.15077) are listed in unscoredIds and none was scored. Six HOLDs (all E-QEC) and nine REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. 2612.02257 is the closest card to the device side of E-QEC: a real-time BP+OSD demonstration on Quantinuum Helios with Bring's [[30,8,3]] qLDPC code. It is a bare preprint, so A5 fails, and the abstract gives no logical error rate, so A4 fails. E-QEC stays C4. It is the first card to re-read when a journal version appears. 2612.06400 reports a simulated surface-code threshold of 0.962(3) percent against 0.795(1) for MWPM, which is a decoder result under uniform noise, not a device bound. The nine REJECTs bind no KEEP or HOLD claim: magic-state theory (2612.01428, 2612.01970), a burning-plasma transport gain statement (2612.01751, which is not Q_eng and does not bind the CUT S-Q), disruption-mitigation radiation context (2612.01819), an asymptotic self-correcting memory theorem that does not reverse the E-FR cut (2612.02133), neural-decoder sizing (2612.02250), a fast-ion mode solver (2612.04075), rare-earth crystal hole burning (2612.06533, off the S-L3 plasma method), and a neutral-atom resource estimate (2612.07454). The PDFs of 2612.01428 and 2612.01970 (CC BY-NC-SA) stay out of the public repo, and no PDF is cached for any card. OpenAlex, Crossref and Unpaywall were skipped because their keys or contact email were unset. The window search used one category query plus keep-style arXiv queries; the earlier ingest query set was not repeated, so coverage of this window is narrower than on 2026-12-02. Nothing in the fetched text tried to change the rules, files, or targets."
+}
