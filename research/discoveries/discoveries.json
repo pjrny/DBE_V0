@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -286,6 +286,81 @@
         "OI-047",
         "OI-038",
         "OI-048"
+      ],
+      "fastestPath": "n/a (negative result)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261211-01",
+      "date": "2026-12-11",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-11 scored 15 carry-over papers: 0 add/strengthen/weaken, 12 HOLD, 3 REJECT; nothing moves Q=1000 for DBE or DBE-S",
+      "summary_plain": "The automatic literature scorer worked through 15 papers left over from yesterday. None changed any claim: twelve were parked and three were rejected. Most were quantum error-correction papers (the 'keep quantum bits from making mistakes' work DBE-S leans on), plus two plasma machine-learning papers. So today Q=1000 moved neither closer nor further away.",
+      "detail": "Run log research/runs/2026-12-11.json (merged as PR #46): counts harvested 102, new 15, scored 15, add 0, strengthen 0, weaken 0, hold 12, reject 3, 14 ids left unscored over the cap (OI-048 backlog persists). Spot-checked card 2612.10090 (real-time controller-decoder, E-QEC): HOLD, A3/A4/A5/A7 misses, E-QEC stays C4 because a latency demo with no physical qubits does not tighten a device bound. OpenAlex, Crossref and Unpaywall were skipped (env keys unset), so DOI/journal-version checks were not done. Not independently re-scored here.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #46",
+          "url": "https://github.com/pjrny/DBE_V0/pull/46"
+        }
+      ],
+      "openIssues": [
+        "OI-048",
+        "OI-038"
+      ],
+      "fastestPath": "git fetch of the repo, read research/runs/2026-12-11.json; under 2 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261211-02",
+      "date": "2026-12-11",
+      "paper": "general",
+      "section": "Plasma simulation tooling",
+      "kind": "discovery",
+      "title": "BOUT++-K (arXiv 2612.10417) adds a fast-particle kinetic module to the BOUT++ edge/turbulence code; a modelling tool, no Q or exhaust number",
+      "summary_plain": "BOUT++ is a widely used simulation code for the plasma edge. A new paper bolts on a particle-based treatment of fast (energetic) ions that feed back on the bulk plasma. That could someday help model alpha particles in a burning plasma, but the paper gives no Q or exhaust result, so it does not change any Q=1000 number. It is a possible future tool, nothing more.",
+      "detail": "Source read: arXiv abstract page 2612.10417v1 (gyrokinetic delta-f PIC energetic particles coupled to a reduced two-fluid bulk model on a shared field-aligned mesh). Abstract only; benchmarks and code availability not checked. Observatory scored it today as a carry-over; the card was not individually read here. Possible link to alpha-particle transport in the burning phase (not in the open issues as such; closest is OI-047, no claim covers exhaust/burn control). Proposed test: none yet; the first fair test would be whether its published benchmark reproduces a known energetic-particle mode growth rate within the paper's own stated tolerance.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "BOUT++-K: A kinetic-fluid hybrid extension of BOUT++ (arXiv)",
+          "url": "https://arxiv.org/abs/2612.10417"
+        }
+      ],
+      "openIssues": [
+        "OI-047"
+      ],
+      "fastestPath": "Observatory card list, then arXiv abstract fetch; about 3 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261211-03",
+      "date": "2026-12-11",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Discovery searches blocked today: arXiv API returned HTTP 429 on all 5 queries, unauthenticated GitHub API rate-limited, OSTI returned no parsable records; 'nothing new' means 'not looked'",
+      "summary_plain": "Today my own searches mostly failed: the arXiv search service refused all five queries (too many requests from this machine), GitHub's anonymous search hit its limit on one call, and the OSTI government-papers query came back with nothing I could read. So I could only rely on the Observatory's own harvest, and I can't say nothing else relevant appeared.",
+      "detail": "arXiv export API: five queries spaced 4 s apart, all HTTP 429 (shared box IP likely throttled, likely by other runs earlier today). GitHub REST releases endpoint without auth: 403 rate limit; the authenticated gh CLI worked for mathlib4 releases (latest listed tag v4.37.0-rc2, published 2026-12-03, a Lean toolchain release candidate, no bearing on Q) and a repository search that returned only KDE 'Plasma' desktop repos (keyword collision, no fusion hits). OSTI API: HTTP 200, but my regex found no title or date fields, so the response shape was not understood. A generic web search returned nothing usable. Fixes for next run: use the arXiv OAI-PMH endpoint or a longer back-off, use gh for everything on GitHub, inspect the OSTI JSON shape before parsing, and add Lean Zulip.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv API user manual",
+          "url": "https://info.arxiv.org/help/api/index.html"
+        },
+        {
+          "title": "mathlib4 releases",
+          "url": "https://github.com/leanprover-community/mathlib4/releases"
+        }
+      ],
+      "openIssues": [
+        "OI-048",
+        "OI-038"
       ],
       "fastestPath": "n/a (negative result)",
       "status": "proposed"
