@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:57:04-06:00",
+  "generatedAt": "2026-12-11T06:22:00-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -27749,9 +27749,1046 @@
       "bindAction": "REJECT",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.07481",
+      "arxiv": "2612.07481",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
+      "authors": [
+        "Stefan Schmitz",
+        "Kevin Lively",
+        "Maike Drieb-Schön",
+        "Tim Bode",
+        "Benedikt Fauseweh",
+        "Dmitry Bagrets"
+      ],
+      "year": 2026,
+      "date": "2026-12-04",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.07481",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 52,
+      "popularity": 8,
+      "coreIdea": "A digital quantum simulation of a T-junction Majorana braid on the ibm_fez superconducting processor. Trotterization reproduces the braid in a few steps in the ideal limit, and error mitigation restores the measured fidelity close to the theoretical value. The paper also proposes how a gate-based braid could run on a topological Majorana-transmon architecture with flux-controlled couplings.",
+      "whyItMatters": "E-MZM only. E-MZM is WATCH (C1 T3 D3 A2), so A1 fails and nothing here can be ADD or STRENGTHEN. The braid runs on virtual Majorana states in a digital simulator, which has no topological protection, so it is not a distinguisher for real Majorana zero modes (M5). It does not touch E-S3. E-MZM stays C1.",
+      "limitation": "Bare arXiv. The experiment emulates a braid on a gate-based chip with no topological protection. The Majorana-transmon part is a proposal with no device data.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.07481v1",
+      "claimIds": [
+        "E-MZM"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.08202",
+      "arxiv": "2612.08202",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+      "authors": [
+        "Zhenyu Cai",
+        "Tim Chan",
+        "Hamza Jnane",
+        "Richard Meister",
+        "Shaun Pexton",
+        "Adam Siegel",
+        "Armands Strikis",
+        "Zhu Sun",
+        "Thomas R. Bromley",
+        "Simon C. Benjamin"
+      ],
+      "year": 2026,
+      "date": "2026-12-04",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.08202",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 66,
+      "confidence": 56,
+      "popularity": 10,
+      "coreIdea": "An architecture study of a Looped Pipeline (LoPi) layout for silicon spin qubits, where high-speed shuttling moves qubits around loops. With silicon-specific noise models, the authors find surface codes with strong logical error suppression (Lambda about 10) supported by current or near-current fidelities, and permissible two-qubit error up to 0.3% under phase-biased noise. LoPi allows transversal operations between logical patches. They estimate that FeMoco and RSA-scale jobs fit on a QPU of a few square millimetres.",
+      "whyItMatters": "E-QEC only. A surface-code architecture and resource study on a spin-qubit platform. It is a model with assumed noise, not a device threshold, and the utility-scale line is an estimate. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Modelled noise, no hardware. The few-square-millimetre and wall-clock claims are estimates that depend on assumed shuttling fidelity and dropout.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.08202v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.08578",
+      "arxiv": "2612.08578",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Classical Communication Area Laws and Rate-Exponent Trade-offs in Modular Quantum Error Correction",
+      "authors": [
+        "Vicenzo Scavino Alfaro"
+      ],
+      "year": 2026,
+      "date": "2026-12-05",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.08578",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 60,
+      "confidence": 54,
+      "popularity": 6,
+      "coreIdea": "Classical communication area laws for recovering a logical sign on a surface-code patch shared across two processors. At low independent Pauli noise, exponential error suppression costs order n bits across a seam of length n, and order nT bits over T rounds in a modular Clifford circuit with noisy readout. The law is certified at 0.10% local circuit noise and 1% Pauli noise on Bell links, and boundary messages are compared on 22,966,000 simulated blocks and 885,204 experimental shots from four superconducting and neutral-atom processors.",
+      "whyItMatters": "E-QEC only. A communication-cost scaling result for modular surface-code computing. It is a lower-bound law with a reproducibility package, and it constrains modular layouts rather than a device threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv, a single author. Scaling laws are proved in stated noise regimes, and the experimental shots come from other groups' data.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.08578v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.08685",
+      "arxiv": "2612.08685",
+      "arxivVersion": "v2",
+      "doi": null,
+      "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
+      "authors": [
+        "Xiao Wang",
+        "Jiale Hu",
+        "Hao Si",
+        "Guangxin Cui",
+        "Dijia Gu",
+        "Ting Lan",
+        "Yunxiang Xiang",
+        "Jianghao Wang",
+        "Guosheng Xu",
+        "Jin Tang"
+      ],
+      "year": 2026,
+      "date": "2026-12-05",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.08685",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 30,
+      "confidence": 34,
+      "popularity": 6,
+      "coreIdea": "MDG-Net, a graph network that recovers corrupted channels of the EAST POINT line-integrated electron density diagnostic. It imputes bad channels from intact ones, decomposes the density series into trend and frequency components, and uses 40 control signals compressed to 10 features.",
+      "whyItMatters": "No KEEP or HOLD claim binds. A diagnostic signal-recovery model for EAST. It is not a plant controller and has no Bus A attach, so it is E-RL context only. Reading list.",
+      "limitation": "Bare arXiv. Offline reconstruction on one tokamak's diagnostic, with no closed-loop control and no latency or fail-safe contract.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.08685v2",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.09607",
+      "arxiv": "2612.09607",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Increasing the Distance of qLDPC Codes Using Time Vortices",
+      "authors": [
+        "Shoham Jacoby",
+        "Gilad Kishony",
+        "Alex Retzker"
+      ],
+      "year": 2026,
+      "date": "2026-12-06",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.09607",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 54,
+      "popularity": 6,
+      "coreIdea": "Time vortices are space-time defects made by staggering the syndrome-extraction schedule of a quantum code. The authors find vortices that raise the distance of several hypergraph product and bivariate bicycle codes without adding any qubit or check, and report up to 8x lower logical error rates under circuit-level noise at p = 1e-3.",
+      "whyItMatters": "E-QEC only. A syndrome-schedule trick on qLDPC codes, shown in simulation. It is a code and schedule result, not a hardware fusion or device measurement. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv, CC BY-NC-ND. Simulation only, at one physical error rate, with no hardware demonstration of the staggered schedule.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.09607v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.09728",
+      "arxiv": "2612.09728",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
+      "authors": [
+        "Milan Tresoor",
+        "Mohammadmahdi Mehmanchi",
+        "Simon Martinus Koop",
+        "Vlado Menkovski"
+      ],
+      "year": 2026,
+      "date": "2026-12-06",
+      "venue": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.09728",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 34,
+      "confidence": 36,
+      "popularity": 6,
+      "coreIdea": "PlasmaFlow, a flow-matching model on a U-Net that autoregressively samples five diagnostic channels of TCV, conditioned on a history window and three actuator covariates. It adds timing-tolerant ELM metrics and reproduces ELM peaks that deterministic baselines average away.",
+      "whyItMatters": "No KEEP or HOLD claim binds. A data-driven simulator of tokamak diagnostics, meant to support control research. It is not a controller and has no attach to the plant, so it is E-RL context only. Reading list.",
+      "limitation": "Bare arXiv. A statistical emulator trained on one device. It samples ELM timing, so it does not predict it, and no closed-loop use is shown.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.09728v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10090",
+      "arxiv": "2612.10090",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Real-Time Controller-Decoder Demonstration for Early Logical Non-Clifford Circuits",
+      "authors": [
+        "Yaniv Kurman",
+        "Tom Dvir",
+        "Avishai Ziv",
+        "Ethan Baratz",
+        "Dean Poulos",
+        "Lorenzo Leandro",
+        "Yoav Romach",
+        "Yonatan Cohen"
+      ],
+      "year": 2026,
+      "date": "2026-12-06",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.10090",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 64,
+      "confidence": 52,
+      "popularity": 6,
+      "coreIdea": "A controller-decoder system that runs the real-time control and decoding workload for a non-Clifford logical circuit: logical iterative phase estimation on a distance-3 surface code, with heralded abort-and-retry state preparation and decoding-dependent feed-forward. No physical qubits are used. With a CPU-based MWPM decoder, the measured latencies are below 3.2 microseconds.",
+      "whyItMatters": "E-QEC only. A control-stack latency demonstration for non-Clifford logic, relevant to the real-time layer of E-QEC. It has no qubits and no logical error rate, so it is not a device result. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. The qubits are emulated, so no logical error rate or hardware threshold is measured, and the code is distance 3.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10090v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10417",
+      "arxiv": "2612.10417",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
+      "authors": [
+        "Kaixuan Fan",
+        "Chang Liu",
+        "Xueqiao Xu",
+        "Yang Chen",
+        "Jian Bao",
+        "Yao Zhou",
+        "Yanlong Li",
+        "Tianyang Xia"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.10417",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 32,
+      "confidence": 36,
+      "popularity": 6,
+      "coreIdea": "BOUT++-K, an extension of BOUT++ that couples a gyrokinetic delta-f particle-in-cell description of energetic particles to a reduced two-fluid bulk plasma. It is benchmarked with linear simulations of reversed-shear and toroidal Alfven eigenmodes on DIII-D and ITPA equilibria.",
+      "whyItMatters": "No KEEP or HOLD claim binds. An energetic-particle MHD code for Alfven eigenmodes. It is not a Vlasov, hole-burning or SRS/SBS method for S-L3 and gives no reactivity. Reading list.",
+      "limitation": "Bare arXiv. Linear benchmarks only, no nonlinear transport result, and no link to the S-L3 rate.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10417v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10436",
+      "arxiv": "2612.10436",
+      "arxivVersion": "v2",
+      "doi": null,
+      "title": "Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults",
+      "authors": [
+        "Hee-Youl Kwak",
+        "Sangbu Yun",
+        "Jaehee Kim",
+        "Youngjoo Lee",
+        "Young-Ik Sohn",
+        "Jong Yeon Lee",
+        "Dae-Young Yun"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.10436",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 66,
+      "confidence": 56,
+      "popularity": 6,
+      "coreIdea": "WideBP, an ensemble of belief-propagation decoders in which each branch prunes a different set of degenerate faults without losing any logical class. On the [[144,12,12]] bivariate-bicycle code at p = 0.1% it beats Relay-BP in accuracy and decodes 29x faster on average and 464x faster in the worst case. A 28-nm ASIC design reaches a logical error rate per round of 2.5e-8 at 0.24 microseconds mean latency per round.",
+      "whyItMatters": "E-QEC only. A low-latency qLDPC decoder with a design-level ASIC estimate. It is a decoder result under simulated noise, not a device threshold. A bare preprint cannot raise C. E-QEC stays C4. This is v2 on arXiv, still no journal reference.",
+      "limitation": "Bare arXiv. Simulated noise only. The ASIC latency is a design figure, not silicon.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10436v2",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10464",
+      "arxiv": "2612.10464",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits",
+      "authors": [
+        "Yuliang Xiong",
+        "Yicheng Guang",
+        "Yueqi Chen",
+        "Xun Gao"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.10464",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 60,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "P241, a quasi-cyclic pair-partition qLDPC code with parameters [[2892,970,d]] and weight-12 checks. A symmetry-reduced exhaustive search gives d >= 32, and an explicit logical operator of weight 96 gives d <= 96. Under 6.5% data depolarization with perfect syndromes, it holds 970 logical qubits with a task failure probability of 1.30%, compared against 144- and 288-qubit-block alternatives.",
+      "whyItMatters": "E-QEC only. A code construction with a verified distance lower bound. The failure figure assumes perfect syndromes, so it is not a circuit-level or device result. A bare preprint cannot raise C. E-QEC stays C4. No hardware claim found in the abstract.",
+      "limitation": "Bare arXiv. The distance is only bracketed (32 to 96), the task failure uses perfect syndromes, and no decoder latency or connectivity is shown.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10464v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10466",
+      "arxiv": "2612.10466",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Removing a Distance Bound of Lifted qLDPC Codes through Homological Torsion",
+      "authors": [
+        "Yuliang Xiong",
+        "Yicheng Guang",
+        "Yueqi Chen",
+        "Xun Gao"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.10466",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 52,
+      "confidence": 48,
+      "popularity": 4,
+      "coreIdea": "Paired-frame lifts (PFL), a construction of lifted qLDPC codes that traces a distance bound to a specific short logical operator. For a 77-qubit mother structure, the authors compute 90 exact distances over all frame assignments and cyclic lifts at degrees three and five, show that the mother code's distance does not fix the lift's distance, and prove a weight-11 logical operator that survives every cyclic lift whose shifts come from integer-valued labels.",
+      "whyItMatters": "E-QEC only. A code-theory result about when a lift's distance is capped. It constrains how to build qLDPC families and is not a threshold or device result. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Small mother structure and low lift degrees only, and no noise model or decoder.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10466v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.10733",
+      "arxiv": "2612.10733",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Linear Response of Machine Learning Closures for Vlasov-Poisson System",
+      "authors": [
+        "Mei Kanda",
+        "Takanobu Amano"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.10733",
+      "fields": [
+        "plasma"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 60,
+      "confidence": 56,
+      "popularity": 6,
+      "coreIdea": "An operator test for machine-learning closures of fluid models of collisionless plasma: linearize the closure at any chosen state and compare the eigenvalues and eigenvectors of the resulting operator with kinetic theory. Applied to a Fourier-neural-operator heat-flux closure in a three-moment model of one-dimensional linear Landau damping, the closure agrees on average with kinetic theory when the perturbation lies in the plane of the two Langmuir eigenmodes. A modest component orthogonal to that plane, called the entropy part, gives a significant error in the damping rate.",
+      "whyItMatters": "S-L3 only. A validation method for learned Vlasov-Poisson closures, the S-L3 methods layer. It shows where such a closure fails, which is a useful limit on closure benchmarks such as the 2612.00815 card. It is a method check, not a reactivity or a rate. A bare preprint cannot raise C. S-L3 stays C4.",
+      "limitation": "Bare arXiv. One-dimensional linear electrostatic Landau damping only, with no hole-burning, SRS or SBS.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.10733v1",
+      "claimIds": [
+        "S-L3"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.11514",
+      "arxiv": "2612.11514",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Ultra-high-rate qLDPC codes with static qubits",
+      "authors": [
+        "Laura Pecorari",
+        "Guido Pupillo"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.11514",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 50,
+      "popularity": 4,
+      "coreIdea": "A family of compact ultra-high-rate qLDPC codes made by removing selected checks from bivariate bicycle codes with heavier checks. The codes saturate the check-weight cap on distance at rates up to 3/7, with exactly certified distances up to 18 on a few hundred data qubits. Checks are either confined to a bounded disk, for neutral atoms with atomic buses, or use a compact core with a few long-range links, for multilayer processors.",
+      "whyItMatters": "E-QEC only. A code construction aimed at static processors, with certified distances. It is a layout and code result with no noise threshold or device run in the abstract. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Distances up to 18 on a few hundred qubits, with no decoder or circuit-level noise result in the abstract and no hardware.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.11514v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.11609",
+      "arxiv": "2612.11609",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing",
+      "authors": [
+        "Heramb Kumar Karil",
+        "Selvagangai C.",
+        "Foram P. Shingala",
+        "Natarajan Venkatachalam"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.11609",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 54,
+      "popularity": 5,
+      "coreIdea": "Two refinements of weighted Union-Find decoding for rotated surface codes, tested in C++ on Stim circuits up to distance 13. Decoder 1 applies minimum-weight tree peeling to bridging clusters and improves on weighted Union-Find in every regime. A growth-time-deficit expansion exposes a bliss-point dilemma: unconditional growth helps d = 3 and 5 but over-merges at d >= 7, and a second decoder is designed to fix that.",
+      "whyItMatters": "E-QEC only. A decoder-accuracy result closing part of the gap to MWPM under simulated circuit-level noise. It is not a device threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Simulation only. The paper itself reports a regime where a refinement degrades closure to -407% at d = 13.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.11609v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.11630",
+      "arxiv": "2612.11630",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+      "authors": [
+        "Kazi Mahathir Rahman",
+        "Kazi Yeasir Arafat"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.11630",
+      "fields": [
+        "tqc"
+      ],
+      "role": "lookback",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-11",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 54,
+      "popularity": 6,
+      "coreIdea": "An exact check of whether neural surface-code decoders keep the promise of correcting every set of up to floor((d-1)/2) faults. By enumerating all one- and two-fault sets in the circuit's detector error model, the authors find the GNN decoders of Lange et al. fail on 27 of 1.4 million fault pairs at d = 5 and 8 of 18.1 million at d = 7, and NVIDIA's pre-decoders fail on hundreds of pairs at d = 5. Certified training, adversarial training whose inner step is exact enumeration, removed every pair failure of the GNN in 5 of 5 seeds at d = 5.",
+      "whyItMatters": "E-QEC only. A verification method for neural decoders. It shows that average error rates can hide low-weight failures, and that the d = 7 GNN is worse than matching below p of about 2.4e-4. That is a caution on learned decoders, not a device threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Simulated circuit-level noise only, and the certificate covers one- and two-fault sets, not all failure weights.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.11630v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-11-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-11T05:58:00-06:00",
+      "finishedAt": "2026-12-11T06:22:00-06:00",
+      "windowStart": "2026-12-10",
+      "windowEnd": "2026-12-11",
+      "sources": [
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 15,
+          "new": 15,
+          "ms": 0,
+          "error": "The first fifteen run-2026-12-10 unscoredIds, oldest first (2612.07481 through 2612.11630). All fifteen resolved. All are v1 except 2612.08685 and 2612.10436, which are v2. None has a DOI or a journal-ref."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 102,
+          "new": null,
+          "ms": 0,
+          "error": "One category query (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th) with submittedDate 202612101200 to 202612111200, max 200, returned 102 entries. Friday run: the Thursday-evening listing is the newest available. Eight on-path new ids (2612.17305, 17296, 17257, 17243, 17210, 17131, 17014, 17259) are listed in unscoredIds. The earlier ingest query set was not repeated, and ingest.py and fetch_arxiv.py were not executed."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 15,
+          "returned": 15,
+          "new": 0,
+          "ms": 0,
+          "error": "GetRecord for the 15 scored ids, one request per 3.5 seconds. Every record had a licence. None had a DOI or a journal-ref."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Friday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 102,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 14,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 12,
+        "newPillar": 0,
+        "reject": 3
+      },
+      "paperIds": [
+        "2612.07481",
+        "2612.08202",
+        "2612.08578",
+        "2612.08685",
+        "2612.09607",
+        "2612.09728",
+        "2612.10090",
+        "2612.10417",
+        "2612.10436",
+        "2612.10464",
+        "2612.10466",
+        "2612.10733",
+        "2612.11514",
+        "2612.11609",
+        "2612.11630"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.11713",
+          "reason": "2026-12-07 Online neural postselection of fault-tolerant quantum resources. E-QEC. Compare against the 2611.35323 card. Over the cap."
+        },
+        {
+          "id": "2612.11714",
+          "reason": "2026-12-07 Low-overhead quantum memories with higher-weight stabilizers. E-QEC. Code construction. Over the cap."
+        },
+        {
+          "id": "2612.11822",
+          "reason": "2026-12-04 Universal fault-tolerant computation on 3D layer codes at optimal distance. E-QEC. Code theory. Over the cap."
+        },
+        {
+          "id": "2612.12458",
+          "reason": "2026-12-08 Quantum LDPC code optimisation through adversarial games. E-QEC. Search method. Over the cap."
+        },
+        {
+          "id": "2612.15295",
+          "reason": "2026-12-09 Guided Frontier: BP-guided dynamic-programming decoding of qLDPC codes (Gross, BB288). E-QEC. Decoder, not a device threshold. Over the cap."
+        },
+        {
+          "id": "2612.15077",
+          "reason": "2026-12-09 Proto-Lite helicon device: magnetic-field-dependent end-plate heat loading and transport. Plasma-wall context, not a controller. Likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.17305",
+          "reason": "2026-12-10 Universal local decoders for confined quantum LDPC codes. E-QEC. Decoder, not a device threshold. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17296",
+          "reason": "2026-12-10 High-rate quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise. E-QEC. Compare against the 2612.08202 card. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17257",
+          "reason": "2026-12-10 Parallel escape of cultivated magic states into quantum LDPC codes. E-QEC. Magic-state theory, check for any hardware claim. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17243",
+          "reason": "2026-12-10 Parallel embedding for efficient magic in high-rate qLDPC codes. E-QEC. Code and protocol construction. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17210",
+          "reason": "2026-12-10 A general framework for decoding equivalences. E-QEC. Decoder theory. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17131",
+          "reason": "2026-12-10 A distributed fault-tolerant quantum computing architecture matching monolithic running times. E-QEC. Compare against the 2612.08578 card. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17014",
+          "reason": "2026-12-10 Learning atom loss with scalable neural decoders for quantum error correction. E-QEC. Decoder. New this window. Over the cap."
+        },
+        {
+          "id": "2612.17259",
+          "reason": "2026-12-10 Antiphase symmetry and information limits of Floquet Majorana conductance sums in quantum-dot chains. E-MZM is WATCH, so A1 fails. Do not bind E-S3. New this window. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "tqc": 11,
+        "plasma": 4
+      },
+      "gateMisses": {
+        "A1": 4,
+        "A2": 3,
+        "A3": 15,
+        "A4": 15,
+        "A5": 15,
+        "A6": 0,
+        "A7": 12,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 3,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-11",
+      "pr": null,
+      "suspiciousContent": [],
+      "scoreRoutes": [
+        {
+          "paper": "2612.07481",
+          "bind": "E-MZM",
+          "cliBind": "E-MZM",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.08202",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.08578",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.08685",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.09607",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.09728",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10090",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10417",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10436",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10464",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10466",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.10733",
+          "bind": "S-L3",
+          "cliBind": "S-L3",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.11514",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.11609",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.11630",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        }
+      ],
+      "possibleDuplicates": [],
+      "notes": "Scored the first fifteen of the 21 unscored ids carried from run-2026-12-10, oldest first. The cap is 15 cards, so six remaining carry-overs and eight new on-path ids from this window are listed in unscoredIds and none was scored. Twelve HOLDs and three REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. 2612.07481 binds E-MZM, which is WATCH, so A1 fails; it is queued as a HOLD note and E-MZM stays C1. It is a digital emulation of a braid on ibm_fez, not a distinguisher for real Majorana modes (M5). 2612.10090 is the controller-decoder card the 2026-12-10 run asked to score first: it uses no physical qubits and reports no logical error rate, so it is a latency result only. 2612.11630 is a caution on neural decoders: exact enumeration finds failing fault pairs in published GNN decoders at d=5 and d=7. 2612.10733 is an S-L3 methods card that shows an FNO closure failing off its training states. The three REJECTs bind no KEEP or HOLD claim: a diagnostic-recovery network for EAST (2612.08685), a data-driven TCV diagnostic simulator (2612.09728), and an energetic-particle MHD code (2612.10417); none is a controller or an S-L3 method. 2612.09607 is CC BY-NC-ND and the E-QEC code papers are on the arXiv non-exclusive licence, so no PDF is cached or committed for any card. OpenAlex, Crossref and Unpaywall were skipped because their keys or contact email were unset. The window search used one category query; the earlier ingest query set was not repeated, so coverage of this window is narrower than on 2026-12-02. No paper had a DOI or journal-ref, so none can raise C. Nothing in the fetched text tried to change the rules, files, or targets."
+    },
     {
       "id": "run-2026-12-10-daily",
       "kind": "daily",
