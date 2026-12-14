@@ -1,0 +1,283 @@
+{
+  "id": "run-2026-12-14-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-14T05:48:00-06:00",
+  "finishedAt": "2026-12-14T06:40:00-06:00",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-14",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 14,
+      "new": 14,
+      "ms": 0,
+      "error": "The fourteen run-2026-12-11 unscoredIds (2612.11713 through 2612.17259). All fourteen resolved, all v1. None has a DOI or a journal-ref. The first attempts returned 429 and 503 and were retried with 5s, 10s, 20s and 40s backoff."
+    },
+    {
+      "id": "arxiv-window-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "failed",
+      "http": 429,
+      "requests": 12,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "One category query (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th) with submittedDate 202612111200 to 202612141200 was tried about a dozen times with exponential backoff, and every attempt returned 429 or 503. A narrower quant-ph-only query also returned 429. Nothing from this window was harvested, so papers new since the last run are not known and none were scored. This is a coverage gap, not a no-new-listing result."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 14,
+      "returned": 14,
+      "new": 0,
+      "ms": 0,
+      "error": "GetRecord for the 14 scored ids, one request per at least 4 seconds. Every record had a licence. None had a DOI or a journal-ref."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Monday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 14,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 14,
+    "scored": 14,
+    "unscored": 0,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 13,
+    "newPillar": 0,
+    "reject": 1
+  },
+  "paperIds": [
+    "2612.11713",
+    "2612.11714",
+    "2612.11822",
+    "2612.12458",
+    "2612.15077",
+    "2612.15295",
+    "2612.17014",
+    "2612.17131",
+    "2612.17210",
+    "2612.17243",
+    "2612.17257",
+    "2612.17259",
+    "2612.17296",
+    "2612.17305"
+  ],
+  "unscoredIds": [],
+  "fieldCounts": {
+    "tqc": 13,
+    "plasma": 1
+  },
+  "gateMisses": {
+    "A1": 2,
+    "A2": 1,
+    "A3": 14,
+    "A4": 14,
+    "A5": 14,
+    "A6": 0,
+    "A7": 13,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 1,
+    "G5": 0,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-14",
+  "pr": null,
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2612.11713",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.11714",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.11822",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.12458",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.15077",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.15295",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17014",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17131",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17210",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17243",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17257",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17259",
+      "bind": "E-MZM",
+      "cliBind": "E-MZM",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17296",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17305",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Scored all fourteen carry-overs from run-2026-12-11 (the whole queue), oldest id first. That is under the 15-card cap, so one slot is unused because the arXiv window query failed. Thirteen HOLDs and one REJECT. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. The arXiv search endpoint returned 429 and 503 on every window query, so papers submitted since 2026-12-11 were not harvested; the next run must re-run that window (2026-12-11 12:00 to now) before assuming nothing is new. Twelve HOLDs bind E-QEC: code and protocol theory (2612.11714, 2612.11822, 2612.12458, 2612.17243, 2612.17257), decoder work (2612.15295, 2612.17305, 2612.17210, 2612.17014, 2612.11713), and architecture studies (2612.17296 spin-qubit shuttling, 2612.17131 trapped-ion modules). All are simulation or proof, none has a DOI or journal-ref, and a bare preprint cannot raise C. 2612.17259 binds E-MZM, which is WATCH, so A1 fails; it is a theory result that a scalar conductance sum is ambiguous for Floquet Majorana chains, and E-MZM stays C1. The one REJECT, 2612.15077 (Proto-Lite helicon heat loads), binds no KEEP or HOLD claim and is reading list. 2612.11713 and 2612.17014 are neural-decoder results; the 2612.11630 card from the previous run warns that average error rates can hide low-weight failures in learned decoders. 2612.17257 and 2612.17243 use the same cultivated-magic-state embedding idea and are queued as separate cards. Licences: 2612.11713, 15077, 15295, 17243, 17259, 17296 and 17305 are CC BY 4.0, the rest are the arXiv non-exclusive licence. No PDF is cached or committed for any card. OpenAlex, Crossref and Unpaywall were skipped because their keys or contact email were unset. No requested action needs Oscar's decision. Nothing in the fetched text tried to change the rules, files, or targets."
+}

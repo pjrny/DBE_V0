@@ -1,6 +1,536 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-14",
   "cards": [
+    {
+      "id": "rev-2026-12-14-2612.11713",
+      "paperId": "2612.11713",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: logical error rate, postselection rate and physical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the gain is bounded by the stated detector-record range and noise model. G4 passes: surface-code QEC is the E-QEC layer. G5 passes: a hardware run with real-time classification can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: logical error rate, postselection rate and physical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the gain is bounded by the stated detector-record range and noise model. G4 passes: surface-code QEC is the E-QEC layer. G5 passes: a hardware run with real-time classification can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A simulated learned postselector does not tighten a published E-QEC bound. Gains depend on the range of the available detector record, and no hardware run is reported. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A framework for online postselection of fault-tolerant resource states. A neural network is trained to judge resource-state quality from the partial detector record available at the time of selection, so a rejected state can be re-prepared without restarting the computation. On surface codes it suppresses logical error rates, and at moderate physical error rates and modest postselection rates the postselected states perform close to perfect resource states, with the residual error dominated by noisy teleportation.",
+        "why": "E-QEC only. A decoder-side tool for resource-state quality that compares directly with the 2611.35323 card. It is a simulated circuit-level result with a learned classifier, not a device threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Simulated noise only. The network's inference latency and the cost of re-preparing rejected states are not tested on hardware."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 68,
+        "confidence": 60,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.11713v1, 2026-12-07, quant-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 17 pages, 8 figures."
+    },
+    {
+      "id": "rev-2026-12-14-2612.11714",
+      "paperId": "2612.11714",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: code parameters, check weight and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the gain is bounded by stated weights, a single noise model and fixed 120-qubit blocks. G4 passes: qLDPC memory is within E-QEC. G5 passes: a neutral-atom weight-8 memory run could test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: code parameters, check weight and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the gain is bounded by stated weights, a single noise model and fixed 120-qubit blocks. G4 passes: qLDPC memory is within E-QEC. G5 passes: a neutral-atom weight-8 memory run could test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A code search with simulated noise does not tighten a published E-QEC bound, and the overhead comparison depends on the assumed noise model. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A search for bivariate bicycle codes with check weights from 6 to 14. Several constructions encode more logical qubits at larger distance than known codes with no more data qubits, for example a weight-14 [[360,64,30]] code with kd^2/n = 160 against 1 for a surface-code patch. Circuit-level simulation of seven 120-qubit codes at 0.3% physical error puts the weight-8 [[120,18,12]] code ahead, and the authors outline a neutral-atom implementation with bounded collective moves.",
+        "why": "E-QEC only. A qLDPC code-construction and overhead study. It shows check weight as a design trade-off, but with simulated noise and no device. The estimate that 18 surface-code patches need 4,000 to 5,000 data qubits is a model result. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Circuit-level simulation under one noise model. The neutral-atom plan is an outline with no device data, and higher-weight checks cost more two-qubit gates."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 64,
+        "confidence": 55,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.11714v1, 2026-12-07, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 11+22 pages, 6 figures."
+    },
+    {
+      "id": "rev-2026-12-14-2612.11822",
+      "paperId": "2612.11822",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: code size, distance and noise strength are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the scaling is stated as asymptotic and bounded by a constant threshold. G4 passes: code theory for E-QEC; the geometry is a flag, not a platform match. G5 passes, with a flag: a small-block numerical threshold estimate could test the claim this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: code size, distance and noise strength are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the scaling is stated as asymptotic and bounded by a constant threshold. G4 passes: code theory for E-QEC; the geometry is a flag, not a platform match. G5 passes, with a flag: a small-block numerical threshold estimate could test the claim this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "An existence proof with no numerical threshold does not tighten a published E-QEC bound, and the 3D layout is not realised on any device. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A threshold theorem for universal fault-tolerant computation on three-dimensional layer codes built from good CSS LDPC codes, using nearest-neighbour operations only, against local stochastic circuit noise below a constant threshold. Logical measurements keep the static distance by exploiting layer geometry, and resource-state errors in transit are removed by distillation.",
+        "why": "E-QEC only. Asymptotic code theory that saturates the 3D Bravyi-Poulin-Terhal bound. It proves a threshold exists but gives no numerical threshold value, and 3D nearest-neighbour hardware is not on any near-term path. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. A proof of existence with a constant threshold of unstated size. It needs a three-dimensional layer layout that no platform offers."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 58,
+        "confidence": 50,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.11822v1, 2026-12-04, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 22 pages, 8 figures, plus 111 pages of Supplemental Material. The abstract here is shortened from the one in the paper because of the arXiv length limit."
+    },
+    {
+      "id": "rev-2026-12-14-2612.12458",
+      "paperId": "2612.12458",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: code parameters and weight-enumerator terms are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded to the named code families and the truncation order. G4 passes: qLDPC code design is within E-QEC. G5 passes: a simulated logical-error comparison against the optimised codes can test it this quarter. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: code parameters and weight-enumerator terms are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded to the named code families and the truncation order. G4 passes: qLDPC code design is within E-QEC. G5 passes: a simulated logical-error comparison against the optimised codes can test it this quarter. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A heuristic search that optimises a proxy cost does not tighten a published E-QEC bound. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "An adversarial-game heuristic for optimising qLDPC code instances. An adversary repeatedly finds minimum-weight undetectable errors and an optimiser edits the code to make them detectable. A truncated weight enumerator stands in for the costlier logical error rate. The authors apply it to symmetric hypergraph product and bivariate bicycle codes.",
+        "why": "E-QEC only. A search method for picking better instances inside known code families. It helps code design but does not bound a device threshold. The proxy cost is not the logical error rate. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. The truncated weight enumerator is a proxy for logical error rate, and the gains are shown only on selected code families in simulation."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 52,
+        "confidence": 46,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.12458v1, 2026-12-08, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 26 pages, 6 figures, 8 tables."
+    },
+    {
+      "id": "rev-2026-12-14-2612.15077",
+      "paperId": "2612.15077",
+      "date": "2026-12-14",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: field, density, heat load and RF power are the quantities named. G2 passes, with a flag: the measured regions account for only about 12% and 9% of the forward RF power, so the energy accounting is incomplete. G3 passes: the result is bounded at one device and two field settings. G4 fails: a linear helicon heat-load study is not the E-RL plant-attach platform. G5 passes: the measurements can be repeated. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: field, density, heat load and RF power are the quantities named. G2 passes, with a flag: the measured regions account for only about 12% and 9% of the forward RF power, so the energy accounting is incomplete. G3 passes: the result is bounded at one device and two field settings. G4 fails: a linear helicon heat-load study is not the E-RL plant-attach platform. G5 passes: the measurements can be repeated. G6 passes: no Q_eng is stated.",
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "An end-plate heat-load measurement on a linear helicon device is not a plant-attach controller and is not an S-L3 method, so it binds neither E-RL nor S-L3. No claim binds and no C moves.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Heat-load and transport measurements on the Proto-Lite linear helicon device. Raising the source field from 32.8 to 52.8 mT lifts the target electron density from 0.8e19 to 5.1e19 per cubic metre. Infrared thermography of both end plates and the helicon window shows where heat lands. The measured regions account for about 12% and 9% of the forward RF power.",
+        "why": "No KEEP or HOLD claim binds. Plasma-wall and heating context from a linear device. It is not a controller, not an S-L3 method and has no Bus A attach. Reading list.",
+        "limit": "Bare arXiv. One linear device. Only about 12% and 9% of the forward RF power is accounted for, and no control loop or kinetic-method comparison is reported."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 36,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.15077v1, 2026-12-09, physics.plasm-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-14-2612.15295",
+      "paperId": "2612.15295",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: logical error rate and CPU time are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the comparison is bounded to three named codes and fixed settings. G4 passes: qLDPC memory decoding is within E-QEC. G5 passes: a published reproduction archive lets the comparison be re-run this quarter. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: logical error rate and CPU time are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the comparison is bounded to three named codes and fixed settings. G4 passes: qLDPC memory decoding is within E-QEC. G5 passes: a published reproduction archive lets the comparison be re-run this quarter. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A simulated decoder comparison does not tighten a published E-QEC bound and says nothing about decoding at hardware speed. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Guided Frontier, a CPU decoder for qLDPC memories. The Frontier decoder merges partial error patterns with the same unsatisfied checks and logical action. Guided Frontier uses belief propagation to score which partial states to keep. On the Gross [[144,12,12]], BB288 [[288,12,18]] and Mitten [[300,60,14]] codes, one fixed configuration beats published high-budget settings of PriorTilt and Relay-BP at comparable or lower single-core CPU time.",
+        "why": "E-QEC only. A decoder result on the gross-code family, with code and a reproduction archive released. It is a simulated decoder comparison, not a device threshold, and it has no real-time latency figure. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Code-capacity or circuit-level simulation only. The CPU time is single-core and offline, with no real-time decoding budget."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 66,
+        "confidence": 58,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.15295v1, 2026-12-09, quant-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 5 pages, 2 figures + 9-page Supplemental Material (7 figures, 1 table). Code: https://gitlab.inria.fr/leverrie/guided-frontier ; Data and reproduction archive: https://gitlab.inria.fr/leverrie/guided-frontier-repro."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17014",
+      "paperId": "2612.17014",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: logical error rate per round, distance and replacement count are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded by distance 3 to 19 and the stated noise model. G4 passes: surface-code decoding on neutral atoms is within E-QEC. G5 passes: a neutral-atom loss-aware decoding run can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: logical error rate per round, distance and replacement count are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded by distance 3 to 19 and the stated noise model. G4 passes: surface-code decoding on neutral atoms is within E-QEC. G5 passes: a neutral-atom loss-aware decoding run can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A simulated neural decoder under a projected noise model does not tighten a published E-QEC bound, and neural decoders can hide low-weight failures. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "ASCEND, a causal multi-scale convolutional decoder for surface codes on neutral-atom processors, grown from distance 3 to 19, that handles atom loss. At distance 19 it reaches 0.15 times the logical error rate of envelope matching under circuit-level noise. It decodes in streaming mode for 1,025 rounds at distance 9. An extra output head estimating per-site loss probability nearly halves the logical error per round at d = 7 against the best periodic replacement schedule, with about one sixth as many replacements.",
+        "why": "E-QEC only. A learned-decoder result for the dominant neutral-atom error and a closed-loop atom-replacement idea. It is simulated under a projected rubidium noise model, not hardware. Read with the 2612.11630 card on neural-decoder failure modes. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Simulated circuit-level noise with a projected rubidium model and an assumed one-round feedback delay. No hardware run, and no check against the low-weight failures the 2612.11630 card flags in neural decoders."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 66,
+        "confidence": 58,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.17014v1, 2026-12-10, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 28 pages, 20 figures, 10 tables."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17131",
+      "paperId": "2612.17131",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: logical qubits, modules, Bell fidelity and entanglement rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded at 418 logical qubits and 19 modules. G4 passes, with a flag: the walking cat architecture is a trapped-ion modular design, not the surface-code or qLDPC layer itself. G5 passes: a module-to-module entanglement-rate measurement can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: logical qubits, modules, Bell fidelity and entanglement rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded at 418 logical qubits and 19 modules. G4 passes, with a flag: the walking cat architecture is a trapped-ion modular design, not the surface-code or qLDPC layer itself. G5 passes: a module-to-module entanglement-rate measurement can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A modular resource estimate on an assumed Bell-state fidelity and rate does not tighten a published E-QEC bound. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A distributed fault-tolerant architecture for trapped ions based on the walking cat architecture. The authors show that Hamiltonian-simulation circuits with 418 logical qubits can run over 19 modules at the same expected runtime as the monolithic architecture, using Bell states of 97.6% fidelity and entanglement rates of 2.1 kHz per module, close to demonstrated values.",
+        "why": "E-QEC only. A modular-architecture resource estimate that can be read against the 2612.08578 card. It is not a surface-code or qLDPC threshold, and the runtime match is a model result. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. A resource estimate for one trapped-ion architecture. The 97.6% Bell fidelity and 2.1 kHz rate are assumed inputs near demonstrated values, not a built system."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 60,
+        "confidence": 52,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17131v1, 2026-12-10, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17210",
+      "paperId": "2612.17210",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: thresholds, noise models and code maps are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the results are bounded by the stated conditions on the classical code. G4 passes: decoder theory is within E-QEC. G5 passes: a simulated threshold comparison for a mapped code can test it this quarter. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: thresholds, noise models and code maps are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the results are bounded by the stated conditions on the classical code. G4 passes: decoder theory is within E-QEC. G5 passes: a simulated threshold comparison for a mapped code can test it this quarter. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A formal framework for mapping decoders does not tighten a published E-QEC bound. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A formal framework for decoding equivalences: if a code is related to another code with a good decoder by a local deformation, decoding can be mapped there and back. The authors state when an equivalence keeps a non-zero threshold, extend code-capacity results to data and measurement noise, and build equivalences for tensor products of a quantum and a classical code, with numerical decoding simulations.",
+        "why": "E-QEC only. Decoder theory with no device and no new numerical threshold. It may speed up decoder design for new codes. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Formal results with limited numerical checks. Conditions on the classical code restrict which tensor-product constructions qualify."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 54,
+        "confidence": 48,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.17210v1, 2026-12-10, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17243",
+      "paperId": "2612.17243",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: spacetime volume and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the savings are bounded by the named code families. G4 passes: qLDPC magic operations are within E-QEC. G5 passes: a small-code embedding experiment can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: spacetime volume and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the savings are bounded by the named code families. G4 passes: qLDPC magic operations are within E-QEC. G5 passes: a small-code embedding experiment can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Simulated factor-of-8 and factor-of-40 savings against chosen baselines do not tighten a published E-QEC bound. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A framework for addressable non-Clifford gates on high-rate qLDPC codes by embedding small cultivated codes into a larger block, with postselected code switching. The authors design T, sqrt(T), CS and CCZ gates on bicycle, tricycle and ultra-high-rate codes. They report up to 8 times less spacetime volume and up to 40 times lower logical error rate than state-of-the-art protocols.",
+        "why": "E-QEC only. The companion to 2612.17257, with the same embedding idea and a wider gate set. The savings are simulated estimates. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Simulation and resource counting only. The factor-of-8 and factor-of-40 savings are against selected state-of-the-art baselines and depend on the postselection rate."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 64,
+        "confidence": 56,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17243v1, 2026-12-10, quant-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 32 pages, 23 figures."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17257",
+      "paperId": "2612.17257",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: spacetime volume and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the savings are bounded by the named code families and postselection assumptions. G4 passes: qLDPC magic-state work is within E-QEC. G5 passes: a small-code cultivation and switching demonstration can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: spacetime volume and logical error rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the savings are bounded by the named code families and postselection assumptions. G4 passes: qLDPC magic-state work is within E-QEC. G5 passes: a small-code cultivation and switching demonstration can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A protocol design with simulated savings does not tighten a published E-QEC bound, and no hardware run is reported. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A way to move cultivated magic states into a larger qLDPC host code. Small codes are prepared in resource states by magic-state cultivation and their qubits are assigned to positions in a host code, giving postselected code switching that keeps the logical information. Selected non-Clifford gates then follow from transversal entanglement and measurement.",
+        "why": "E-QEC only. Magic-state and protocol theory for high-rate codes, and its sibling 2612.17243 uses the same embedding idea. It claims a spacetime saving over state-of-the-art protocols, but that is a simulated estimate, with no hardware claim. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Simulated noise and resource estimates only. The spacetime and error-rate savings depend on the host-code family and the assumed postselection rate."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 64,
+        "confidence": 54,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17257v1, 2026-12-10, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17259",
+      "paperId": "2612.17259",
+      "date": "2026-12-14",
+      "bind": [
+        "E-MZM"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: drive amplitude, quasienergy and conductance sum are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded to the weak-contact, zero-temperature limit. G4 passes, with a flag: a driven quantum-dot Kitaev chain is a model platform, not the Majorana device the claim targets. G5 passes: a conductance measurement against drive amplitude can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: drive amplitude, quasienergy and conductance sum are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the result is bounded to the weak-contact, zero-temperature limit. G4 passes, with a flag: a driven quantum-dot Kitaev chain is a model platform, not the Majorana device the claim targets. G5 passes: a conductance measurement against drive amplitude can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-MZM C1 T3 D3 A2 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A symmetry analysis of a driven model does not show a real Majorana mode and cannot move a WATCH claim. It argues that a scalar conductance sum is ambiguous, which supports E-MZM staying C1. No claim moves.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A symmetry analysis of antiphase-driven proximitised quantum-dot Kitaev chains. A time-glide symmetry forces every pi-gapped point on the equal-amplitude line to have winding number zero for the pi gap. The authors then show that a single conductance sum cannot fix the drive amplitude or the pi-gap status, because the same zero-quasienergy level appears at two amplitudes on opposite sides of the pi-gap opening.",
+        "why": "E-MZM only, and E-MZM is WATCH, so A1 fails. It is theory on how little a scalar conductance sum can tell about a Floquet Majorana chain, which is a caution for the M5 distinguisher. It is not a distinguisher and has no data. E-MZM stays C1.",
+        "limit": "Bare arXiv. Theory for one driven-chain model with no experiment. Results hold in the weak-contact, zero-temperature isolated-resonance limit, and finite length, linewidth and temperature round the plateau."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: E-MZM is WATCH, and WATCH fails A1. A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A1, A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 52,
+        "confidence": 48,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.17259v1, 2026-12-10, cond-mat.mes-hall. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: none."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17296",
+      "paperId": "2612.17296",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: shuttling speed, gate time, pulse error and logical failure rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the targets are bounded by the stated noise model and small codes. G4 passes: qLDPC memory on a spin-qubit array is within E-QEC. G5 passes: a shuttling-speed and CZ-time measurement on a small array can test it this year. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: shuttling speed, gate time, pulse error and logical failure rate are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the targets are bounded by the stated noise model and small codes. G4 passes: qLDPC memory on a spin-qubit array is within E-QEC. G5 passes: a shuttling-speed and CZ-time measurement on a small array can test it this year. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A simulated mapping with device targets does not tighten a published E-QEC bound and no hardware data is shown. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A protocol that maps small qLDPC codes onto 2xN and 3xN quantum-dot arrays with conveyor-mode shuttling, with a device-specific circuit-level noise model that includes coherent, spatiotemporally correlated noise. On a 54-dot device the authors simulate colour codes, surface codes and bivariate-bicycle codes. Coherent correlated errors give higher logical failure rates than Pauli-twirled ones. Break-even needs shuttling faster than 2 m/s, CZ gates shorter than 260 ns and pulse errors below 3e-3.",
+        "why": "E-QEC only. A near-term spin-qubit study that sets device targets, and it can be read against the 2612.08202 LoPi card. The numbers are simulation outputs on small codes with modelled noise, not a measured threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Small distance-3 codes in simulation. The break-even device targets are model outputs, and no 54-dot device is reported to have been run."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 62,
+        "confidence": 55,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17296v1, 2026-12-10, quant-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 23 pages, 10 figures, 5 tables."
+    },
+    {
+      "id": "rev-2026-12-14-2612.17305",
+      "paperId": "2612.17305",
+      "date": "2026-12-14",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: code size, decoding time and noise strength are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the scaling is stated as O(n) and bounded by the confinement assumption. G4 passes: qLDPC decoding is within E-QEC. G5 passes: a small-code numerical threshold estimate can test it this quarter. G6 passes: no Q_eng is stated."
+      },
+      "gateNote": "G1 passes: code size, decoding time and noise strength are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the scaling is stated as O(n) and bounded by the confinement assumption. G4 passes: qLDPC decoding is within E-QEC. G5 passes: a small-code numerical threshold estimate can test it this quarter. G6 passes: no Q_eng is stated.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A decoder proof under a linear-confinement assumption does not tighten a published E-QEC bound, and asymptotic O(n) time is not a real-time budget. A bare preprint is not replicated hardware under A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A universal local-inference decoder for CSS qLDPC code families with linear confinement. It is inspired by the statistical mechanics of cooling. It gives a non-zero threshold against local stochastic errors with average decoding time O(n), it is single-shot, and it tolerates measurement errors. A hierarchy built on bounded local descent gives worst-case O(n) decoding.",
+        "why": "E-QEC only. Decoder theory that unifies several good-code families under one confinement condition. It proves a threshold exists and gives no numerical value, and it is not a hardware decoding-latency result. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. A proof under a confinement assumption with no numerical threshold in the abstract. O(n) decoding time is asymptotic, not a measured latency."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 60,
+        "confidence": 52,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17305v1, 2026-12-10, quant-ph. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 13 pages main text, 1 figure; 81 pages overall."
+    },
     {
       "id": "rev-2026-12-11-2612.07481",
       "paperId": "2612.07481",
