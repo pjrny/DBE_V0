@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -361,6 +361,57 @@
       "openIssues": [
         "OI-048",
         "OI-038"
+      ],
+      "fastestPath": "n/a (negative result)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261214-01",
+      "date": "2026-12-14",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-14 (PR #48) scored the 14 carry-overs from 11 Dec: 13 HOLD, 1 REJECT; nothing moves Q=1000 for DBE or DBE-S",
+      "summary_plain": "The automatic literature reviewer finished scoring 14 older papers. Twelve are quantum error-correction papers (simulations only, no hardware), one is a Floquet Majorana paper that actually argues a single conductance number is ambiguous, and one plasma lab paper was rejected because it matches no claim. None changes any number. Q=1000 is still ignition minus 0.5%, the size limit is still R about 5.4-6.7 m, and a network of nodes still cannot beat its best node.",
+      "detail": "Run run-2026-12-14-daily. 14 scored (2612.11713 to 2612.17305): E-QEC 12 papers (HOLD, C4 stays), E-MZM 2612.17259 (HOLD, C1 stays; antiphase symmetry argument supports E-MZM staying C1), 2612.15077 Proto-Lite edge-to-core heating (REJECT, no claim binds). Counts are from the review cards (13 HOLD, 1 REJECT). The window query for genuinely new 11-14 Dec papers failed with 429/503 on every attempt, so new papers from that window were NOT harvested: a coverage gap, not a quiet week.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory 2026-12-14 run log",
+          "url": "https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/runs/2026-12-14.json"
+        }
+      ],
+      "openIssues": [
+        "OI-048",
+        "OI-038"
+      ],
+      "fastestPath": "Observatory merge (PR #48); found by git fetch, seconds",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261214-02",
+      "date": "2026-12-14",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Discovery searches blocked again: arXiv API HTTP 429, unauthenticated GitHub API 403; only gh CLI worked (mathlib4 latest is still v4.37.0-rc2, 2026-12-03)",
+      "summary_plain": "For the second time my own paper searches were refused by arXiv (too many requests from this machine), so I can't say nothing else relevant appeared. The Observatory itself hit the same arXiv limit today. The Lean library had no new release since 3 Dec.",
+      "detail": "arXiv export API single query (cat:physics.plasm-ph) returned 429; unauthenticated GitHub REST 403. gh release list for mathlib4 shows v4.37.0-rc2 (pre-release, 2026-12-03) as newest, no bearing on Q. gh repo search for fusion plasma simulation returned nothing usable. Open fix: an arXiv API key-less workaround does not exist; try later in the day or use OAI-PMH set listing. Sources outside the Observatory were not scanned today.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "mathlib4 releases",
+          "url": "https://github.com/leanprover-community/mathlib4/releases"
+        },
+        {
+          "title": "arXiv API user manual",
+          "url": "https://info.arxiv.org/help/api/index.html"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
       ],
       "fastestPath": "n/a (negative result)",
       "status": "proposed"
