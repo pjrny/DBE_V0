@@ -1,0 +1,326 @@
+{
+  "id": "run-2026-12-15-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-15T05:58:00-06:00",
+  "finishedAt": "2026-12-15T06:20:00-06:00",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-15",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "No carry-overs: run-2026-12-14 unscoredIds was empty."
+    },
+    {
+      "id": "arxiv-window-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 461,
+      "new": 23,
+      "ms": 0,
+      "error": "One category query (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th) with submittedDate 202612111200 to 202612151200, max 500, returned 461 entries (2026-12-11 12:08 to 2026-12-14 18:59 UTC). This re-runs the window that failed with 429/503 on 2026-12-14. Fifteen on-path ids were scored and eight are listed in unscoredIds; none was already in the catalog and no fuzzy-title match reached 0.85. ingest.py and fetch_arxiv.py were not executed."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 15,
+      "returned": 15,
+      "new": 0,
+      "ms": 0,
+      "error": "GetRecord for the 15 scored ids, one request per at least 4 seconds. Every record had a licence. None had a DOI or a journal-ref."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Tuesday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 461,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 8,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 12,
+    "newPillar": 0,
+    "reject": 3
+  },
+  "paperIds": [
+    "2612.18673",
+    "2612.18734",
+    "2612.18976",
+    "2612.19274",
+    "2612.19382",
+    "2612.19483",
+    "2612.19551",
+    "2612.19795",
+    "2612.20011",
+    "2612.20553",
+    "2612.20977",
+    "2612.22323",
+    "2612.22522",
+    "2612.22532",
+    "2612.22642"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.19024",
+      "reason": "2026-12-11 E-QEC. Optimal bounds on permutation-invariant quantum error-correcting codes. Code theory. Over the cap."
+    },
+    {
+      "id": "2612.22713",
+      "reason": "2026-12-14 E-QEC. Applications of invariant theory for CSS codes. Code theory. Over the cap."
+    },
+    {
+      "id": "2612.20408",
+      "reason": "2026-12-13 E-QEC. Capacity of CSS and stabilizer codes over Pauli channels. Information theory; may be reading list. Over the cap."
+    },
+    {
+      "id": "2612.22653",
+      "reason": "2026-12-14 E-S3 candidate. Entanglement-based inverse design of chiral topological phases. Check whether it reaches braiding or fusion. Over the cap."
+    },
+    {
+      "id": "2612.19933",
+      "reason": "2026-12-12 E-RL or S-L3 candidate. Physics-informed neural network for self-consistent plasma solutions. Check for a control or kinetic-rate role. Over the cap."
+    },
+    {
+      "id": "2612.19980",
+      "reason": "2026-12-12 S-L3 candidate. Global NAGI simulations of ITG turbulence and resonant magnetic response. Likely reading list. Over the cap."
+    },
+    {
+      "id": "2612.20118",
+      "reason": "2026-12-12 Off-path candidate. XCoil stellarator coil optimisation. Likely reading list. Over the cap."
+    },
+    {
+      "id": "2612.18700",
+      "reason": "2026-12-11 Off-path candidate. FLIPEC free-boundary equilibrium code for tokamak discharges with flows. Likely reading list. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "tqc": 13,
+    "plasma": 2
+  },
+  "gateMisses": {
+    "A1": 4,
+    "A2": 4,
+    "A3": 15,
+    "A4": 15,
+    "A5": 15,
+    "A6": 0,
+    "A7": 12,
+    "A8": 0,
+    "G1": 0,
+    "G2": 1,
+    "G3": 0,
+    "G4": 4,
+    "G5": 0,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-15",
+  "pr": null,
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2612.18673",
+      "bind": null,
+      "cliBind": "E-S3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.18734",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.18976",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19274",
+      "bind": null,
+      "cliBind": "E-S3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19382",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19483",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19551",
+      "bind": null,
+      "cliBind": "E-RL",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19795",
+      "bind": "E-RL",
+      "cliBind": "E-RL",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.20011",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.20553",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.20977",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22323",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22522",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22532",
+      "bind": "E-MZM",
+      "cliBind": "E-MZM",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22642",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "No carry-overs: run-2026-12-14 left an empty queue. The arXiv window query that failed on 2026-12-14 was re-run for 2026-12-11 12:00 UTC to 2026-12-15 12:00 UTC and returned 461 entries (under the 500 cap, so the window is complete). Fifteen on-path new papers were scored, the cap. Twelve HOLDs and three REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. Ten HOLDs bind E-QEC: hardware qLDPC logic (2612.22522, logical Cliffords on a distance-4 bivariate bicycle code on a 36-qubit superconducting processor, 5.83% logical memory error per cycle, one device, bare preprint), surface-code logic and compilation (2612.18734 gradual patch rotations, 2612.18976 toric-code universal logic, 2612.20011 PandoraZX), decoders (2612.19483 learned Tanner-code decoder, 2612.20553 Nishimori-calibrated cascades replayed on Willow and Zuchongzhi data), threshold and code theory (2612.22323 single-shot thresholds under general circuit noise, 2612.20977 emergent symmetry in confined qLDPC codes, 2612.19382 CSS fusion-theory classification) and photonic resources (2612.22642). None has a DOI or journal-ref, and a bare preprint cannot raise C. 2612.19795 binds E-RL: predictive pellet density control with a safety filter for STEP, in JINTRAC simulation, so G4 fails and E-RL stays C4. 2612.22532 binds E-MZM, which is WATCH, so A1 fails: Lean-checked bounds argue current Majorana devices are more than two orders of magnitude from useful protection without calibration. It supports E-MZM staying C1 and is flagged for the weekly review as M5 (distinguisher or drop) context; the run does not decide M5. REJECTs, all reading list: 2612.18673 (semion-induced magnetic order, abelian, not E-S3), 2612.19274 (classical soliton braid memory) and 2612.19551 (a fusion market and schedule report with no physics model). Eight further on-path candidates are queued in unscoredIds for the next run. Licences: 2612.18734, 19274, 19483 and 22642 are CC BY 4.0, the rest are the arXiv non-exclusive licence. No PDF is cached or committed. OpenAlex, Crossref and Unpaywall were skipped because their key or contact email was unset. No requested action needs Oscar's decision. Nothing in the fetched text tried to change the rules, files, or targets."
+}

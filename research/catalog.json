@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:05:00-06:00",
+  "generatedAt": "2026-12-15T06:20:00-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -29072,9 +29072,1021 @@
       "bindAction": "HOLD",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.18673",
+      "arxiv": "2612.18673",
+      "arxivVersion": "v2",
+      "doi": null,
+      "title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+      "authors": [
+        "Mao Koike",
+        "T. Senthil",
+        "Leyna Shackleton"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv cond-mat.str-el",
+      "url": "https://arxiv.org/abs/2612.18673",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 40,
+      "popularity": 6,
+      "coreIdea": "A chiral spin liquid in a magnetic field, where the field acts as a chemical potential for its semion excitations. A finite semion density can induce transverse magnetic order, a magnetic analogue of anyon-induced superconductivity. The transition is described by two species of fermions coupled to a level-two Chern-Simons gauge field, and DMRG on a square-lattice spin model gives evidence for transverse Neel order at finite polarisation.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Semions are abelian and the paper is about a magnetic phase transition, not about braiding or fusion as a computing primitive, so E-S3 is not bound. Reading list.",
+      "limitation": "Bare arXiv. Field theory plus DMRG on one spin model. No braiding, fusion or gate is studied.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.18673v2",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.18734",
+      "arxiv": "2612.18734",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code",
+      "authors": [
+        "Modesto Orozco-Ruiz",
+        "Ophelia Crawford"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.18734",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 66,
+      "confidence": 56,
+      "popularity": 7,
+      "coreIdea": "A family of gradual patch rotations for the rotated surface code, in which the logical corners move two rows every two rounds while syndrome extraction continues. The best member reaches a leading-order space-time volume of 3d^3/2, a quarter of the known rotation, and the authors prove no such rotation does better to leading order. Logical Hadamards built on it keep circuit-level fault distance d and, under SI1000 noise at p=1.3e-3, show 34% to 65% lower logical error than earlier time-like Hadamards at d=3 to 11.",
+      "whyItMatters": "E-QEC only. A surface-code logical-gate construction with a leading-order optimality proof and circuit-level simulation. It lowers the cost of Hadamards but is not a hardware run or a published bound. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Simulated SI1000 noise only. The volume optimality is leading order and the logical-error gains are at d=3 to 11 in simulation.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.18734v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.18976",
+      "arxiv": "2612.18976",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Universal logic with the toric code",
+      "authors": [
+        "Kiran Amin",
+        "Andrew Patterson",
+        "Ophelia Crawford",
+        "Annie Ray",
+        "Daniel Sabsovich"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.18976",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 68,
+      "confidence": 58,
+      "popularity": 8,
+      "coreIdea": "A technique called cylindrisation decouples the two logical qubits of the toric code during syndrome extraction and gives a framework for addressable transversal Clifford logic. Under p=0.1% circuit-level depolarising noise the toric code is 1.3 to 5 times more qubit-efficient than the rotated planar code for logic and memory. New magic-state cultivation in the toric code reaches 5.9e-7 logical error per T state at an expected 1.6e3 qubit-rounds, giving a universal gate set.",
+      "whyItMatters": "E-QEC only. A surface-code-family resource result with a magic-state cultivation number that can be read against the 2612.17257 and 2612.17243 cultivation cards. It is simulation, not hardware. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Uniform depolarising circuit noise at one physical error rate. The toric code needs periodic connectivity that planar hardware does not natively provide.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.18976v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19274",
+      "arxiv": "2612.19274",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Non-Hermitian solitonic DNA as non-Abelian topological memory",
+      "authors": [
+        "Russell Yang",
+        "Ching Hua Lee"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv cond-mat.mes-hall",
+      "url": "https://arxiv.org/abs/2612.19274",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 24,
+      "confidence": 30,
+      "popularity": 4,
+      "coreIdea": "Soliton dynamics in nonlinear asymmetric Lotka-Volterra lattices. Non-Hermitian couplings curve soliton worldlines, colliding solitons leave signed imprints on the lattice, and the sequence of imprints forms a braid word that the authors present as a topologically protected classical memory.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The non-Abelian label refers to a classical braid word in a nonlinear lattice, not to anyons or a quantum code, so neither E-S3 nor E-QEC is bound. Reading list.",
+      "limitation": "Bare arXiv. Classical nonlinear dynamics with no quantum state, gate or error-correction layer.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19274v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19382",
+      "arxiv": "2612.19382",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Complete characterization of translation-invariant CSS codes by their fusion theories",
+      "authors": [
+        "Evan Wickenden",
+        "Noah Welikson",
+        "Wilbur Shirley",
+        "Agnès Beaudry",
+        "Michael Hermele"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.19382",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 50,
+      "confidence": 50,
+      "popularity": 6,
+      "coreIdea": "A complete characterisation of translation-invariant CSS codes, in any dimension and on any qudits, by a derived algebraic object called a fusion theory that encodes the fusion and mobility of X-stabiliser excitations. Equivalent X-sector fusion theories imply stable circuit equivalence, and the equivalence is constructive. Applications include decomposing fully mobile Lagrangian CSS codes into stacks of higher-form toric codes.",
+      "whyItMatters": "E-QEC only. Classification theory for CSS codes that maps codes to simpler algebraic objects. It has no threshold, decoder or hardware number. The fracton examples (X-cube, four-colour cube) belong to the CUT E-FR line and are not bound. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Pure classification theory. Translation invariance is assumed, and no threshold or overhead number is given.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19382v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19483",
+      "arxiv": "2612.19483",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Learning Global Message Passing for Generalized-Check Decoding of Quantum Tanner Codes",
+      "authors": [
+        "Shuhan Zhang",
+        "Rutuja Kshirsagar",
+        "Jiahui Liu"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.19483",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 52,
+      "popularity": 6,
+      "coreIdea": "A learned generalised-check decoder for quantum Tanner codes that keeps exact BCJR decoding of the component codes and learns only the global message-passing rule. Under code-capacity depolarising noise it improves logical error rates where the unlearned decoder leaves room, a training mix with targeted low-fault samples and mined failures helps the low-error regime, and the rule transfers across code instances and to biased noise.",
+      "whyItMatters": "E-QEC only. A learned qLDPC decoder. It is a code-capacity result, so measurement and circuit faults are absent, and the 2612.11630 card warns that average error rates can hide low-weight failures in learned decoders. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Code-capacity noise only, with no circuit-level faults and no decoding-latency figure.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19483v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19551",
+      "arxiv": "2612.19551",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Where Fusion Still Breaks",
+      "authors": [
+        "Matthew Chase Levy",
+        "Erik Storm"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.19551",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 18,
+      "confidence": 22,
+      "popularity": 6,
+      "coreIdea": "A report that lists fourteen physical and institutional acceleration keys for commercial fusion. It claims these could shorten the path from laboratory ignition to commercial plants by up to 6.5 years and bring commercial revenue as early as 2027, framed in global energy-market shares.",
+      "whyItMatters": "No KEEP or HOLD claim binds. A market and schedule report, not a physics result, controller or kinetic method, so neither E-RL nor S-L3 binds and it adds nothing to the Q ledger. Reading list.",
+      "limitation": "Bare arXiv. The abstract gives market and schedule figures with no physics model, data or ledger terms.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19551v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19795",
+      "arxiv": "2612.19795",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Towards pellet-based control in STEP: identification, estimation, and predictive control",
+      "authors": [
+        "L. Ceelen",
+        "C. A. Orrico",
+        "M. Lennholm",
+        "J. Mitchell",
+        "C. Olde",
+        "E. Tholerus",
+        "T. O. S. J. Bosman",
+        "D. Eldon",
+        "W. P. M. H. Heemels",
+        "M. van Berkel"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv eess.SY",
+      "url": "https://arxiv.org/abs/2612.19795",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 74,
+      "confidence": 62,
+      "popularity": 8,
+      "coreIdea": "Pellet-based electron-density control for STEP, designed in simulation with JINTRAC and the HPI2 pellet model. Control-oriented models identified from multisine pellet-rate perturbations show a slow global response and fast local pellet disturbances. A hierarchical scheme pairs a long-horizon pellet-rate predictive controller with a predictive safety filter that screens each pellet against edge-density limits, posed as a quadratic programme, with a state observer reconstructing the density profile from noisy interferometer and reflectometer data.",
+      "whyItMatters": "E-RL only. This is the density-control job on Bus A with a safety filter, an observer and reactor-relevant diagnostics, and it reads against the 2611.32647 burn-and-density card. It is classical predictive control in closed-loop simulation, not a plant shot, so G4 fails and C4 does not move. Not a Vlasov rate, so S-L3 is not bound.",
+      "limitation": "Bare arXiv. Closed-loop simulation of a machine still being designed. No real-time latency on hardware and no plant shot.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19795v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.20011",
+      "arxiv": "2612.20011",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation",
+      "authors": [
+        "Leo Niemikallio",
+        "Ioana Moflic",
+        "Alexandru Paler"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.20011",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 50,
+      "confidence": 50,
+      "popularity": 6,
+      "coreIdea": "PandoraZX stores ZX diagrams in a relational database and runs the PyZX full_reduce routine as set-based SQL. On circuits up to 250,000 gates it is up to 176 times faster than PyZX, and with the TopoLS lattice-surgery compiler it gives smaller space-time volumes than PyZX on 14 of 18 circuits and than QuiZX on 12 of 17. Code is open source.",
+      "whyItMatters": "E-QEC only. A compilation tool for lattice surgery on surface codes. It speeds up the classical compile step and lowers volumes on benchmark circuits, but it is not a threshold, decoder or hardware result. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Benchmark circuits only. Space-time volume gains are compiler-dependent and not run on hardware.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.20011v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.20553",
+      "arxiv": "2612.20553",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Nishimori-Calibrated Decoding Cascades for Topological Quantum Codes",
+      "authors": [
+        "Tao Chen",
+        "Youjin Deng",
+        "Fusheng Chen"
+      ],
+      "year": 2026,
+      "date": "2026-12-13",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.20553",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 64,
+      "confidence": 56,
+      "popularity": 7,
+      "coreIdea": "Confidence-gated decoder cascades for surface and colour codes, where a fast matching decoder defers uncertain syndromes to a slow hypergraph decoder. The matching gap is calibrated so its failure probability follows a Nishimori logistic law, which sets the gate threshold from a chosen risk tolerance and shows deferral vanishes exponentially with distance when the slow decoder's suppression factor is below the square of the fast one's. On simulated codes and on Willow and Zuchongzhi 3.2 data the cascades track near-optimal accuracy while cutting hypergraph decoding time by one to two orders of magnitude.",
+      "whyItMatters": "E-QEC only. A decoder-throughput result that uses public hardware syndrome data, so it is closer to devices than pure simulation. It is a decoder study, not a new hardware run, and it does not tighten a published threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Six pages. Decoding-time savings are reported relative to the hypergraph decoder, not as a measured real-time latency.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.20553v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.20977",
+      "arxiv": "2612.20977",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Robust emergent symmetry at finite energy density in quantum LDPC codes with linear confinement",
+      "authors": [
+        "Andrew Lucas"
+      ],
+      "year": 2026,
+      "date": "2026-12-13",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.20977",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 46,
+      "confidence": 48,
+      "popularity": 5,
+      "coreIdea": "A proof that qLDPC code Hamiltonians with linear confinement keep an emergent logical symmetry at low but non-zero energy density. Under arbitrary small q-local perturbations, dressed logical symmetry operators are approximately conserved for times that diverge with qubit number, provided the code distance grows faster than log n. The proof combines quantum bottleneck theorems and a quantum Peierls condition.",
+      "whyItMatters": "E-QEC only. Theory on how stable the logical sector of confined qLDPC code Hamiltonians is, which reads alongside the 2612.17305 confined-decoder card. It is a passive-memory statement with no threshold number. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. A mathematical proof for code Hamiltonians, not an active syndrome-extraction scheme. No numerical lifetime or threshold.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.20977v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22323",
+      "arxiv": "2612.22323",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+      "authors": [
+        "Yuanchen Zhao",
+        "Zhengyi Han",
+        "Zi-Wen Liu"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.22323",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 70,
+      "confidence": 60,
+      "popularity": 8,
+      "coreIdea": "Single-shot quantum error correction thresholds under circuit-level general local CPTP noise, which covers fault propagation, correlated data and readout errors, and coherent errors. Any qLDPC family with linear confinement has a positive sustainable threshold with logical error suppressed exponentially in the confinement scale and distance. Quantum expander, quantum Tanner and good quantum locally testable codes get thresholds with exponential suppression in distance using local decoders with linear sequential and constant parallel runtime per cycle.",
+      "whyItMatters": "E-QEC only. Extends single-shot proofs from phenomenological to circuit-level general noise, which matters for qLDPC time overhead. It proves thresholds exist without numerical values. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Existence proofs with no numerical threshold in the abstract. Local noise is assumed, so long-range correlated errors are out of scope.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22323v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22522",
+      "arxiv": "2612.22522",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+      "authors": [
+        "Gongyu Liu",
+        "Zhide Lu",
+        "Yiren Zou",
+        "Zitian Zhu",
+        "Zhengyi Cui",
+        "Yaozu Wu",
+        "Fanhao Shen",
+        "Yanzhe Wang",
+        "Jinfeng Deng",
+        "Aosai Zhang",
+        "Ning Wang",
+        "Zehang Bao",
+        "Jiarun Zhong",
+        "Jia-Nan Yang",
+        "Yihang Han",
+        "Han Wang",
+        "Jiayuan Shen",
+        "Yiyang He",
+        "Jiahua Huang",
+        "Xinrong Zhang",
+        "Sailang Zhou",
+        "Hongyu Zhu",
+        "Hanlin Wang",
+        "Yangshuo Liu",
+        "Jingfan Chen",
+        "Zixuan Song",
+        "Hang Dong",
+        "Weikang Li",
+        "Zheng-Zhi Sun",
+        "Yixuan Ma",
+        "Si Jiang",
+        "Qi Ye",
+        "Hanyu Yan",
+        "Yinghao Ma",
+        "Shuangyue Geng",
+        "Dong Yuan",
+        "Pengfei Zhang",
+        "Hekang Li",
+        "Chao Song",
+        "Dong-Ling Deng",
+        "H. Wang",
+        "Qiujiang Guo"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.22522",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 82,
+      "confidence": 66,
+      "popularity": 10,
+      "coreIdea": "A 36-qubit superconducting processor runs logical operations on a distance-4 bivariate bicycle code with four logical qubits. The team implements six transversal logical Clifford operations, shift automorphisms and a fold-Hadamard gate, and prepares and certifies logical GHZ and Bell states. Memory error is 5.83% per logical qubit per cycle, transversal Cliffords add 1.17% per logical qubit per gate, and automorphism and fold-Hadamard gates average 6.69%.",
+      "whyItMatters": "E-QEC only, and the strongest card today: a hardware run of qLDPC logic, not only memory. It is one device at distance 4 with error rates of several percent per cycle, so it is not below-threshold operation and it is not replicated. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. One 36-qubit device at distance 4. Logical memory error of 5.83% per cycle is well above useful levels, and no independent replication exists yet.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22522v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22532",
+      "arxiv": "2612.22532",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Machine-checked limits of topological qubits",
+      "authors": [
+        "Henry F. Legg"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv cond-mat.mes-hall",
+      "url": "https://arxiv.org/abs/2612.22532",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 54,
+      "popularity": 10,
+      "coreIdea": "Bounds proved in Lean from explicit physical premises and evaluated with optimistic measured inputs, applied to proposed Majorana topological qubits. Even with optimistic inputs, the zero-mode splitting estimated for a purported topological qubit exceeds the limit for useful protection without calibration by more than two orders of magnitude at the fastest quantum-dot readout found. Even if requirements are met, errors cannot fall below a floor set by readout and quasiparticle poisoning, which topology does not protect.",
+      "whyItMatters": "E-MZM only, and E-MZM is WATCH, so A1 fails. A machine-checked argument that current Majorana devices are far from useful protection, which supports E-MZM staying C1 and is direct input for the M5 distinguisher-or-drop decision at the weekly review. It is not a distinguisher experiment. It does not concern S3 anyons, so E-S3 is not bound.",
+      "limitation": "Bare arXiv. The bounds hold only under the stated premises, and the inputs are chosen optimistic measured values, not a new measurement.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22532v1",
+      "claimIds": [
+        "E-MZM"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22642",
+      "arxiv": "2612.22642",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing",
+      "authors": [
+        "Jakub Garwoła",
+        "Xiang Zou",
+        "Yuxuan Zhang",
+        "Dvira Segal"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.22642",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-15",
+        "preprint"
+      ],
+      "importance": 62,
+      "confidence": 54,
+      "popularity": 7,
+      "coreIdea": "Clifford logical gates compiled on the Raussendorf-Harrington-Goyal cluster-state lattice with GKP photonic qubits, using a physics-informed noise model reduced to a single parameter. The memory threshold is about 18.2 dB per optical element. At 21.4 dB, reaching 1e-6 logical error per gate in the X sector over ten layers needs d=21, about 3.2e3 physical qubits per logical qubit.",
+      "whyItMatters": "E-QEC only. A photonic fault-tolerance resource estimate linking optical noise to logical gate cost. It is simulation under stated assumptions, and the Z-sector distance stays fixed in the construction. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Assumes noiseless temporal boundaries, and the resource estimate ignores Z errors whose distance is fixed in this construction.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22642v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-15-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-15T05:58:00-06:00",
+      "finishedAt": "2026-12-15T06:20:00-06:00",
+      "windowStart": "2026-12-11",
+      "windowEnd": "2026-12-15",
+      "sources": [
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "No carry-overs: run-2026-12-14 unscoredIds was empty."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 461,
+          "new": 23,
+          "ms": 0,
+          "error": "One category query (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th) with submittedDate 202612111200 to 202612151200, max 500, returned 461 entries (2026-12-11 12:08 to 2026-12-14 18:59 UTC). This re-runs the window that failed with 429/503 on 2026-12-14. Fifteen on-path ids were scored and eight are listed in unscoredIds; none was already in the catalog and no fuzzy-title match reached 0.85. ingest.py and fetch_arxiv.py were not executed."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 15,
+          "returned": 15,
+          "new": 0,
+          "ms": 0,
+          "error": "GetRecord for the 15 scored ids, one request per at least 4 seconds. Every record had a licence. None had a DOI or a journal-ref."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. No scored id had a DOI."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Tuesday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 461,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 8,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 12,
+        "newPillar": 0,
+        "reject": 3
+      },
+      "paperIds": [
+        "2612.18673",
+        "2612.18734",
+        "2612.18976",
+        "2612.19274",
+        "2612.19382",
+        "2612.19483",
+        "2612.19551",
+        "2612.19795",
+        "2612.20011",
+        "2612.20553",
+        "2612.20977",
+        "2612.22323",
+        "2612.22522",
+        "2612.22532",
+        "2612.22642"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.19024",
+          "reason": "2026-12-11 E-QEC. Optimal bounds on permutation-invariant quantum error-correcting codes. Code theory. Over the cap."
+        },
+        {
+          "id": "2612.22713",
+          "reason": "2026-12-14 E-QEC. Applications of invariant theory for CSS codes. Code theory. Over the cap."
+        },
+        {
+          "id": "2612.20408",
+          "reason": "2026-12-13 E-QEC. Capacity of CSS and stabilizer codes over Pauli channels. Information theory; may be reading list. Over the cap."
+        },
+        {
+          "id": "2612.22653",
+          "reason": "2026-12-14 E-S3 candidate. Entanglement-based inverse design of chiral topological phases. Check whether it reaches braiding or fusion. Over the cap."
+        },
+        {
+          "id": "2612.19933",
+          "reason": "2026-12-12 E-RL or S-L3 candidate. Physics-informed neural network for self-consistent plasma solutions. Check for a control or kinetic-rate role. Over the cap."
+        },
+        {
+          "id": "2612.19980",
+          "reason": "2026-12-12 S-L3 candidate. Global NAGI simulations of ITG turbulence and resonant magnetic response. Likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.20118",
+          "reason": "2026-12-12 Off-path candidate. XCoil stellarator coil optimisation. Likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.18700",
+          "reason": "2026-12-11 Off-path candidate. FLIPEC free-boundary equilibrium code for tokamak discharges with flows. Likely reading list. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "tqc": 13,
+        "plasma": 2
+      },
+      "gateMisses": {
+        "A1": 4,
+        "A2": 4,
+        "A3": 15,
+        "A4": 15,
+        "A5": 15,
+        "A6": 0,
+        "A7": 12,
+        "A8": 0,
+        "G1": 0,
+        "G2": 1,
+        "G3": 0,
+        "G4": 4,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-15",
+      "pr": null,
+      "suspiciousContent": [],
+      "scoreRoutes": [
+        {
+          "paper": "2612.18673",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.18734",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.18976",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19274",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19382",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19483",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19551",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19795",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20011",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20553",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20977",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22323",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22522",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22532",
+          "bind": "E-MZM",
+          "cliBind": "E-MZM",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22642",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        }
+      ],
+      "possibleDuplicates": [],
+      "notes": "No carry-overs: run-2026-12-14 left an empty queue. The arXiv window query that failed on 2026-12-14 was re-run for 2026-12-11 12:00 UTC to 2026-12-15 12:00 UTC and returned 461 entries (under the 500 cap, so the window is complete). Fifteen on-path new papers were scored, the cap. Twelve HOLDs and three REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. Ten HOLDs bind E-QEC: hardware qLDPC logic (2612.22522, logical Cliffords on a distance-4 bivariate bicycle code on a 36-qubit superconducting processor, 5.83% logical memory error per cycle, one device, bare preprint), surface-code logic and compilation (2612.18734 gradual patch rotations, 2612.18976 toric-code universal logic, 2612.20011 PandoraZX), decoders (2612.19483 learned Tanner-code decoder, 2612.20553 Nishimori-calibrated cascades replayed on Willow and Zuchongzhi data), threshold and code theory (2612.22323 single-shot thresholds under general circuit noise, 2612.20977 emergent symmetry in confined qLDPC codes, 2612.19382 CSS fusion-theory classification) and photonic resources (2612.22642). None has a DOI or journal-ref, and a bare preprint cannot raise C. 2612.19795 binds E-RL: predictive pellet density control with a safety filter for STEP, in JINTRAC simulation, so G4 fails and E-RL stays C4. 2612.22532 binds E-MZM, which is WATCH, so A1 fails: Lean-checked bounds argue current Majorana devices are more than two orders of magnitude from useful protection without calibration. It supports E-MZM staying C1 and is flagged for the weekly review as M5 (distinguisher or drop) context; the run does not decide M5. REJECTs, all reading list: 2612.18673 (semion-induced magnetic order, abelian, not E-S3), 2612.19274 (classical soliton braid memory) and 2612.19551 (a fusion market and schedule report with no physics model). Eight further on-path candidates are queued in unscoredIds for the next run. Licences: 2612.18734, 19274, 19483 and 22642 are CC BY 4.0, the rest are the arXiv non-exclusive licence. No PDF is cached or committed. OpenAlex, Crossref and Unpaywall were skipped because their key or contact email was unset. No requested action needs Oscar's decision. Nothing in the fetched text tried to change the rules, files, or targets."
+    },
     {
       "id": "run-2026-12-14-daily",
       "kind": "daily",
