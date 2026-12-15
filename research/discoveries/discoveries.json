@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -414,6 +414,102 @@
         "OI-048"
       ],
       "fastestPath": "n/a (negative result)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261215-01",
+      "date": "2026-12-15",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-15 (PR #50) scored 15 new 11-14 Dec papers: 12 HOLD, 3 REJECT; nothing moves Q=1000 for DBE or DBE-S",
+      "summary_plain": "The automatic literature reviewer read 15 new papers. Ten are quantum error-correction papers (mostly simulation or code theory; one ran on a real 36-qubit chip but with a 5.83% logical error per cycle, far from useful). One is a pellet-fuelling control study for the UK STEP plant, in simulation only. One says today's Majorana qubit devices are over 100 times short of useful protection. Three were rejected as unrelated to any claim. No number in the Q=1000 story changes: Q=1000 is still ignition minus 0.5%, the size limit is still R about 5.4-6.7 m, a network of nodes still cannot beat its best node, and net electric gain is still capped by coolant pumping.",
+      "detail": "Run run-2026-12-15-daily, window 2026-12-11 to 2026-12-15, 461 arXiv entries harvested (under the 500 cap, so complete), 15 scored, 8 queued unscored for the next run. E-QEC x10 HOLD (C4 stays; 2612.22522 hardware bivariate bicycle code, 36 qubits, 5.83% logical memory error per cycle, one device, bare preprint). E-RL 2612.19795 pellet control for STEP in JINTRAC simulation HOLD (C4 stays; simulation only, relevant to the burn-control gap OI-047 but binds no Q claim). E-MZM 2612.22532 Machine-checked limits of topological qubits: Lean-checked bounds argue current Majorana devices are over two orders of magnitude from useful protection; supports E-MZM staying C1; flagged by the Observatory for the weekly M5 review. REJECT x3: 2612.18673, 2612.19274, 2612.19551. Lean-checked bounds are mathematical statements about a device model, not evidence of physical truth; I read the review cards, not the full texts.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory 2026-12-15 run log",
+          "url": "https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/runs/2026-12-15.json"
+        },
+        {
+          "title": "arXiv 2612.22532 Machine-checked limits of topological qubits",
+          "url": "https://arxiv.org/abs/2612.22532"
+        },
+        {
+          "title": "arXiv 2612.19795 Pellet-based control in STEP",
+          "url": "https://arxiv.org/abs/2612.19795"
+        },
+        {
+          "title": "arXiv 2612.22522 Low-overhead logical operations on a bivariate bicycle code",
+          "url": "https://arxiv.org/abs/2612.22522"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-038"
+      ],
+      "fastestPath": "Observatory merge (PR #50); found by git fetch, seconds",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261215-02",
+      "date": "2026-12-15",
+      "paper": "general",
+      "section": "Stellarator pathway",
+      "kind": "discovery",
+      "title": "Candidate: 2.04 million coil sets for 193,348 vacuum stellarators say coil buildability is largely set by the plasma shape, and more quasisymmetric designs are more sensitive to coil errors (arXiv 2612.20126, 2612.20118)",
+      "summary_plain": "A stellarator is a fusion machine whose twisted magnetic cage is made entirely by external coils. Two new preprints built a huge database of coil designs (a new code makes each design about 1000 times faster) and found that the plasma shape you choose predicts how hard the coils will be to make. The more symmetric (better-confining) the shape, the more a small coil error spoils the field. For Q=1000 this is a caution, not a gain: it says the best-confining stellarator shapes are the least forgiving to build, which pushes against the idea of a very high Q from a stellarator. It does not change any number yet, and I have only read the abstracts.",
+      "detail": "Abstract-level only, both bare preprints (not peer reviewed). 2612.20126: from 2.04M coil sets over 193,348 reactor-relevant vacuum stellarators, boundary predicts achievable field error and coil complexity; quasisymmetry predicts sensitivity to coil field and manufacturing errors. 2612.20118 (XCoil): GPU/TPU coil optimizer, tens of ms per fixed-weight optimization, about 1000x faster than existing codes on comparable hardware, hard constraints, prevents interlinking. Vacuum fields only: finite-beta, neutron shielding and maintenance access are not covered, so the link to Q_eng or R is not established. Proposed test (not yet run): re-derive the sensitivity trend on a public subset if the authors release the database. Neither paper is in the Observatory catalog yet (both physics.plasm-ph, not among the 15 scored).",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Among reactor-scale vacuum stellarators, higher quasisymmetry (lower QS error) correlates with larger coil-error sensitivity, so a Q_sci target that needs near-perfect quasisymmetry also needs coil-position tolerances tighter than the engineering baseline.",
+        "null": "No correlation between quasisymmetry and coil-error sensitivity beyond what boundary shape alone explains (partial correlation not distinguishable from 0).",
+        "kill": "On the released database, the partial Spearman correlation of QS error vs sensitivity, controlling for boundary shape, has absolute value below 0.1 with a 95% interval including 0; the candidate is then dropped.",
+        "result": "Not run yet: needs the authors to release the database; abstract-level reading only."
+      },
+      "sources": [
+        {
+          "title": "arXiv 2612.20126 The ability to build vacuum stellarators is predetermined",
+          "url": "https://arxiv.org/abs/2612.20126"
+        },
+        {
+          "title": "arXiv 2612.20118 XCoil",
+          "url": "https://arxiv.org/abs/2612.20118"
+        }
+      ],
+      "openIssues": [
+        "OI-012"
+      ],
+      "fastestPath": "arXiv API query cat:physics.plasm-ph AND (tokamak OR stellarator OR fusion) sorted by submittedDate, one request, about 1 minute; the Observatory did not score them",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261215-03",
+      "date": "2026-12-15",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Source check: arXiv API worked today (it was blocked 12-13 and 12-14); a market report claiming fusion has no ceiling below 100% capture was rejected as a physics source; GitHub/Lean sweep was limited to mathlib releases",
+      "summary_plain": "My paper search worked again today. One preprint, 'Where Fusion Still Breaks', is a market and schedule report, not physics; its line that fusion has no physical ceiling below 100% capture is a market claim and says nothing about gain. I only checked the Lean library releases (nothing new since 3 Dec) and did not run a wider search of GitHub or Lean announcements, so that coverage is thin.",
+      "detail": "arXiv export API single request HTTP 200. mathlib4 releases: v4.37.0-rc2 (pre-release, 2026-12-03) newest, v4.36.0 Latest. 2612.19551 rejected by the Observatory (no physics model). Not done today: OSTI/IAEA scan, GitHub repo search, Lean Zulip, full-text reads, and the 8 unscored Observatory carry-overs. No calculation was run, so no number was produced.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "mathlib4 releases",
+          "url": "https://github.com/leanprover-community/mathlib4/releases"
+        },
+        {
+          "title": "arXiv 2612.19551 Where Fusion Still Breaks",
+          "url": "https://arxiv.org/abs/2612.19551"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "n/a (coverage note)",
       "status": "proposed"
     }
   ]
