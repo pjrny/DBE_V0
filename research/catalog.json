@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:20:00-06:00",
+  "generatedAt": "2026-12-16T06:15:00-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -29758,9 +29758,990 @@
       "bindAction": "HOLD",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.19024",
+      "arxiv": "2612.19024",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+      "authors": [
+        "Thomas van Meer",
+        "Vladyslav Visnevskyi",
+        "Liam J. Bond",
+        "Jiří Minář",
+        "Maris Ozols",
+        "Arghavan Safavi-Naini"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.19024",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 56,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "A proof of the optimal scaling of the minimum blocklength of permutation-invariant quantum codes that encode dimension K into qudits of local dimension q and correct t deletions. The minimum blocklength is Theta((1 + t/(q-1)) S_q(K,t)), where S_q is the smallest length allowed by a symmetric quantum Singleton bound, and codes within a constant factor of the bound exist. Through fixed-excitation bosonic codes, the result fixes, up to constants, the total excitation number needed to correct t losses in q bosonic modes.",
+      "whyItMatters": "E-QEC only. Code theory that tightens a bound for permutation-invariant and bosonic loss codes. It is a proof about code families, not a surface-code or qLDPC threshold, decoder or device. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Asymptotic scaling up to constant factors. Deletion and loss errors only, with no circuit-level noise model or fault-tolerant gadget.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19024v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22713",
+      "arxiv": "2612.22713",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Applications of invariant theory for CSS codes",
+      "authors": [
+        "Shiroman Prakash",
+        "Michael Zurel"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.22713",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "The invariant theory of weight enumerators for qubit and qutrit stabilizer codes with a complete set of transversal Cliffords, all of which are CSS codes built from self-orthogonal binary or ternary codes. For qutrits it shows infinitely many codes distil qutrit Strange states with cubic noise suppression, including all qutrit quadratic-residue codes of length n = 11 mod 12, and it gives linear-programming bounds on distance and distillation performance.",
+      "whyItMatters": "E-QEC only. Magic-state distillation and code theory that reads with the 2612.11822 distillation card. It is a proof and linear-programming result, not a threshold under circuit noise or a device run. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Distillation is analysed with an idealised noise model. No circuit-level cost, decoder or hardware is studied, and the qutrit results do not carry to the qubit surface code.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22713v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.20408",
+      "arxiv": "2612.20408",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "The Capacity of CSS and Stabilizer Codes over Pauli Channels",
+      "authors": [
+        "Jiaxin Lyu",
+        "Guanghui He"
+      ],
+      "year": 2026,
+      "date": "2026-12-13",
+      "venue": "arXiv cs.IT",
+      "url": "https://arxiv.org/abs/2612.20408",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 54,
+      "confidence": 50,
+      "popularity": 5,
+      "coreIdea": "Exact single-letter capacity formulas for CSS and stabilizer codes on memoryless qubit Pauli channels in explicit low-noise regions. For independent bit and phase flips with equal rate t, both capacities equal 1 - h(a) - h(b) for every t up to about 0.0854. For the depolarizing channel both equal 1 - h(p) - p log2 3, the hashing bound, for every p up to about 0.1464, and that is the largest p for which the criterion works.",
+      "whyItMatters": "E-QEC only, at the information-theory end. It proves hashing optimality of CSS and stabilizer codes in stated noise regions, which bounds the rate any such code can reach. It is a capacity result, not a threshold under circuit noise, a decoder or a device. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Memoryless Pauli channels and asymptotic block length only. No finite-length code, decoder, measurement noise or circuit-level model.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.20408v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.22653",
+      "arxiv": "2612.22653",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Entanglement-based inverse design of chiral topological phases",
+      "authors": [
+        "Gad-David Weiss",
+        "André Grossi Fonseca",
+        "Taige Wang",
+        "Marin Soljačić"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv cond-mat.str-el",
+      "url": "https://arxiv.org/abs/2612.22653",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 42,
+      "popularity": 5,
+      "coreIdea": "An inverse-design method that searches Hamiltonian parameters for chiral topological phases by targeting features of the low-lying entanglement spectrum with gradient-free optimisation. It is shown for integer and fractional Chern insulators in an extended Haldane model using infinite DMRG.",
+      "whyItMatters": "No KEEP or HOLD claim binds. It is a search method for chiral topological phases. The fractional Chern insulators found are abelian and no braiding or fusion is studied, so E-S3 is not bound. Reading list.",
+      "limitation": "Bare arXiv. One model family, infinite DMRG only. No braiding, fusion, gate or experiment.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.22653v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19933",
+      "arxiv": "2612.19933",
+      "arxivVersion": "v1",
+      "doi": "10.11517/pjsai.JSAI2026.0_1YinA17",
+      "title": "Finding self-consistent solutions by physics-informed neural network",
+      "authors": [
+        "Takahiro BANDO",
+        "Kotaro OTOMURA",
+        "Genta YOSHIMURA",
+        "Akinobu MATSUYAMA",
+        "Mitsuru HONDA"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.19933",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 52,
+      "confidence": 48,
+      "popularity": 5,
+      "coreIdea": "A physics-informed neural network that finds self-consistent solutions of the axisymmetric Grad-Shafranov equation for magnetically confined plasma equilibrium. Pre-training the network weights makes the self-consistent iteration stable, and the solutions agree closely with a finite-element solver. The arXiv text is the authors' English version of a Japanese JSAI 2026 conference paper (DOI 10.11517/pjsai.JSAI2026.0_1YinA17).",
+      "whyItMatters": "E-RL only. It is the same kind of fast learned equilibrium solver as kaltsas-2026, already in E-RL evidence, and such solvers feed plant-control loops on Bus A. It is an offline solver check against finite elements, not a control loop, a latency figure or a shot, so G4 fails and C4 does not move. Not a Vlasov rate, so S-L3 is not bound.",
+      "limitation": "arXiv preprint of a conference paper. One equilibrium problem compared against one finite-element solver. No inference latency, no experimental reconstruction and no control loop.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19933v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19980",
+      "arxiv": "2612.19980",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Nonlinear transport dynamics and resonant magnetic response in global NAGI simulations of ion-temperature-gradient turbulence",
+      "authors": [
+        "S. Futatani",
+        "M. Yagi"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.19980",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 42,
+      "popularity": 5,
+      "coreIdea": "Global six-field NAGI-R6F simulations of finite-beta ion-temperature-gradient turbulence. Recurrent bursts drive ion-heat transport and relax the profile. Between bursts the fluxes approach zero and a coherent 2/1 magnetic island reappears. Damping the 2/1 component keeps the inter-burst fluxes finite, and moving the q = 2 surface changes the behaviour.",
+      "whyItMatters": "No KEEP or HOLD claim binds. A fluid turbulence and tearing-response study. It is not a Vlasov, hole-burning or SRS/SBS method for S-L3, it gives no reactivity, and it is not a control loop for E-RL. Reading list.",
+      "limitation": "Bare arXiv. Reduced fluid model in one reference equilibrium. No kinetic closure and no comparison with experiment.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19980v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.20118",
+      "arxiv": "2612.20118",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "XCoil: Stellarator coil optimization with thousand-fold speedups",
+      "authors": [
+        "Pedro F. Gil",
+        "Alan A. Kaptanoglu"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.20118",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 44,
+      "confidence": 44,
+      "popularity": 8,
+      "coreIdea": "XCoil is a stellarator coil-optimisation code for GPUs and TPUs that enforces hard constraints, needs no per-configuration tuning and prevents coil interlinking. One optimisation at fixed weights takes tens of milliseconds, about a thousand times faster than existing codes. It produced 2.04 million coil sets for 193,348 stellarators from the QUASR and ConStellaration databases, and a learned model then generated 128 million coil sets for 25.7 million new vacuum stellarators.",
+      "whyItMatters": "No KEEP or HOLD claim binds. A coil-design and database tool for stellarators. It is not a plant-attach control loop for E-RL and not a Vlasov or SRS/SBS rate for S-L3. Reading list. The separate Discoveries track flagged it as a coil-database candidate on 2026-12-15; that track does not change this decision.",
+      "limitation": "Bare arXiv. Vacuum-field coil design only. Engineering limits beyond the stated constraints and the accuracy of the learned predictor on new shapes are not tested against built coils.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.20118v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.18700",
+      "arxiv": "2612.18700",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
+      "authors": [
+        "Sergio García Herreros",
+        "Luis Raúl Sánchez Fernández"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.18700",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 40,
+      "popularity": 4,
+      "coreIdea": "Studies with the free-boundary 2D equilibrium code FLIPEC of how toroidal flows change KSTAR equilibria: flows lower the plasma current and volume and push the plasma and X-point outward, and active current control prevents the volume loss and X-point shift. A simple toroidal force-balance model predicts the outward shift from the sonic Mach number, and work toward an anisotropic-pressure Grad-Shafranov-Bernoulli system has begun.",
+      "whyItMatters": "No KEEP or HOLD claim binds. An equilibrium-modelling study with flows. It is not a learned or real-time solver tied to a control loop, so E-RL is not bound, and it is not an S-L3 method. Reading list.",
+      "limitation": "Bare arXiv, thesis-length. Equilibrium modelling of one device. The anisotropy extension is not yet implemented.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.18700v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23715",
+      "arxiv": "2612.23715",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Single-ion logical qubit with strongly biased errors",
+      "authors": [
+        "Jameson O'Reilly",
+        "Vikas Buchemmavari",
+        "Oliver Miller",
+        "Ivan H. Deutsch",
+        "David J. Wineland",
+        "David T. C. Allcock"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23715",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint"
+      ],
+      "importance": 70,
+      "confidence": 60,
+      "popularity": 8,
+      "coreIdea": "A spin-cat logical qubit encoded in the metastable D5/2 manifold of one 40Ca+ ion. During a bias-preserving maximally entangling gate the authors project an erasure fraction above 96%, a bias of about 1000 for erasures to come from the lower qubit state, and a strong Pauli bias toward phase flips, with negligible leakage and bit flips. They also show repeated autonomous correction of amplitude errors from spontaneous scattering and single-qubit gates.",
+      "whyItMatters": "E-QEC only. A hardware result on error structure, erasure plus bias, that would make high-rate codes cheaper on trapped ions. The erasure fraction and bias during the entangling gate are projections, the autonomous correction is a demonstration on one ion, and no logical error rate below threshold is shown. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. One ion on one apparatus. The gate error structure is projected rather than measured inside a code, and no multi-qubit code is run.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23715v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24639",
+      "arxiv": "2612.24639",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Hierarchical learning of device noise from syndrome data",
+      "authors": [
+        "Manav Seksaria",
+        "Anil Prabhakar"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.24639",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint"
+      ],
+      "importance": 66,
+      "confidence": 58,
+      "popularity": 7,
+      "coreIdea": "A hierarchical fit of a non-Pauli device noise model to experimental syndrome shots. The model covers relaxation, dephasing, coherent over-rotation, crosstalk, readout and reset errors, leakage and a high-noise single-shot state, with parameters added in four orders. On 13 of 13 experiments from IBM, Quantinuum, Infleqtion and RIKEN devices it replicates device behaviour better than a Pauli baseline, by up to ten times lower z score, and parameters fitted on one experiment predict another on the same device and day in all 8 tested pairs.",
+      "whyItMatters": "E-QEC only. A decoder-side tool: better noise models from syndrome data feed decoder priors on the E-QEC layer, and it is tested on real data from four platforms. It is a model-fitting result, not a logical error rate or a threshold. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Fit quality is judged by detector statistics, not by a decoder's logical error rate. Generalisation is tested only within one device on one day.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24639v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24858",
+      "arxiv": "2612.24858",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Analysis of Block-Encoding Strategies for QSVT-Based Quantum Simulation of Linearized Vlasov Dynamics",
+      "authors": [
+        "Diwaskar Rai",
+        "Rahul V",
+        "Reetesh Kumar Gangwar",
+        "S Aravinda"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.24858",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 52,
+      "popularity": 6,
+      "coreIdea": "A comparison of four block-encoding methods for QSVT-based quantum simulation of linearized Vlasov dynamics in electrostatic and magnetized regimes. A lookup-assisted QROM-style block encoding gives about eightfold lower two-qubit depth per step than unitary dilation for the electrostatic case, and a structure-aware version cuts block-encoding depth by more than two orders of magnitude for the magnetized case. Simulated field dynamics reproduce electrostatic Landau damping and the classical magnetic response, and zero-noise extrapolation lowers the error under thermal relaxation noise.",
+      "whyItMatters": "S-L3 only. A Vlasov solver method, here as a quantum algorithm, that reproduces Landau damping against classical solutions. It is linearized, so it cannot show hole burning or the repopulation limit that S-L3 needs in a rate, and it is simulated circuits, not a rate. A bare preprint cannot raise C. S-L3 stays C4.",
+      "limitation": "Bare arXiv. Linearized Vlasov only, so no nonlinear trapping or hole burning. Simulated circuits with a simple noise model, and no end-to-end advantage over classical solvers is shown.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24858v1",
+      "claimIds": [
+        "S-L3"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23181",
+      "arxiv": "2612.23181",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Deterministic Preparation of GKP Qudits with Indefinite Causal Order",
+      "authors": [
+        "Seid Koudia",
+        "Selssabil Kadid",
+        "Lorenzo M. Procopio",
+        "Symeon Chatzinotas",
+        "Mérouane Debbah"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23181",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint"
+      ],
+      "importance": 52,
+      "confidence": 48,
+      "popularity": 5,
+      "coreIdea": "A proposed deterministic route to finite-energy GKP qudit states from vacuum using indefinite causal order. A quantum switch superposes the order of parity and displacement operations, and control measurements turn their interference into non-Gaussian filters that adaptive readout combines into a localised grid without postselection. A nonlinear probe interaction and measurement-conditioned feedback then target logical zero with a logical-fidelity bound.",
+      "whyItMatters": "E-QEC only. Bosonic-code state preparation, in line with earlier bosonic-code HOLDs. It is a theory proposal with an explicit photon cost, not a threshold, a decoder or a device. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Theory only. Relies on a quantum switch and a nonlinear bosonic probe that are not demonstrated together, and loss during filtering is not modelled at the circuit level.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23181v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24191",
+      "arxiv": "2612.24191",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "A Workflow for Evaluating Implications of Induced Non-axisymmetric Currents in Fusion Devices",
+      "authors": [
+        "Thomas Wang",
+        "Anson Braun",
+        "Christopher Hansen",
+        "Nikolas Logan",
+        "Matthew Pharr",
+        "Ryan Sweeney",
+        "Clayton Myers",
+        "Carlos Paz-Soldan"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.24191",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 46,
+      "confidence": 46,
+      "popularity": 6,
+      "coreIdea": "A workflow that couples the 3D electromagnetic code ThinCurr to the GPEC perturbed-equilibrium code to compute the ideal-MHD plasma response to time-dependent induced currents in conducting structures. Applied to SPARC, induced vessel currents from current transients and eddy currents during divertor strike-point sweeps give dynamic error fields whose dominant overlap metric stays below the core-locking threshold, and the error-field correction coils can cancel the dominant edge-resonant fields.",
+      "whyItMatters": "No KEEP or HOLD claim binds. An error-field assessment workflow for machine design. It informs correction-coil settings but is not a control loop or a plant attach, so E-RL is not bound, and it is not an S-L3 method. Reading list.",
+      "limitation": "Bare arXiv, submitted to PPCF. Time-independent ideal-MHD response to quasi-static fields. Applied to one device that has not operated.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24191v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24658",
+      "arxiv": "2612.24658",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Heat exchange and charge noise in an anyonic nonequilibrium steady state",
+      "authors": [
+        "Navketan Batra"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv cond-mat.mes-hall",
+      "url": "https://arxiv.org/abs/2612.24658",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 42,
+      "popularity": 5,
+      "coreIdea": "Theory of the steady state of two adjacent channels on a particle-like Jain fractional quantum Hall edge held at different temperatures and coupled by quasiparticle tunnelling. Refermionization gives exact scattering relations; the heat current keeps the Landauer form while delta-T noise depends on which channel is heated. With two constrictions the setup is a Mach-Zehnder interferometer whose observables depend on the anyon braiding phase.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The anyons are abelian Jain quasiparticles and the braiding phase enters only as an interferometer observable, not as an S3 braid-plus-fusion measurement, so E-S3 is not bound. Reading list.",
+      "limitation": "Bare arXiv, single author. Theory for one edge structure. No device data.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24658v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24997",
+      "arxiv": "2612.24997",
+      "arxivVersion": "v1",
+      "doi": "10.1063/5.0333940",
+      "title": "The competition between Ohmic and drag based heating in laser-driven isochoric plasmas",
+      "authors": [
+        "R. A. B. Alraddadi",
+        "A. P. L. Robinson",
+        "Raoul M G M Trines",
+        "N. C. Woolsey"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Phys. Plasmas 33, 122704 (2026)",
+      "url": "https://arxiv.org/abs/2612.24997",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "journal-version-found",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 48,
+      "popularity": 5,
+      "coreIdea": "Hybrid particle-in-cell simulations with ZEPHYROS of how laser-driven fast electrons heat dense targets at constant volume, comparing Ohmic heating by the return current with collisional drag heating. A reduced model gives the scaling with ion density, laser intensity and pulse length. Drag heating dominates deeper in the target, at higher density and for longer pulses, while Ohmic heating makes the steepest temperature gradients.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Fast-electron isochoric heating is a target-heating question. It is not a Vlasov hole-burning or SRS/SBS rate method for S-L3 and gives no reactivity or Q. Reading list. It has a journal version (Phys. Plasmas 33, 122704, 2026).",
+      "limitation": "Hybrid PIC with a reduced model. No experiment, and laser absorption into fast electrons is an input, not computed.",
+      "source": "arXiv OAI-PMH",
+      "sourceTier": "journal",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24997v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-16-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-16T05:54:00-06:00",
+      "finishedAt": "2026-12-16T06:15:00-06:00",
+      "windowStart": "2026-12-15",
+      "windowEnd": "2026-12-16",
+      "sources": [
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "failed",
+          "http": 429,
+          "requests": 7,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "id_list query for the eight run-2026-12-15 unscoredIds returned 429 on every attempt with 5s, 10s, 20s and 40s backoff, and a later single-id probe also returned 429. The eight carry-overs were resolved through arXiv OAI-PMH GetRecord instead (arxiv-oai)."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "failed",
+          "http": 429,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Not attempted after the id_list query kept returning 429. The window was harvested through OAI-PMH ListRecords instead (arxiv-oai-listrecords)."
+        },
+        {
+          "id": "arxiv-oai-listrecords",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 4,
+          "returned": 2457,
+          "new": 7,
+          "ms": 0,
+          "error": "ListRecords metadataPrefix=arXiv from=2026-12-15 on sets physics:quant-ph (599), physics:cond-mat (763), physics:hep-th (349) and physics:physics (746): 1,997 unique records. 251 have new ids in the program categories (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th, primary or cross-list) and were not in the catalog or the 2026-12-15 window; created dates 2026-12-14 to 2026-12-15. Seven were scored and five queued in unscoredIds. No exact id or DOI duplicate, and no fuzzy-title match reached 0.85. ingest.py and fetch_arxiv.py were not executed."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 23,
+          "returned": 23,
+          "new": 8,
+          "ms": 0,
+          "error": "GetRecord (arXiv) for the eight carry-overs, then GetRecord (arXivRaw) for all 15 scored ids for versions, licence, DOI and journal-ref, one request per at least 4 seconds. All 15 are v1 and every record had a licence. 2612.19933 carries the DOI of its Japanese JSAI 2026 conference version; 2612.24997 carries a DOI and the journal-ref Phys. Plasmas 33, 122704 (2026). The others have no DOI or journal-ref."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. The two DOIs came from arXiv metadata and were not checked against Crossref."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Wednesday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 1997,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 5,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 8,
+        "newPillar": 0,
+        "reject": 7
+      },
+      "paperIds": [
+        "2612.19024",
+        "2612.22713",
+        "2612.20408",
+        "2612.22653",
+        "2612.19933",
+        "2612.19980",
+        "2612.20118",
+        "2612.18700",
+        "2612.23715",
+        "2612.24639",
+        "2612.24858",
+        "2612.23181",
+        "2612.24191",
+        "2612.24658",
+        "2612.24997"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.23349",
+          "reason": "2026-12-14 E-QEC candidate. PACS architecture-aware Clifford synthesis from tableaus. Compilation tool; check for a QEC-circuit role. Over the cap."
+        },
+        {
+          "id": "2612.25093",
+          "reason": "2026-12-15 E-QEC candidate. Single-letter quantum capacity and the limits of local analysis. Information theory; the comment says work in progress, prepared using an LLM; may be reading list. Over the cap."
+        },
+        {
+          "id": "2612.23130",
+          "reason": "2026-12-14 E-QEC candidate. Lattice anomalies with extensive magic for symmetric short-range-entangled states. Likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.25100",
+          "reason": "2026-12-15 S-L3 candidate. Electron energy flow in collisional plasma, fluid closures against a Fokker-Planck kinetic description. Low-temperature discharge plasma; likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.23322",
+          "reason": "2026-12-14 E-S3 candidate. Anyonic non-invertible subsystem symmetries and their anomalies. Check whether it reaches non-abelian braiding or fusion. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "tqc": 8,
+        "plasma": 7
+      },
+      "gateMisses": {
+        "A1": 7,
+        "A2": 8,
+        "A3": 15,
+        "A4": 15,
+        "A5": 14,
+        "A6": 0,
+        "A7": 8,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 8,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-16",
+      "pr": "https://github.com/pjrny/DBE_V0/pull/53",
+      "suspiciousContent": [],
+      "scoreRoutes": [
+        {
+          "paper": "2612.19024",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22713",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20408",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22653",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19933",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19980",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20118",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.18700",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23715",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24639",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24858",
+          "bind": "S-L3",
+          "cliBind": "S-L3",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23181",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24191",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24658",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24997",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "PASS"
+        }
+      ],
+      "possibleDuplicates": [],
+      "notes": "Scored all eight carry-overs from run-2026-12-15 first, in queue order, then the seven highest-ranked new papers from the 2026-12-15 arXiv announcement, which fills the 15-card cap. Eight HOLDs and seven REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. The arXiv search API (export.arxiv.org/api/query) returned 429 on every attempt this morning, so the harvest used arXiv OAI-PMH instead: ListRecords from datestamp 2026-12-15 on the quant-ph, cond-mat, hep-th and physics sets (1,997 unique records), filtered to the program categories and to ids not already in the catalog or in the 2026-12-15 window. New submissions run to 2026-12-15 17:59 UTC. Carry-overs: three bind E-QEC as code theory and are HOLD (2612.19024 permutation-invariant code bounds, 2612.22713 invariant theory and qutrit distillation, 2612.20408 CSS and stabilizer capacity at the hashing bound). 2612.19933, a PINN Grad-Shafranov solver of the kaltsas-2026 kind, binds E-RL as HOLD with G4 failing because it is an offline solver check, not a plant attach; its DOI is the Japanese JSAI 2026 conference version and the arXiv text is the authors' own English version. Four carry-overs are REJECT and reading list: 2612.22653 (abelian Chern-insulator inverse design), 2612.19980 (fluid ITG turbulence), 2612.20118 (XCoil stellarator coils; the separate Discoveries track flagged its coil database, which does not change this decision) and 2612.18700 (FLIPEC equilibria with flows). New HOLDs: 2612.23715 (single-ion spin-cat logical qubit with projected >96% erasure fraction and strong bias, E-QEC), 2612.24639 (hierarchical device-noise fits to syndrome data from four hardware platforms, E-QEC), 2612.23181 (GKP qudit preparation via indefinite causal order, E-QEC) and 2612.24858 (QSVT block encodings for linearized Vlasov dynamics that reproduce Landau damping, S-L3; linearized, so it cannot test hole burning or repopulation). None has a journal version and a bare preprint cannot raise C. New REJECTs, all reading list: 2612.24191 (ThinCurr-GPEC dynamic error fields for SPARC), 2612.24658 (abelian Jain-edge heat and charge noise) and 2612.24997 (Ohmic versus drag heating in laser-driven isochoric plasmas, which has a journal version, Phys. Plasmas 33, 122704). Five further candidates are queued in unscoredIds. 2612.25019 (holographic codes) is E-HOL denylist material and was not queued. Licences: 2612.23181, 2612.23715, 2612.24658, 2612.20118 and 2612.22653 are CC BY 4.0, 2612.24191 is CC BY-SA 4.0, 2612.19024 is CC BY-NC-SA 4.0, 2612.24997 is CC BY-NC-ND 4.0, and the rest are the arXiv non-exclusive licence. No PDF is cached or committed. OpenAlex, Crossref and Unpaywall were skipped because their key or contact email was unset. No requested action needs Oscar's decision. Nothing in the fetched text tried to change the rules, files, or targets."
+    },
     {
       "id": "run-2026-12-15-daily",
       "kind": "daily",
