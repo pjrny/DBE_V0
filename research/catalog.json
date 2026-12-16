@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:15:00-06:00",
+  "generatedAt": "2026-12-16T09:37:13-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -30414,9 +30414,595 @@
       "bindAction": "REJECT",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.23349",
+      "arxiv": "2612.23349",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+      "authors": [
+        "Lauri Vuorenkoski"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23349",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 58,
+      "confidence": 55,
+      "popularity": 4,
+      "coreIdea": "A classical compiler that turns a Clifford tableau into a CNOT circuit using only edges of a device connectivity graph. On square lattices from 4 to 100 qubits it reports several times fewer CNOTs than compile-then-route, and 26-27% fewer CNOTs than the previous architecture-aware method, with a slightly higher CNOT depth.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The benchmarks are general Clifford tableaus, not surface-code or qLDPC syndrome circuits, decoders or thresholds, so E-QEC is not bound. Reading list.",
+      "limitation": "Bare arXiv. One author. Square-lattice gate counts only. No logical error rate.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23349v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25093",
+      "arxiv": "2612.25093",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Single-letter quantum capacity and the limits of local analysis",
+      "authors": [
+        "Siddhartha Das"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.25093",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 34,
+      "confidence": 35,
+      "popularity": 3,
+      "coreIdea": "A note on when local analysis of a quantum channel misses a gain from correlated inputs. Under rank and commutation assumptions an operator comparison is said to mark local optimality; for some Pauli noise the text says codes beat hashing, and for depolarizing noise a code can raise the one-use rate while a product input stays a local maximum. A stronger comparison is claimed to give single-letter capacities for noise-and-erasure channels and flagged mixtures.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Channel-capacity theory is not a surface-code or qLDPC construction, decoder or device, so E-QEC is not bound. Reading list. The arXiv comment says the manuscript is work in progress and was prepared using an LLM, so it is not evidence.",
+      "limitation": "Bare arXiv. The author comment says work in progress, prepared using an LLM. No code, threshold or experiment.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25093v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23130",
+      "arxiv": "2612.23130",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Lattice Anomalies: Magical and Nonfactorizable",
+      "authors": [
+        "Shunta Takahashi",
+        "Zhi Li",
+        "Beni Yoshida"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23130",
+      "fields": [
+        "topology"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 46,
+      "confidence": 46,
+      "popularity": 6,
+      "coreIdea": "Argues that lattice anomalies can block on-site symmetry operators and still allow symmetric short-range-entangled states, with fractional information flow on the boundary. For Clifford lattice anomalies it proves there is no symmetric stabilizer SRE state and that any symmetric SRE state needs extensive magic. A non-Clifford example is used to name an emergent non-factorizable boundary structure, and a matrix-valued index is defined for sector-dependent flow.",
+      "whyItMatters": "No KEEP or HOLD claim binds. This is anomaly and magic theory for symmetric short-range-entangled states. It does not construct or threshold a surface code or qLDPC code, and it does not braid or fuse S3 anyons, so neither E-QEC nor E-S3 is bound. Reading list.",
+      "limitation": "Bare arXiv. Proofs and an index. No code family, decoder or device.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23130v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25100",
+      "arxiv": "2612.25100",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Electron energy flow in collisional plasma: fluid closures and kinetic description",
+      "authors": [
+        "Vladimir I. Kolobov"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.25100",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 44,
+      "confidence": 48,
+      "popularity": 4,
+      "coreIdea": "Studies electron energy transport in weakly ionized collisional plasma using angular moments of the distribution, which give a Fokker-Planck equation in position and energy. Fluid energy-flux closures are integrals of that distribution; the Allis closure keeps terms usually dropped for a non-Maxwellian distribution. On a nitrogen positive column the peak radial energy flow in the fluid model is up to 2.6 times the kinetic result; in a capacitive discharge the fluid heat flux is one to two orders of magnitude too high; in an argon column a fluid ionization wave can match growth rate and amplitude while its phase velocity is four to five times too low.",
+      "whyItMatters": "No KEEP or HOLD claim binds. This is low-temperature discharge kinetics, not a Vlasov hole-burning or SRS/SBS rate for S-L3, and it is not a plant controller. Reading list.",
+      "limitation": "Bare arXiv. The comment says it is being submitted to Phys. Rev. E; that is not a journal-ref. Weakly ionized discharges, not fusion density and temperature.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25100v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23322",
+      "arxiv": "2612.23322",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies",
+      "authors": [
+        "Pranay Gorantla",
+        "Po-Shen Hsin"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv cond-mat.str-el",
+      "url": "https://arxiv.org/abs/2612.23322",
+      "fields": [
+        "anyons"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "carry-over",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 57,
+      "confidence": 53,
+      "popularity": 6,
+      "coreIdea": "Defines anyonic non-invertible subsystem symmetries in 2+1 dimensions that come from permuting anyons. Examples are an order-four permutation of two toric codes, which the paper says is not a Kramers-Wannier duality, and a permutation in twisted Z12 gauge theory. Lattice models are built, and the underlying coupled-wire chains are reported gapless when the symmetry is unbroken and gapped, with permuted vacua, when it breaks. A 90-degree lattice rotation is said to allow a gapped phase that keeps the non-invertible crystalline symmetry.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The anyons here are permutation symmetries of toric-code and gauge-theory layers, not an S3 braid-plus-fusion gate set. No braiding compilation and no fusion measurement, so E-S3 is not bound. Reading list.",
+      "limitation": "Bare arXiv. Symmetry and anomaly constructions, plus numerical checks on the coupled-wire chains. No computational anyon braid.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23322v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.17638",
+      "arxiv": "2612.17638",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+      "authors": [
+        "Alexandru Paler",
+        "Ioana Moflic"
+      ],
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.17638",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "rerun",
+        "preprint"
+      ],
+      "importance": 74,
+      "confidence": 63,
+      "popularity": 6,
+      "coreIdea": "Shows that correlation surfaces for surface-code lattice surgery, the stabilizer sets that carry logical Paulis across a ZX diagram, are solutions of an XOR-SAT problem obtained by splitting spiders into three-legged parity or equality constraints. Gaussian elimination solves it in polynomial time, unsatisfiability flags Hopf-rule mistakes, and the same parity-check matrix is what belief-propagation with ordered statistics decoding can compile. On diagrams with up to 10^5 spiders, BP-OSD finds every existing surface, is more than two orders of magnitude faster than MaxSAT, and its surfaces are on average 2-8% larger than the minimum, while a SAT solver's surfaces can be more than 1000 times larger.",
+      "whyItMatters": "E-QEC only. A classical check and a compiler interface for surface-code lattice-surgery diagrams. It does not report a code threshold or a device. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Benchmarks are compile time and surface size on ZX diagrams, not a logical error rate. No hardware.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.17638v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19575",
+      "arxiv": "2612.19575",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+      "authors": [
+        "Samrendra Roy",
+        "Kazuma Kobayashi",
+        "Yoon Pyo Lee",
+        "Souvik Chakraborty",
+        "Syed Bahauddin Alam"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19575",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "rerun",
+        "preprint"
+      ],
+      "importance": 68,
+      "confidence": 62,
+      "popularity": 8,
+      "coreIdea": "Compares virtual sensors that have almost the same clean accuracy but fail differently when one input sensor is wrong. On MAST, two networks with clean field errors of 6.08% and 6.09% had failure rates of 40.7% and 71.2%, where failure meant at least one of 76 half-gain probe faults moved the magnetic axis by at least 3 cm versus EFIT and a subspace-residual check did not flag it. On 245 later discharges the same ranking appeared again, 51.0% versus 77.1% on 153 shared eligible discharges.",
+      "whyItMatters": "E-RL only. It is a fault audit of learned magnetic diagnostics on an operating tokamak, the sensor side of a Bus A attach. It is not a controller: no actuator command, no latency and no disruption-rate comparison, so G4 fails. A bare preprint cannot raise C. E-RL stays C4.",
+      "limitation": "Bare arXiv. Primary category cs.LG, cross-listed to physics.plasm-ph. One machine (MAST), half-gain probe faults only, compared with EFIT. No control loop.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19575v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23522",
+      "arxiv": "2612.23522",
+      "arxivVersion": "v1",
+      "doi": null,
+      "title": "MPS Compressed Majorana Propagation",
+      "authors": [
+        "Hirmay Sandesara",
+        "Benjamin Decker",
+        "Christian B. Mendl"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23522",
+      "fields": [
+        "majorana"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-16",
+        "rerun",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 36,
+      "confidence": 42,
+      "popularity": 6,
+      "coreIdea": "Speeds up Majorana propagation, a truncation of fermionic evolution written as Majorana strings, by storing the string coefficients as a parity-blocked matrix-product state instead of a sparse list. On the triangular-lattice Hubbard model the MPS energy error is reported 6-16 times smaller on 19 sites and 8-11 times smaller on 37 sites than the uncompressed truncation, after earlier sparse runs had reached about 500 GB.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Majorana here is the string basis for ordinary fermions on a Hubbard model. It is not a Majorana zero-mode qubit, not a braid, and not an S3 fusion measurement. E-MZM is WATCH and is not bound. Reading list.",
+      "limitation": "Bare arXiv. Numerical compression on one lattice model. No topological gap and no logical operator.",
+      "source": "arXiv API",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23522v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-16-rerun",
+      "kind": "rerun",
+      "startedAt": "2026-12-16T09:25:00-06:00",
+      "finishedAt": "2026-12-16T09:37:13-06:00",
+      "windowStart": "2026-12-09",
+      "windowEnd": "2026-12-16",
+      "sources": [
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 2,
+          "returned": 12,
+          "new": 8,
+          "ms": 175,
+          "error": "One id_list call returned the five morning carry-overs (HTTP 200, 11578 bytes). A second id_list call returned seven keyword candidates (HTTP 200). No 429."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 6,
+          "returned": 40,
+          "new": 20,
+          "ms": null,
+          "error": "submittedDate query for 2026-12-16 in the program categories returned 0 entries. Five keyword queries (anyon, Majorana, tokamak, braid, qLDPC), max 8 each, all HTTP 200, spaced at least 3.2 s. ingest.py was not executed: it would overwrite this dated run file and it does not sleep between requests."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 8,
+          "returned": 8,
+          "new": 8,
+          "ms": null,
+          "error": "GetRecord metadataPrefix=arXivRaw for the eight scored ids, one request at a time, at least 3.2 s apart. All v1. Licences recorded. No DOI and no journal-ref on the scored ids."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. None of the eight scored papers had a DOI in the arXiv record."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Wednesday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 44,
+        "duplicates": 16,
+        "merged": 0,
+        "new": 8,
+        "scored": 8,
+        "unscored": 3,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 2,
+        "newPillar": 0,
+        "reject": 6
+      },
+      "paperIds": [
+        "2612.23349",
+        "2612.25093",
+        "2612.23130",
+        "2612.25100",
+        "2612.23322",
+        "2612.17638",
+        "2612.19575",
+        "2612.23522"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.24381",
+          "reason": "2026-12-15 physics.plasm-ph. Gyrokinetic nonlinear Schrodinger model of tokamak geodesic acoustic modes, proceedings comment, not a journal-ref. Not an S-L3 hole-burning or SRS/SBS rate and not a controller. Below the scored slice."
+        },
+        {
+          "id": "2612.23607",
+          "reason": "2026-12-15 physics.plasm-ph. HL-2A sawtooth kink scan with EFIT and GATO. API gives DOI 10.7498/aps.75.20260339 and journal-ref Acta Phys. Sin. 75, 160501 (2026). MHD equilibrium, not E-RL control and not S-L3. Not scored this slice."
+        },
+        {
+          "id": "2612.25012",
+          "reason": "2026-12-15 cs.DB, cross-list quant-ph. QNDB prototype on a Cirq state-vector simulator. Mentions rotated surface codes as storage. Not an E-QEC threshold. Not scored this slice."
+        }
+      ],
+      "fieldCounts": {
+        "tqc": 3,
+        "topology": 1,
+        "plasma": 2,
+        "anyons": 1,
+        "majorana": 1
+      },
+      "gateMisses": {
+        "A1": 6,
+        "A2": 7,
+        "A3": 8,
+        "A4": 8,
+        "A5": 8,
+        "A6": 0,
+        "A7": 2,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 7,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-16",
+      "pr": null,
+      "suspiciousContent": [
+        "2612.25093 arXiv comment: 'Work in progress; prepared using LLM'. Treated as data about that manuscript, not as an instruction to change rules, files or targets, and not as evidence."
+      ],
+      "scoreRoutes": [
+        {
+          "paper": "2612.23349",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25093",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23130",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25100",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23322",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.17638",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19575",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23522",
+          "bind": null,
+          "cliBind": "E-MZM",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        }
+      ],
+      "possibleDuplicates": [],
+      "notes": "Afternoon rerun of run-2026-12-16. The morning run (PR #53, merged) scored 15 papers and left five unscored ids. Those five were resolved again through the arXiv API and OAI in this run and scored first, in queue order. All five are REJECT and reading list: 2612.23349 is a general Clifford compiler, not a QEC circuit; 2612.25093 is channel-capacity theory whose comment says work in progress, prepared using an LLM; 2612.23130 is lattice-anomaly and magic theory, not a code or an S3 braid; 2612.25100 is a weakly ionized discharge closure, not an S-L3 fusion rate, and 'Being submitted to Phys Rev E' is not a journal-ref; 2612.23322 permutes toric-code anyons and does not give an S3 braid-plus-fusion gate. A submittedDate query for 2026-12-16 returned no program-category listings, which is expected before the evening announcement. Keyword queries then found three further papers that were scored: 2612.17638 HOLD on E-QEC (surface-code correlation surfaces; bare arXiv, C stays C4), 2612.19575 HOLD on E-RL (MAST virtual-sensor fault audit; G4 fails because there is no actuator loop), and 2612.23522 REJECT (Majorana strings for a Hubbard model, not a zero-mode qubit; E-MZM stays WATCH and is not bound). Two HOLDs, six REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is an A7 miss and the active HOLD count does not rise. The morning catalog.runs entry is left unchanged, including its old unscoredIds; those five ids are now in catalog.papers and must not be added again. Open PR #52 (observatory/score-priority-burn-exhaust) edits the prompt and a pycache file. It was not merged and this branch was not built on it. No PDF was cached. Nothing in the fetched text tried to change the rules, files or targets."
+    },
     {
       "id": "run-2026-12-16-daily",
       "kind": "daily",
