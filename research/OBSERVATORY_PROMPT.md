@@ -217,6 +217,10 @@ quarter  G6 does not smuggle Q_eng ≈ 1000 as an output
 5. CAP: at most 60 new records and at most 15 fully scored cards per run. Rank candidates by
    (bound-claim relevance × harvest importance), score the top 15, list the rest in
    runs[].unscoredIds with a reason. Score yesterday's unscoredIds first (oldest first).
+   PRIORITY ORDER (Oscar, 2026-12-10, "more important for this paper"): when working the
+   unscored backlog, score burn-control and exhaust/divertor papers before E-QEC (quantum
+   error correction) papers. Within each tier keep oldest first. E-QEC papers fill whatever
+   cards remain under the 15-card cap. This is ordering only: gates A1-A8 and the cap are unchanged.
 6. For each scored paper write the catalog row: id, title, authors, date, venue, url, doi?,
    arxiv?, arxivVersion?, fields[], claimIds[] (0–2), bindAction, importance/confidence/
    popularity 0–100, sourceTier, coreIdea, whyItMatters, limitation, foundational?,
