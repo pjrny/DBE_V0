@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -504,6 +504,196 @@
         {
           "title": "arXiv 2612.19551 Where Fusion Still Breaks",
           "url": "https://arxiv.org/abs/2612.19551"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "n/a (coverage note)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261216-01",
+      "date": "2026-12-16",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-16 (PR #53) scored 8 carry-overs and 7 new papers: 8 HOLD, 7 REJECT; nothing moves Q=1000 for DBE or DBE-S",
+      "summary_plain": "The automatic literature reviewer read 15 papers this morning. Eight were put on hold: six quantum error-correction papers, one fast learned plasma-shape solver, and one quantum-algorithm study of a simplified plasma equation. Seven were rejected as unrelated to any tracked claim, including the XCoil stellarator coil code that we flagged yesterday as a candidate, and a SPARC error-field workflow. No claim moved and no number in the Q=1000 story changes: Q=1000 is still ignition minus 0.5%, the size limit is still R about 5.4-6.7 m, a network of nodes still cannot beat its best node, and net electric gain is still design-dependent (about 1.9-6.4 at our 675 MW point).",
+      "detail": "Run run-2026-12-16-daily (PR #53, merged 2026-12-16 06:26 CT). The arXiv search API returned 429 all morning, so the harvest used OAI-PMH (1,997 records; 251 new in program categories). HOLD x8: E-QEC 2612.19024 (permutation-invariant code bounds), 2612.22713 (invariant theory, qutrit distillation), 2612.20408 (CSS/stabilizer capacity at the hashing bound), 2612.23715 (single-ion spin-cat qubit, projected >96% erasure fraction), 2612.24639 (hierarchical device-noise fits, 13 experiments, 4 platforms), 2612.23181 (GKP qudits via indefinite causal order); E-RL 2612.19933 (PINN Grad-Shafranov solver, G4 fail: offline solver check, not a control loop); S-L3 2612.24858 (QSVT block encodings for linearized Vlasov, reproduces Landau damping; linearized, so cannot test hole burning). REJECT x7, all reading list: 2612.22653, 2612.19980 (NAGI ITG turbulence), 2612.20118 (XCoil), 2612.18700 (FLIPEC equilibria with flows), 2612.24191 (ThinCurr-GPEC SPARC dynamic error fields), 2612.24658, 2612.24997 (journal version Phys. Plasmas 33, 122704, A5 pass). Claim delta none; no version bump. Each new HOLD is an A7 miss under the 2026-12-03 rule. Five ids left unscored by the morning run (2612.23349, 2612.25093, 2612.23130, 2612.25100, 2612.23322). A second Observatory PR #54 (rerun, 2 HOLD / 6 REJECT) is open and unmerged and was inspected read-only; not processed. Read from the run log and review cards only; full texts not read.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory 2026-12-16 run log (morning run, PR #53)",
+          "url": "https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/runs/2026-12-16.json"
+        },
+        {
+          "title": "Observatory PR #53 (merged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/53"
+        },
+        {
+          "title": "arXiv 2612.24858 QSVT block encodings for linearized Vlasov dynamics",
+          "url": "https://arxiv.org/abs/2612.24858"
+        },
+        {
+          "title": "arXiv 2612.24191 ThinCurr-GPEC workflow for induced non-axisymmetric currents (SPARC)",
+          "url": "https://arxiv.org/abs/2612.24191"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-038"
+      ],
+      "fastestPath": "Observatory merge (PR #53); found by git fetch, seconds",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261216-02",
+      "date": "2026-12-16",
+      "paper": "both",
+      "section": "exhaust beam, OI-006/OI-008/OI-010",
+      "kind": "discovery",
+      "title": "Three December Nuclear Fusion exhaust papers (KSTAR, DIII-D, EAST) show nitrogen-seeded detachment with tungsten walls, but core tungsten build-up splits the machines; none is reactor-scale",
+      "summary_plain": "The exhaust pipe sets how small a Q=1000 machine can be, and cooling it usually needs injected impurities that can also poison the core. Three peer-reviewed-track papers accepted in early December tested nitrogen seeding with tungsten divertors. On KSTAR, nitrogen detached the divertor but made tungsten pile up in the core. On EAST, nitrogen plus rotating magnetic perturbations detached partially while keeping confinement (H98 about 0.9) and reduced core tungsten. On DIII-D, a high-density hybrid scenario detached partially while keeping a hot edge (about 1 keV). Good direction for the exhaust problem, but these are present-day machines, and the KSTAR result is a direct reminder of the impurity conflict in our register.",
+      "detail": "Found by web search; not in the Observatory catalog (journal papers, no arXiv id). Abstracts read only. KSTAR (NF, accepted manuscript online 2026-12-07, DOI 10.1088/1741-4326/aecaea): ELMing H-mode, 6 MW auxiliary heating, carbon main wall + W divertor; D fuelling gave no robust detachment; N seeding gave pronounced detachment but a large core radiation rise with on-axis peaking of W density; authors say extra strategies to control inward W transport are needed. EAST (NF, accepted 2026-12-09, DOI 10.1088/1741-4326/aecc58): rotating n=2 RMPs + N2 seeding, partial detachment, H98 ~ 0.9, reduced W emission and mitigated core W accumulation. DIII-D (NF, online 2026-12-04, DOI 10.1088/1741-4326/aec463): high-density hybrid, naturally small ELMs (stored-energy oscillations < 1% per ELM), partial detachment by N2 with no decrease in beta_N and pedestal temperature ~1 keV; FASTRAN projection to a compact pilot plant gives positive net electric power (a projection, no number in the abstract). Also noted: arXiv 2611.31616 (Krasheninnikov et al., 23 Nov 2026) finds that detachment in pure D-T without seeding would need separatrix densities above the empirical density limit in ITER, ARC and EU-DEMO. Mapping: OI-006 (divertor capability), OI-008 (seeding vs Q ledger), OI-010 (tungsten content). No number here changes R = 5.4-6.7 m.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Nitrogen-seeded detachment compatible with a tungsten wall (detached divertor and core W concentration at or below the unseeded level) is achievable in H-mode, so impurity seeding need not cut f_alpha below the Q_sci=1000 requirement (f = 0.995).",
+        "null": "Seeded detachment is accompanied by core W accumulation, as on KSTAR, so the seeding level needed for detachment conflicts with the core Q ledger (OI-008).",
+        "kill": "If in the full texts of the KSTAR, EAST and DIII-D papers every detached H-mode case with a W divertor shows core W above the unseeded baseline and no mitigation (ELM pacing, ECRH, RMPs) restores it, the hypothesis is dead for seeding alone.",
+        "result": "Not run: abstracts only. The abstracts disagree in direction (KSTAR: W accumulation worse; EAST with RMPs: W accumulation mitigated), so the question stays open."
+      },
+      "sources": [
+        {
+          "title": "KSTAR D and N-seeded H-mode with W divertor, Nucl. Fusion (accepted manuscript 2026-12-07)",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecaea"
+        },
+        {
+          "title": "DIII-D core-edge integrated hybrid scenario with dissipative divertor, Nucl. Fusion (2026-12-04)",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec463"
+        },
+        {
+          "title": "EAST divertor power load mitigation under rotating n=2 RMP with nitrogen seeding, Nucl. Fusion (accepted 2026-12-09)",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc58"
+        },
+        {
+          "title": "arXiv 2611.31616 Toward divertor plasma detachment in pure D-T plasma",
+          "url": "https://arxiv.org/abs/2611.31616"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008",
+        "OI-010",
+        "OI-047"
+      ],
+      "fastestPath": "Web search 'fusion divertor exhaust detachment tokamak December 2026', about 1 minute; journal papers outside the arXiv harvest",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261216-03",
+      "date": "2026-12-16",
+      "paper": "both",
+      "section": "spin-polarised fuel, OI-030; exhaust beam OI-006; plant Q_eng OI-018",
+      "kind": "test",
+      "title": "Unpublished GitHub manuscript on a compact HTS tokamak with spin-polarised, tritium-lean fuel reproduces its own numbers (Q_plasma 11.7, Q_eng 2.76), but its exhaust load is about 6-8x the EU-DEMO divertor rule and its plant ledger omits coolant pumping",
+      "summary_plain": "A new public code-and-manuscript package (not peer reviewed, not on arXiv) proposes a small high-field tokamak burning spin-polarised fuel with less tritium, and reports plasma gain 11.7 and net electric gain 2.76. I ran its code and got the same numbers, so the arithmetic is consistent. But 11.7 is far from 1000, and when I applied our exhaust rule to its size and power, the heat load came out about 6 to 8 times higher than the EU-DEMO limit. Its electric-gain formula also leaves out the coolant pumping that caps plant gain in our ledger, so its Q_eng cannot be compared directly with ours. Spin polarisation still depends on a low-recycling liquid-lithium wall; with a tungsten wall its own model cuts the spin boost from 1.25 to 1.04.",
+      "detail": "Repository JacquesBeaugland/hts-spin-polarized-tokamak, created 2026-12-16 05:17 CT, commit 8caacce; author given as Arnaud Mercier; manuscript 'Depolarization-Free ICRF Spectral Windows, 1.5D Radial Transport, and POPCON Operational Space of a Compact HTS Tokamak with Tritium-Lean Spin-Polarized D-T Fuel' (Dec 2026). Not peer reviewed; treat as SEMANTICALLY UNVERIFIED. Design: R0 1.85 m, a 0.57 m, kappa 1.75, B0 11.22 T, Ip 8.4 MA, x_T 0.27, liquid-Li recycling 0.30. Reproduced run: P_fus 290.7 MW, P_aux 24.9 MW, Q_plasma 11.7 (= 290.7/24.9 = 11.675), Q_eng 2.76, F_spin 1.251 (Li) vs 1.043 (W), TBR_min 1.119 vs 1.212 unpolarised. Self-heating fraction at Q_sci 11.7 is 0.70, vs 0.995 needed for Q_sci 1000. Tritium-lean mix penalty x(1-x)/0.25 = 0.788. Q_eng formula in the code: eta_th [P_fus(0.8 M_n + 0.2) + P_aux] / (P_aux/eta_RF + f_aux P_fus), with eta_th 0.44, eta_RF 0.55, f_aux 0.040 described as auxiliary plant load (11.6 MWe, incl. 1.2 MWe cryogenic pumping), not blanket coolant pumping. Holding P_fus fixed and varying Q_sci in that formula gives Q_eng 6.71 (Q_sci 50), 8.73 (100), 12.05 (1000), ceiling 12.58: that is an artefact of the missing coolant-pumping term and is NOT adopted. Exhaust check (my arithmetic, OI-006 rule P_sep*B/(q95*A*R) <= 9.2 MW T/m): P_sep proxy = P_trans + P_aux = 74.35 + 24.9 = 99.2 MW; A = 3.25; with q = 2.38 (their q*), 3.0, 3.5 the metric is 77.9, 61.8, 53.0 MW T/m, i.e. 8.5x, 6.7x, 5.8x the 9.2 limit. The manuscript does not discuss divertor heat load. Relevance: OI-030 (spin survival unproven), OI-006, OI-018, OI-019. DBE-S is Oscar's unpublished concept; nothing here is evidence for or against it beyond the shared exhaust and plant limits.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The spin-polarised, tritium-lean compact HTS design can operate at its stated point (P_fus about 291 MW, R 1.85 m) within the EU-DEMO divertor rule, i.e. its exhaust metric is at or below 9.2 MW T/m.",
+        "null": "The exhaust metric exceeds 9.2 MW T/m by more than a factor of 2, so the stated point is exhaust-infeasible without advanced-divertor or radiating-mantle assumptions the manuscript does not make.",
+        "kill": "If the metric computed with the manuscript's own P_sep (not my proxy) and q95 stays above 18.4 MW T/m (2x the rule), the hypothesis is dead and the design cannot be used as evidence for compact high-Q operation.",
+        "result": "Killed on the proxy: metric 53-78 MW T/m (5.8-8.5x the rule) for q 2.38-3.5, using P_sep = P_trans + P_aux = 99.2 MW. Caveat: P_sep here ignores SOL/divertor radiation, which the design's 0.063% Ar could add; a radiated fraction above about 83-88% would be needed to meet the rule, which is not shown. Reproduction of the code outputs themselves passed."
+      },
+      "sources": [
+        {
+          "title": "GitHub JacquesBeaugland/hts-spin-polarized-tokamak (code and manuscript)",
+          "url": "https://github.com/JacquesBeaugland/hts-spin-polarized-tokamak"
+        }
+      ],
+      "openIssues": [
+        "OI-030",
+        "OI-006",
+        "OI-018",
+        "OI-019"
+      ],
+      "fastestPath": "gh search repos tokamak --sort updated, about 1 minute",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261216-04",
+      "date": "2026-12-16",
+      "paper": "general",
+      "section": "formalisation, OI-038",
+      "kind": "significant-candidate",
+      "title": "Candidate: Lean formalisations of plasma physics are appearing (gyrokinetics-lean created today; stellarator-mhd-cap with Lean deductions; PlasmaLean active), but none touches the Q path",
+      "summary_plain": "Formal proofs written in the Lean proof checker are starting to cover plasma-physics derivations. A new repository created today checks gyrokinetic derivations, including a rotating-tokamak reduction. Two stellarator projects use Lean for parts of their proofs. This matters for our long-term goal of machine-checked claims, but none of them proves anything about fusion gain, exhaust or plant gain, and a Lean proof only shows that a result follows from its stated assumptions, not that the assumptions are physically true.",
+      "detail": "vincentDvid/gyrokinetics-lean: created 2026-12-16 00:16 CT, Lean 4.19.0; README says it checks five derivations and three consistency tests of a draft 'Gyrokinetics in an inhomogeneous solar wind', including the gyrokinetic equation, free-energy balance, rotating tokamak, FLR-MHD and RMHD limits; ASSUMPTIONS.md says the physical ordering, closures and manuscript translation remain for scientific review; audit allows only propext, Quot.sound, Classical.choice. Not built by this pass. patrickiben/stellarator-mhd-cap (pushed 2026-12-15): three explicit 3D sharp-boundary MHD equilibria with rigorous error bounds; Lean proves contraction implications under explicit hypotheses and does not formalise the whole continuum argument; leaves stability and reactor performance open. siddhartha-gadgil/PlasmaLean (pushed 2026-12-15 23:03 CT): stellarator contract C1-C5; its own README says C2 remains open. Also Lean-verified pruning in arXiv 2612.06857 (qLDPC code distance, not plasma). mathlib4 v4.37.0 released 2026-12-15 13:37 CT (new since yesterday's v4.37.0-rc2). Register OI-038 says no formal artifact touches the Q path; still true on this reading.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "At least one public Lean development formalises a statement on the Q=1000 path (power balance, self-heating fraction f = Q/(Q+5), the Q_eng <= eta/f_pump ceiling, or the network-Q bound) with its assumptions stated.",
+        "null": "Public Lean plasma formalisations cover derivations and equilibria only, with no Q-path statement.",
+        "kill": "If a search of the repos and their theorem lists finds no Q-path statement, the candidate is recorded as formal-methods tooling only and OI-038 stays open.",
+        "result": "Not run in full: READMEs and file lists read only; no Q-path statement seen. Theorem lists not audited."
+      },
+      "sources": [
+        {
+          "title": "GitHub vincentDvid/gyrokinetics-lean",
+          "url": "https://github.com/vincentDvid/gyrokinetics-lean"
+        },
+        {
+          "title": "GitHub patrickiben/stellarator-mhd-cap",
+          "url": "https://github.com/patrickiben/stellarator-mhd-cap"
+        },
+        {
+          "title": "GitHub siddhartha-gadgil/PlasmaLean",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        },
+        {
+          "title": "arXiv 2612.06857 Agent Is All You Need: code distance certification (Lean 4 verified pruning)",
+          "url": "https://arxiv.org/abs/2612.06857"
+        },
+        {
+          "title": "mathlib4 releases",
+          "url": "https://github.com/leanprover-community/mathlib4/releases"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "gh search repos tokamak --sort updated; mathlib4 release list via gh; minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261216-05",
+      "date": "2026-12-16",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Coverage note: arXiv API answered today (HTTP 200), OAI-PMH and listing pages worked; OSTI failed at TLS handshake; IAEA publication search returned 403; PR #54 overwrites the morning run log if merged",
+      "summary_plain": "My own searches mostly worked today: arXiv answered, and I checked its daily listings as a cross-check. The US government papers database (OSTI) could not be reached because the secure connection failed, and the IAEA publications search refused access, so journal coverage came only from a web search. Also, the second Observatory run of the day, still unmerged, would replace today's morning run log file with its own if merged.",
+      "detail": "arXiv export API: HTTP 200 (probe query). OAI-PMH ListRecords from 2026-12-15: physics 753 records, quant-ph 613, 1,282 unique; math set has a resumption token (not fully paged; math.LO covered via listing page, 32 ids). arXiv listing pages physics.plasm-ph/new (18 ids) and math.LO/new all HTTP 200; every plasm-ph listing id was in the OAI harvest. 45 plasm-ph records in the window; 34 not in the catalog or in PR #54; fusion-relevant ones read at abstract level: 2212.01143 (QI stellarator fast-ion confinement, replacement), 2510.19690, 2512.07675 (collisional passing-alpha transport near rational surfaces), 2601.15391 (asymptotic ETG/ITG transport scaling), 2612.20126 (already D-20261215-02), 2612.23607, 2612.23638 (B-N-O films cut plasma-driven H permeation 13-75x on Ni), 2612.24381, 2612.24656; plus 2612.24335 (physics.flu-dyn: differentiable JAX neutral-transport solver for fusion divertors, adjoint optimisation of pumping-duct position), not in catalog. OSTI API and search: curl status 000, TLS unexpected eof. IAEA fusion portal HTTP 200 but SharePoint page with no parsable listing; iaea.org topics and publications search 403. GitHub via gh worked. Unauthenticated GitHub API not retried. Not done: full-text reads; Lean Zulip.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv OAI-PMH",
+          "url": "https://oaipmh.arxiv.org/oai?verb=Identify"
+        },
+        {
+          "title": "arXiv physics.plasm-ph new listings",
+          "url": "https://arxiv.org/list/physics.plasm-ph/new"
+        },
+        {
+          "title": "arXiv 2612.24335 Differentiable kinetic solvers in JAX for neutral transport in fusion divertors",
+          "url": "https://arxiv.org/abs/2612.24335"
+        },
+        {
+          "title": "Observatory PR #54 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/54"
         }
       ],
       "openIssues": [
