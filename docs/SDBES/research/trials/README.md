@@ -15,3 +15,23 @@ Read [AMPLIFIER_TRIAL_HANDOFF.md](AMPLIFIER_TRIAL_HANDOFF.md) before incorporati
 ## Learning between cycles
 
 Start with the most recent accessible run and its unresolved decisions; do not rescan unchanged sources just to increase counts. Deduplicate by exact source revision and scoped mathematical mechanism, not text similarity alone. Record what changed, what failed, why a source or method was chosen and what action would change if the next test succeeds. Use matched-budget evaluation and retain negative findings; optimize verified decision-relevant yield, not raw solve count. If previous results are inaccessible, explicitly label learning continuity unavailable rather than claim improvement. See [DAILY_SHADOW_PROTOCOL.md](DAILY_SHADOW_PROTOCOL.md).
+
+## Historical recovery and replay — 2026-12-17
+
+The active project branch is `sdbes/v9-foundations-observatory-roadmap`, not `main`. Trial 001 remains the immutable baseline. Historical replays are not new daily discovery cycles.
+
+| Original trial | Status | Evidence |
+| --- | --- | --- |
+| DBE-SHADOW-002 | Original missing; new reconstruction only | [A](historical-replay-2026-12-17/002A.json), [B](historical-replay-2026-12-17/002B.json) |
+| DBE-SHADOW-003 | Original missing; new reconstruction only | [A](historical-replay-2026-12-17/003A.json), [B](historical-replay-2026-12-17/003B.json) |
+| DBE-SHADOW-004 | Original ZIP and fresh replay verified; Projected enumeration and incremental lineage | [Report](DBE-SHADOW-004/README.md), [manifest](DBE-SHADOW-004/manifest.json), [original ZIP](DBE-SHADOW-004/original.zip), [fresh replay ZIP](DBE-SHADOW-004/REPLAY-20261217.zip), [receipt](DBE-SHADOW-004/REPLAY-20261217.json) |
+| DBE-SHADOW-005 | Original ZIP and fresh replay verified; Decision-certified approximation | [Report](DBE-SHADOW-005/README.md), [manifest](DBE-SHADOW-005/manifest.json), [original ZIP](DBE-SHADOW-005/original.zip), [fresh replay ZIP](DBE-SHADOW-005/REPLAY-20261217.zip), [receipt](DBE-SHADOW-005/REPLAY-20261217.json) |
+| DBE-SHADOW-006 | Original ZIP and fresh replay verified; Fused residual and output-specific adjoint bounds | [Report](DBE-SHADOW-006/README.md), [manifest](DBE-SHADOW-006/manifest.json), [original ZIP](DBE-SHADOW-006/original.zip), [fresh replay ZIP](DBE-SHADOW-006/REPLAY-20261217.zip), [receipt](DBE-SHADOW-006/REPLAY-20261217.json) |
+| DBE-SHADOW-007 | Original ZIP and fresh replay verified; Reusable adjoints and trusted-context receipts | [Report](DBE-SHADOW-007/README.md), [manifest](DBE-SHADOW-007/manifest.json), [original ZIP](DBE-SHADOW-007/original.zip), [fresh replay ZIP](DBE-SHADOW-007/REPLAY-20261217.zip), [receipt](DBE-SHADOW-007/REPLAY-20261217.json) |
+| DBE-SHADOW-008 | Original ZIP and fresh replay verified; Low-rank revisions and first seven-cycle review | [Report](DBE-SHADOW-008/README.md), [manifest](DBE-SHADOW-008/manifest.json), [original ZIP](DBE-SHADOW-008/original.zip), [fresh replay ZIP](DBE-SHADOW-008/REPLAY-20261217.zip), [receipt](DBE-SHADOW-008/REPLAY-20261217.json) |
+| DBE-SHADOW-009 | Original ZIP and fresh replay verified; Scoped structural compilation | [Report](DBE-SHADOW-009/README.md), [manifest](DBE-SHADOW-009/manifest.json), [original ZIP](DBE-SHADOW-009/original.zip), [fresh replay ZIP](DBE-SHADOW-009/REPLAY-20261217.zip), [receipt](DBE-SHADOW-009/REPLAY-20261217.json) |
+| DBE-SHADOW-010 | Original ZIP and fresh replay verified; Frontier-aware exact decision diagrams | [Report](DBE-SHADOW-010/README.md), [manifest](DBE-SHADOW-010/manifest.json), [original ZIP](DBE-SHADOW-010/original.zip), [fresh replay ZIP](DBE-SHADOW-010/REPLAY-20261217.zip), [receipt](DBE-SHADOW-010/REPLAY-20261217.json) |
+
+The original ZIPs preserve all original files byte-for-byte. Unpack each into a separate working directory to reproduce; the browsable subset alone is not a complete runnable package. Fresh outputs are separate from original evidence. The reconstructed 002/003 fixtures are not recovered originals.
+
+[Batch receipt](HISTORICAL_REPLAY_2026-12-17.json) · [Raw execution log](historical-replay-2026-12-17/batch_receipts.json) · [Reconstruction script](historical-replay-2026-12-17/reconstruct.py) · [Mechanism registry](MECHANISM_REGISTRY.json) · [Research evolution](RESEARCH_EVOLUTION.md) · [Unresolved decisions](UNRESOLVED_DECISIONS.json) · [Cross-domain transfer leads](CROSS_DOMAIN_TRANSFERS.json) · [Research metrics](RESEARCH_METRICS.json) · [First seven-cycle review](reviews/REVIEW-001/README.md).

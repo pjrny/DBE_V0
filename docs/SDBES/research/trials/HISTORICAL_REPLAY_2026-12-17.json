@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
   "integration_base": "a6fce3b200fd57afb318f15bc50c806d3410a230",
-  "scope": "Standalone development replay; no formal proof or production integration. Receipt summary transcribed from local execution; original archives and full receipts not yet transferred to GitHub.",
+  "scope": "Standalone development replay; no formal proof or production integration. All seven recovered original ZIPs and fresh replay ZIPs are published and remotely byte-identity verified. Unpack original.zip for full original artifact tree; separate README, manifest and main script are also browsable. Fresh outputs are separate.",
   "environment": {
     "python": "3.13.5",
     "numpy": "2.3.5",
@@ -17,7 +17,7 @@
   "cpu_limit_per_candidate_s": 60,
   "caveats": [
     "Initial wrapper imposed decreasing hard CPU limit conflicting with original scripts that set their own hard limit; rerun used per-process hard cap and aggregate candidate monitoring. Failed initial attempts excluded from successful batch CPU; no timing speedup inference.",
-    "Archive hashes and per-file manifest hashes verified locally, not yet remote. Independent implementation checks are not independent human review.",
+    "All 106 local manifest-listed artifact hashes verified; all 14 remote ZIP Git blob identities matched their local exact bytes. Independent implementation checks are not independent human review.",
     "Trial 008 review cannot be regenerated without missing 002/003 archives. Exploratory leads remain untested."
   ],
   "trials": [
@@ -37,7 +37,13 @@
         "add42a6c31d2a168525f9530c37c7d3fa09ea7eb781f2c018c0fa5b485cda74d"
       ],
       "check": "A/B match; OPB audit passed",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-004/original.zip",
+      "original_git_blob_sha": "2a92b0eee38785e24bed7e0ed0533f6d84e4d338",
+      "fresh_replay_path": "DBE-SHADOW-004/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "e6cc26b60d03c7f58d850138fcee5c93b09439b0",
+      "fresh_receipt_path": "DBE-SHADOW-004/REPLAY-20261217.json",
+      "publication_commit": "3e247ea1fd3c13e5aff8c37950a66bfc58f0c8f8"
     },
     {
       "trial_id": "DBE-SHADOW-005",
@@ -53,7 +59,13 @@
         "a81a8f2047c0ca3dff76c73120fc1519512d7a75e5f06daabf6445cc2558831d"
       ],
       "check": "A matches; original archive checker passed",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-005/original.zip",
+      "original_git_blob_sha": "94c703fa1f1a5235089575503b3c3fa7780335d3",
+      "fresh_replay_path": "DBE-SHADOW-005/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "5a3c0eeffba6a38d4d39a17103382894803f790d",
+      "fresh_receipt_path": "DBE-SHADOW-005/REPLAY-20261217.json",
+      "publication_commit": "1d2e966ac7fc02ab4c7f81b73d70ec1c52c074b9"
     },
     {
       "trial_id": "DBE-SHADOW-006",
@@ -71,7 +83,13 @@
         "bb54e9de8e7c8348bad043e23d56209ec65a6ca774e8a8d9b1063d2658f0ff83"
       ],
       "check": "A/B and verify.py passed",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-006/original.zip",
+      "original_git_blob_sha": "8814421f44a5b994af2861a1de052b3253da9dbf",
+      "fresh_replay_path": "DBE-SHADOW-006/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "faa5b4b90e75af146fe308bdbc66a06ab5dcc7a9",
+      "fresh_receipt_path": "DBE-SHADOW-006/REPLAY-20261217.json",
+      "publication_commit": "dd60182b089d96a95007458268491b62d53a2605"
     },
     {
       "trial_id": "DBE-SHADOW-007",
@@ -90,7 +108,13 @@
         "33845313e19876206bdc1c348ac02e8eb1edea94e4449ebc712c18c9909bef6c"
       ],
       "check": "A/B/precision36 A and verify.py passed",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-007/original.zip",
+      "original_git_blob_sha": "09c6c50f6a01ac245b4ce66a155636704c25e6e0",
+      "fresh_replay_path": "DBE-SHADOW-007/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "5446f3f5d58ffcdb18c5a34151d9ebe151dc6112",
+      "fresh_receipt_path": "DBE-SHADOW-007/REPLAY-20261217.json",
+      "publication_commit": "41cd625e369f5066f3271168c2e9e228db151089"
     },
     {
       "trial_id": "DBE-SHADOW-008",
@@ -106,7 +130,13 @@
         "9cdccc5f17895675bd35c7eca1c7671a40a02bbfe5980658fcdcc540cf6b7dea"
       ],
       "check": "A matches; review.py not rerun because 002/003 archives missing",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-008/original.zip",
+      "original_git_blob_sha": "f90603853bf220108df061fc286ea1aea1f17545",
+      "fresh_replay_path": "DBE-SHADOW-008/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "04891627628a3037f13bd8be17139da6414b82ab",
+      "fresh_receipt_path": "DBE-SHADOW-008/REPLAY-20261217.json",
+      "publication_commit": "4ca8f4518844f721ab8858c6d19350750116ccf7"
     },
     {
       "trial_id": "DBE-SHADOW-009",
@@ -122,7 +152,13 @@
         "8e1ceafc0ba8e320fdf735a8a9202320c3d4cb1d1b5871313159b5c6f3b536aa"
       ],
       "check": "A and verify.py passed; regenerated frozen input byte-matched",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-009/original.zip",
+      "original_git_blob_sha": "7e39fded8344f82c745b72263edd82fa327f1328",
+      "fresh_replay_path": "DBE-SHADOW-009/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "8e110eb156739cc84daa1ff64625f410ef600d7e",
+      "fresh_receipt_path": "DBE-SHADOW-009/REPLAY-20261217.json",
+      "publication_commit": "7e6bcace25817833087c424112f731f1a4a36684"
     },
     {
       "trial_id": "DBE-SHADOW-010",
@@ -138,7 +174,13 @@
         "dff7dce0ff3d8039d83cad51c26bcb1d1b0a5f2ef213776183cbd070e25a8ba9"
       ],
       "check": "A, verify.py and continuity_check.py passed; regenerated frozen input byte-matched",
-      "original_artifacts_remote": "pending"
+      "original_artifacts_remote": "verified_exact_original_zip",
+      "original_path": "DBE-SHADOW-010/original.zip",
+      "original_git_blob_sha": "ee1c7903a49f66e221e67cbcf7c81d2673b63179",
+      "fresh_replay_path": "DBE-SHADOW-010/REPLAY-20261217.zip",
+      "fresh_replay_git_blob_sha": "91cc675bc53ba6e3947f47d45f65396028d12625",
+      "fresh_receipt_path": "DBE-SHADOW-010/REPLAY-20261217.json",
+      "publication_commit": "7e6bcace25817833087c424112f731f1a4a36684"
     }
   ],
   "missing": [
@@ -169,6 +211,9 @@
     "filename": "DBE-historical-replay-2026-12-17.zip",
     "sha256": "dcfe997431beb7e5344bf02e5041f3682b3a3d3498344fd83bd4f463511ce907",
     "bytes": 540747,
-    "status": "local bundle created; GitHub connector does not accept container files; direct git DNS failed"
-  }
+    "status": "Optional consolidated local copy; its full original and fresh replay components are now published separately on GitHub"
+  },
+  "raw_batch_receipt": "historical-replay-2026-12-17/batch_receipts.json",
+  "reconstruction_code": "historical-replay-2026-12-17/reconstruct.py",
+  "reconstruction_commit": "fc36ca76909e3de2385ca28fbf3b79e092303618"
 }

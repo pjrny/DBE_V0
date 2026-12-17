@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
-  "status": "research_only_local_replay_backfill_remote_raw_pending",
-  "note": "Seven original trial archives recovered locally and all 106 listed artifact hashes checked; 11 fresh candidate comparisons matched. Two original archives missing; reconstructed fixtures separately identified. Registry status distinguishes checked local evidence from remote raw artifact availability and unexecuted proposals. No scientific promotion or production validation.",
+  "status": "research_only_replay_backfill_archives_published",
+  "note": "Seven recovered exact original ZIPs and seven fresh replay ZIPs remotely verified; 106 original manifest-listed hashes checked locally and 11 fresh candidate comparisons matched. Two original archives remain missing, reconstructed experiments separate. Unexecuted proposals not promoted.",
   "entries": [
     {
       "id": "scoped-pruning",
@@ -21,7 +21,13 @@
       "creativity": null,
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [],
+      "replay_paths": [],
+      "reconstructed_evidence": [
+        "historical-replay-2026-12-17/002A.json",
+        "historical-replay-2026-12-17/002B.json"
+      ]
     },
     {
       "id": "complementarity",
@@ -39,7 +45,13 @@
       "creativity": null,
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [],
+      "replay_paths": [],
+      "reconstructed_evidence": [
+        "historical-replay-2026-12-17/003A.json",
+        "historical-replay-2026-12-17/003B.json"
+      ]
     },
     {
       "id": "projected-enumeration",
@@ -48,7 +60,7 @@
       ],
       "mechanism": "Projected optimal portfolio enumeration",
       "limitation": "Preserve witnesses required by consumers",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "elementary derivation; exact integer checks; no proof assistant",
       "E": "original synthetic fixtures reproduced and OPB audit passed",
       "A": "not integrated",
@@ -57,7 +69,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-004/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-004/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "incremental-reconstruction",
@@ -66,7 +84,7 @@
       ],
       "mechanism": "Dependency-directed reconstruction",
       "limitation": "Propagate evidence lineage even if conclusions unchanged",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "induction on valid topological order; not machine checked",
       "E": "original synthetic fixtures reproduced",
       "A": "not integrated",
@@ -75,7 +93,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-004/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-004/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "residual-bounds",
@@ -84,7 +108,7 @@
       ],
       "mechanism": "Contractive residual error bounds",
       "limitation": "Verification overhead can exceed savings",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "informal derivation",
       "E": "original synthetic fixtures reproduced; checking overhead negative result",
       "A": "not tested",
@@ -93,7 +117,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-005/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-005/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "fused-verification",
@@ -102,7 +132,7 @@
       ],
       "mechanism": "Reuse successive iterate difference as residual",
       "limitation": "Requires contraction and rounding bounds",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "elementary algebraic derivation, not formally checked",
       "E": "original standalone tests reproduced",
       "A": "pending",
@@ -111,7 +141,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-006/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-006/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "adjoint-reuse",
@@ -121,7 +157,7 @@
       ],
       "mechanism": "Adjoint output estimation and reuse",
       "limitation": "Fixed model and consumer; compare equal decision coverage",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "algebraic derivation; duality inspiration",
       "E": "original standalone tests reproduced, including precision sensitivity",
       "A": "pending",
@@ -130,7 +166,15 @@
       "creativity": "moderate-high transfer",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-006/original.zip",
+        "DBE-SHADOW-007/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-006/REPLAY-20261217.json",
+        "DBE-SHADOW-007/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "witness-revalidation",
@@ -139,7 +183,7 @@
       ],
       "mechanism": "Context-bound certificate revalidation",
       "limitation": "Arithmetic validity is not authorization",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "scoped arithmetic certificate, not provenance proof",
       "E": "original standalone adversarial tests reproduced",
       "A": "not integrated",
@@ -148,7 +192,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-007/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-007/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "low-rank-update",
@@ -157,7 +207,7 @@
       ],
       "mechanism": "Sherman–Morrison–Woodbury reuse",
       "limitation": "Cancellation and conditioning require fresh checks",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "informal algebraic proof",
       "E": "original synthetic development tests reproduced",
       "A": "not validated",
@@ -166,7 +216,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-008/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-008/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "spectral-sparsification",
@@ -175,7 +231,7 @@
       ],
       "mechanism": "Spectral graph approximation",
       "limitation": "Nonlinear gate transfer untested",
-      "evidence_status": "original_manifest_reviewed_unexecuted_exploratory_lead_remote_raw_pending",
+      "evidence_status": "original_manifest_remote_verified_unexecuted_exploratory_lead",
       "F": "source-reported",
       "E": "unexecuted",
       "A": "unvalidated",
@@ -184,7 +240,13 @@
       "creativity": "moderate-high",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-008/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-008/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "structural-compilation",
@@ -193,7 +255,7 @@
       ],
       "mechanism": "Compile dependency structure for repeated objectives",
       "limitation": "Invalidate structural changes; exponential enumeration",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "informal finite derivation",
       "E": "24 synthetic queries reproduced",
       "A": "not validated",
@@ -202,7 +264,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-009/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-009/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "algebraic-model-counting",
@@ -211,7 +279,7 @@
       ],
       "mechanism": "Semiring evaluation of compiled representations",
       "limitation": "Compactness and semantics not guaranteed",
-      "evidence_status": "original_manifest_reviewed_unexecuted_exploratory_lead_remote_raw_pending",
+      "evidence_status": "original_manifest_remote_verified_unexecuted_exploratory_lead",
       "F": "source-reported",
       "E": "pending",
       "A": "pending",
@@ -220,7 +288,13 @@
       "creativity": "moderate-high",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-009/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-009/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "frontier-ordering",
@@ -229,7 +303,7 @@
       ],
       "mechanism": "Decision diagram variable ordering",
       "limitation": "Width depends on graph and order",
-      "evidence_status": "local_original_artifact_hashes_and_semantic_replay_verified_remote_raw_pending",
+      "evidence_status": "original_archive_remote_byte_verified_and_local_semantic_replay_matched",
       "F": "informal derivation",
       "E": "12 standalone synthetic queries reproduced",
       "A": "not validated",
@@ -238,7 +312,13 @@
       "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-010/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-010/REPLAY-20261217.json"
+      ]
     },
     {
       "id": "bounded-diagrams",
@@ -247,7 +327,7 @@
       ],
       "mechanism": "Restricted and relaxed decision diagrams",
       "limitation": "Preserve set inclusion and distinguish bounds from witnesses",
-      "evidence_status": "original_manifest_reviewed_unexecuted_exploratory_lead_remote_raw_pending",
+      "evidence_status": "original_manifest_remote_verified_unexecuted_exploratory_lead",
       "F": "source-reported and informal inclusion reasoning",
       "E": "unexecuted",
       "A": "pending",
@@ -256,7 +336,13 @@
       "creativity": "moderate-high",
       "legacy_bindings": [],
       "scientific_promotion": false,
-      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+      "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+      "archive_paths": [
+        "DBE-SHADOW-010/original.zip"
+      ],
+      "replay_paths": [
+        "DBE-SHADOW-010/REPLAY-20261217.json"
+      ]
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "status": "research_hypotheses_only",
+  "transfers": [
+    {
+      "mechanism": "incremental-reconstruction",
+      "source": "004",
+      "target": "Dependency/evidence lineage in research workflows",
+      "condition": "pure DAG with consumer-complete lineage and revision checks",
+      "status": "development_only"
+    },
+    {
+      "mechanism": "residual-bounds",
+      "source": "005–007",
+      "target": "Linear network diffusion and scenario decisions",
+      "condition": "declared contraction or diagonal dominance and exact residual",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "low-rank-update",
+      "source": "008",
+      "target": "Grounded electrical networks and steady-state heat models",
+      "condition": "nonsingular correction, declared DD class, fresh residual and native fallback",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "spectral-sparsification",
+      "source": "008",
+      "target": "Graph-linear quadratic-form consumers",
+      "condition": "spectral containment on non-null subspace and full-model consumer recheck",
+      "status": "unexecuted"
+    },
+    {
+      "mechanism": "structural-compilation",
+      "source": "009–010",
+      "target": "Finite research portfolio, resource scheduling and engineering selection",
+      "condition": "explicit Boolean structure, integer objective, budget and tied optimum contract",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "010",
+      "target": "Budget-bounded search and resource selection",
+      "condition": "restricted subset and relaxed superset with identical objective",
+      "status": "unexecuted"
+    }
+  ],
+  "scientific_promotion": false
+}
