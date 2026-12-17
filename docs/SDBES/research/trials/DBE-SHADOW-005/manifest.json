@@ -1,0 +1,363 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-005",
+  "date": "2026-12-11",
+  "parent_trial_id": "DBE-SHADOW-004",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "original_trial_input_pin": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "head_check": {
+    "PR32": "open draft, unchanged",
+    "PR34": "open draft, unchanged",
+    "CI": "no pull_request workflow runs returned for either exact head; no readiness inference"
+  },
+  "continuity": {
+    "prior_archives": [
+      {
+        "trial_id": "DBE-SHADOW-002",
+        "zip_sha256": "fcdda980db5899456e82f8e5cd5ce05a07d75a95123b9093847d6aeae442342e",
+        "checked": 4,
+        "mismatches": []
+      },
+      {
+        "trial_id": "DBE-SHADOW-003",
+        "zip_sha256": "7abedccb66f15e3c75b6a8c0f6f2595df20ca5014b78542bb5a217db9eaf5b95",
+        "checked": 6,
+        "mismatches": []
+      },
+      {
+        "trial_id": "DBE-SHADOW-004",
+        "zip_sha256": "feb523392c100744e9a3412f5e51a7aa49cba40c4bfa0c1b467aeb6723ce346f",
+        "checked": 27,
+        "mismatches": []
+      }
+    ],
+    "prior_recorded_completed_daily_cycles": 3,
+    "current_delivered_cycle": 4,
+    "prior_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "review_due_after": 7
+  },
+  "internal_documents": [
+    {
+      "path": "docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "a929aed2b6937c127743745542c32334d8369fd2",
+      "reason": "protocol",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md"
+    },
+    {
+      "path": "docs/SDBES/research/trials/README.md",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+      "reason": "register",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/README.md"
+    },
+    {
+      "path": "docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "914579a6199179f691c652a5390814bfcaf9fc33",
+      "reason": "review boundaries",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "076e82aad023cde683857f24988f23389061ebfb",
+      "reason": "coverage/parents",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "2250798381a612617d69d6a058eb74b08c40a721",
+      "reason": "original pruning/equivalence excerpt; not rerun",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "reason": "original metrics",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json"
+    },
+    {
+      "path": "docs/SDBES/research/catalog.json",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "reason": "method/phase definitions",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/catalog.json"
+    },
+    {
+      "path": "docs/SDBES/ROADMAP.md",
+      "commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "reason": "canonical R1-R5",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/ROADMAP.md"
+    },
+    {
+      "path": "docs/SDBES/FOUNDATION_INTAKE_HANDOFF.md",
+      "commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+      "blob_sha": "af84fb409218862781f81c18491e87d2565cc8f1",
+      "reason": "foundation boundary",
+      "url": "https://github.com/pjrny/DBE_V0/blob/24b4ff20bda19360053bae9d22ca508d297c0f70/docs/SDBES/FOUNDATION_INTAKE_HANDOFF.md"
+    },
+    {
+      "path": "docs/SDBES/data/v9_operational_demo/reconstruction_receipt.json",
+      "commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+      "blob_sha": "58bb54f84a0914f66d882e22ea05a7d8d104515f",
+      "reason": "actual historical aggregate route receipt; no new reconstruction",
+      "url": "https://github.com/pjrny/DBE_V0/blob/24b4ff20bda19360053bae9d22ca508d297c0f70/docs/SDBES/data/v9_operational_demo/reconstruction_receipt.json"
+    }
+  ],
+  "retrieval_failures": [
+    "research/catalog.json 404; resolved docs/SDBES/research/catalog.json",
+    "version-specific arXiv URLs inaccessible; unversioned abstract pages retrieved, versions identified when displayed",
+    "native executables veripb, cake_pb, roundingsat absent from PATH; no install or test",
+    "no raw web source bytes/hashes; no exact revision resolved for 2610.06959"
+  ],
+  "source_queries": [
+    "site:arxiv.org personalized pagerank local push residual error bound Andersen Chung Lang",
+    "site:arxiv.org certified reduced basis residual coercivity a posteriori error bound reduced basis",
+    "https://wiki.lefttosolve.com/library"
+  ],
+  "primary_external_artifacts_selected": 3,
+  "source_log": [
+    {
+      "url": "https://arxiv.org/abs/1205.6051",
+      "revision": "v1 (2012-05-28)",
+      "coverage": "abstract; search excerpt on reduced basis",
+      "reason": "residual certification and numerical roundoff caveat",
+      "exposure": "new",
+      "sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.00322",
+      "revision": "v2 (2015-12-11)",
+      "coverage": "abstract and search snippets on push residual",
+      "reason": "protected local scheduling lead",
+      "exposure": "new",
+      "sha256": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.06959",
+      "revision": "unresolved; dated 2026-10-03",
+      "coverage": "abstract and introduction",
+      "reason": "check stronger local push alternatives; source reported",
+      "exposure": "new",
+      "sha256": null
+    },
+    {
+      "url": "https://wiki.lefttosolve.com/library",
+      "revision": null,
+      "coverage": "navigation/index only",
+      "reason": "check reusable Lean catalogue; no declarations retrieved",
+      "exposure": "revisit index only, no new mathematical evidence",
+      "sha256": null
+    }
+  ],
+  "coverage": {
+    "internal": "M004/M006 priority; M001/M010 consumer safety; proof logging M002/M005 deferred; M003 receipt context; others deferred",
+    "five_external_probes": {
+      "DBE-P001": "prior covered; deferred",
+      "DBE-P002": "prior covered; deferred",
+      "DBE-P003": "prior covered; deferred",
+      "DBE-P004": "prior covered; deferred",
+      "DBE-P005": "prior coarse-graining lead; informs M004, no reread"
+    },
+    "held_out_cases": 0
+  },
+  "scope": {
+    "max_primary_artifacts": 6,
+    "executed_investigations": 1,
+    "deferred_investigations": 1,
+    "protected_leads": 1,
+    "legacy_claim_bindings": [],
+    "scientific_promotions": 0,
+    "production_changes": false
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "family_ids": [
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M001",
+        "DBE-M010"
+      ],
+      "phase_ids": [
+        "V4 R2",
+        "V9.2",
+        "V9.3",
+        "V9.6"
+      ],
+      "method_ids": [
+        "AIRBD",
+        "TRANSFER",
+        "EQUIV",
+        "BENCHMARK"
+      ],
+      "mechanism": "contraction residual bound and strict linear consumer intervals",
+      "assumptions": "rational fixed M,b, norm infinity q<1, linear consumer and threshold",
+      "transfer": "network diffusion and signed industrial input-output feedback analogues; no applied validation",
+      "baseline": "32 iterations final check; SciPy sparse direct solve with same exact residual certificate",
+      "checker": "SymPy rational inverse oracle plus scope/receipt recomputation; same author",
+      "falsifier": "any false strict decision, stale scope acceptance, or unsupported contract; efficiency requires equal verified outputs and costs",
+      "decision": "do not default to every-step checks; native solver first in small cases; batch cadence test later",
+      "stop_reopen": "stop now; reopen with predeclared sparse held-out cases or changed consumer/model/tolerance",
+      "F": "informal derivation",
+      "E": "executed development",
+      "A": "not tested",
+      "clarity": "high",
+      "confidence": "high within fixture scope",
+      "creativity": "moderate",
+      "results": {
+        "adaptive": {
+          "steps": 158,
+          "checks": 167,
+          "matvecs": 325,
+          "cpu": 0.05199695500000012,
+          "decisive": 21
+        },
+        "fixed": {
+          "steps": 288,
+          "checks": 9,
+          "matvecs": 297,
+          "cpu": 0.01599720899999979,
+          "decisive": 21
+        },
+        "native": {
+          "decisive": 24,
+          "solve_cpu": 0.0,
+          "check_cpu": 0.004005386
+        },
+        "queries": 27,
+        "cases": 9,
+        "assumption_rejections": 1,
+        "invalid_receipts_rejected": 27,
+        "ties": 3,
+        "false_decisions": 0
+      }
+    },
+    {
+      "id": "B",
+      "family_ids": [
+        "DBE-M002",
+        "DBE-M005",
+        "DBE-M010"
+      ],
+      "phase_ids": [
+        "V3",
+        "V9.2",
+        "V9.3",
+        "V9.6"
+      ],
+      "method_ids": [
+        "GATES",
+        "AIRBD",
+        "BENCHMARK"
+      ],
+      "mechanism": "native proof logging including projected optimal ties",
+      "status": "deferred; no executables",
+      "checker": "proposed pinned VeriPB/CakePB and exact oracle",
+      "falsifier": "missing ties or altered scope accepted; no checker run",
+      "transfer": "DBE finite portfolio receipts",
+      "decision": "no promotion; reconcile foundation existing 40 comparisons",
+      "stop_reopen": "reopen with pinned toolchain and source fixtures",
+      "F": "prior source-reported",
+      "E": "not executed today",
+      "A": "none",
+      "clarity": "high",
+      "confidence": "unassessed",
+      "creativity": "low-moderate"
+    },
+    {
+      "id": "C",
+      "family_ids": [
+        "DBE-M003",
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M009"
+      ],
+      "phase_ids": [
+        "V4 R2",
+        "V9.1",
+        "V9.2",
+        "V9.5"
+      ],
+      "method_ids": [
+        "AIRBD",
+        "TRANSFER",
+        "SUBSTRATE"
+      ],
+      "mechanism": "local residual queue with global decision certification",
+      "assumptions": "eligible linear operators; PageRank results only within source contract",
+      "transfer": "selective research operator reconstruction; not AND/OR gate semantics",
+      "baseline": "native sparse direct and local push",
+      "checker": "proposed exact rational oracle",
+      "falsifier": "signed edge, hidden dependency, consumer change, or no matched cost gain",
+      "decision": "protect exploration; no integration",
+      "stop_reopen": "reopen with frozen graph and error contract",
+      "F": "source-reported",
+      "E": "not executed",
+      "A": "none",
+      "clarity": "moderate",
+      "confidence": "low transfer",
+      "creativity": "moderate-high"
+    }
+  ],
+  "resources": {
+    "command": "OPENBLAS_NUM_THREADS=1 python shadow005.py A.json; OPENBLAS_NUM_THREADS=1 python shadow005.py A.replay.json",
+    "body_cpu_seconds": 0.18981941800000013,
+    "body_wall_seconds": 0.19387851899995212,
+    "max_cpu_budget_per_candidate_s": 60,
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "sympy": "1.14.0",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    },
+    "unmeasured": [
+      "imports/setup outside timer",
+      "retrieval",
+      "authoring",
+      "archive I/O",
+      "human review",
+      "durable persistence"
+    ],
+    "timing_caveat": "native small calls below CPU clock resolution; no speed ratio"
+  },
+  "proposed_archive": "docs/SDBES/research/trials/DBE-SHADOW-005/",
+  "next_decision": "Test certificate cadence against native sparse solve on held-out sparse workloads only after matched output contract; pinned proof logger when available; no production actions.",
+  "artifact_hashes": {
+    "A.json": {
+      "bytes": 67515,
+      "sha256": "688d6aad02b98096cb45c00e0a7f8221d619e2b0a65f2c0d024ed51d372ec962"
+    },
+    "A.replay.json": {
+      "bytes": 67482,
+      "sha256": "cd9b8d09c7dc208c05c38f68cb1932233baefc84c8e4f61171f307f0298de45f"
+    },
+    "README.md": {
+      "bytes": 7203,
+      "sha256": "a8be6ea2f2ddf7a2c4f66cd34d5d9041db9a9367a4864cd4d02ca66f3b8b99c1"
+    },
+    "build_manifest.py": {
+      "bytes": 8812,
+      "sha256": "58b77b069d30e09dab37f16fbf982b906c4510a5f08e55abcec5d0b04ac4c2db"
+    },
+    "shadow005.py": {
+      "bytes": 5764,
+      "sha256": "27c8752d17a00db2afc92e46b26fbed5e860236fbedf7e0686c8c2b09eb3dfe1"
+    },
+    "verify.py": {
+      "bytes": 618,
+      "sha256": "89811ee5f6ffe107d9853be0db5156f4181efc6eb73a57c966b456895b6c7285"
+    }
+  }
+}
