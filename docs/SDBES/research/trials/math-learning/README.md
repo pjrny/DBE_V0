@@ -1,0 +1,48 @@
+# Mathematical Learning Through Experiment (MLE) — exploratory idea catalogue
+
+**Status:** PROPOSED / NOT_ASSESSED. Seeded 2026-12-17 from the user's DBE mathematical-representation thought experiment. **Not a trial receipt or scientific result.**
+
+**Scope:** Secondary bounded component of the existing *DBE Daily Amplifier Discovery* task (8:00 a.m. America/Chicago), not a new schedule or pillar. Canonical established math stays in the Mathematical Discovery Substrate and cumulative mechanism registry; this file tracks experimental questions and links proven findings rather than rewriting them. The existing main amplifier trial limits still govern: maximum two decision-relevant investigations plus one protected outlier, six primary source artifacts and 60 CPU seconds per candidate. Use no more than one MLE microtest within that budget. No automatic scientific promotion, production intake or changes to other observatories.
+
+## Questions
+
+Can multidimensional representations and transformations preserve scientific distinctions, proofs, relationships, and higher derivatives while making a specified discovery decision cheaper or more reliable? What is the exact division domain? When is a contraction a loss of information, and when is it sufficient for a declared observable? Can existing mathematical foundations, catalysts and methods in the daily amplifier reports explain or bound an observed outcome?
+
+## Seed ideas
+
+| ID | Thought experiment | Native baseline | Core falsifier / constraint | Stage |
+| --- | --- | --- | --- | --- |
+| MLE-001 | Real-valued structured numbers vs complex, quaternion, octonion, dual and jet/truncated-polynomial algebras | Existing algebra implementations | Every claimed inverse must exist on its declared domain; distinguish zero divisors and loss of associativity | Proposed |
+| MLE-002 | Three qutrits (27 amplitudes), tensor network contractions and representations reducing to one object or one observable | Exact full tensor contraction and state evolution | One scalar does not generally allow lossless reconstruction; require explicit reconstruction or observable equality | Proposed |
+| MLE-003 | Three-way/eight-way interactions and structure tensors C_ij^k; discover composable relationships | Ordinary multilinear maps, tensor contraction, quaternion/octonion products | Three inputs are not a three-dimensional division algebra; validate declared operations | Proposed |
+| MLE-004 | Higher-order multivariate automatic differentiation via jets and structured numbers | Strong native AD, symbolic differentiation, finite-difference checks | Wrong derivatives, hidden conversion costs, unstable scaling | Proposed |
+| MLE-005 | Proof equivalence and categorical maps that preserve proof identities, assumptions, dependencies, alternatives and validity status | Explicit proof/dependency DAG; exact mappings | 'Passed/1' is status, not canonical identity; forbid loss of counterexamples, ties or scope | Proposed |
+| MLE-006 | Axiom-relaxation experiments after bounded failures: commutativity, associativity, universal division, positive norm | Standard algebra under identical task and assumptions | Explicitly respect Frobenius/Hurwitz restrictions; log RELAXED_AXIOM, rerun baseline, mark theorem contradictions falsified | Proposed |
+
+**Scope facts to preserve:** Arbitrarily long decimal representations do not add independent dimensions. Multicomponent objects can have arbitrary finite or infinite dimensions. Global nonzero division with all familiar real-arithmetic properties is not generally available. Frobenius and Hurwitz constrain only structures under their specific hypotheses. Existing math is not novel simply because it is used in a new context.
+
+## Trial protocol (append-only)
+
+1. Start from exact pinned observatory, daily amplifier, shadow-trial and mathematical substrate records that are actually accessible; capture source query, pin/hash, exposure and why selected. No invented data.
+2. Identify the decision-relevant question and an established mechanism or mathematical constraint to test. Use past failed trials and different held-out datasets where informative. Avoid duplicate unchanged attempts.
+3. Specify elements, operations, domains, units, identities, distributivity, associativity, commutativity, inverse, norms and assumptions. Classify each rule **PASS / FAIL / NOT_APPLICABLE / UNTESTED**; failed mandatory gates are not offset by high pass percentages.
+4. Specify exact full recovery R(C(x))=x, or preservation only of declared f(x)=g(C(x)); check proof identity and alternatives. Compare against native oracle, matched hardware/precision, deterministic seeds and total setup, transformation, computation, checking, persistence and review cost.
+5. Use independent checker and adverse fixtures. Mark **FAILED, INCONCLUSIVE, PROPOSED_ONLY, REPRODUCED, CANDIDATE** with explicit falsifier and stop/reopen logic. Relax an axiom only as a separate labeled experiment with the same benchmark and its original assumptions documented.
+6. Record run ID, idea ID, dataset, baseline, exact inputs and software versions, command, numerical output, resource costs, confidence/clarity/creativity separately, F/E/A, scope, negative outcomes, and shadow-trial receipt reference.
+
+## Blank attempt log (no trials executed)
+
+| Run ID | Date | Idea ID | Evidence pin | Dataset and benchmark | Rule matrix | Oracle / comparison | Outcome | Artifacts |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Promotion gate
+
+**Proposed** -> **tested (not automatically valid)** -> **reproducible evidence-backed method candidate** -> **independently checked foundation (review required)**.
+
+For a candidate, require a scoped mathematical claim, declared inverse/semantic guarantees, executable reproducibility and strongest applicable matched-budget native baseline. For canonical mathematical-substrate promotion, also require independent formal checking or suitably replicated numerical evidence, non-overlapping held-out evaluation, exact provenance, an explicit DBE capability/bottleneck transfer, and resolution of mandatory gates. A test pass or faster benchmark alone never proves a new theorem. Established mathematical mechanisms can be linked into the substrate under their existing names with correct citations, while this exploratory catalogue retains attempt history. Preserve every negative finding.
+
+## Daily report fragment
+
+MLE idea ID; source amplifier insight; relationship/method/axiom; previous attempts; exact input pin; baseline; declared mandatory and optional rules; preservation guarantee; measured costs (or unmeasured); checker and negative control; test result; novelty vs known work; relaxed axiom if any; next falsifier; promotion status. If no budget/data, state **NO MLE TEST / PROPOSED_ONLY** explicitly.
+
+**Storage:** Keep subsequent append-only results adjacent to this file under `docs/SDBES/research/trials/math-learning/` and link existing cumulative mechanism registry and mathematical substrate records without duplicating them. Only publish actual verified artifacts to the authorized active research branch using a non-force commit; do not create central scientific-status, intake, or production changes.
