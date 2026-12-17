@@ -68,7 +68,7 @@
       "semantic_replay": "matched",
       "fresh_replay_output_sha256_by_candidate": [
         "48a7ce22b53276f52fc523ddd43c977caa1170db8cbbaa89eb2ecb74105dd76c",
-        null
+        "bb54e9de8e7c8348bad043e23d56209ec65a6ca774e8a8d9b1063d2658f0ff83"
       ],
       "check": "A/B and verify.py passed",
       "original_artifacts_remote": "pending"
@@ -86,7 +86,8 @@
       "semantic_replay": "matched",
       "fresh_replay_output_sha256_by_candidate": [
         "fd8d0b29293037b558d23dc73dd2e64fea6153c3ae9b87a3672213f34360d8b0",
-        "63b2c8313681a2b64a4765210045d4fe706d1bd886caeb945731f1e371237e1c"
+        "63b2c8313681a2b64a4765210045d4fe706d1bd886caeb945731f1e371237e1c",
+        "33845313e19876206bdc1c348ac02e8eb1edea94e4449ebc712c18c9909bef6c"
       ],
       "check": "A/B/precision36 A and verify.py passed",
       "original_artifacts_remote": "pending"
@@ -148,7 +149,7 @@
       "reconstruction_id": "DBE-SHADOW-002-RECON-20261217",
       "results": {
         "A": "3/3 new knapsack fixtures matched capacity DP and enumeration; 12 strict prunes, tie preserved after revised objective",
-        "B": "32 degree-2 phase basis checks; same affine map can differ in relative phase; global phase contract distinguished"
+        "B": "32 degree-2 phase basis checks for fixed identity affine map; relative and global phase distinguished; not general circuit equivalence"
       },
       "status": "new fixtures not original replay"
     },
@@ -159,9 +160,15 @@
       "reconstruction_id": "DBE-SHADOW-003-RECON-20261217",
       "results": {
         "A": "joint optimum 10 vs single-task greedy 6; SciPy MILP agreed",
-        "B": "one valid receipt accepted; six invalid rejected over 8 assignments"
+        "B": "one valid receipt accepted; six invalid rejected over eight possible bit assignments; enumerator and optimum utility shared with producer; not independent proof logging"
       },
       "status": "new fixtures not original replay"
     }
-  ]
+  ],
+  "local_bundle": {
+    "filename": "DBE-historical-replay-2026-12-17.zip",
+    "sha256": "dcfe997431beb7e5344bf02e5041f3682b3a3d3498344fd83bd4f463511ce907",
+    "bytes": 540747,
+    "status": "local bundle created; GitHub connector does not accept container files; direct git DNS failed"
+  }
 }
