@@ -1,0 +1,167 @@
+{
+  "schema": "SDBES.HistoricalReplayReceipt.1",
+  "date": "2026-12-17",
+  "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "integration_base": "a6fce3b200fd57afb318f15bc50c806d3410a230",
+  "scope": "Standalone development replay; no formal proof or production integration. Receipt summary transcribed from local execution; original archives and full receipts not yet transferred to GitHub.",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "original_hashes_verified": 106,
+  "semantic_comparisons_matched": 11,
+  "successful_batch_cpu_s": 41.31,
+  "cpu_limit_per_candidate_s": 60,
+  "caveats": [
+    "Initial wrapper imposed decreasing hard CPU limit conflicting with original scripts that set their own hard limit; rerun used per-process hard cap and aggregate candidate monitoring. Failed initial attempts excluded from successful batch CPU; no timing speedup inference.",
+    "Archive hashes and per-file manifest hashes verified locally, not yet remote. Independent implementation checks are not independent human review.",
+    "Trial 008 review cannot be regenerated without missing 002/003 archives. Exploratory leads remain untested."
+  ],
+  "trials": [
+    {
+      "trial_id": "DBE-SHADOW-004",
+      "replay_id": "DBE-SHADOW-004-REPLAY-20261217",
+      "original_zip_sha256": "feb523392c100744e9a3412f5e51a7aa49cba40c4bfa0c1b467aeb6723ce346f",
+      "original_manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+      "original_artifact_hashes_verified": 27,
+      "successful_cpu_s": {
+        "A": 3.1,
+        "B": 1.14
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "6cedc6685d9743d3a2208a44067103c28af2ad46a0bc15571e559ca504e3b795",
+        "add42a6c31d2a168525f9530c37c7d3fa09ea7eb781f2c018c0fa5b485cda74d"
+      ],
+      "check": "A/B match; OPB audit passed",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-005",
+      "replay_id": "DBE-SHADOW-005-REPLAY-20261217",
+      "original_zip_sha256": "7e6ef011fed010208163568e73dc34a4ec097431fe9fefca185872c0e431bffa",
+      "original_manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+      "original_artifact_hashes_verified": 6,
+      "successful_cpu_s": {
+        "A": 2.05
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "a81a8f2047c0ca3dff76c73120fc1519512d7a75e5f06daabf6445cc2558831d"
+      ],
+      "check": "A matches; original archive checker passed",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-006",
+      "replay_id": "DBE-SHADOW-006-REPLAY-20261217",
+      "original_zip_sha256": "7d9a58232974dac0bde320255e102c6c00924c98f18dc57e1100e9908cedbc4d",
+      "original_manifest_sha256": "bdb7017774674d70c2c6c55a2b54926875b4a46c370a20954ced2ed3824e9602",
+      "original_artifact_hashes_verified": 16,
+      "successful_cpu_s": {
+        "A": 3.57,
+        "B": 2.07
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "48a7ce22b53276f52fc523ddd43c977caa1170db8cbbaa89eb2ecb74105dd76c",
+        null
+      ],
+      "check": "A/B and verify.py passed",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-007",
+      "replay_id": "DBE-SHADOW-007-REPLAY-20261217",
+      "original_zip_sha256": "3acb9d79c2ef7221f21a36455dd0377e99fd98d3067b18882cf082aafaf76fa6",
+      "original_manifest_sha256": "2dfe1b436123802448ed15b81de63392620d12a448c6ef00b6e44208e9128673",
+      "original_artifact_hashes_verified": 24,
+      "successful_cpu_s": {
+        "A": 7.58,
+        "B": 1.38
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "fd8d0b29293037b558d23dc73dd2e64fea6153c3ae9b87a3672213f34360d8b0",
+        "63b2c8313681a2b64a4765210045d4fe706d1bd886caeb945731f1e371237e1c"
+      ],
+      "check": "A/B/precision36 A and verify.py passed",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-008",
+      "replay_id": "DBE-SHADOW-008-REPLAY-20261217",
+      "original_zip_sha256": "fe9b7b6a0fde712c0e053387a1a6b8d5955542e888a311388747be761039d82b",
+      "original_manifest_sha256": "21415431278c96a94eb86581086874aae2f1bfd1fcfe64dd4a6e684aff548d5f",
+      "original_artifact_hashes_verified": 9,
+      "successful_cpu_s": {
+        "A": 2.05
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "9cdccc5f17895675bd35c7eca1c7671a40a02bbfe5980658fcdcc540cf6b7dea"
+      ],
+      "check": "A matches; review.py not rerun because 002/003 archives missing",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-009",
+      "replay_id": "DBE-SHADOW-009-REPLAY-20261217",
+      "original_zip_sha256": "28168d25fe67cf7d4265894a3a528d9a9e3801df45cf88f41ed06029555fbc4e",
+      "original_manifest_sha256": "18c2e585906e4c0acb6aed13336b23d0557e1e4a6886e9b0d2f205bf1ba62520",
+      "original_artifact_hashes_verified": 11,
+      "successful_cpu_s": {
+        "A": 11.7
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "8e1ceafc0ba8e320fdf735a8a9202320c3d4cb1d1b5871313159b5c6f3b536aa"
+      ],
+      "check": "A and verify.py passed; regenerated frozen input byte-matched",
+      "original_artifacts_remote": "pending"
+    },
+    {
+      "trial_id": "DBE-SHADOW-010",
+      "replay_id": "DBE-SHADOW-010-REPLAY-20261217",
+      "original_zip_sha256": "ac50fa362df2d596a7b9887930c275d4d88d455ea342d1bbd991144c66b85fdd",
+      "original_manifest_sha256": "2f3db5fc8ebc7f485e0bee8eabc0da379ce747be9f8f45c9b424a9d031797117",
+      "original_artifact_hashes_verified": 13,
+      "successful_cpu_s": {
+        "A": 6.67
+      },
+      "semantic_replay": "matched",
+      "fresh_replay_output_sha256_by_candidate": [
+        "dff7dce0ff3d8039d83cad51c26bcb1d1b0a5f2ef213776183cbd070e25a8ba9"
+      ],
+      "check": "A, verify.py and continuity_check.py passed; regenerated frozen input byte-matched",
+      "original_artifacts_remote": "pending"
+    }
+  ],
+  "missing": [
+    {
+      "trial_id": "DBE-SHADOW-002",
+      "original_zip_sha256": "fcdda980db5899456e82f8e5cd5ce05a07d75a95123b9093847d6aeae442342e",
+      "original_manifest_sha256": "d8661440555d04c547edbd823376b1893b191968e7b3c80570accecc65631f85",
+      "reconstruction_id": "DBE-SHADOW-002-RECON-20261217",
+      "results": {
+        "A": "3/3 new knapsack fixtures matched capacity DP and enumeration; 12 strict prunes, tie preserved after revised objective",
+        "B": "32 degree-2 phase basis checks; same affine map can differ in relative phase; global phase contract distinguished"
+      },
+      "status": "new fixtures not original replay"
+    },
+    {
+      "trial_id": "DBE-SHADOW-003",
+      "original_zip_sha256": "7abedccb66f15e3c75b6a8c0f6f2595df20ca5014b78542bb5a217db9eaf5b95",
+      "original_manifest_sha256": "520df04f357b7f8a2f405290071c03e02c5f89580bec997d0e3f18a44c2241d1",
+      "reconstruction_id": "DBE-SHADOW-003-RECON-20261217",
+      "results": {
+        "A": "joint optimum 10 vs single-task greedy 6; SciPy MILP agreed",
+        "B": "one valid receipt accepted; six invalid rejected over 8 assignments"
+      },
+      "status": "new fixtures not original replay"
+    }
+  ]
+}
