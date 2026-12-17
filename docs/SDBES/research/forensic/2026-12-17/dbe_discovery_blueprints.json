@@ -1,0 +1,246 @@
+{
+  "schema_version": "DBE.ForensicBlueprint.1",
+  "scope": "Concrete experimental designs, not active worker jobs.",
+  "blueprints": [
+    {
+      "registration_state": "PROPOSED_NOT_REGISTERED",
+      "execution_state": "NOT_RUN",
+      "activation": false,
+      "estimated_effect": "UNKNOWN (not measured)",
+      "sample_size": "UNKNOWN until effect/precision target, dependence and pilot assumptions are specified",
+      "inferential_unit": "Task/event/paper/trajectory as defined; repeated tokens, frames or rubric cells are not automatically independent",
+      "multiplicity": "Predeclare all committed candidate hypotheses; sequential promotion requires globally valid evidence and stopping conditions",
+      "cost_fields": [
+        "compute",
+        "environment",
+        "retrieval",
+        "judge",
+        "human_label_preparation",
+        "human_adjudication",
+        "setup_compile",
+        "training_amortization",
+        "queue_delay",
+        "storage",
+        "failure_recovery"
+      ],
+      "outcome_accounting": {
+        "a": "Applicable-gate-certified frontier improvement",
+        "b": "Documented baseline rejection followed by independently verified rescue, including introduced errors",
+        "c": "Predeclared new region with verified observations and coverage"
+      },
+      "current_certified_outcomes": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "decision_states": [
+        "SUPPORTED_WITHIN_SCOPE",
+        "REFUTED_SPECIFIC_CLAIM",
+        "UNSUPPORTED",
+        "DEFERRED",
+        "OUT_OF_SCOPE",
+        "OPERATIONALLY_DROPPED"
+      ],
+      "runtime_guards_required_not_installed": [
+        "blind_envelope_egress",
+        "conditional_conjectural_propagation",
+        "hardware_controls_and_mutation_kill",
+        "zero_unauthorized_mock_definitions"
+      ],
+      "id": "UCF-AMP-01",
+      "title": "Context-bound reuse and invalidation",
+      "dbe_families": [
+        "DBE-M001",
+        "DBE-M002",
+        "DBE-M003",
+        "DBE-M004",
+        "DBE-M008",
+        "DBE-M009"
+      ],
+      "experimental_arms": {
+        "A": "Native/static recomputation; include cheap hash-only baseline",
+        "B": "Existing identity/similarity-keyed reuse",
+        "C": "Same reuse plus a minimal context contract and invalidation"
+      },
+      "primary_candidate_metrics": [
+        "false_acceptance",
+        "false_invalidation",
+        "recovery_correctness",
+        "coverage",
+        "restored_cost"
+      ],
+      "challenge_strata": [
+        "Changed objective or unit",
+        "Phase-sensitive/signed-state consumer",
+        "Changed source/noise/population version",
+        "Valid but irrelevant witness"
+      ],
+      "source_ids": [
+        "DBE-S0005",
+        "DBE-S0355",
+        "DBE-S0353",
+        "DBE-S0342",
+        "DBE-S0032"
+      ],
+      "falsification_rule": "A prespecified invariant counterexample or adequately precise contradiction refutes that claim. Failed superiority alone is unsupported/deferred; no automatic claim of equivalence."
+    },
+    {
+      "registration_state": "PROPOSED_NOT_REGISTERED",
+      "execution_state": "NOT_RUN",
+      "activation": false,
+      "estimated_effect": "UNKNOWN (not measured)",
+      "sample_size": "UNKNOWN until effect/precision target, dependence and pilot assumptions are specified",
+      "inferential_unit": "Task/event/paper/trajectory as defined; repeated tokens, frames or rubric cells are not automatically independent",
+      "multiplicity": "Predeclare all committed candidate hypotheses; sequential promotion requires globally valid evidence and stopping conditions",
+      "cost_fields": [
+        "compute",
+        "environment",
+        "retrieval",
+        "judge",
+        "human_label_preparation",
+        "human_adjudication",
+        "setup_compile",
+        "training_amortization",
+        "queue_delay",
+        "storage",
+        "failure_recovery"
+      ],
+      "outcome_accounting": {
+        "a": "Applicable-gate-certified frontier improvement",
+        "b": "Documented baseline rejection followed by independently verified rescue, including introduced errors",
+        "c": "Predeclared new region with verified observations and coverage"
+      },
+      "current_certified_outcomes": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "decision_states": [
+        "SUPPORTED_WITHIN_SCOPE",
+        "REFUTED_SPECIFIC_CLAIM",
+        "UNSUPPORTED",
+        "DEFERRED",
+        "OUT_OF_SCOPE",
+        "OPERATIONALLY_DROPPED"
+      ],
+      "runtime_guards_required_not_installed": [
+        "blind_envelope_egress",
+        "conditional_conjectural_propagation",
+        "hardware_controls_and_mutation_kill",
+        "zero_unauthorized_mock_definitions"
+      ],
+      "id": "UCF-AMP-02",
+      "title": "Failure-aware evaluation and semantic target audit",
+      "dbe_families": [
+        "DBE-M003",
+        "DBE-M006",
+        "DBE-M010"
+      ],
+      "experimental_arms": {
+        "A": "Frozen simple evaluator and static workflow",
+        "B": "Strong existing aggregate evaluator or multi-agent judgment",
+        "C": "Typed targets, component labels, reference failures and discordance review at equal restored evaluator cost"
+      },
+      "primary_candidate_metrics": [
+        "type_specific_false_positive",
+        "mutation_recall",
+        "coverage",
+        "abstention_utility",
+        "task_quality",
+        "restored_evaluator_cost"
+      ],
+      "challenge_strata": [
+        "Changed fact/unsupported addition/omission/contradiction",
+        "Length and number-edit placebo",
+        "Valid alternative answer and wrong key",
+        "Changing failure composition"
+      ],
+      "source_ids": [
+        "DBE-S0314",
+        "DBE-S0032",
+        "DBE-S0353",
+        "DBE-S0342"
+      ],
+      "falsification_rule": "A prespecified invariant counterexample or adequately precise contradiction refutes that claim. Failed superiority alone is unsupported/deferred; no automatic claim of equivalence."
+    },
+    {
+      "registration_state": "PROPOSED_NOT_REGISTERED",
+      "execution_state": "NOT_RUN",
+      "activation": false,
+      "estimated_effect": "UNKNOWN (not measured)",
+      "sample_size": "UNKNOWN until effect/precision target, dependence and pilot assumptions are specified",
+      "inferential_unit": "Task/event/paper/trajectory as defined; repeated tokens, frames or rubric cells are not automatically independent",
+      "multiplicity": "Predeclare all committed candidate hypotheses; sequential promotion requires globally valid evidence and stopping conditions",
+      "cost_fields": [
+        "compute",
+        "environment",
+        "retrieval",
+        "judge",
+        "human_label_preparation",
+        "human_adjudication",
+        "setup_compile",
+        "training_amortization",
+        "queue_delay",
+        "storage",
+        "failure_recovery"
+      ],
+      "outcome_accounting": {
+        "a": "Applicable-gate-certified frontier improvement",
+        "b": "Documented baseline rejection followed by independently verified rescue, including introduced errors",
+        "c": "Predeclared new region with verified observations and coverage"
+      },
+      "current_certified_outcomes": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "decision_states": [
+        "SUPPORTED_WITHIN_SCOPE",
+        "REFUTED_SPECIFIC_CLAIM",
+        "UNSUPPORTED",
+        "DEFERRED",
+        "OUT_OF_SCOPE",
+        "OPERATIONALLY_DROPPED"
+      ],
+      "runtime_guards_required_not_installed": [
+        "blind_envelope_egress",
+        "conditional_conjectural_propagation",
+        "hardware_controls_and_mutation_kill",
+        "zero_unauthorized_mock_definitions"
+      ],
+      "id": "UCF-AMP-03",
+      "title": "Benefit-aware escalation under total cost",
+      "dbe_families": [
+        "DBE-M005",
+        "DBE-M006",
+        "DBE-M010"
+      ],
+      "experimental_arms": {
+        "A": "Strong native/static/closed-book/shrunken-mean controls as applicable",
+        "B": "Strongest relevant calibrated disagreement or value-of-information policy; uncalibrated routing only an ablation",
+        "C": "Same budget plus compatibility checks, paired headroom monitor and bounded random exploration"
+      },
+      "primary_candidate_metrics": [
+        "rescued_minus_introduced_failures",
+        "proper_loss_or_task_utility",
+        "coverage",
+        "tail_latency",
+        "restored_cost",
+        "net_benefit_sensitivity"
+      ],
+      "challenge_strata": [
+        "Low-headroom and high-risk-without-remedy regimes",
+        "Distribution shift and feedback reliability drift",
+        "Burst service and delay",
+        "Rebound/recirculation scenarios where applicable"
+      ],
+      "source_ids": [
+        "DBE-S0142",
+        "DBE-S0035",
+        "DBE-S0328",
+        "DBE-S0356"
+      ],
+      "falsification_rule": "A prespecified invariant counterexample or adequately precise contradiction refutes that claim. Failed superiority alone is unsupported/deferred; no automatic claim of equivalence."
+    }
+  ]
+}

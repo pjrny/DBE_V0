@@ -99,3 +99,9 @@ Actual trial plans and receipts live in the [trial archive](trials/README.md). E
 ### Publication scope
 
 The owner authorized publication of the supported SDBES framework. This manual contribution pilot remains review-only: no automatic admission, public execution service, or expanded rights. Use the stable SDBES pin when it is published. Licensing and contribution rights must be explicitly resolved before wider external contributions; do not infer permission from public visibility. Independent review and the sandbox/branch protection policy remain outstanding.
+
+
+
+## Forensic discovery dossier — 17 December 2026
+
+The [UCF-DRP research dossier](forensic/2026-12-17/README.md) contains a bounded 374-artifact source index, 90 targeted full-text assessments, explicit epistemic/gate records, 30 protocol corrections and three proposed matched-budget amplifiers. It preserves the distinction between reviewed literature, executed mathematical diagnostics and scientific promotion. The proposed experiments are inactive; this documentation does not change the canonical run index, assessments, schedules or release status.

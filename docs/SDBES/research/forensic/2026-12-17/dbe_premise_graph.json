@@ -1,0 +1,261 @@
+{
+  "schema_version": "DBE.PremiseMap.1",
+  "scope": "Conceptual integration DAG inferred from inspected sources; not a fitted causal graph or verified deployment.",
+  "nodes": [
+    {
+      "id": "artifact",
+      "label": "Pinned source artifact",
+      "type": "provenance",
+      "standing": "CONDITIONAL"
+    },
+    {
+      "id": "object",
+      "label": "Valid input object",
+      "type": "invariant",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "statement",
+      "label": "Faithful target statement",
+      "type": "semantic_contract",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "information",
+      "label": "Allowed information set",
+      "type": "temporal_contract",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "witness",
+      "label": "Witness / result validation",
+      "type": "verification",
+      "standing": "CONDITIONAL"
+    },
+    {
+      "id": "scoped",
+      "label": "Scoped accepted result",
+      "type": "result",
+      "standing": "CONDITIONAL"
+    },
+    {
+      "id": "compatibility",
+      "label": "Consumer / assumption compatibility",
+      "type": "transfer_gate",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "reuse",
+      "label": "Reusable instrument",
+      "type": "transfer",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "evaluation",
+      "label": "Calibrated task-specific evaluation",
+      "type": "measurement",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "cost",
+      "label": "Restored cost and deployment boundary",
+      "type": "measurement",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "benefit",
+      "label": "Measured target-context benefit",
+      "type": "empirical_claim",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "journal",
+      "label": "Versioned dependency journal",
+      "type": "record",
+      "standing": "PROPOSED"
+    },
+    {
+      "id": "invalidate",
+      "label": "Invalidation at next context version",
+      "type": "operation",
+      "standing": "PROPOSED"
+    },
+    {
+      "id": "physics",
+      "label": "Quantum / fusion application",
+      "type": "application",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "human",
+      "label": "Authentic Human application",
+      "type": "application",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "policy",
+      "label": "Policy / forecast application",
+      "type": "application",
+      "standing": "OPEN GATE"
+    },
+    {
+      "id": "fleet",
+      "label": "Discovery-fleet application",
+      "type": "application",
+      "standing": "OPEN GATE"
+    }
+  ],
+  "edges": [
+    {
+      "source": "artifact",
+      "target": "object",
+      "type": "structural_dependency",
+      "condition": "The extracted object must pass its own schema, units and identity checks."
+    },
+    {
+      "source": "artifact",
+      "target": "statement",
+      "type": "provenance",
+      "condition": "A source identifies a statement; it does not prove fidelity automatically."
+    },
+    {
+      "source": "object",
+      "target": "witness",
+      "type": "computational_dependency",
+      "condition": "A sound checker still needs valid inputs."
+    },
+    {
+      "source": "statement",
+      "target": "witness",
+      "type": "semantic_dependency",
+      "condition": "A certificate must establish the intended proposition."
+    },
+    {
+      "source": "witness",
+      "target": "scoped",
+      "type": "conditional_entailment",
+      "condition": "Acceptance is limited to the checked object and assumptions."
+    },
+    {
+      "source": "scoped",
+      "target": "reuse",
+      "type": "conditional_transfer",
+      "condition": "Only with a compatible consumer and assumptions."
+    },
+    {
+      "source": "compatibility",
+      "target": "reuse",
+      "type": "required_gate",
+      "condition": "A changed objective, version, noise model or consumer may invalidate use."
+    },
+    {
+      "source": "information",
+      "target": "evaluation",
+      "type": "temporal_dependency",
+      "condition": "No post-cutoff information unless the estimand explicitly allows it."
+    },
+    {
+      "source": "statement",
+      "target": "evaluation",
+      "type": "measurement_dependency",
+      "condition": "The outcome key and rubric must permit legitimate answers."
+    },
+    {
+      "source": "evaluation",
+      "target": "benefit",
+      "type": "empirical_support",
+      "condition": "A correct target metric and valid sampling design are required."
+    },
+    {
+      "source": "cost",
+      "target": "benefit",
+      "type": "measurement_dependency",
+      "condition": "Local improvements do not establish net system utility."
+    },
+    {
+      "source": "reuse",
+      "target": "benefit",
+      "type": "transfer_hypothesis",
+      "condition": "A reusable instrument may improve a target task; this requires a matched test."
+    },
+    {
+      "source": "scoped",
+      "target": "journal",
+      "type": "provenance",
+      "condition": "Preserve immutable claim, assumptions and source version."
+    },
+    {
+      "source": "benefit",
+      "target": "journal",
+      "type": "provenance",
+      "condition": "Preserve negative, positive, deferred and abandoned outcomes."
+    },
+    {
+      "source": "journal",
+      "target": "invalidate",
+      "type": "next_version_dependency",
+      "condition": "Invalidate dependent uses after a relevant change, without rewriting the original result."
+    },
+    {
+      "source": "reuse",
+      "target": "physics",
+      "type": "transfer_hypothesis",
+      "condition": "Decoder witnesses, coil/simulation constraints and physical boundaries."
+    },
+    {
+      "source": "reuse",
+      "target": "human",
+      "type": "transfer_hypothesis",
+      "condition": "Typed provenance, consent and attribution units."
+    },
+    {
+      "source": "reuse",
+      "target": "policy",
+      "type": "transfer_hypothesis",
+      "condition": "Vintage-aware data and identified causal/forecast targets."
+    },
+    {
+      "source": "reuse",
+      "target": "fleet",
+      "type": "transfer_hypothesis",
+      "condition": "Witness-first allocation with global statistical information contracts."
+    }
+  ],
+  "source_anchors": {
+    "representation": [
+      "DBE-S0005",
+      "DBE-S0355"
+    ],
+    "verifier_target": [
+      "DBE-S0314",
+      "DBE-S0032"
+    ],
+    "escalation_benefit": [
+      "DBE-S0142"
+    ],
+    "provenance": [
+      "DBE-S0353",
+      "DBE-S0342"
+    ],
+    "fleet_stopping": [
+      "DBE-S0035"
+    ]
+  },
+  "unsupported_edges": [
+    {
+      "source": "credential_validity",
+      "target": "content_truth",
+      "reason": "No automatic implication."
+    },
+    {
+      "source": "proxy_attribution",
+      "target": "payment_authority",
+      "reason": "Requires a separate rights/agreement premise."
+    },
+    {
+      "source": "finite_torus_bound",
+      "target": "thermodynamic_limit_bound",
+      "reason": "Requires a valid limit/finite-size argument."
+    }
+  ]
+}
