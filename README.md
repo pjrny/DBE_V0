@@ -16,6 +16,7 @@ O approved R1–R4 on December 6, 2026, with a federated Observatory architectur
 | Operational pilot | [Execution plan](docs/SDBES/V9_OPERATIONAL_DISCOVERY_EXECUTION_PLAN.md), [recorded results](docs/SDBES/V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md) |
 | Source intake and review | [Local corpus](docs/SDBES/V9_12_LOCAL_CORPUS_RECONCILIATION.md), [PDF byte audit](docs/SDBES/V9_13_LOCAL_PDF_BYTE_AUDIT.md), [revision reviews](docs/SDBES/V9_14_ARXIV_REVISION_REVIEW.md), [source review](docs/SDBES/V9_15_DIRECT_CONVERSION_SOURCE_REVIEW.md), [execution checklist](docs/SDBES/V9_16_EXECUTION_CHECKLIST.md) |
 | Research methods | [Research register](docs/SDBES/V9_03_MATHEMATICAL_RESEARCH_REGISTER.md), [small-data safeguards](docs/SDBES/V9_09_DISCOVERY_METHODS_AND_SMALL_DATA.md), [LLBP audit](docs/SDBES/V9_08_LLBP_SOURCE_AUDIT.md) |
+| Open research & foundational amplifiers | [Agent entry point](docs/SDBES/research/README.md), [research catalogue](docs/SDBES/research/catalog.json), [proof starters](docs/SDBES/research/PROOF_STARTERS.md) (draft staging) |
 | Evaluation | [Backward compatibility](docs/SDBES/V9_02_BACKWARD_COMPATIBILITY.md), [evaluation corpus](docs/SDBES/V9_04_EVALUATION_CORPUS.md), [benchmark protocol](docs/SDBES/V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md), [adaptive retention](docs/SDBES/V9_ADAPTIVE_INFORMATION_RETENTION.md) |
 
 ## Observatory ownership

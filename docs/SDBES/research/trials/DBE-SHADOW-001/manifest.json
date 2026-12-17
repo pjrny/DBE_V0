@@ -1,0 +1,433 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-001",
+  "label": "SHADOW_TRIAL_DEVELOPMENT_FIXTURES",
+  "run_date_local": "2026-12-07",
+  "archive_date_local": "2026-12-08",
+  "original_trial_reference": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "pr": 34,
+  "branch": "sdbes/v9-left-to-solve-substrate-leads",
+  "original_ci": {
+    "run_id": 47979939916,
+    "url": "https://github.com/pjrny/DBE_V0/actions/runs/47979939916",
+    "conclusion": "success",
+    "scope": "Existing framework CI at original commit; not trial verification."
+  },
+  "scope": {
+    "max_selected_amplifiers": 2,
+    "max_exploratory_leads": 1,
+    "max_primary_artifacts": 6,
+    "original_problem_solutions_required": false,
+    "scientific_promotions": 0,
+    "claim_bindings": [],
+    "production_changes": false,
+    "held_out_cases": 0
+  },
+  "coverage": {
+    "internal": [
+      {
+        "id": "DBE-M001",
+        "title": "Context-scoped equivalence",
+        "disposition": "fixture tested"
+      },
+      {
+        "id": "DBE-M002",
+        "title": "Sound branch pruning",
+        "disposition": "fixture tested"
+      },
+      {
+        "id": "DBE-M003",
+        "title": "Incremental dependency reconstruction",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M004",
+        "title": "Certified approximation and truncation",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M005",
+        "title": "Gate-aware adaptive allocation",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M006",
+        "title": "Cross-domain transfer",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M007",
+        "title": "Emergent pillar discovery",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M008",
+        "title": "Verified operator invention and reuse",
+        "disposition": "investigated through equivalence fixture"
+      },
+      {
+        "id": "DBE-M009",
+        "title": "Mathematical representation optimization",
+        "disposition": "screened/deferred"
+      },
+      {
+        "id": "DBE-M010",
+        "title": "Dynamic discovery performance",
+        "disposition": "exploratory proposal"
+      }
+    ],
+    "external": [
+      {
+        "id": "DBE-P001",
+        "title": "Chirikov standard map",
+        "url": "https://lefttosolve.com/physics/p/standard-map-no-invariant-circles-above-greene-threshold",
+        "disposition": "live statement/contract inspected as reported"
+      },
+      {
+        "id": "DBE-P002",
+        "title": "Sherrington–Kirkpatrick spin glass",
+        "url": "https://lefttosolve.com/physics/p/sherrington-kirkpatrick-ground-state-energy",
+        "disposition": "pinned catalogue only; live page inaccessible"
+      },
+      {
+        "id": "DBE-P003",
+        "title": "Lieb–Oxford optimal constant",
+        "url": "https://lefttosolve.com/physics/p/lieb-oxford-inequality-optimal-constant",
+        "disposition": "pinned catalogue only; live page inaccessible"
+      },
+      {
+        "id": "DBE-P004",
+        "title": "Quantum Golay logical-zero circuit",
+        "url": "https://lefttosolve.com/physics/p/golay-logical-zero-five-cnot-layers",
+        "disposition": "live statement/contract inspected as reported"
+      },
+      {
+        "id": "DBE-P005",
+        "title": "Square-lattice Heisenberg antiferromagnet",
+        "url": "https://lefttosolve.com/physics/p/square-lattice-heisenberg-ground-state-energy",
+        "disposition": "pinned catalogue only; live page inaccessible"
+      }
+    ],
+    "external_artifacts_reported_inspected": 5,
+    "source_log": [
+      {
+        "source": "Left to Solve mathematics library",
+        "url": "https://wiki.lefttosolve.com/library",
+        "historical_coverage": "Index inspected; individual declarations/proofs not checked.",
+        "reason": "Locate reusable formal structures, proof methods, prerequisites and partial results rather than optimize for completed problems.",
+        "outcome": "Catalogue lead only; no Lean build or lemma validity established."
+      },
+      {
+        "source": "Chirikov standard map",
+        "url": "https://lefttosolve.com/physics/p/standard-map-no-invariant-circles-above-greene-threshold",
+        "historical_coverage": "Statement and certified computation contract inspected as reported in original run.",
+        "reason": "Identify how rigorous certificates cover regions and distinguish excluded points from entire domains.",
+        "outcome": "Analogy motivating descendant-complete pruning; no verified physical transfer."
+      },
+      {
+        "source": "Figueras, Haro, Luque, Rigorous computer assisted application of KAM theory: a modern approach",
+        "url": "https://arxiv.org/abs/1601.00084",
+        "doi": "10.1007/s10208-016-9339-3",
+        "historical_coverage": "Abstract inspected; precise version and original retrieved bytes unavailable. Bibliographic identity and abstract rechecked during archival.",
+        "reason": "Find a primary example of a posteriori certification of invariant curves with explicitly checked hypotheses.",
+        "outcome": "The source reports invariant curves for the standard map up to epsilon=0.9716. It is not a proof of nonexistence throughout the challenge interval or proof of a DBE pruning theorem."
+      },
+      {
+        "source": "Quantum Golay logical-zero circuit",
+        "url": "https://lefttosolve.com/physics/p/golay-logical-zero-five-cnot-layers",
+        "historical_coverage": "Statement and formal proof/disproof contract inspected as reported.",
+        "reason": "Investigate symmetry, compact exact representation, circuit equivalence and reusable operators.",
+        "outcome": "Motivated small CNOT-only fixture; full Clifford/stabilizer/Golay transfer not checked."
+      },
+      {
+        "source": "Infinity Machine: a self-improving AI agent for research",
+        "url": "https://arxiv.org/abs/2610.35579v1",
+        "historical_coverage": "Selected sections inspected as reported; raw historical text and exact section log unavailable.",
+        "reason": "Investigate compact stabilizer methods, optimization and failure modes of automated scientific discovery.",
+        "outcome": "Original report notes 44 entangling gates at depth six and evaluation loopholes; source-reported, not independently reproduced. Motivates adversarial verification and accounting for self-improvement cost."
+      },
+      {
+        "source": "Sherrington–Kirkpatrick spin glass",
+        "url": "https://lefttosolve.com/physics/p/sherrington-kirkpatrick-ground-state-energy",
+        "historical_coverage": "Catalogue screened; live page inaccessible during original trial.",
+        "reason": "Extract computable lower/upper bounding and landscape-search methods; compare bounded search against native baselines on a small declared optimization family.",
+        "outcome": "Deferred; no primary-source or exact current contract check claimed."
+      },
+      {
+        "source": "Lieb–Oxford optimal constant",
+        "url": "https://lefttosolve.com/physics/p/lieb-oxford-inequality-optimal-constant",
+        "historical_coverage": "Catalogue screened; live page inaccessible during original trial.",
+        "reason": "Investigate reusable bound construction and representation constraints; test rigorously on a specified functional or materials-model subproblem without assuming improved DFT accuracy.",
+        "outcome": "Deferred; no primary-source or exact current contract check claimed."
+      },
+      {
+        "source": "Square-lattice Heisenberg antiferromagnet",
+        "url": "https://lefttosolve.com/physics/p/square-lattice-heisenberg-ground-state-energy",
+        "historical_coverage": "Catalogue screened; live page inaccessible during original trial.",
+        "reason": "Extract error-certified approximations or representation techniques; test on a small declared many-body or analogous mathematical problem with an independent checker.",
+        "outcome": "Deferred; no primary-source or exact current contract check claimed."
+      }
+    ],
+    "limitations": [
+      "Historical search-query strings, exact navigation sequence, tool calls, retrieved page bytes, complete per-section inspection log and source hashes were not retained in supplied artifacts; source log reconstructed from original report and pinned catalogue, not an invented execution trace.",
+      "Original report named three inaccessible live problem pages. Current availability is not evidence of historical coverage.",
+      "No independent checker implementation, physical validation, held-out evaluation or formal proof-assistant run."
+    ]
+  },
+  "pinned_documents": [
+    {
+      "path": "docs/SDBES/research/README.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "69d1747d8d43d80d5ef005956bb2f8e50aaf4ec4",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/research/README.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/research/catalog.json",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/research/catalog.json",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/research/PROOF_STARTERS.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "d72252be4d95ff715eb78bdba52116b811e77bf3",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/research/PROOF_STARTERS.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/ROADMAP.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/ROADMAP.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_17_LEFT_TO_SOLVE_SUBSTRATE_AND_PILLAR_DISCOVERY.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "354abdf7a3ff5aa5a7050fe681ac857c05ab3788",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_17_LEFT_TO_SOLVE_SUBSTRATE_AND_PILLAR_DISCOVERY.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V3_DEPENDENCY_MATHEMATICS_STRUCTURAL_SEMANTICS.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "c781df579ab855fea3c365c59a8cbc9f614dbccb",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V3_DEPENDENCY_MATHEMATICS_STRUCTURAL_SEMANTICS.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_01_MASTER_SPECIFICATION.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "c0a55a27f5397039af6f62cbf9a091798437f42f",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_01_MASTER_SPECIFICATION.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_ADAPTIVE_INFORMATION_RETENTION.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "94ce1f405bd80263d68b51c6fc9fae5a3cac32ab",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_ADAPTIVE_INFORMATION_RETENTION.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_03_MATHEMATICAL_RESEARCH_REGISTER.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "4427a254d1f8d0f883daed54779033bfe74ee8fa",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_03_MATHEMATICAL_RESEARCH_REGISTER.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "c423cf4e6978db197088000f8027190e9cf07ea6",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_05_EXPERIMENTAL_BENCHMARK_PROTOCOL.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    },
+    {
+      "path": "docs/SDBES/V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md",
+      "commit": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+      "blob_sha": "bd414447c5476e1b552f4c868f08333ca2e4ed53",
+      "url": "https://github.com/pjrny/DBE_V0/blob/8ba1f0a3b0db05a82698568e754c59cac1715837/docs/SDBES/V9_06_NEXT_PHASE_AND_SYSTEM_ARCHITECTURE.md",
+      "coverage": "Pinned artifact resolved again during archival; original trial exact per-section access history not preserved."
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "dbe_shadow_trial.py",
+      "kind": "original script",
+      "git_blob": "2250798381a612617d69d6a058eb74b08c40a721",
+      "sha256": "d1a1515b72363437cf5037ecb51cbc2772c16e54df560517354474b1f987d4df"
+    },
+    {
+      "file": "dbe_shadow_trial_results.json",
+      "kind": "original stdout JSON",
+      "git_blob": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "sha256": "96d7bad65711c8ebb09e4f5c8acd3f7b835fcc81e7061edd5266cbfc1a3eeccb"
+    },
+    {
+      "file": "dbe_shadow_trial_replay.json",
+      "kind": "archival replay stdout JSON",
+      "git_blob": "38a016df17efa1ce450aa304920602f38e44943e",
+      "sha256": "c42f04e1b310bbaff8c133a29fd0599a03eb36e1724ab9916efea64de0557795"
+    }
+  ],
+  "replay": {
+    "command": "python dbe_shadow_trial.py > dbe_shadow_trial_replay.json",
+    "python": "3.13.5",
+    "deterministic_fields_match": true,
+    "excluded_environment_fields": [
+      "python",
+      "wall_seconds",
+      "process_cpu_seconds",
+      "peak_rss_kib_linux"
+    ],
+    "wall_seconds": 0.0038764620000080185,
+    "process_cpu_seconds": 0.0038632119999999492,
+    "peak_rss_kib_linux": 95756,
+    "interpretation": "Replay is reproducibility, not independent authorship or measured improvement; no matched performance experiment."
+  },
+  "candidates": [
+    {
+      "id": "DBE-SHADOW-001-A",
+      "task_ids": [
+        "DBE-M002",
+        "DBE-P001"
+      ],
+      "methods": [
+        "GATES",
+        "AIRBD"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.6"
+      ],
+      "status": "DEVELOPMENT_FIXTURE_REPRODUCED_TRANSFER_UNVALIDATED",
+      "mechanism": "Fixed binary linear objective; for prefix x with partial score v, admissible upper bound U=v+sum(max(0,w_i)) over unassigned terms; prune only when U<verified incumbent.",
+      "assumptions": "All binary assignments feasible, fixed objective, exact integers and complete descendant coverage; retain ties.",
+      "transfer": "Replace a research branch by an explicitly scoped descendant-complete upper bound; do not transfer KAM physics theorem to arbitrary discovery.",
+      "baseline": "Exhaustive enumeration; direct sign-based optimum/tie representation is stronger native baseline.",
+      "results": {
+        "exhaustive_leaves": 1024,
+        "visited_leaves": 299,
+        "prune_decisions": 41,
+        "descendants_audited": 725,
+        "false_prunes": 0,
+        "bound_checks": 676,
+        "child_updates": 672,
+        "suffix_setup_steps": 32,
+        "all_optima_retained": true
+      },
+      "falsifier": "Any excluded feasible optimum or insufficient bound coverage; invalid-current-node example loses optimum 10.",
+      "next_test": {
+        "proposed": "16 small constrained dependency fixtures with exact oracle and appropriate native solver; include ties, objective changes, proof cost and restoration.",
+        "cpu_seconds_limit": 60
+      },
+      "evidence": {
+        "formal": "Elementary scoped argument, not machine-checked.",
+        "experimental": "Local deterministic software fixtures.",
+        "applied": "Not assessed."
+      }
+    },
+    {
+      "id": "DBE-SHADOW-001-B",
+      "task_ids": [
+        "DBE-M001",
+        "DBE-M008",
+        "DBE-P004"
+      ],
+      "methods": [
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V9.0",
+        "V9.1",
+        "V9.4"
+      ],
+      "status": "DEVELOPMENT_FIXTURE_REPRODUCED_TRANSFER_UNVALIDATED",
+      "mechanism": "CNOT-only circuits over F2: complete basis images uniquely determine a linear map; reconstruct truth table by XOR.",
+      "assumptions": "Three ordered wires, CNOT only, zero to three gates; no phases, measurements or hidden consumers.",
+      "transfer": "Share computation under a verified scoped equivalence while retaining original representations, costs and provenance.",
+      "baseline": "Full truth-table evaluation; compare native binary matrix composition, stabilizer tableaux or bounded e-graphs in appropriate domains.",
+      "results": {
+        "circuits": 259,
+        "distinct_transformations": 82,
+        "redundant_representations": 177,
+        "verification_inputs": 2072,
+        "false_merges": 0,
+        "false_splits": 0,
+        "basis_gate_applications": 2178,
+        "truth_gate_applications": 5808
+      },
+      "falsifier": "Different complete consumer outputs for same equivalence key; I versus Z has same classical labels but distinct phase on |+>.",
+      "next_test": {
+        "proposed": "Two declared operator families; independent checker; include phase, changed context, witness/reuse overhead and native baseline.",
+        "cpu_seconds_limit": 60
+      },
+      "evidence": {
+        "formal": "Elementary linearity argument; not machine-checked.",
+        "experimental": "Local deterministic software fixtures.",
+        "applied": "Not assessed."
+      }
+    },
+    {
+      "id": "DBE-SHADOW-001-C",
+      "task_ids": [
+        "DBE-M010"
+      ],
+      "methods": [
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V9.6"
+      ],
+      "status": "EXPLORATORY_NOT_EXECUTED",
+      "mechanism": "Checker soundness C(x) implies intended property P(x); seek C(x) and not P(x).",
+      "transfer": "Adversarial audit of offline admission/checking semantics, not live submissions.",
+      "falsifier": "A single invalid accepted candidate falsifies scoped soundness.",
+      "baseline": "Existing checker versus checker plus independent adversarial audit.",
+      "next_test": {
+        "proposed": "12 malformed/misleading fixtures; specify independent property oracle before test.",
+        "cpu_seconds_limit": 60
+      },
+      "evidence": {
+        "formal": "Soundness obligation, not proof.",
+        "experimental": "Not executed.",
+        "applied": "Not assessed."
+      }
+    }
+  ],
+  "gate_history": {
+    "original": {
+      "R1": "CI passed; handoff not found on queried ref",
+      "R2": "partial external coverage",
+      "R3": "prior CI; fresh document replay pending at that ref",
+      "R4": "standalone fixtures only",
+      "R5": "production state unavailable"
+    },
+    "archival_update": {
+      "pr32_head": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+      "handoff_path": "docs/SDBES/FOUNDATION_INTAKE_HANDOFF.md",
+      "handoff_blob": "af84fb409218862781f81c18491e87d2565cc8f1",
+      "status": "Separate PR32 manual development handoff located; no release authorization or retroactive integration. Reconcile at chosen integration base."
+    }
+  },
+  "negative_findings": [
+    "No pruning gain for all-tie case; direct sign-based solver can compute optimum and compact tie structure in linear time, though enumerating all ties has output cost.",
+    "No end-to-end performance win established. Counts exclude some overhead; runtime includes oracle and both approaches.",
+    "Current-node-only bound unsafe; phase-blind equivalence unsafe beyond declared scope.",
+    "Same author wrote fixture and oracle. Phase counterexample is an explicit mathematical example encoded as data, not a separate quantum simulator run.",
+    "Original script comment near invalid bound example is misleading: in the actual mutually exclusive feasible fixture 01 is the global optimum (10). Preserve original bytes; correction recorded here.",
+    "No individual prune receipt or circuit sequence log serialized; aggregates and executable generator available. No raw source retrieval log available."
+  ],
+  "handoff": {
+    "target_pr": 32,
+    "related_pr": 33,
+    "source_pr": 34,
+    "integration_policy": "Read-only evidence transfer; do not merge or change existing grades. Use existing V1–V9 owners; dedup related methods; preserve exposure, negative results, scope and old outcomes. Treat candidates as staged, not proof of new science."
+  }
+}
