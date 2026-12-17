@@ -1,0 +1,58 @@
+{
+  "trial": "DBE-SHADOW-009",
+  "replay_id": "DBE-SHADOW-009-REPLAY-20261217",
+  "original_zip_sha256": "28168d25fe67cf7d4265894a3a528d9a9e3801df45cf88f41ed06029555fbc4e",
+  "original_manifest_sha256": "18c2e585906e4c0acb6aed13336b23d0557e1e4a6886e9b0d2f205bf1ba62520",
+  "original_hashes_verified": 11,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "freeze.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.26,
+      "wall_s": 2.92,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 1.07 0.19\n"
+    },
+    {
+      "command": [
+        "python",
+        "shadow009.py",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 9.430000000000001,
+      "wall_s": 7.998,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 9.21 0.22\n"
+    },
+    {
+      "command": [
+        "python",
+        "verify.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.01,
+      "wall_s": 1.075,
+      "exit": 0,
+      "killed": false,
+      "log": "{\n  \"semantic_replay_passed\": true,\n  \"prior\": [\n    {\n      \"trial_id\": \"DBE-SHADOW-002\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-003\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-004\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-005\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-006\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-007\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-008\",\n      \"available\": false\n    }\n  ],\n  \"passed\": 0,\n  \"total\": 0\n}\nCPU 0.94 0.07\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "8e1ceafc0ba8e320fdf735a8a9202320c3d4cb1d1b5871313159b5c6f3b536aa"
+    }
+  },
+  "frozen_input_matches": true,
+  "cpu_by_candidate": {
+    "A": 11.700000000000001
+  },
+  "all_commands_pass": true
+}
