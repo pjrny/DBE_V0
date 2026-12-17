@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Mathematical protocol diagnostics; not research benchmarks or scientific promotions.",
+  "epistemic_status": "Numerically and symbolically checked; no interval certification or theorem-kernel proof.",
+  "environment": {
+    "python": "3.12.16",
+    "mpmath": "1.3.0",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "log_clipping": {
+    "epsilon": "0.001",
+    "positive_root_score_floor_boundary": "0.0027145914803514063083799124990366221",
+    "e_times_epsilon": "0.0027182818284590452353602874713526625",
+    "relative_error_e_epsilon": "0.0013594487915954146069481123736364763",
+    "root_residual": "1.4281333889622737316199756373421184e-62",
+    "example_true_probability": "0.002",
+    "truth_minus_endpoint_score_floor": "-0.00061170430421184057811333815838563252",
+    "truth_minus_endpoint_probability_clipping": "0.00038679502870452585502935813117457575",
+    "interpretation": "A score floor can prefer endpoint report 0 at q=.002; scalar probability clipping to [.001,.999] does not in this example. These are different scoring implementations."
+  },
+  "brier_normalization": {
+    "classes": 4,
+    "uniform_prediction": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "one_hot_target": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sum_over_classes": 0.75,
+    "mean_over_classes": 0.1875,
+    "interpretation": ".1875 is class-mean Brier, whereas the protocol formula defines class-sum Brier=.75."
+  },
+  "binomial_intervals": {
+    "events": 0,
+    "trials": 1000,
+    "clopper_pearson_one_sided_95_upper": 0.0029912495450952962,
+    "clopper_pearson_two_sided_95_interval": [
+      0.0,
+      0.003682083896865671
+    ],
+    "wilson_two_sided_95_interval": [
+      2.168404344971009e-19,
+      0.0038267584855551234
+    ],
+    "interpretation": "Wilson is a score interval, not an exact binomial interval. One-sided and two-sided intervals have different confidence targets."
+  },
+  "effective_sample_size": {
+    "N": 100,
+    "equal_variance_equal_weight_pair_correlation": 0.1,
+    "mean_variance_based_effective_N": 9.174311926605505,
+    "kish_weight_effective_N_with_equal_weights": 100,
+    "interpretation": "The design-effect expression incorporates correlation; conventional Kish weight ESS only reflects unequal weights. Neither is a universal knowledge-diversity metric."
+  },
+  "failure_count_floor": {
+    "error_probability": 0.001,
+    "retention": 1.0,
+    "target_failures": 50,
+    "n_for_expected_50": 50000,
+    "probability_at_least_50_at_that_n": 0.5188364943222357,
+    "smallest_n_for_95_percent_assurance_at_fixed_p": 62165,
+    "assurance_at_that_n": 0.9500066969953728,
+    "interpretation": "A mean of 50 failures is not a 95% guarantee of 50 observed failures; the assurance calculation itself assumes fixed known p and independent Bernoulli trials."
+  },
+  "bridge_concavity": {
+    "kernel": "-d exp(-a d^2), a>0, d>=0",
+    "second_derivative": "2*a*d*(-2*a*d**2 + 3)*exp(-a*d**2)",
+    "second_derivative_at_a1_d0_5": 1.9470019576785123,
+    "second_derivative_at_a1_d2": -0.36631277777468363,
+    "interpretation": "Curvature changes sign. The displayed bridge component is not globally concave in distance; other unspecified terms cannot establish universal concavity."
+  },
+  "nonregression_penalty": {
+    "inequality": "l + 2 max(0,l-l0) <= l0",
+    "symbolic_reduction": "gap <= 0",
+    "interpretation": "This is equivalent to l<=l0; the penalty cannot establish OOD nonregression without measurement or a bound."
+  },
+  "global_filtration_counterexample": {
+    "source": "Wang, Dandapanthula and Ramdas, arXiv:2502.08539; exact-enumeration diagnostic of a lookahead stopping construction.",
+    "local_wealth": "product_{i<=t}(1+Y_i/2), iid symmetric signs",
+    "global_information": "A second stream reveals Y_2 at time 1.",
+    "stopping_rule": "tau=2 if Y_2=1 else 1",
+    "cases": [
+      {
+        "y1": -1,
+        "y2": -1,
+        "stop": 1,
+        "wealth": 0.5
+      },
+      {
+        "y1": -1,
+        "y2": 1,
+        "stop": 2,
+        "wealth": 0.75
+      },
+      {
+        "y1": 1,
+        "y2": -1,
+        "stop": 1,
+        "wealth": 1.5
+      },
+      {
+        "y1": 1,
+        "y2": 1,
+        "stop": 2,
+        "wealth": 2.25
+      }
+    ],
+    "expected_stopped_wealth": 1.25,
+    "interpretation": "Expectation 1.25 violates the e-value condition <=1. Local anytime validity is insufficient for a globally informed stopping rule."
+  },
+  "unconstrained_boost_counterexample": {
+    "alpha": 0.05,
+    "previous_wealth": 1,
+    "null_likelihood_ratio": 1,
+    "chosen_boost": 2,
+    "truncated_factor": 2,
+    "interpretation": "An arbitrary boost doubles null expected wealth. The boosted-SPRT conditional expected-factor inequality is essential."
+  },
+  "queue_boundary": {
+    "period": 1,
+    "tA": 0.2,
+    "escalation_fraction": 0.05,
+    "tB": 10,
+    "lanes": 1,
+    "mean_load_test": true,
+    "one_escalation_service_time_in_periods": 10,
+    "interpretation": "Passing the average-load inequality alone cannot guarantee one-period deadlines or zero backlog under bursts."
+  },
+  "independent_engine_comparison": {
+    "engine": "Wolfram Language evaluator, outputs captured in deep1_3.json and deep6_0.json",
+    "agreement": "Displayed qcrit, e-epsilon approximation, score contrasts, 50-failure probability, and symbolic curvature agree to the reported digits.",
+    "scope": "Independent arithmetic implementation only; not a proof of the papers or of any deployed pipeline."
+  },
+  "script_sha256": "be3f7142e777d093d942c0f58d5767e11eb6389381f9efc26095b00fa6a5ef07"
+}
