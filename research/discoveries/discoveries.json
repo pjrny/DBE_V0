@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -694,6 +694,237 @@
         {
           "title": "Observatory PR #54 (open, unmerged)",
           "url": "https://github.com/pjrny/DBE_V0/pull/54"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "n/a (coverage note)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-01",
+      "date": "2026-12-17",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "No Observatory run has merged since 16 Dec; today's Observatory PR #56 (open) scored 11 carry-overs and 4 new plasma papers: 3 HOLD, 12 REJECT, no claim change",
+      "summary_plain": "The automatic literature reviewer did its 17 Dec run, but that run (PR #56) has not been merged, so none of its papers is in the catalog yet. I read it without changing it. It scored 15 papers, mostly older leftovers: 3 were put on hold and 12 rejected. Two of the plasma papers are about how the plasma edge responds to gas puffing and heating, which matters for exhaust control, but they are simulations only. Nothing changes any Q=1000 number: Q=1000 is still ignition minus 0.5%, the size limit is still R about 5.4-6.7 m, a network of nodes still cannot beat its best node, and net electric gain is still design-dependent (about 1.9-6.4 at our 675 MW point).",
+      "detail": "Base origin/feature/research-grade-physics at aab974c (PR #52 prompt change, merged 16 Dec 13:05 CT). PR #56 (head 14d6a5e, opened 06:24 CT, CI build 3.10 and 3.11 green, open): run-2026-12-17-daily, 230 in-window ids harvested, 15 scored, 14 unscored queued. HOLD x3: 2612.19575 (E-RL, MAST virtual-sensor fault audit; G4 fail), 2612.17638 (E-QEC, XOR-SAT correlation surfaces), 2612.25797 (E-RL, physics-based reduced-order model of edge-plasma response to gas puffing and heating power from UEDGE Jacobians; simulation only, no closed loop; G4 fail). REJECT x12, reading list: 2612.25100, 2612.24381, 2612.23607, 2612.23322, 2612.23349, 2612.25093, 2612.23130, 2612.23522, 2612.25012, 2612.25723 (companion slow-manifold paper to 2612.25797), 2612.26539 (ITER runaway-beam termination, JOREK, axisymmetric), 2612.25610 (PORTALS-GX AUG profile prediction, within about 20% where ITG-dominated). Claim deltas none; no version bump. PR #56 treated the 8 papers of open PR #54 as carry-overs and says #54 would be superseded if #56 lands. PR #54 (rerun of 16 Dec) is still open; a commit on 16 Dec 12:07 CT (acdcfd9) now keeps the morning 16 Dec log as research/runs/2026-12-16-daily.json (byte-identical to the base research/runs/2026-12-16.json) while research/runs/2026-12-16.json becomes the rerun log. Both PRs inspected read-only; none of their papers is published here as catalogued. Queued for 18 Dec: 2612.26254 (Raytrax ECRH ray tracing in JAX), 2612.26303 (piecewise omnigenous stellarators), mostly E-QEC.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #56 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/56"
+        },
+        {
+          "title": "Observatory PR #54 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/54"
+        },
+        {
+          "title": "arXiv 2612.25797 Reduced-order framework for actuator-driven edge-plasma response",
+          "url": "https://arxiv.org/abs/2612.25797"
+        },
+        {
+          "title": "arXiv 2612.25723 An attracting slow manifold organizes edge-plasma dynamics",
+          "url": "https://arxiv.org/abs/2612.25723"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-050"
+      ],
+      "fastestPath": "gh pr list and gh pr view; found within seconds of git fetch",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-02",
+      "date": "2026-12-17",
+      "paper": "general",
+      "section": "stellarator pathway, formalisation OI-038",
+      "kind": "significant-candidate",
+      "title": "Candidate: two independent December proofs say an exactly quasisymmetric toroidal equilibrium must be axisymmetric (Garren-Boozer question); one comes with a Lean formalisation (arXiv 2612.23286, 2612.27180)",
+      "summary_plain": "Stellarators are designed to be 'quasisymmetric': the magnetic field strength repeats in a special way, which keeps particles confined almost like in a tokamak. A 1991 question (Garren-Boozer) asked whether a plasma that is exactly quasisymmetric must in fact be a tokamak (axisymmetric). Two preprints this month, by different authors, say yes under stated conditions. The second one includes a computer-checked Lean proof. If the proofs hold up, exactly quasisymmetric stellarators do not exist, and stellarator design is about how small the remaining asymmetry can be made. Neither paper gives a number for that remaining asymmetry, so no Q number changes. Both are unreviewed preprints, and I could not rerun the Lean proof here because it needs about 10-12 hours per replay.",
+      "detail": "2612.23286 (G. Zhang, math.AP, submitted 2026-12-14 14:22 CT): proves the conjecture for the coordinate-free quasisymmetry of Burby, Kallinikos and MacKay, with a global flux function, nested level sets, p constant on flux surfaces; force-free fields included; finitely many algebraic facts checked by exact computer certificates; no Lean. 2612.27180 (Li Hengyu, University of Tokyo; cs.LO/math-ph/physics.plasm-ph, submitted 2026-12-16 12:48 CT): proves the implication for strong quasisymmetry in smooth isotropic equilibria on a solid torus, single normally nondegenerate axis; states it gives no quantitative lower bound on a symmetry defect; Lean 4.19.0 formalisation in repository HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem (commit 5c85fff). The Lean target QSR.Target.ConjectureA (file hash matches the repository provenance table) states: Domain and Equilibrium and exists strong QS pair implies exists strong QS pair whose generator is Killing (strain zero). This matches Conjecture A in the paper's statement; the rotation form K = a x (x - o) is a downstream corollary (formal/Geometry.lean). Checks run here: scripts/integrity.py PASS (5,706 distribution files, 5,084 modules, historical axiom reports list only propext, Quot.sound, Classical.choice); verify.py --mode reduced REDUCED PASS; large_sources --check PASS; text scan of the Lean sources found no 'sorry', 'axiom' or 'native_decide'. These checks do not run Lean. The repository itself says the kernel runs were made on the originating machine and no independent rebuild on another host is claimed; the proofs were developed with AI assistance (the repository README names GPT-6.3 Astra through Codex; the paper's availability note says OpenAI's Codex assisted). 2612.27180's bibliography does not appear to cite 2612.23286. Earlier partial result: 2612.03976 (local nonlinear rigidity near a circular axis, 2 Dec). Companion penalty paper (in the same repository, submitted to arXiv, not yet on arXiv) gives a linear-model penalty for noncircular axes; its two example queries reproduced here (8.187, -5.742: multiplier bounds 0.9844-0.9844 feasible; 8.187, 5.742: 3.599-3.610 excluded). None of these papers is in the catalog or in PR #56. Relation to D-20261215-02 (more quasisymmetric designs more sensitive to coil errors): consistent in spirit, no shared number. Lean verification certifies the formal statement, not the physics; whether the Lean predicates capture the intended definition of quasisymmetry needs human review.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "The Lean development proves exactly the paper's Conjecture A and uses only the standard axioms, when rebuilt on a different machine.",
+        "null": "An independent rebuild fails, finds extra axioms or sorry, or the Lean statement differs from the paper's statement in a way that weakens it.",
+        "kill": "If an independent full replay (verify.py --mode full) fails or reports non-standard axioms, or a reviewer shows the Lean predicates do not express the stated quasisymmetry, the candidate is downgraded to unverified formal claim.",
+        "result": "Partly run: statement comparison and integrity/reduced checks done (pass); Lean not run (full replay recorded at about 10-12 h per pass on the originating machine; Lean 4.19.0 not installed on this box)."
+      },
+      "sources": [
+        {
+          "title": "arXiv 2612.27180 Quasisymmetry Rigidity Theorem (with Lean verification)",
+          "url": "https://arxiv.org/abs/2612.27180"
+        },
+        {
+          "title": "arXiv 2612.23286 Exactly quasisymmetric magnetohydrostatic equilibria are axisymmetric",
+          "url": "https://arxiv.org/abs/2612.23286"
+        },
+        {
+          "title": "arXiv 2612.03976 Local nonlinear rigidity of quasi-axisymmetric equilibria near a circular axis",
+          "url": "https://arxiv.org/abs/2612.03976"
+        },
+        {
+          "title": "GitHub HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem",
+          "url": "https://github.com/HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem"
+        },
+        {
+          "title": "QSR Lean target statement (Target.lean)",
+          "url": "https://github.com/HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem/blob/main/formal/clean/src/QSR/Target.lean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph/new listing page (HTTP 200), cross-list from cs.LO; found in about 5 minutes; the earlier 14 Dec math.AP proof was found about 10 minutes later by a web search for the theorem name",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-03",
+      "date": "2026-12-17",
+      "paper": "both",
+      "section": "formalisation, OI-038",
+      "kind": "significant-candidate",
+      "title": "Candidate: a new Lean library of high-temperature plasma theory (bjbraams/lean-plasma) formalises the Lawson criterion for a target fusion gain Q0 and burn stability; it builds here with only the standard axioms",
+      "summary_plain": "A new public Lean project, started on 15 Dec by B. Braams (CWI), writes plasma physics as machine-checked mathematics. It includes fusion modules: the Lawson criterion stated for any target fusion gain, ignition, burn stability, the fuel cycle, and the two-point divertor model for exhaust. I built the whole library on this machine and it compiled without errors; the Lawson theorems depend only on Lean's three standard axioms. This touches the fusion-gain path at the level of textbook 0D models. It does not contain plant recirculation, coolant pumping or any Q_eng statement, and a Lean proof only shows the result follows from the model, not that the model is right.",
+      "detail": "Repository created 2026-12-15 06:44 CT; head built here bae73c7 (2026-12-17 06:27 CT); Lean and dependencies pinned to v4.36.0 (installed here). lake exe cache get and lake build: 'Build completed successfully (9251 jobs)'. Text scan: no 'sorry' and no 'axiom' declarations in Plasma/ or ForMathlib/. #print axioms on Plasma.FusionPlasma.exists_heating_iff, exists_steady_heating_iff, ignition_iff and lawson_totalConfinementTime_iff: [propext, Classical.choice, Quot.sound]. LawsonCriterion.lean: uniform 50:50 D-T plasma; theorem exists_heating_iff: there is an external heating power 0 <= P_ext <= P_fus/Q0 covering transport plus radiation losses iff netHeating(1/Q0) > 0 and n*tau >= 3 k_B T / netHeating(1/Q0), with netHeating(g) = <sigma v>(E_h + g E_f)/4 - L. The deposited energy E_h is a parameter; 0 <= E_h <= E_f is stated as physical but not assumed. Other modules: PowerBalance (species exchange cancels in total balance; bremsstrahlung), BurnStability (two-temperature burn with ash, Routh-Hurwitz style criteria), FuelCycle (ion balance, burnup fraction), Exhaust/TwoPointModel, ParallelConduction, FluxTube. No module on recirculating power, coolant pumping, Q_eng or the network bound was found by text search. Register OI-038 says 'No formal (Lean) artifact touches the Q path'; this library is a candidate counter-example at the Lawson/gain level and a proposed register note is listed for approval. Yesterday's D-20261216-04 did not list this repository.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "A public Lean development formalises a statement on the Q=1000 path (Lawson criterion with gain Q, power balance, self-heating fraction, Q_eng ceiling or network bound) and builds with only standard axioms.",
+        "null": "Public Lean plasma formalisations contain no Q-path statement, or fail to build, or use extra axioms.",
+        "kill": "If the library fails to build, uses sorry or non-standard axioms, or its Lawson statement does not involve a fusion gain, the candidate is dropped and OI-038 stays as written.",
+        "result": "Build succeeded (9251 jobs); Lawson theorems use only propext, Classical.choice, Quot.sound; the Lawson statement is parametrised by a target gain Q0. No plant-level (Q_eng) statement found. Whether the formal statement matches the intended physics is not reviewed."
+      },
+      "sources": [
+        {
+          "title": "GitHub bjbraams/lean-plasma",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        },
+        {
+          "title": "lean-plasma Lawson criterion module",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Plasma/Fusion/LawsonCriterion.lean"
+        },
+        {
+          "title": "lean-plasma development status",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Development.md"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "gh search repos 'lean plasma' --sort updated; about 1 minute; full build about 8 minutes including dependency download",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-04",
+      "date": "2026-12-17",
+      "paper": "both",
+      "section": "Q ledger, exhaust beam, fuel cycle",
+      "kind": "discovery",
+      "title": "New Nuclear Fusion papers: core pellet fuelling raises predicted gain about 40% (baseline Q_fus about 23) in a compact reactor model; SPARC exhaust operating space; tritium-cycle mismatch from divertor gas puffing",
+      "summary_plain": "Six new Nuclear Fusion papers appeared on the journal site. The most relevant to gain: in a simulated compact reactor, firing frozen fuel pellets deep into the core raises the predicted fusion gain by about 40% over a baseline of about 23, and up to about 75 in the most extreme cases. That is still far from 1000 (at least 13 times lower). A SPARC paper maps which edge conditions can handle the exhaust power, and finds a trade-off: more impurity radiation means lower edge density. A fuel-cycle paper says the gas puffed into the divertor is much larger than assumed in tritium-plant designs, which raises tritium inventory and pumping needs. None changes our Q=1000 findings.",
+      "detail": "Abstract level except aecc59, where the full text on the journal page was read for the gain numbers. aecc59 (published 17 Dec): FUSE modelling of the compact UCR-P design; 'no-pellet baseline of approx 23', 'approx 40%' gain with expected injector technology, up to 75 for largest and deepest pellets; Greenwald fraction above unity in performance-modulating cases. Arithmetic: 23 x 1.4 = 32.2; alpha self-heating fraction Q/(Q+5) = 0.821 (Q 23), 0.866 (Q 32.2), 0.938 (Q 75), 0.9950 (Q 1000); 1000/75 = 13.3. Modelling only; line-averaged density above the Greenwald value. aec6ae (16 Dec): power-exhaust-constrained separatrix operational space (PE-SepOS) for SPARC; high impurity radiation lowers n_e,sep (e.g. 50% at <c_Ne>_sep = 2%); trade-off between high radiative fraction and QCE access. Relates to OI-006/OI-008 trade-offs, SPARC scale. aece1c (accepted 14 Dec): divertor fuel puffing exceeds core fuelling by an order of magnitude; D-rich puffing can cut tritium inventory but D:T imbalance in the exhaust can reduce fusion power by order 10%; relevant to plant fuel cycle and pumping loads (OI-051) but gives no plant-power number used here. aec613 (16 Dec): cross-machine model-based density control on DIII-D and KSTAR (control, not burn control). aeceaf (accepted 15 Dec): in WEST, LH antenna limiters seem to dominate core W content over the divertor (OI-010). aecf35 (accepted 16 Dec): SPARC PRD TAEs reduce fusion power by about 2% (about 2 MW); combined TAE+NTM alpha wall losses rise by a factor of about 2-6 (up to about 1.7 MW). None is in the catalog.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Nuclear Fusion aecc59 Pellet fueling accessibility and impact in a compact reactor scenario using PAM in FUSE",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc59"
+        },
+        {
+          "title": "Nuclear Fusion aec6ae The power exhaust constrained SPARC separatrix operational space",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec6ae"
+        },
+        {
+          "title": "Nuclear Fusion aece1c Relationship between plasma and tritium fuel cycle through matter injection and particle exhaust",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aece1c"
+        },
+        {
+          "title": "Nuclear Fusion aec613 Cross-machine density control experiments in DIII-D and KSTAR",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec613"
+        },
+        {
+          "title": "Nuclear Fusion aeceaf Divertor and LH antenna limiter contributions to core tungsten in WEST",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeceaf"
+        },
+        {
+          "title": "Nuclear Fusion aecf35 TAE and NTM-induced alpha transport and plasma performance for the SPARC PRD",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecf35"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008",
+        "OI-010",
+        "OI-051"
+      ],
+      "fastestPath": "Nuclear Fusion journal home page (HTTP 200) listing recent articles; about 3 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-05",
+      "date": "2026-12-17",
+      "paper": "general",
+      "section": "mathematics, formalisation",
+      "kind": "significant-candidate",
+      "title": "Candidate (unrelated to Q): a Lean 4 proof claims to settle the Brocard-Ramanujan problem (n! + 1 is a square only for n = 4, 5, 7), with a second independent Lean proof reported",
+      "summary_plain": "A preprint posted on 16 Dec claims a fully computer-checked proof that n! + 1 is a perfect square only when n is 4, 5 or 7, an old open problem in number theory (Erdős problem #398). The author reports that a separate reviewer rebuilt it, and mentions a second, independent Lean proof. I did not rebuild it. It has no bearing on fusion or Q=1000; it is logged because it would be a notable machine-checked result if confirmed.",
+      "detail": "arXiv 2612.26449 (F. Tariolle, math.NT/cs.LO, submitted 16 Dec 2026). Method as stated: a degree-six cyclic spectral height inequality from the openai/math library applied in two orientations bounds solutions by n < 10^6; a kernel-checked modular certificate excludes 8 <= n < 10^6; claimed axioms propext, Classical.choice, Quot.sound. Repository Tariolle/brocard-ramanujan (Lean 4.34.1, needs pinned openai/math and mathlib checkouts). The README cites an AI-assisted independent rebuild by 'Erdos Problem a Day' and says Palomar verification is pending; it also cites a contemporaneous Lean proof by A. Berish. Not rebuilt here; no human peer review found.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv 2612.26449 A Lean Proof of the Brocard-Ramanujan Conjecture",
+          "url": "https://arxiv.org/abs/2612.26449"
+        },
+        {
+          "title": "GitHub Tariolle/brocard-ramanujan",
+          "url": "https://github.com/Tariolle/brocard-ramanujan"
+        },
+        {
+          "title": "GitHub alex-berish/maths (contemporaneous Lean proof cited by Tariolle)",
+          "url": "https://github.com/alex-berish/maths"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "Keyword filter (Lean|formaliz) over the arXiv API listings for math.LO, cs.LO, math-ph and others; about 2 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261217-06",
+      "date": "2026-12-17",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Coverage gaps: arXiv OAI-PMH timed out or returned 429, OSTI TLS failure again, IAEA and INIS returned 403; category-limited scans missed a math.AP quasisymmetry proof for three days",
+      "summary_plain": "Some of my sources could not be read today. The arXiv bulk-harvest service timed out or refused requests, the US government report database (OSTI) failed to connect again, and the IAEA and INIS sites refused access. I used the arXiv search service, the arXiv listing pages, the Nuclear Fusion journal page, GitHub and web search instead. One lesson: the first proof of the quasisymmetry question was posted on 14 Dec in the math analysis category, which our plasma-focused scans did not cover, so it went unnoticed until today.",
+      "detail": "arXiv OAI-PMH ListRecords from 2026-12-16: physics:physics timeout after 90 s (0 bytes), physics:quant-ph HTTP 429, math timeout after 90 s; Identify HTTP 200. PR #56 reports the same OAI timeouts this morning. Fallback: arXiv export API category queries (physics.plasm-ph, quant-ph, math.LO, math-ph, cs.LO, nucl-th, physics.flu-dyn), all HTTP 200, 650 unique records; listing pages physics.plasm-ph/new, math.LO/new, math-ph/new HTTP 200 (17 Dec listings). OSTI API and search: curl exit 35 (TLS broken pipe), status 000. iaea.org search and topics, and inis.iaea.org search: HTTP 403. 2612.23286 (math.AP, 14 Dec) is not in the catalog or PR #56 queue. Not done: Lean Zulip; full-text reads except aecc59 gain numbers; QSR Lean rebuild.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv OAI-PMH",
+          "url": "https://oaipmh.arxiv.org/oai?verb=Identify"
+        },
+        {
+          "title": "arXiv API user manual",
+          "url": "https://info.arxiv.org/help/api/index.html"
+        },
+        {
+          "title": "OSTI.GOV",
+          "url": "https://www.osti.gov/"
+        },
+        {
+          "title": "IAEA fusion topic page",
+          "url": "https://www.iaea.org/topics/fusion"
+        },
+        {
+          "title": "arXiv 2612.23286 (math.AP)",
+          "url": "https://arxiv.org/abs/2612.23286"
         }
       ],
       "openIssues": [
