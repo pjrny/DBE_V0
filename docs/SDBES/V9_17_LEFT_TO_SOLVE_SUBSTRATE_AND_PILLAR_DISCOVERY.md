@@ -56,3 +56,7 @@ Initial campaign proposal: use the Chirikov-map, Lieb–Oxford, SK spin-glass, q
 ## Non-goals and current state
 
 No live integration, automatic source ingestion, agent leases, public submissions, research execution, source-ledger mutation, pillar promotions or production changes. This staging does not establish proof validity, endpoint compatibility, or scientific relevance; implementation and validation remain separate gates. 
+
+## Living mathematical mechanism registry (2026-12-17)
+
+The [mechanism registry](research/trials/MECHANISM_REGISTRY.json) is the cumulative research-only index of mathematical amplifiers extracted from daily trials. It records reusable mathematics, transfer hypotheses, limitations and negative findings. The initial backfill is explicitly summary-derived; original artifacts and independent verification must precede any evidence upgrade. Keep F/E/A and clarity/confidence/creativity separate, preserve source revisions and trial IDs, and link existing method owners. Future authorized daily research pushes may update this registry and trial evidence on this research branch only. No production activation, scientific promotion, new pillar or legacy binding follows from publication.
