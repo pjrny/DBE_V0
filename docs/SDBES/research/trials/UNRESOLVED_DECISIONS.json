@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "research_only",
   "decisions": [
     {
@@ -30,13 +30,20 @@
     },
     {
       "id": "representation-crossover",
-      "status": "open",
-      "next": "Freeze width/memory cap and conservative relaxed/restricted merge contract; compare persistent native solver and exact oracle"
+      "status": "open_after_scoped_fixture",
+      "next": "011 validates independent knapsack bounded cost-score contract only; test typed graph under persistent solver and actual memory cap, all projected ties; no replacement until matched coverage and costs",
+      "receipt": "DBE-SHADOW-011/manifest-summary.json"
     },
     {
       "id": "cross-domain-validation",
       "status": "open",
       "next": "Explicit physical or applied consumer contracts; no transfer assumed from synthetic analogues"
+    },
+    {
+      "id": "mle002-observable-contract",
+      "status": "full_inverse_falsified_scoped_observable_open",
+      "next": "Only reopen with a declared observable family, complex amplitudes and strong native tensor contraction; no full inverse claim from marginal",
+      "receipt": "math-learning/MLE-002-ATTEMPT-001.json"
     }
   ]
 }

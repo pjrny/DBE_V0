@@ -46,3 +46,7 @@ For a candidate, require a scoped mathematical claim, declared inverse/semantic 
 MLE idea ID; source amplifier insight; relationship/method/axiom; previous attempts; exact input pin; baseline; declared mandatory and optional rules; preservation guarantee; measured costs (or unmeasured); checker and negative control; test result; novelty vs known work; relaxed axiom if any; next falsifier; promotion status. If no budget/data, state **NO MLE TEST / PROPOSED_ONLY** explicitly.
 
 **Storage:** Keep subsequent append-only results adjacent to this file under `docs/SDBES/research/trials/math-learning/` and link existing cumulative mechanism registry and mathematical substrate records without duplicating them. Only publish actual verified artifacts to the authorized active research branch using a non-force commit; do not create central scientific-status, intake, or production changes.
+
+## Attempt 001 — 2026-12-18
+
+[MLE-002-ATTEMPT-001](MLE-002-ATTEMPT-001.json) linked to [DBE-SHADOW-011](../DBE-SHADOW-011/README.md). Four designed qutrit states; declared marginal preserved, full inverse and coherence preservation falsified. Tested, not promotion-ready. Initial and stronger native einsum comparisons retained in the trial archive. Other five seed ideas remain proposed.

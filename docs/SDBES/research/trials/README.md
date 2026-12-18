@@ -35,3 +35,9 @@ The active project branch is `sdbes/v9-foundations-observatory-roadmap`, not `ma
 The original ZIPs preserve all original files byte-for-byte. Unpack each into a separate working directory to reproduce; the browsable subset alone is not a complete runnable package. Fresh outputs are separate from original evidence. The reconstructed 002/003 fixtures are not recovered originals.
 
 [Batch receipt](HISTORICAL_REPLAY_2026-12-17.json) · [Raw execution log](historical-replay-2026-12-17/batch_receipts.json) · [Reconstruction script](historical-replay-2026-12-17/reconstruct.py) · [Mechanism registry](MECHANISM_REGISTRY.json) · [Research evolution](RESEARCH_EVOLUTION.md) · [Unresolved decisions](UNRESOLVED_DECISIONS.json) · [Cross-domain transfer leads](CROSS_DOMAIN_TRANSFERS.json) · [Research metrics](RESEARCH_METRICS.json) · [First seven-cycle review](reviews/REVIEW-001/README.md).
+
+## Daily continuation — 2026-12-18
+
+| ID | Status | Artifacts | Next useful decision |
+| --- | --- | --- | --- |
+| DBE-SHADOW-011 | Standalone development, bounded state and MLE counterexample checks passed; no integration | [Report](DBE-SHADOW-011/README.md), [manifest summary](DBE-SHADOW-011/manifest-summary.json), [exact archive](DBE-SHADOW-011/artifacts.tar.xz), [MLE attempt](math-learning/MLE-002-ATTEMPT-001.json) | Typed dependency and actual memory crossover; preserve all ties; reject lossless marginal recovery |

@@ -14,3 +14,7 @@ Research only; mathematical mechanisms remain cross-pillar substrate, not a new 
 | 010 | Choose representation using frontier width and feasible-set diagnostics | 128x order-dependent width in paired-16; explicit enumeration smaller on coupled family |
 
 These are finite development results, not held-out, independent human review, production readiness or overall discovery-efficiency evidence. Protected leads remain unexecuted. See [raw batch receipts](historical-replay-2026-12-17/batch_receipts.json).
+
+## 011 — bounded compression and consumer semantics (2026-12-18)
+
+Conservative min-cost/max-score abstraction bracketed all 96 finite knapsack queries; 18 strict exclusions preserved all optimal prefixes. Negative: 44 loose upper bounds, 23 suboptimal lower bounds; bound 19 versus optimum 10. No matched memory/time crossover or typed graph validation. MLE-002 first-qutrit marginal preserved declared probabilities but lost phase-sensitive coherence and exact state identity. [Report](DBE-SHADOW-011/README.md), [attempt](math-learning/MLE-002-ATTEMPT-001.json).

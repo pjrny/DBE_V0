@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
   "status": "research_only_replay_backfill_archives_published",
   "note": "Seven recovered exact original ZIPs and seven fresh replay ZIPs remotely verified; 106 original manifest-listed hashes checked locally and 11 fresh candidate comparisons matched. Two original archives remain missing, reconstructed experiments separate. Unexecuted proposals not promoted.",
@@ -27,6 +27,14 @@
       "reconstructed_evidence": [
         "historical-replay-2026-12-17/002A.json",
         "historical-replay-2026-12-17/002B.json"
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-002",
+          "receipt": "math-learning/MLE-002-ATTEMPT-001.json",
+          "status": "observable_only_full_inverse_falsified",
+          "canonical_promotion": false
+        }
       ]
     },
     {
@@ -323,17 +331,18 @@
     {
       "id": "bounded-diagrams",
       "trial_ids": [
-        "DBE-SHADOW-010"
+        "DBE-SHADOW-010",
+        "DBE-SHADOW-011"
       ],
       "mechanism": "Restricted and relaxed decision diagrams",
       "limitation": "Preserve set inclusion and distinguish bounds from witnesses",
-      "evidence_status": "original_manifest_remote_verified_unexecuted_exploratory_lead",
-      "F": "source-reported and informal inclusion reasoning",
-      "E": "unexecuted",
-      "A": "pending",
-      "clarity": "moderate",
-      "confidence": "low scoped confidence",
-      "creativity": "moderate-high",
+      "evidence_status": "standalone_development_fixture_checked_not_integrated",
+      "F": "source-reported; informal cost-score dominance argument for independent binary items",
+      "E": "96/96 synthetic bound checks, 18 strict exclusions retained every oracle optimal prefix, 24/24 native objective checks",
+      "A": "not validated",
+      "clarity": "high within scoped fixture",
+      "confidence": "high finite fixture only; low typed transfer and resource crossover",
+      "creativity": "moderate",
       "legacy_bindings": [],
       "scientific_promotion": false,
       "replay_receipt": "HISTORICAL_REPLAY_2026-12-17.json",
@@ -342,6 +351,11 @@
       ],
       "replay_paths": [
         "DBE-SHADOW-010/REPLAY-20261217.json"
+      ],
+      "prior_evidence_status": "original_manifest_remote_verified_unexecuted_exploratory_lead",
+      "limitations_011": "44 loose upper bounds, 23 restricted suboptimal; relaxed upper value 19 vs true 10; retained width not total memory; full ties not enumerated",
+      "followup_receipts": [
+        "DBE-SHADOW-011/manifest-summary.json"
       ]
     }
   ]

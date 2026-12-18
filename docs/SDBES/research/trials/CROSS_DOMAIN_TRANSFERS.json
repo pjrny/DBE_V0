@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "research_hypotheses_only",
   "transfers": [
     {
@@ -42,8 +42,9 @@
       "mechanism": "bounded-diagrams",
       "source": "010",
       "target": "Budget-bounded search and resource selection",
-      "condition": "restricted subset and relaxed superset with identical objective",
-      "status": "unexecuted"
+      "condition": "restricted feasible incumbent and relaxed dominating upper bound; strict exclusion, original constraints, no witness inferred from bound; typed graph transfer untested",
+      "status": "synthetic_knapsack_bound_checked_applied_transfer_unvalidated",
+      "receipt": "DBE-SHADOW-011/manifest-summary.json"
     }
   ],
   "scientific_promotion": false

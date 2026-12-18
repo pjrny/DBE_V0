@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "original_daily_completed_records": 9,
-  "additional_daily_cycles_counted": 0,
+  "additional_daily_cycles_counted": 1,
   "original_zip_recovered_remote": 7,
   "original_zip_missing": 2,
   "original_manifest_listed_hashes_verified": 106,
@@ -21,5 +21,27 @@
   "integrated_validation": 0,
   "novel_mechanism_count": null,
   "efficiency_gain": null,
-  "receipt": "HISTORICAL_REPLAY_2026-12-17.json"
+  "receipt": "HISTORICAL_REPLAY_2026-12-17.json",
+  "latest_daily_cycle": {
+    "id": "DBE-SHADOW-011",
+    "receipt": "DBE-SHADOW-011/manifest-summary.json",
+    "prior_daily_records_reported": 9,
+    "second_review_window_accessible": 3,
+    "priority_candidates": 1,
+    "protected_MLE": 1,
+    "executed_candidates": 2,
+    "bounds_checked": 96,
+    "strict_prunes": 18,
+    "false_prunes": 0,
+    "MLE_cases": 4,
+    "held_out": 0,
+    "independent_human_reviews": 0,
+    "integrated_validation": 0,
+    "cpu_seconds_measured": 0.535495483,
+    "initial_MLE_cpu_below_resolution": true,
+    "external_source_new_count": 0,
+    "external_source_revisited_count": 1,
+    "efficiency_gain": null,
+    "reviewer_burden": null
+  }
 }
