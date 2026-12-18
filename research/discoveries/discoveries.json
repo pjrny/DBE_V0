@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -925,6 +925,271 @@
         {
           "title": "arXiv 2612.23286 (math.AP)",
           "url": "https://arxiv.org/abs/2612.23286"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "n/a (coverage note)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-01",
+      "date": "2026-12-18",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "No Observatory run has merged since 16 Dec and no Observatory PR for 18 Dec existed at run time; PRs #54 and #56 (Observatory 16 and 17 Dec) are still open and unchanged",
+      "summary_plain": "The automatic literature reviewer has not added anything to the catalog since 16 Dec. Its runs for 16 Dec (rerun, PR #54) and 17 Dec (PR #56) are still waiting, unmerged, and neither changed after yesterday's check. No run for 18 Dec had appeared when I looked. So there were no new catalogued papers or review cards to process today, and nothing here changes any Q=1000 number.",
+      "detail": "Base origin/feature/research-grade-physics at 693794b (merge of PR #58, discoveries 17 Dec, 17 Dec 10:42 CT). Last merged Observatory run remains 2026-12-16 (PR #53, c3d3c51); research/runs/ holds logs up to 2026-12-16.json. PR #54 (head acdcfd9, last updated 16 Dec 12:08 CT) and PR #56 (head 14d6a5e, last updated 17 Dec 06:27 CT) are open with unchanged heads. PR #57 (UCF-DRP v3.2 forensic dossier, draft, base SDBES, last updated 17 Dec 08:50 CT) is unchanged. No PR titled 'Observatory 2026-12-18' existed. Draft PR #27 (SDBES roadmap, unrelated base branch) received commit 85d53d4 on 18 Dec 08:48 CT ('shadow 011 bounded state certificates and MLE-002 counterexample'); not on the Q=1000 branch and not inspected further. All inspected read-only.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #56 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/56"
+        },
+        {
+          "title": "Observatory PR #54 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/54"
+        },
+        {
+          "title": "PR #57 UCF-DRP v3.2 dossier (draft)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/57"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "gh pr list and git fetch; under 1 minute",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-02",
+      "date": "2026-12-18",
+      "paper": "both",
+      "section": "ICF pathway, Q ledger, plant / Q_eng (OI-018, OI-051)",
+      "kind": "discovery",
+      "title": "Inertial fusion design study (arXiv 2612.28424): 1D simulations give target gain 354 (257 after a stability correction) at 15 MJ; with the paper's own plant assumptions this corresponds to a net-electric plant gain of about 4.7-6.0, and no target gain can push that plant gain above about 15.8",
+      "summary_plain": "A new preprint designs laser-fusion targets for a future power plant. In its computer simulations the target gives back 354 times the laser energy it receives, or 257 times after a correction for instabilities. That is far above today's best real shots (about 4) but still about 3-4 times short of 1000. More important: the paper also describes the power station around the target. The laser is only about 10% efficient from wall plug to target, so much of the electricity is spent running the laser. Using the paper's own numbers, the station would produce about 5-6 units of net electricity per unit it consumes. And even if the target gain were infinite, the station's fixed auxiliary load (2.5% of thermal power) would cap that ratio at about 15.8. This is the same lesson as for tokamaks: a huge physics gain does not give a huge plant gain. Caveats: 1D simulations only, the authors say multi-dimensional checks are needed, and some laser assumptions are projected, not demonstrated.",
+      "detail": "arXiv 2612.28424v1 (Morozov, Ghorbanpour, Fuerbach, Pikuz; submitted 17 Dec 2026 05:21 CT), read in HTML full text. Direct drive, 515 nm (second harmonic of a Yb DPSSL), modified Multi-IFE 1D radiation hydrodynamics, Bayesian and COBYQA optimisation, E_L = 1.5-15 MJ. At soft IFAR threshold 10: simulated target gain G = 354 at E_L = 15 MJ, DT mass 35.2 mg, burnup about 0.45; stability correction (yield-over-clean scaling from OMEGA/LILAC, Ceurvorst et al.) reduces the peak corrected gain to 257 (EOS-based adiabat; 154 with the other adiabat definition). Fit used in their economics: G_cor*(E_L) = 9.27 E_L + 126 - 95.8/E_L. Table 4 plant assumptions: P_gross 1200 MW, eta_el 0.42, eta_shg 0.80, eta_opt 0.80, laser wall-plug efficiency 0.15, base auxiliary load 2.5% of thermal power, cooling 20% of laser electric power. Their Eq. 14: P_net = P_gross - P_las - a_aux P_th - a_cool P_las, P_las = E_1w f / eta_las, E_L = E_1w eta_shg eta_opt. Recomputed here (calc1218.py), defining the recirculating power P_rec = P_las(1 + a_cool) + a_aux P_th and Q_eng := P_net / P_rec: G = 354 gives rep rate 0.54 Hz, P_las 84.1 MW, P_rec 172.3 MW, Q_eng 5.96; G = 257 gives 0.74 Hz, P_las 115.8 MW, P_rec 210.4 MW, Q_eng 4.70. Wall-plug-to-target efficiency 0.15 x 0.8 x 0.8 = 0.096. As G goes to infinity the repetition rate and laser power vanish but the auxiliary load remains: Q_eng -> (P_gross - a_aux P_th)/(a_aux P_th) = eta_el/a_aux - 1 = 15.80. So within this plant model Q_eng = 1000 is unreachable for any target gain. These are our arithmetic on the paper's stated parameters, not numbers printed in the paper; the paper reports LCOE, not a plant gain. Comparison with standing findings: magnetic-confinement Q_eng at the 675 MW, Q_sci=1000 point is about 1.9-6.4 (Phase 7 restatement); the IFE figure here lands in the same range, from a different machine and different assumptions, so it is a consistency check, not a new bound. Target gain is not the same quantity as MCF Q_sci, and 1D target gain is not an experimental result. OI-041 records an ICF Q gap of x242 from NIF Q_sci 4.13; a simulated 257 would be about 62 times 4.13, but it is a simulation of a projected laser. Not in the catalog.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "In an IFE plant model with finite driver efficiency and a fixed auxiliary load, the net-electric plant gain stays bounded by a small number (here about 15.8) no matter how large the target gain is.",
+        "null": "The plant gain grows without bound as target gain grows, or exceeds 100 for the gains reported in the paper.",
+        "kill": "If a published IFE plant design reports net-electric gain above 100 with fully costed recirculating loads (driver, cooling, target factory, tritium plant), or if the paper's own energy balance contradicts the bound recomputed here, the bounded-plant-gain reading is dropped.",
+        "result": "Recomputed from Table 4 and Eq. 14: Q_eng about 4.70 (G 257) to 5.96 (G 354); asymptote 15.80. No published counter-example checked today."
+      },
+      "sources": [
+        {
+          "title": "arXiv 2612.28424 Optimization of direct-drive implosions for economically feasible IFE systems",
+          "url": "https://arxiv.org/abs/2612.28424"
+        },
+        {
+          "title": "HTML full text of arXiv 2612.28424v1",
+          "url": "https://arxiv.org/html/2612.28424v1"
+        }
+      ],
+      "openIssues": [
+        "OI-018",
+        "OI-019",
+        "OI-041",
+        "OI-042",
+        "OI-051"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph/new listing for 18 Dec (HTTP 200); abstract and full text read in about 10 minutes; calculation about 5 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-03",
+      "date": "2026-12-18",
+      "paper": "general",
+      "section": "stellarator pathway, formalisation OI-038",
+      "kind": "significant-candidate",
+      "title": "Follow-up on quasisymmetry rigidity (QL-001): the Lean repository is unchanged since yesterday (commit 5c85fff); the companion penalty paper is now on arXiv as 2612.28015 and says its own linear model fails to reproduce the signed spectra, so its exclusions stay conditional",
+      "summary_plain": "Yesterday I logged two proofs that a perfectly 'quasisymmetric' stellarator (a twisted-doughnut fusion machine) would have to be a tokamak. Today I checked for updates. The Lean proof repository has not changed, and the arXiv papers are still version 1. The follow-up paper that turns the theorem into a design tool for the magnetic axis is now on arXiv. It gives numbers for one example (shaping cuts a field ripple from 5.28 to 0.606 mT), but its authors say their simplified model does not reproduce the full calculations, so the conclusions depend on that model. Nothing here changes a Q number, and the Lean proof is still not independently rebuilt.",
+      "detail": "GitHub HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem: latest commit 5c85fff (17 Dec 02:32 CT, licence change), same as checked on 17 Dec; no change since. arXiv 2612.27180 and 2612.23286 still v1 (API id_list). Companion: arXiv 2612.28015v1 (Li Hengyu, submitted 17 Dec 00:31 CT, physics.plasm-ph), 'From Quasisymmetry Rigidity to a Penalty Theory for Magnetic-Axis Design'. It defines the penalty as the minimum rms variation of field strength in the toroidal Boozer angle; for a three-period perturbation of a 15 MA axisymmetric tokamak equilibrium, reversing only the vertical displacement reduces the attainable axis amplitude from 10.16 to 2.78 mm; at a 10 mm target, shaping reduces the core variation from 5.28 to 0.606 mT (factor 8.7), while the peak rms variation of toroidal current density nearly quadruples. Abstract: 'The linear responses fail to reproduce the signed spectra of the finite equilibria, so exclusions remain conditional on the model.' No Lean content; cites 2612.27180. Not in the catalog. Lean replay still not run (recorded 10-12 h per pass on the originating machine).",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "The Lean development proves exactly the paper's Conjecture A and uses only the standard axioms, when rebuilt on a different machine.",
+        "null": "An independent rebuild fails, finds extra axioms or sorry, or the Lean statement differs from the paper's statement in a way that weakens it.",
+        "kill": "If an independent full replay fails or reports non-standard axioms, or a reviewer shows the Lean predicates do not express the stated quasisymmetry, the candidate is downgraded to unverified formal claim.",
+        "result": "Not rerun today; repository unchanged at 5c85fff, so yesterday's partial result stands (integrity and reduced checks passed; Lean not run)."
+      },
+      "sources": [
+        {
+          "title": "GitHub HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem",
+          "url": "https://github.com/HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem"
+        },
+        {
+          "title": "arXiv 2612.27180 Quasisymmetry Rigidity Theorem",
+          "url": "https://arxiv.org/abs/2612.27180"
+        },
+        {
+          "title": "arXiv 2612.23286 Exactly quasisymmetric magnetohydrostatic equilibria are axisymmetric",
+          "url": "https://arxiv.org/abs/2612.23286"
+        },
+        {
+          "title": "arXiv 2612.28015 From Quasisymmetry Rigidity to a Penalty Theory for Magnetic-Axis Design",
+          "url": "https://arxiv.org/abs/2612.28015"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "gh api commits on the repository plus arXiv id_list; about 2 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-04",
+      "date": "2026-12-18",
+      "paper": "both",
+      "section": "formalisation, OI-038",
+      "kind": "significant-candidate",
+      "title": "Follow-up on bjbraams/lean-plasma (QL-002): 10 new commits since yesterday reorganise kinetic theory and add special relativity; the library still builds here (9275 jobs), and the Lawson theorems still use only the standard axioms",
+      "summary_plain": "The Lean library that writes plasma physics as machine-checked maths was updated overnight. The changes mostly move kinetic-theory files around and add relativistic particle motion. I rebuilt the whole library and it compiled. The theorems about the Lawson criterion (the condition for fusion gain) still rely only on Lean's three standard axioms. I also noticed modules that yesterday's note did not list: fusion power at limited pressure (beta-squared B-to-the-fourth scaling), the burn fraction of fuel in an inertial-confinement pulse, and thermal stability of a burning plasma. None of them models the power station (coolant pumping, recirculating power), so the library still does not touch net-electric gain.",
+      "detail": "Head built here 8997d8f (18 Dec 09:13 CT); compare bae73c7...main: ahead 10, 80 files changed, mostly Plasma/KineticTheory reorganisation, Plasma/Relativity/Special, collisions and waves. Toolchain still leanprover/lean4:v4.36.0. lake build: 'Build completed successfully (9275 jobs)'. #print axioms Plasma.FusionPlasma.exists_heating_iff and ignition_iff: [propext, Classical.choice, Quot.sound]. Plasma/Fusion/ReactionRate.lean and FastIonCollisions.lean changed only in imports/namespaces after the reorganisation. Modules present in Plasma/Fusion not named in D-20261217-03: PressureLimit (power density proportional to beta^2 B^4; Troyon and Greenwald limits as data), PulsedBurn (ICF burnt fraction rho R / (rho R + H)), ThermalStability, FuelMixture, SlowingDown, FastIonDrag, ReactivityBounds. Text search of Plasma/ for recirculat, pumping, Q_eng, engineering gain, plant found no file. Formalisation certifies that results follow from the stated models, not that the models describe a reactor.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "A public Lean development formalises a statement on the Q=1000 path (Lawson criterion with gain Q, power balance, self-heating fraction, Q_eng ceiling or network bound) and builds with only standard axioms.",
+        "null": "Public Lean plasma formalisations contain no Q-path statement, or fail to build, or use extra axioms.",
+        "kill": "If the library fails to build, uses sorry or non-standard axioms, or its Lawson statement does not involve a fusion gain, the candidate is dropped and OI-038 stays as written.",
+        "result": "Rebuilt at 8997d8f: success (9275 jobs); Lawson theorems use only propext, Classical.choice, Quot.sound. Still no plant-level (Q_eng) statement found."
+      },
+      "sources": [
+        {
+          "title": "GitHub bjbraams/lean-plasma",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        },
+        {
+          "title": "lean-plasma Lawson criterion module",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Plasma/Fusion/LawsonCriterion.lean"
+        },
+        {
+          "title": "lean-plasma ICF pulsed-burn module",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Plasma/Fusion/PulsedBurn.lean"
+        },
+        {
+          "title": "lean-plasma pressure-limit module",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Plasma/Fusion/PressureLimit.lean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "gh api compare against yesterday's commit; rebuild about 3 minutes with cached dependencies",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-05",
+      "date": "2026-12-18",
+      "paper": "both",
+      "section": "exhaust beam, fuel cycle, SPARC heat loads, ICF fuel mix, stellarators",
+      "kind": "discovery",
+      "title": "New Nuclear Fusion papers (published 18 Dec) and new arXiv stellarator papers: SPARC error-field correction can raise peak divertor heat flux up to fourfold; fast-ignition D/T mix; EAST pellet/I-mode; alpha-channeling simulation; non-stellarator-symmetric omnigenity",
+      "summary_plain": "Five Nuclear Fusion papers were published today and several arXiv papers appeared. The most relevant to exhaust: in SPARC simulations, correcting magnetic 'error fields' in the usual way can make the peak heat load on the divertor (the exhaust target) up to four times higher than without the error field; using several rows of correction coils can keep the peak near the undisturbed level. A fast-ignition laser-fusion study finds that using less tritium (30% instead of 50%) can cut tritium throughput by about 30% while keeping the same fusion power, if heating timing is adjusted. Other papers are about edge turbulence with pellets, a simulated heating mechanism, and stellarator field design. None reports a gain near 1000, and none changes our Q=1000 findings.",
+      "detail": "Abstract level only. Nuclear Fusion, all published 18 Dec 2026: aec96f 'Optimizing error field correction while minimizing peak heat fluxes in SPARC' (accepted 2 Dec): conventional EFC can increase peak divertor heat fluxes by up to a factor of four compared with the axisymmetric baseline; optimised multi-row 3D coil configurations reduce the core resonant perturbation while keeping peak divertor heat fluxes near unperturbed levels; 2D wall approximation overestimates relative peak loads on 3D tiles by 10-15%. Simulation (M3D-C1, MAFOT, HEAT). Bears on the exhaust beam (OI-006) as a heat-flux peaking factor, SPARC scale. aec9dd 'Effects of D/T mixture ratio on implosion and burn dynamics in fast ignition DT fusion': ignition and high-yield burn maintained over moderate deviations from equimolar; reducing tritium fraction to 0.3 cuts tritium throughput by about 30% at the same time-averaged fusion power (estimate). 1D/2D simulations. aeca62 pellet-induced profile modification and drift-Alfven/WCM activity in EAST I-mode (BOUT++ simulation; DAW linear growth rate reduced about 40%). aeca64 thermal ion heating by a low-frequency quasi-mode from coupled RSAEs (MEGA hybrid simulation; alpha-channeling mechanism, relates to OI-033, which says alpha channeling has no source in the corpus or catalog). aecb83 edge harmonic oscillations during type-I ELMs on EAST (experiment, two discharges). arXiv 18 Dec listing: 2612.28230 'Optimization of Non-stellarator-symmetric Omnigenous Magnetic Fields' (direct quasi-axisymmetry optimisation tends toward stellarator symmetry even when not imposed); 2612.29363 magnetic-island transport channels in W7-X fields; 2612.27550 proton spectrometer concept for high-repetition IFE. Revised versions seen via OAI-PMH: 2601.14749 (detachment bifurcation triggers, UEDGE; OI-009) and 2606.28043 (tritium fuel cycle, arXiv version of the Nuclear Fusion paper aece1c logged yesterday). None is in the catalog.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Nuclear Fusion aec96f Optimizing error field correction while minimizing peak heat fluxes in SPARC",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec96f"
+        },
+        {
+          "title": "Nuclear Fusion aec9dd Effects of D/T mixture ratio on implosion and burn dynamics in fast ignition DT fusion",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec9dd"
+        },
+        {
+          "title": "Nuclear Fusion aeca62 Effect of predicted pellet-induced profile modification on drift-Alfven wave and WCM activity in EAST I-mode",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeca62"
+        },
+        {
+          "title": "Nuclear Fusion aeca64 Thermal ion heating by low frequency quasi-mode generation in reversed shear scenarios",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeca64"
+        },
+        {
+          "title": "Nuclear Fusion aecb83 Experimental investigation of edge harmonic oscillations and their effects on plasma transport during type-I ELM",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecb83"
+        },
+        {
+          "title": "arXiv 2612.28230 Optimization of Non-stellarator-symmetric Omnigenous Magnetic Fields",
+          "url": "https://arxiv.org/abs/2612.28230"
+        },
+        {
+          "title": "arXiv 2612.29363 Opening Closed Magnetic Transport Channels via Saddle-Orbit Action",
+          "url": "https://arxiv.org/abs/2612.29363"
+        },
+        {
+          "title": "arXiv 2601.14749 Triggers for plasma detachment bifurcation in the edge divertor region of tokamaks",
+          "url": "https://arxiv.org/abs/2601.14749"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-009",
+        "OI-033",
+        "OI-051"
+      ],
+      "fastestPath": "Nuclear Fusion journal page (HTTP 200) compared with yesterday's saved copy; arXiv listing pages; about 10 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-06",
+      "date": "2026-12-18",
+      "paper": "general",
+      "section": "formal mathematics (unrelated to Q)",
+      "kind": "significant-candidate",
+      "title": "Follow-up on the Brocard-Ramanujan Lean proof (arXiv 2612.26449): an independent AI-assisted review (Erdos Problem a Day, 17 Dec) reports a clean rebuild and a verbatim match to the Formal Conjectures statement; human peer review and Palomar registration still pending",
+      "summary_plain": "This is about pure mathematics, not fusion. A Lean proof claimed that n! + 1 is a square only for n = 4, 5 and 7. Yesterday it was unverified by anyone independent. Since then, an outside project says it rebuilt the proof, checked that the theorem says exactly what the official problem statement says, and found only the standard axioms. That review was itself done with AI help, and the authors say it is not human peer review. So confidence goes up, but the result is still not confirmed by human referees. It has no bearing on Q=1000.",
+      "detail": "Repository Tariolle/brocard-ramanujan: commits since 17 Dec are documentation only (latest c8ebee4, 17 Dec 04:49 CT, 'docs: link independent Brocard verification'); arXiv 2612.26449 still v1. The README links a public review at erdosproblemaday.com/submission/6bvhda (HTTP 200), dated 17 Dec 2026, verdict 'VERIFIED (formal proof, kernel-checked)', reviewed by one Claude Opus 5.5 referee seat and the main seat. Reported checks: commit 0648262, Lean v4.36.0; lake build 10,409 jobs; Erdos398.erdos_398 uses only propext, Classical.choice, Quot.sound; leanchecker --fresh Solution passed; the theorem type matches FormalConjectures ErdosProblems/398.lean. Caveats stated by the reviewer: trust rests on Lean's kernel; the large-n step rests on OpenAI's formalised inequality whose written accounts have no known human referee; erdosproblems.com not read. The README says Palomar verification is pending. Not rebuilt here.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv 2612.26449 A Lean Proof of the Brocard-Ramanujan Conjecture",
+          "url": "https://arxiv.org/abs/2612.26449"
+        },
+        {
+          "title": "GitHub Tariolle/brocard-ramanujan",
+          "url": "https://github.com/Tariolle/brocard-ramanujan"
+        },
+        {
+          "title": "Erdos Problem a Day review of submission on Erdos #398",
+          "url": "https://erdosproblemaday.com/submission/6bvhda"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "gh api commits on the repository, then the linked review page; about 3 minutes",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261218-07",
+      "date": "2026-12-18",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Coverage gaps: the arXiv export API over plain HTTP returned empty replies (HTTPS worked), OSTI failed at the TLS handshake again, IAEA and INIS returned 403; arXiv OAI-PMH worked today",
+      "summary_plain": "Most sources could be read today. The arXiv search service worked over the secure (https) address after the plain http address failed; the arXiv bulk-harvest service, which failed yesterday, worked today. The US government report database (OSTI) still failed to connect, and the IAEA and INIS sites refused access again. So government-report and IAEA literature was not searched directly.",
+      "detail": "arXiv export API via http://: empty reply from server, curl status 000, on repeated tries; via https://: HTTP 200 for 8 category queries (physics.plasm-ph, math.LO, cs.LO, math-ph, quant-ph, nucl-th, physics.flu-dyn, math.AP), 918 unique records. arXiv OAI-PMH ListRecords physics:physics from 2026-12-17: HTTP 200, 525 records (270 dated 17 Dec, 255 dated 18 Dec), including revisions. Listing pages physics.plasm-ph/new, math.LO/new, math-ph/new: HTTP 200, Friday 18 Dec listings. OSTI API: curl status 000 (TLS failure). iaea.org and inis.iaea.org: HTTP 403. Nuclear Fusion journal page HTTP 200. Not done: Lean Zulip; full-text reads other than 2612.28424 and 2612.28015; Lean rebuilds of QSR or Brocard.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv API user manual",
+          "url": "https://info.arxiv.org/help/api/index.html"
+        },
+        {
+          "title": "OSTI.GOV",
+          "url": "https://www.osti.gov/"
+        },
+        {
+          "title": "IAEA fusion topic page",
+          "url": "https://www.iaea.org/topics/fusion"
+        },
+        {
+          "title": "INIS",
+          "url": "https://inis.iaea.org/"
         }
       ],
       "openIssues": [
