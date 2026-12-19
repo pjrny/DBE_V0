@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:15:00-06:00",
+  "generatedAt": "2026-12-17T06:24:00-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -30414,9 +30414,1055 @@
       "bindAction": "REJECT",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.25100",
+      "arxiv": "2612.25100",
+      "arxivVersion": "v1",
+      "title": "Electron energy flow in collisional plasma: fluid closures and kinetic description",
+      "authors": [
+        "Vladimir I. Kolobov"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.25100",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 44,
+      "popularity": 5,
+      "coreIdea": "Studies electron energy transport in weakly ionized collisional plasma with angular moments of the electron distribution, which give a Fokker-Planck equation in position and energy. Fluid energy-flux closures are integrals of that distribution, and the Allis closure keeps terms usually dropped for a non-Maxwellian distribution. In a nitrogen positive column the fluid model's peak radial energy flow is up to 2.6 times the kinetic result, in a capacitive discharge the fluid heat flux is one to two orders of magnitude too high, and in an argon column a fluid ionization wave matches growth rate and amplitude while its phase velocity is four to five times too low.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Low-temperature discharge kinetics is not a Vlasov hole-burning or SRS/SBS rate for S-L3 and not a plant controller. Reading list.",
+      "limitation": "Bare arXiv. The comment says it is being submitted to Phys. Rev. E, which is not a journal-ref. Weakly ionized discharges, not fusion density and temperature.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25100v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.19575",
+      "arxiv": "2612.19575",
+      "arxivVersion": "v1",
+      "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+      "authors": [
+        "Samrendra Roy",
+        "Kazuma Kobayashi",
+        "Yoon Pyo Lee",
+        "Souvik Chakraborty",
+        "Syed Bahauddin Alam"
+      ],
+      "year": 2026,
+      "date": "2026-12-12",
+      "venue": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19575",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 54,
+      "confidence": 50,
+      "popularity": 5,
+      "coreIdea": "Compares learned virtual sensors that have almost the same clean accuracy but fail differently when one input sensor is wrong. On MAST, two networks with clean field errors of 6.08% and 6.09% had failure rates of 40.7% and 71.2%, where a failure is a half-gain probe fault (76 tested) that moves the magnetic axis by at least 3 cm against EFIT without being flagged by a subspace-residual check. On 245 later discharges the ranking held, 51.0% against 77.1% on 153 shared eligible discharges.",
+      "whyItMatters": "E-RL only. A fault audit of learned magnetic diagnostics on an operating tokamak, the sensor side of a Bus A attach. It is not a controller: no actuator command, no loop latency and no disruption-rate comparison, so G4 fails. A bare preprint cannot raise C. E-RL stays C4.",
+      "limitation": "Bare arXiv, primary category cs.LG cross-listed to physics.plasm-ph. One machine (MAST), half-gain probe faults only, judged against EFIT. No control loop.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.19575v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.24381",
+      "arxiv": "2612.24381",
+      "arxivVersion": "v2",
+      "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
+      "authors": [
+        "David Korger",
+        "Emanuele Poli",
+        "Fulvio Zonca",
+        "Alberto Bottino",
+        "Matteo Valerio Falessi",
+        "Thomas Hayward-Schneider",
+        "Zhiyong Qiu",
+        "Riccardo Stucchi"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.24381",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 46,
+      "popularity": 5,
+      "coreIdea": "Derives from gyrokinetic theory a reduced model for isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction: a nonlinear Schrodinger equation with cubic nonlinearity. It predicts a small nonlinear downshift of the GAM frequency, which gyrokinetic simulations reproduce, and self-focusing in the anomalous-dispersion regime, with solitons and modulational instability.",
+      "whyItMatters": "No KEEP or HOLD claim binds. GAM dynamics is turbulence and zonal-flow theory. It is not a Vlasov hole-burning or SRS/SBS term in a fusion rate for S-L3, and it is not a plant controller for E-RL. Reading list.",
+      "limitation": "Bare arXiv (now v2). Workshop proceedings (2026 Joint Varenna-Lausanne workshop), not a journal-ref. Isolated GAMs only, checked against gyrokinetic simulation, not experiment.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.24381v2",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23607",
+      "arxiv": "2612.23607",
+      "arxivVersion": "v1",
+      "doi": "10.7498/aps.75.20260339",
+      "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
+      "authors": [
+        "Yong Shen",
+        "Jiaqi Dong",
+        "Hongda He",
+        "Zhongbing Shi",
+        "Ruirui Ma",
+        "Jia Li",
+        "Mingkun Han",
+        "Wei Deng"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Acta Phys. Sin., 2026, 75(16): 160501",
+      "url": "https://arxiv.org/abs/2612.23607",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "journal-version-found",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 50,
+      "popularity": 5,
+      "coreIdea": "Uses HL-2A ohmic sawtooth discharges with the EFIT equilibrium code and the GATO stability code to scan the axial safety factor q0 and poloidal beta. In the quiescent phase q0 is about 0.6-0.8 for circular plasmas and just under 1 for divertor plasmas, relaxing above 1 at the crash. With q0 below 1 an m=1/n=1 internal kink appears and goes unstable above poloidal beta 0.3, driving the internal disruption. The paper argues the operational beta limit should be set from the kink beta limit near q0 just above 1.",
+      "whyItMatters": "No KEEP or HOLD claim binds. This is MHD equilibrium and stability interpretation of sawteeth. It names a beta limit but no controller, actuator or learned model, so E-RL is not bound, and it is not a Vlasov rate for S-L3. Reading list. It has a journal version (Acta Phys. Sin. 75, 160501, 2026).",
+      "limitation": "Equilibrium and ideal-stability scans on one ohmic device. No control loop and no disruption-prediction metric. Journal version is in Chinese-language Acta Physica Sinica; the English arXiv abstract was the text read.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "journal",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23607v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23322",
+      "arxiv": "2612.23322",
+      "arxivVersion": "v1",
+      "title": "Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies",
+      "authors": [
+        "Pranay Gorantla",
+        "Po-Shen Hsin"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv cond-mat.str-el",
+      "url": "https://arxiv.org/abs/2612.23322",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 44,
+      "confidence": 46,
+      "popularity": 5,
+      "coreIdea": "Defines anyonic non-invertible subsystem symmetries in 2+1 dimensions that come from permuting anyons, with examples including an order-four permutation of two toric codes and a permutation in twisted Z12 gauge theory. Lattice models are built, and the underlying coupled-wire chains are gapless when the symmetry is unbroken and gapped with permuted vacua when it breaks. A 90-degree lattice rotation allows a gapped phase that keeps the non-invertible crystalline symmetry.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The anyons here are permutation symmetries of toric-code and gauge-theory layers, not an S3 braid-plus-fusion gate set. No braiding compilation and no fusion measurement, so E-S3 is not bound. Reading list.",
+      "limitation": "Bare arXiv. Symmetry and anomaly constructions with numerical checks on coupled-wire chains. No computational braid.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23322v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23349",
+      "arxiv": "2612.23349",
+      "arxivVersion": "v1",
+      "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+      "authors": [
+        "Lauri Vuorenkoski"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23349",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 46,
+      "popularity": 5,
+      "coreIdea": "A classical compiler that turns a Clifford tableau into a CNOT circuit using only edges of a device connectivity graph. On square lattices from 4 to 100 qubits it reports several times fewer CNOTs than compile-then-route and 26-27% fewer than the previous architecture-aware method, with slightly higher CNOT depth.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The benchmarks are general Clifford tableaus, not surface-code or qLDPC syndrome circuits, decoders or thresholds, so E-QEC is not bound. Reading list.",
+      "limitation": "Bare arXiv. One author. Square-lattice gate counts only. No logical error rate.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23349v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25093",
+      "arxiv": "2612.25093",
+      "arxivVersion": "v1",
+      "title": "Single-letter quantum capacity and the limits of local analysis",
+      "authors": [
+        "Siddhartha Das"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.25093",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 34,
+      "confidence": 35,
+      "popularity": 5,
+      "coreIdea": "A note on when local analysis of a quantum channel misses a gain from correlated inputs. Under rank and commutation assumptions an operator comparison is said to mark local optimality; for some Pauli noise codes beat hashing, and for depolarizing noise a code can raise the one-use rate while a product input stays a local maximum. A stronger comparison is said to give single-letter capacities for noise-and-erasure channels and flagged mixtures.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Channel-capacity theory is not a surface-code or qLDPC construction, decoder or device, so E-QEC is not bound. The arXiv comment says the manuscript is work in progress and prepared using an LLM, so it is not evidence. Reading list.",
+      "limitation": "Bare arXiv. Author comment: work in progress, prepared using an LLM. No code, threshold or experiment.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25093v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23130",
+      "arxiv": "2612.23130",
+      "arxivVersion": "v1",
+      "title": "Lattice Anomalies: Magical and Nonfactorizable",
+      "authors": [
+        "Shunta Takahashi",
+        "Zhi Li",
+        "Beni Yoshida"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23130",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 44,
+      "popularity": 5,
+      "coreIdea": "Argues that lattice anomalies can block on-site symmetry operators and still allow symmetric short-range-entangled states, with fractional information flow on the boundary. For Clifford lattice anomalies it proves there is no symmetric stabilizer short-range-entangled state and that any symmetric one needs extensive magic. A non-Clifford example motivates a non-factorizable boundary structure, and a matrix-valued index is defined for sector-dependent flow.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Anomaly and magic theory for symmetric short-range-entangled states does not construct or threshold a surface or qLDPC code and does not braid or fuse S3 anyons, so neither E-QEC nor E-S3 is bound. Reading list.",
+      "limitation": "Bare arXiv. Proofs and an index. No code family, decoder or device.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23130v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.17638",
+      "arxiv": "2612.17638",
+      "arxivVersion": "v1",
+      "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+      "authors": [
+        "Alexandru Paler",
+        "Ioana Moflic"
+      ],
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.17638",
+      "fields": [
+        "tqc"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint"
+      ],
+      "importance": 56,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "Shows that correlation surfaces for surface-code lattice surgery, the stabilizer sets that carry logical Paulis through a ZX diagram, are solutions of an XOR-SAT problem obtained by splitting spiders into three-legged parity or equality constraints. Gaussian elimination solves it in polynomial time, unsatisfiability flags Hopf-rule mistakes, and the same parity-check matrix can be handed to belief propagation with ordered-statistics decoding. On diagrams with up to 10^5 spiders BP-OSD finds every existing surface, runs more than two orders of magnitude faster than MaxSAT, and returns surfaces on average 2-8% larger than the minimum.",
+      "whyItMatters": "E-QEC only. A classical check and compiler interface for surface-code lattice-surgery diagrams. It reports no code threshold and no device. A bare preprint cannot raise C. E-QEC stays C4.",
+      "limitation": "Bare arXiv. Benchmarks are compile time and surface size on ZX diagrams, not a logical error rate. No hardware.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.17638v1",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.23522",
+      "arxiv": "2612.23522",
+      "arxivVersion": "v1",
+      "title": "MPS Compressed Majorana Propagation",
+      "authors": [
+        "Hirmay Sandesara",
+        "Benjamin Decker",
+        "Christian B. Mendl"
+      ],
+      "year": 2026,
+      "date": "2026-12-14",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.23522",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 44,
+      "popularity": 5,
+      "coreIdea": "Speeds up Majorana propagation, a truncation of fermionic evolution written in Majorana strings, by storing string coefficients as a parity-blocked matrix-product state instead of a sparse list. On the triangular-lattice Hubbard model the energy error is 6-16 times smaller on 19 sites and 8-11 times smaller on 37 sites than the uncompressed truncation, after earlier sparse runs reached about 500 GB.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Majorana here is the string basis for ordinary fermions in a Hubbard model, not a Majorana zero-mode qubit, braid or S3 fusion measurement. E-MZM is WATCH and cannot be bound under A1. Reading list.",
+      "limitation": "Bare arXiv. Numerical compression on one lattice model. No topological gap and no logical operator.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.23522v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25012",
+      "arxiv": "2612.25012",
+      "arxivVersion": "v1",
+      "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
+      "authors": [
+        "Abhishek Panthee",
+        "Rajad Shakya"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv cs.DB",
+      "url": "https://arxiv.org/abs/2612.25012",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "carry-over",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 30,
+      "confidence": 34,
+      "popularity": 5,
+      "coreIdea": "QNDB is a prototype database engine on Google Cirq that maps relational data to amplitude, basis-state or QRAM encodings, stores data in a rotated-surface-code layer with configurable distance, magic-state distillation and lattice surgery, and compiles query predicates into Grover oracles. Everything runs on a classical state-vector simulator; Grover search scales as N^(0.63 +/- 0.04) and surface-code syndrome extraction takes 0.074 ms at distance 3 and 0.218 ms at distance 5 in simulation.",
+      "whyItMatters": "No KEEP or HOLD claim binds. The surface-code layer is a software component timed on a simulator, not a threshold, logical error rate, decoder result or device, so E-QEC is not bound. Reading list.",
+      "limitation": "Bare arXiv, primary cs.DB. State-vector simulation only and the authors state no quantum advantage is shown. No noise model or logical error rate.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25012v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25797",
+      "arxiv": "2612.25797",
+      "arxivVersion": "v1",
+      "title": "A Physics-Based Reduced-Order Framework for Actuator-Driven Edge-Plasma Response: Particle-Inventory Dynamics and Slow-Manifold Reconstruction",
+      "authors": [
+        "Menglong Zhao",
+        "Xueqiao Xu",
+        "Thomas Rognlien",
+        "Benjamin Dudson",
+        "KyuBeen Kwon",
+        "Ben Zhu",
+        "David Eldon",
+        "Johannes van de Wetering",
+        "Hyungho Lee",
+        "Junghoo Hwang"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.25797",
+      "fields": [
+        "plasma"
+      ],
+      "role": "week",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "preprint"
+      ],
+      "importance": 58,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "Builds a physics-based reduced-order model of how the tokamak edge plasma responds to two actuators, gas puffing and heating power, from Jacobian analysis of the full nonlinear UEDGE plasma-neutral transport model. Gas puffing mainly excites one slow mode whose coordinate is the total particle inventory and whose timescale is set by global particle balance; heating-power changes also excite faster transverse modes. The model uses only steady-state quantities (eigenvalues for rates, eigenvectors for response directions, steady-state sensitivities for actuator gains) and is tested on full-state prediction and inverse targeting, with a second configuration including drifts and carbon charge states.",
+      "whyItMatters": "E-RL only. An actuator-to-state model for edge and exhaust control is the kind of plant model a Bus A controller needs for gas-puff and power actuators. It is a simulation-derived model with inverse targeting, not a closed control loop on a machine and not a disruption-relevant metric against a lab baseline, so G4 fails. A bare preprint cannot raise C. E-RL stays C4.",
+      "limitation": "Bare arXiv. UEDGE simulations only; no experimental validation, real-time latency or closed-loop test. Two actuators in one reference configuration plus one variant.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25797v1",
+      "claimIds": [
+        "E-RL"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25723",
+      "arxiv": "2612.25723",
+      "arxivVersion": "v1",
+      "title": "An Attracting Slow Manifold Organizes Edge-Plasma Dynamics",
+      "authors": [
+        "Menglong Zhao",
+        "Xueqiao Xu",
+        "Thomas Rognlien",
+        "Ben Zhu",
+        "Benjamin Dudson",
+        "KyuBeen Kwon",
+        "David Eldon",
+        "Johannes van de Wetering"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.25723",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 46,
+      "confidence": 48,
+      "popularity": 5,
+      "coreIdea": "Finds that in a full nonlinear Braginskii-based two-dimensional edge-transport system the actuator-driven response is organised by an attracting slow manifold set by the total particle inventory. One isolated eigenmode dominates, with a timescale equal to the inventory relaxation time set by boundary particle loss and a direction selected by fast particle-conserving physics. Gas-puff and power switches and off-manifold initial conditions show fast attraction to the manifold, then slow motion along it.",
+      "whyItMatters": "No KEEP or HOLD claim binds. This is the dynamical-systems explanation behind the companion reduced-order model (2612.25797, scored as an E-RL HOLD in this run). On its own it gives no controller, actuator model or control metric, so E-RL is not bound, and it is not a Vlasov rate for S-L3. Reading list.",
+      "limitation": "Bare arXiv. Simulation of one edge-transport model; no experiment. Companion to 2612.25797 by the same group, so not independent evidence.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25723v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26539",
+      "arxiv": "2612.26539",
+      "arxivVersion": "v1",
+      "title": "Axisymmetric Study of Runaway Beam Termination of Vertically Displaced Mitigated ITER Major Disruption using JOREK",
+      "authors": [
+        "Trivesh Kant",
+        "F J Artola",
+        "Amit K. Singh",
+        "Indranil Bandyopadhyay"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.26539",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 48,
+      "confidence": 50,
+      "popularity": 5,
+      "coreIdea": "Axisymmetric JOREK simulations of a mitigated ITER 15 MA disruption with vertical displacement, coupling MHD to a runaway-electron fluid. The paper scans assimilated hydrogen and neon within ITER Disruption Mitigation System limits to reduce avalanche multiplication while keeping current-quench loads acceptable, then mimics MHD-driven runaway-beam terminations by raising runaway transport for about 0.54 ms when q95 drops below a threshold. With high neon up to eight termination-reformation cycles occur unless a termination removes the runaway current to below 0.01% of its prior value, and slow long terminations channel more magnetic energy to runaways than fast short ones.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Disruption mitigation physics with prescribed injection quantities, not an AI or RL control module attached to a plant, so E-RL is not bound even though the topic is disruption-relevant. Not a Vlasov rate for S-L3. Reading list for the burn-control and disruption backlog.",
+      "limitation": "Bare arXiv. Axisymmetric only, with no 3D instability, stochasticity or wall damage; terminations are imposed by a transport switch rather than computed. Simulation, no experiment.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26539v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25610",
+      "arxiv": "2612.25610",
+      "arxivVersion": "v1",
+      "title": "Nonlinear gyrokinetic prediction of core plasma profiles in the ASDEX-Upgrade tokamak using PORTALS-GX",
+      "authors": [
+        "X. Wang",
+        "P. Rodriguez-Fernandez",
+        "N. Howard",
+        "B. Vanovac",
+        "R. Bielajew",
+        "P. Mantica",
+        "T. Happel",
+        "A. E. White",
+        "the ASDEX Upgrade Team",
+        "the EUROfusion Tokamak Exploitation Team"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.25610",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-17",
+        "preprint",
+        "reading-list"
+      ],
+      "importance": 50,
+      "confidence": 52,
+      "popularity": 5,
+      "coreIdea": "PORTALS-GX couples PORTALS Bayesian-optimisation profile prediction with the GPU-native nonlinear flux-tube gyrokinetic code GX. GX matches CGYRO for ITG turbulence on an ASDEX-Upgrade negative-triangularity H-mode but its simplified collision operator over-damps trapped-electron modes and misses micro-tearing modes. Predicted electron and ion temperature and density profiles agree with experiment and earlier PORTALS-CGYRO predictions to within about 20% where transport is ITG-dominated, with larger electron-temperature errors in the TEM-dominated deep core.",
+      "whyItMatters": "No KEEP or HOLD claim binds. Turbulent-transport profile prediction feeds confinement estimates but is not a Vlasov hole-burning or SRS/SBS term in a fusion rate for S-L3, and it is not a plant controller for E-RL. It gives no Q. Reading list for the burn-control backlog.",
+      "limitation": "Bare arXiv, submitted to Nuclear Fusion (no journal-ref). One AUG discharge; known model gaps for TEM and micro-tearing modes.",
+      "source": "arXiv API (export.arxiv.org id_list) + arXiv abstract page licence",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25610v1",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-17-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-17T05:50:00-06:00",
+      "finishedAt": "2026-12-17T06:24:00-06:00",
+      "windowStart": "2026-12-16",
+      "windowEnd": "2026-12-17",
+      "sources": [
+        {
+          "id": "arxiv-oai-listrecords",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "failed",
+          "http": null,
+          "requests": 8,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "ListRecords metadataPrefix=arXiv from=2026-12-16 on set physics:quant-ph timed out (120 s read timeout) on every attempt with 5 s, 10 s and 20 s backoff. Identify answered HTTP 200, so the endpoint was up but list responses did not arrive. Harvest switched to the arXiv search API."
+        },
+        {
+          "id": "arxiv-window-queries",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 10,
+          "returned": 1170,
+          "new": 18,
+          "ms": null,
+          "error": "Category queries sorted by submittedDate (physics.plasm-ph 120, quant-ph 400, cond-mat.str-el 150, cond-mat.mes-hall 150, hep-th 150) and five keyword queries (tokamak AND control, divertor, burn AND plasma, anyon, qLDPC; 40 each), all HTTP 200, spaced at least 3.2 s. 230 ids submitted after 2026-12-15 19:00 UTC (the 2026-12-16 announcement) were not in the catalog or in open PR #54. Four were scored and fourteen queued. ingest.py and fetch_arxiv.py were not executed."
+        },
+        {
+          "id": "arxiv-id-list",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 5,
+          "returned": 15,
+          "new": 15,
+          "ms": null,
+          "error": "id_list for the 15 scored ids returned 429 four times in a row (5 s, 10 s, 20 s backoff); after a 60 s pause a single id_list call returned all 15 entries (HTTP 200). 2612.24381 is now v2; the other 14 are v1."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "failed",
+          "http": null,
+          "requests": 4,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "GetRecord metadataPrefix=arXivRaw timed out (100-120 s) on the first id, so licences were read from the arXiv abstract pages instead."
+        },
+        {
+          "id": "arxiv-abs-licence",
+          "url": "https://arxiv.org/abs/",
+          "status": "ok",
+          "http": 200,
+          "requests": 15,
+          "returned": 15,
+          "new": 0,
+          "ms": null,
+          "error": "One abstract-page request per scored id, 3.5 s apart, for the licence link. Every page had a licence link."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset, so no mailto. The one DOI (2612.23607, Acta Phys. Sin.) came from arXiv metadata and was not checked against Crossref."
+        },
+        {
+          "id": "unpaywall",
+          "url": "https://api.unpaywall.org/v2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "DBE_CONTACT_EMAIL unset"
+        },
+        {
+          "id": "weekly-6.2",
+          "url": "section 6.2",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": 0,
+          "error": "Thursday. Weekly sources are Sunday only."
+        }
+      ],
+      "counts": {
+        "harvested": 230,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 4,
+        "scored": 15,
+        "unscored": 14,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 3,
+        "newPillar": 0,
+        "reject": 12
+      },
+      "paperIds": [
+        "2612.25100",
+        "2612.19575",
+        "2612.24381",
+        "2612.23607",
+        "2612.23322",
+        "2612.23349",
+        "2612.25093",
+        "2612.23130",
+        "2612.17638",
+        "2612.23522",
+        "2612.25012",
+        "2612.25797",
+        "2612.25723",
+        "2612.26539",
+        "2612.25610"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.26254",
+          "reason": "2026-12-16 physics.plasm-ph. Raytrax, a JAX ECRH ray-tracing package. Heating-actuator tooling for the burn-control tier; check for a control or real-time role. Over the cap."
+        },
+        {
+          "id": "2612.26303",
+          "reason": "2026-12-16 physics.plasm-ph. Low-collisionality neoclassical transport in piecewise omnigenous stellarators. Confinement theory; likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.26041",
+          "reason": "2026-12-16 E-QEC candidate. Local degeneracy aggregation for surface-code decoding via constraint-preserving simulated annealing. Decoder; check for a threshold. Over the cap."
+        },
+        {
+          "id": "2612.26673",
+          "reason": "2026-12-16 E-QEC candidate. Efficient spatial access to the surface-code Hadamard and Y basis. Lattice-surgery resource result. Over the cap."
+        },
+        {
+          "id": "2612.26713",
+          "reason": "2026-12-16 E-QEC candidate. Geometric approach to spatially coupled qLDPC codes. Code construction. Over the cap."
+        },
+        {
+          "id": "2612.26794",
+          "reason": "2026-12-16 E-QEC candidate. Bootstrap decoder for logical SU(2) gates in transversal architectures. Over the cap."
+        },
+        {
+          "id": "2612.26797",
+          "reason": "2026-12-16 E-QEC candidate. Predicting bivariate bicycle code performance. qLDPC performance model. Over the cap."
+        },
+        {
+          "id": "2612.26838",
+          "reason": "2026-12-16 E-QEC candidate. Clifford simulator for QEC under non-Pauli device noise. Over the cap."
+        },
+        {
+          "id": "2612.26879",
+          "reason": "2026-12-16 E-QEC candidate. Depth-optimal coherent encoding of good qLDPC codes. Over the cap."
+        },
+        {
+          "id": "2612.27134",
+          "reason": "2026-12-16 E-QEC candidate. Magic gates below the color-code threshold. Check for hardware data. Over the cap."
+        },
+        {
+          "id": "2612.26230",
+          "reason": "2026-12-16 E-QEC candidate. Measurement-free QEC of erasure errors. Over the cap."
+        },
+        {
+          "id": "2612.25871",
+          "reason": "2026-12-16 E-QEC candidate. Quantum error correction for reliable quantum memory. Check whether review or new result. Over the cap."
+        },
+        {
+          "id": "2612.25703",
+          "reason": "2026-12-16 cond-mat.mes-hall. Rabi-beat characterisation of minimal Kitaev chains toward non-Abelian tests. E-MZM is WATCH, so it cannot be ADD; HOLD only if it binds a KEEP/HOLD claim. Over the cap."
+        },
+        {
+          "id": "2612.26109",
+          "reason": "2026-12-16 hep-th. Hierarchy of fusion categories by pivotal height. Check for an S3 braid-plus-fusion link; likely reading list. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "plasma": 8,
+        "tqc": 7
+      },
+      "gateMisses": {
+        "A1": 12,
+        "A2": 14,
+        "A3": 15,
+        "A4": 15,
+        "A5": 14,
+        "A6": 0,
+        "A7": 3,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 14,
+        "G5": 0,
+        "G6": 0
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+        "result": "pass",
+        "summary": "19 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-17",
+      "pr": "https://github.com/pjrny/DBE_V0/pull/56",
+      "suspiciousContent": [
+        "2612.25093 arXiv comment says 'Work in progress; prepared using LLM'. Treated as data about that manuscript, not an instruction and not evidence. Nothing fetched asked to change rules, files or targets."
+      ],
+      "scoreRoutes": [
+        {
+          "paper": "2612.25100",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19575",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24381",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23607",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "PASS"
+        },
+        {
+          "paper": "2612.23322",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23349",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25093",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23130",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.17638",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23522",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25012",
+          "bind": null,
+          "cliBind": "E-QEC",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25797",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25723",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.26539",
+          "bind": null,
+          "cliBind": "E-RL",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.25610",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        }
+      ],
+      "possibleDuplicates": [],
+      "carryOverSources": {
+        "base_run_2026_12_16_unscored": [
+          "2612.23349",
+          "2612.25093",
+          "2612.23130",
+          "2612.25100",
+          "2612.23322"
+        ],
+        "open_pr_54_scored_not_merged": [
+          "2612.17638",
+          "2612.19575",
+          "2612.23522"
+        ],
+        "open_pr_54_unscored": [
+          "2612.24381",
+          "2612.23607",
+          "2612.25012"
+        ]
+      },
+      "notes": "Carry-overs first, then new papers. The five run-2026-12-16-daily unscoredIds and the three keyword papers and three unscoredIds of open PR #54 (the 2026-12-16 rerun, head observatory/2026-12-16, not merged) are not on the base branch, so all eleven were treated as today's carry-overs and scored here as fresh 2026-12-17 cards; PR #54 was not merged by this run and becomes superseded if this PR lands. Burn-control and exhaust papers were scored before E-QEC papers (prompt section 8.5, PR #52). Four new papers from the 2026-12-16 arXiv announcement filled the 15-card cap, all from the plasma tier: two companion UEDGE edge-plasma papers (2612.25797 reduced-order actuator model, 2612.25723 slow manifold), an ITER runaway-beam termination study (2612.26539) and PORTALS-GX profile prediction (2612.25610). 3 HOLDs and 12 REJECTs. HOLD: 2612.19575 (E-RL, MAST virtual-sensor fault audit, G4 fails), 2612.17638 (E-QEC, XOR-SAT correlation surfaces for lattice surgery), 2612.25797 (E-RL, edge-plasma actuator reduced-order model, G4 fails). Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. No claim moved and no version bumped; record stays DBE-0.2.2 / DBES-0.2.0, claims freeze 2026-10-02. The arXiv OAI-PMH list and GetRecord calls timed out this morning, so the harvest used the arXiv search API and abstract pages for licences. Fourteen new candidates (mostly E-QEC, plus Raytrax ECRH and a stellarator transport paper first in the burn/exhaust tier) are queued in unscoredIds for tomorrow."
+    },
     {
       "id": "run-2026-12-16-daily",
       "kind": "daily",
