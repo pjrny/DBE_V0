@@ -50,3 +50,7 @@ MLE idea ID; source amplifier insight; relationship/method/axiom; previous attem
 ## Attempt 001 — 2026-12-18
 
 [MLE-002-ATTEMPT-001](MLE-002-ATTEMPT-001.json) linked to [DBE-SHADOW-011](../DBE-SHADOW-011/README.md). Four designed qutrit states; declared marginal preserved, full inverse and coherence preservation falsified. Tested, not promotion-ready. Initial and stronger native einsum comparisons retained in the trial archive. Other five seed ideas remain proposed.
+
+## 2026-12-19 — MLE-005 attempt 001
+
+[Attempt receipt](MLE-005-ATTEMPT-001.json) · [Trial 012](../DBE-SHADOW-012/README.md). 165 contextual optimal route records recovered exactly from bitmask encoding. Truth-only projection gives 81 groups and 194 distinct-route pair collisions; route-only context recovery fails. No category-theoretic theorem, algebraic relaxation, held-out evidence or promotion. MLE-005 tested in this scoped fixture; canonical seed remains a question.

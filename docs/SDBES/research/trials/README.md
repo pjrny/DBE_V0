@@ -41,3 +41,9 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 | ID | Status | Artifacts | Next useful decision |
 | --- | --- | --- | --- |
 | DBE-SHADOW-011 | Standalone development, bounded state and MLE counterexample checks passed; no integration | [Report](DBE-SHADOW-011/README.md), [manifest summary](DBE-SHADOW-011/manifest-summary.json), [exact archive](DBE-SHADOW-011/artifacts.tar.xz), [MLE attempt](math-learning/MLE-002-ATTEMPT-001.json) | Typed dependency and actual memory crossover; preserve all ties; reject lossless marginal recovery |
+
+## Daily continuation — 2026-12-19
+
+| ID | Status | Artifacts | Next useful decision |
+| --- | --- | --- | --- |
+| DBE-SHADOW-012 | Standalone typed-route portfolio and MLE lineage projection; no integration | [Report](DBE-SHADOW-012/README.md), [manifest](DBE-SHADOW-012/manifest-summary.json), [exact artifacts](DBE-SHADOW-012/artifacts.tar.xz), [MLE attempt](math-learning/MLE-005-ATTEMPT-001.json) | Real typed graph, actual memory cap, persistent solver, preserve ties and context |

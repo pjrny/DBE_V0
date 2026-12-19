@@ -18,3 +18,7 @@ These are finite development results, not held-out, independent human review, pr
 ## 011 — bounded compression and consumer semantics (2026-12-18)
 
 Conservative min-cost/max-score abstraction bracketed all 96 finite knapsack queries; 18 strict exclusions preserved all optimal prefixes. Negative: 44 loose upper bounds, 23 suboptimal lower bounds; bound 19 versus optimum 10. No matched memory/time crossover or typed graph validation. MLE-002 first-qutrit marginal preserved declared probabilities but lost phase-sensitive coherence and exact state identity. [Report](DBE-SHADOW-011/README.md), [attempt](math-learning/MLE-002-ATTEMPT-001.json).
+
+## 012 — typed-route constraints and lineage projection (2026-12-19)
+
+45 portfolio queries from five pinned historical availability masks with synthetic objectives, costs and constraints; 90/90 order comparisons preserved all ties against native MILP and direct enumeration. 132 strict bound prunes, zero false prunes. Non-strict negative control lost 274 winner incidences in 62/90 despite equal numeric objectives. MLE-005: 165 records survive reversible bitmask encoding, truth projection collapses to 81 groups (194 distinct-route pair collisions); route-only projection loses context. No real graph, memory-cap, persistent solver or applied crossover established. [Receipt](DBE-SHADOW-012/manifest-summary.json).

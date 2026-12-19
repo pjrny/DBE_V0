@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
   "status": "research_only_replay_backfill_archives_published",
   "note": "Seven recovered exact original ZIPs and seven fresh replay ZIPs remotely verified; 106 original manifest-listed hashes checked locally and 11 fresh candidate comparisons matched. Two original archives remain missing, reconstructed experiments separate. Unexecuted proposals not promoted.",
@@ -34,6 +34,19 @@
           "receipt": "math-learning/MLE-002-ATTEMPT-001.json",
           "status": "observable_only_full_inverse_falsified",
           "canonical_promotion": false
+        },
+        {
+          "idea": "MLE-005",
+          "receipt": "math-learning/MLE-005-ATTEMPT-001.json",
+          "status": "reversible_contextual_encoding_truth_only_lineage_falsified",
+          "canonical_promotion": false
+        }
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-012",
+          "receipt": "DBE-SHADOW-012/manifest-summary.json",
+          "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
         }
       ]
     },
@@ -59,6 +72,13 @@
       "reconstructed_evidence": [
         "historical-replay-2026-12-17/003A.json",
         "historical-replay-2026-12-17/003B.json"
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-012",
+          "receipt": "DBE-SHADOW-012/manifest-summary.json",
+          "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        }
       ]
     },
     {
@@ -83,6 +103,21 @@
       ],
       "replay_paths": [
         "DBE-SHADOW-004/REPLAY-20261217.json"
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-012",
+          "receipt": "DBE-SHADOW-012/manifest-summary.json",
+          "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        }
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-005",
+          "receipt": "math-learning/MLE-005-ATTEMPT-001.json",
+          "status": "reversible_contextual_encoding_truth_only_lineage_falsified",
+          "canonical_promotion": false
+        }
       ]
     },
     {
@@ -356,6 +391,13 @@
       "limitations_011": "44 loose upper bounds, 23 restricted suboptimal; relaxed upper value 19 vs true 10; retained width not total memory; full ties not enumerated",
       "followup_receipts": [
         "DBE-SHADOW-011/manifest-summary.json"
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-012",
+          "receipt": "DBE-SHADOW-012/manifest-summary.json",
+          "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        }
       ]
     }
   ]

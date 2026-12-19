@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "research_only",
   "decisions": [
     {
@@ -30,9 +30,12 @@
     },
     {
       "id": "representation-crossover",
-      "status": "open_after_scoped_fixture",
-      "next": "011 validates independent knapsack bounded cost-score contract only; test typed graph under persistent solver and actual memory cap, all projected ties; no replacement until matched coverage and costs",
-      "receipt": "DBE-SHADOW-011/manifest-summary.json"
+      "status": "open_after_synthetic_typed_route_fixture",
+      "next": "012: strict bound and tie preservation checked on source-derived availability masks with synthetic portfolio costs; real typed graph, actual width/memory cap and persistent solver still required",
+      "receipt": "DBE-SHADOW-011/manifest-summary.json",
+      "additional_receipts": [
+        "DBE-SHADOW-012/manifest-summary.json"
+      ]
     },
     {
       "id": "cross-domain-validation",
@@ -44,6 +47,12 @@
       "status": "full_inverse_falsified_scoped_observable_open",
       "next": "Only reopen with a declared observable family, complex amplitudes and strong native tensor contraction; no full inverse claim from marginal",
       "receipt": "math-learning/MLE-002-ATTEMPT-001.json"
+    },
+    {
+      "id": "mle005-lineage-contract",
+      "status": "truth_only_inverse_falsified",
+      "next": "Use actual proof DAG/typed graph and independent held-out context; do not infer proof equivalence from status",
+      "receipt": "math-learning/MLE-005-ATTEMPT-001.json"
     }
   ]
 }

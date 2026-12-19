@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "research_hypotheses_only",
   "transfers": [
     {
@@ -45,6 +45,14 @@
       "condition": "restricted feasible incumbent and relaxed dominating upper bound; strict exclusion, original constraints, no witness inferred from bound; typed graph transfer untested",
       "status": "synthetic_knapsack_bound_checked_applied_transfer_unvalidated",
       "receipt": "DBE-SHADOW-011/manifest-summary.json"
+    },
+    {
+      "mechanism": "scoped-pruning",
+      "source": "012",
+      "target": "Budgeted AND/OR research portfolios with alternative evidence routes",
+      "condition": "fixed scope, all ties, capacity-only relaxation, native and exact oracle checks; synthetic economics",
+      "status": "development_only",
+      "receipt": "DBE-SHADOW-012/manifest-summary.json"
     }
   ],
   "scientific_promotion": false
