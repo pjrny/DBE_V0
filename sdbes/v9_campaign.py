@@ -607,6 +607,7 @@ def _status(spec: dict[str, Any], state: dict[str, Any], directory: Path) -> dic
         "source_sha256": state["source_sha256"],
         "source_bytes": state["source_bytes"],
         "verified_targets": state["verified_targets"],
+        "outcome_contract": "SDBES.V9.FiniteRoutePilot.1",
         "target_outcomes": target_outcomes,
         "outcome_counts": outcome_counts,
         "outcome_scope": "A retained verified; B valid but lost (impossible in this preserving runner); C all declared routes rejected; X unresolved or unreleased.",

@@ -1,0 +1,34 @@
+{
+  "trial": "DBE-SHADOW-008",
+  "replay_id": "DBE-SHADOW-008-REPLAY-20261217",
+  "original_zip_sha256": "fe9b7b6a0fde712c0e053387a1a6b8d5955542e888a311388747be761039d82b",
+  "original_manifest_sha256": "21415431278c96a94eb86581086874aae2f1bfd1fcfe64dd4a6e684aff548d5f",
+  "original_hashes_verified": 9,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "shadow008.py",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 2.0500000000000003,
+      "wall_s": 4.49,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 1.82 0.23\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "9cdccc5f17895675bd35c7eca1c7671a40a02bbfe5980658fcdcc540cf6b7dea"
+    }
+  },
+  "review_note": "review.py requires missing 002/003; archived review preserved; semantic comparison performed",
+  "cpu_by_candidate": {
+    "A": 2.0500000000000003
+  },
+  "all_commands_pass": true
+}

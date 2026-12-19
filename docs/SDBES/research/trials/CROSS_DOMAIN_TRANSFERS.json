@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "date": "2026-12-19",
+  "status": "research_hypotheses_only",
+  "transfers": [
+    {
+      "mechanism": "incremental-reconstruction",
+      "source": "004",
+      "target": "Dependency/evidence lineage in research workflows",
+      "condition": "pure DAG with consumer-complete lineage and revision checks",
+      "status": "development_only"
+    },
+    {
+      "mechanism": "residual-bounds",
+      "source": "005–007",
+      "target": "Linear network diffusion and scenario decisions",
+      "condition": "declared contraction or diagonal dominance and exact residual",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "low-rank-update",
+      "source": "008",
+      "target": "Grounded electrical networks and steady-state heat models",
+      "condition": "nonsingular correction, declared DD class, fresh residual and native fallback",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "spectral-sparsification",
+      "source": "008",
+      "target": "Graph-linear quadratic-form consumers",
+      "condition": "spectral containment on non-null subspace and full-model consumer recheck",
+      "status": "unexecuted"
+    },
+    {
+      "mechanism": "structural-compilation",
+      "source": "009–010",
+      "target": "Finite research portfolio, resource scheduling and engineering selection",
+      "condition": "explicit Boolean structure, integer objective, budget and tied optimum contract",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "010",
+      "target": "Budget-bounded search and resource selection",
+      "condition": "restricted feasible incumbent and relaxed dominating upper bound; strict exclusion, original constraints, no witness inferred from bound; typed graph transfer untested",
+      "status": "synthetic_knapsack_bound_checked_applied_transfer_unvalidated",
+      "receipt": "DBE-SHADOW-011/manifest-summary.json"
+    },
+    {
+      "mechanism": "scoped-pruning",
+      "source": "012",
+      "target": "Budgeted AND/OR research portfolios with alternative evidence routes",
+      "condition": "fixed scope, all ties, capacity-only relaxation, native and exact oracle checks; synthetic economics",
+      "status": "development_only",
+      "receipt": "DBE-SHADOW-012/manifest-summary.json"
+    }
+  ],
+  "scientific_promotion": false
+}

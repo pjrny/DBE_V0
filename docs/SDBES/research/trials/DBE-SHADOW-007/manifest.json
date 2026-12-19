@@ -1,0 +1,595 @@
+{
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "artifact_hashes": {
+    "A.json": {
+      "bytes": 1336653,
+      "sha256": "ade4d1fad132b82d913f16918f580218625cd9c3cac461b8fa670f808714ab4a"
+    },
+    "A.replay.json": {
+      "bytes": 1336365,
+      "sha256": "255c11c5d404e8fa034597f7c6531f0ad5ecd8c6cf90cc810d1c52dca10ca97b"
+    },
+    "A.replay.time.txt": {
+      "bytes": 43,
+      "sha256": "4cf3ab47faaca22b0ed46350f2658359cf4783c228d38172cc4f2d3539d5b122"
+    },
+    "A.time.txt": {
+      "bytes": 43,
+      "sha256": "846d6da33af6de02aecbf2e98475a907cc6f050b0365083542df5523e5d8b9f0"
+    },
+    "B.json": {
+      "bytes": 23492,
+      "sha256": "7e82c1a1542cd4988a4df248389638a2aab78e438da91db9b4402c10dba35a5d"
+    },
+    "B.replay.json": {
+      "bytes": 23492,
+      "sha256": "99353da97c569f86f1ddeac5860d591fc8e7e716938491581eccd0edb81db08f"
+    },
+    "B.replay.time.txt": {
+      "bytes": 43,
+      "sha256": "1859ca2b2fb5e70afea16ec6033d790e92598acfa88b087a6a09661e03fc9298"
+    },
+    "B.time.txt": {
+      "bytes": 43,
+      "sha256": "6baf651fdb4fb795c27113169d3f43b67bf9406f25d5440640ea8601e9109dff"
+    },
+    "README.md": {
+      "bytes": 10011,
+      "sha256": "0801b82af6560524889ecb7f1de793e304898aead9ccdba8fd8fce57a47566ec"
+    },
+    "build_manifest.py": {
+      "bytes": 9383,
+      "sha256": "377de722c0bdb50037e5157ea8088af0551052434aab7e36cd51d936167cbaa6"
+    },
+    "continuity.json": {
+      "bytes": 2423,
+      "sha256": "9fdd49ca8ee54adaf87b7058770e7169930c61a16ef9bdc6388bd9163d7352e5"
+    },
+    "inputs.json": {
+      "bytes": 966610,
+      "sha256": "3a47faa7401930d8fcc884e237d69ba57e488e9610c29dd2f1bd3a01d8577324"
+    },
+    "pilot/A.json": {
+      "bytes": 933226,
+      "sha256": "5af029717316fe60a5ab679c9cefe45f6a33cbad4a9b167cc3e1d7bebedc9fb0"
+    },
+    "pilot/A.time.txt": {
+      "bytes": 43,
+      "sha256": "ad1e136e59619fab6806c63d07fdd8ee188ad4ec9a57c17c2cf9d1bebe1cd291"
+    },
+    "pilot/B.json": {
+      "bytes": 23491,
+      "sha256": "75639ba92a19f0b1d91f4794c4c531b5e1cb1c48217c4b5ef42883b7207bab04"
+    },
+    "pilot/B.time.txt": {
+      "bytes": 43,
+      "sha256": "5b81154629d5ca68a30ce2bf0a988b670132cdbf246050e32ca93d49c3488e53"
+    },
+    "pilot/shadow007.py": {
+      "bytes": 10916,
+      "sha256": "299b34ec7cd722908e75998dfda56aa017bcdd5902874c043aa06ffa6671080e"
+    },
+    "precision36/A.json": {
+      "bytes": 1325752,
+      "sha256": "4437d9a7cd1edd6a76fa16742425f23258a379fa377b5ae20cadbf7915058d8c"
+    },
+    "precision36/A.replay.json": {
+      "bytes": 1325678,
+      "sha256": "950788c5e7b5eed04c0ea3dde21528e0d8d20e98250cfbd9dbb1fabc27f20bac"
+    },
+    "precision36/A.replay.time.txt": {
+      "bytes": 43,
+      "sha256": "7a1c1af2f14388951fe9570e9ea0a384517b13e8d14452a6097b05e2253720f7"
+    },
+    "precision36/A.time.txt": {
+      "bytes": 43,
+      "sha256": "a45e9c47893894ac8435b44504c409103510b47ba6081ffc17a76d0d555f90cc"
+    },
+    "precision36/shadow007.py": {
+      "bytes": 11399,
+      "sha256": "924f41b61dc7715295f15fa78b2d9220a773d96425d1570954a62f90e3860361"
+    },
+    "shadow007.py": {
+      "bytes": 11646,
+      "sha256": "1eb1ccba63ab830a07d618864f6bcdde5d324ac3a90ac49390ffde4b439e5455"
+    },
+    "verify.py": {
+      "bytes": 926,
+      "sha256": "c21e3d0c89ce78b77be3ddb0f8fa718e43d797e937b50e757e9ecb5fc8cc2765"
+    }
+  },
+  "candidates": [
+    {
+      "Q36": {
+        "adjoint_lu": {
+          "certified": 10660,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 150,
+          "sum_shape_median_wall_s": 0.03581213700005037,
+          "wrong": 0
+        },
+        "primal_cg": {
+          "certified": 21320,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 404,
+          "sum_shape_median_wall_s": 0.2701439549999236,
+          "wrong": 0
+        },
+        "primal_lu": {
+          "certified": 21320,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 404,
+          "sum_shape_median_wall_s": 0.04506197100005238,
+          "wrong": 0
+        }
+      },
+      "Q44": {
+        "adjoint_lu": {
+          "certified": 21320,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 150,
+          "sum_shape_median_wall_s": 0.03473667799988789,
+          "wrong": 0
+        },
+        "primal_cg": {
+          "certified": 21320,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 404,
+          "sum_shape_median_wall_s": 0.27026565399989977,
+          "wrong": 0
+        },
+        "primal_lu": {
+          "certified": 31980,
+          "intervals": 5330,
+          "queries": 37310,
+          "solves": 404,
+          "sum_shape_median_wall_s": 0.04136886600002754,
+          "wrong": 0
+        }
+      },
+      "alternatives": [
+        "native batched SuperLU primal",
+        "native transpose SuperLU",
+        "Jacobi-preconditioned CG"
+      ],
+      "assessment": {
+        "clarity": "high",
+        "confidence": "high within fixture",
+        "creativity": "moderate"
+      },
+      "assumptions": "Integer symmetric strictly diagonally dominant anchored graph matrices, fixed consumer vectors, exact dyadic residual bounds, checked integer overflow, known fixture x=P/97",
+      "bottleneck": "Repeated scenario solves and certification",
+      "budget_cpu_s": 60,
+      "checker": "Exact manufactured rational oracle from independently generated edge-flux RHS, checks interval containment and each strict decision",
+      "decision": "Conditional reuse only, native primal for tight tolerances; no uniform acceleration",
+      "evidence": {
+        "A": "pending",
+        "E": "standalone development",
+        "F": "informal derivation"
+      },
+      "falsifier": "Any incorrect interval or no cost benefit under equal coverage",
+      "families": [
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M008",
+        "DBE-M010"
+      ],
+      "id": "A",
+      "mechanism": "Reusable certified adjoint for repeated right-hand sides",
+      "methods": [
+        "AIRBD",
+        "TRANSFER",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V4 R2",
+        "V9.2",
+        "V9.3",
+        "V9.4",
+        "V9.6"
+      ],
+      "reopen": "Frozen mixed-tolerance test with native fallback and comparable costs",
+      "stop": "12 workload shapes, no expansion",
+      "transfer": "Network diffusion and flow analogues: fixed model and consumer, changing RHS; synthetic only"
+    },
+    {
+      "alternatives": [
+        "hash-only negative control",
+        "fresh exact Gaussian elimination"
+      ],
+      "assessment": {
+        "clarity": "high",
+        "confidence": "high for arithmetic only",
+        "creativity": "moderate"
+      },
+      "assumptions": "Trusted scope, strict-above objective, finite rational diagonally dominant model",
+      "bottleneck": "Stale query or model certificate",
+      "budget_cpu_s": 60,
+      "checker": "Recompute scope/hash and residual; exact independent rational solve verifies accepted intervals/signs",
+      "decision": "Hash not authority; recertify before reuse",
+      "evidence": {
+        "A": "pending",
+        "E": "standalone development",
+        "F": "informal derivation"
+      },
+      "falsifier": "Wrong interval or untrusted scope treated as authorized",
+      "families": [
+        "DBE-M001",
+        "DBE-M008",
+        "DBE-M010"
+      ],
+      "id": "B",
+      "mechanism": "Revalidate a cached witness against trusted current consumer scope",
+      "methods": [
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V1",
+        "V2",
+        "V9.0",
+        "V9.4",
+        "V9.6"
+      ],
+      "reopen": "Actual trusted scope and separately authored checker",
+      "results": {
+        "hash_only_invalid_accepted": 10,
+        "invalid_rejected": 18,
+        "metadata_forgery_arithmetic_accepted": true,
+        "valid_accepted": 6
+      },
+      "stop": "24 cases",
+      "transfer": "Separate reusable mathematical witness from current query receipt and authorization"
+    },
+    {
+      "alternatives": [
+        "native sparse refactorization",
+        "native CHOLMOD update, not tested"
+      ],
+      "assessment": {
+        "clarity": "moderate",
+        "confidence": "low for transfer",
+        "creativity": "moderate-high"
+      },
+      "assumptions": "Verified rank-r change, retained SPD and stable implementation",
+      "bottleneck": "Full refactorization after local model revisions",
+      "budget_cpu_s": 0,
+      "checker": "Exact small model oracle, factor residual and SPD check proposed",
+      "decision": "Protect untested lead",
+      "evidence": {
+        "A": "pending",
+        "E": "not executed",
+        "F": "source-reported"
+      },
+      "falsifier": "Bad factor/output or verification cost exceeds full refactorization",
+      "families": [
+        "DBE-M003",
+        "DBE-M006",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "id": "C",
+      "mechanism": "Sparse rank-r factorization modification",
+      "methods": [
+        "AIRBD",
+        "TRANSFER",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V4 R2",
+        "V9.1",
+        "V9.4",
+        "V9.5",
+        "V9.6"
+      ],
+      "reopen": "Actual rank-r model workload and native tools",
+      "stop": "One publisher abstract",
+      "transfer": "Local conductance/stiffness update and downstream revalidation"
+    }
+  ],
+  "continuity": {
+    "current_result_number": 6,
+    "previous_artifacts": [
+      {
+        "count": 4,
+        "loose_mismatches": [],
+        "manifest_sha256": "d8661440555d04c547edbd823376b1893b191968e7b3c80570accecc65631f85",
+        "parent": "DBE-SHADOW-001",
+        "recovered_from_zip": [],
+        "trial_id": "DBE-SHADOW-002",
+        "unverified": []
+      },
+      {
+        "count": 6,
+        "loose_mismatches": [],
+        "manifest_sha256": "520df04f357b7f8a2f405290071c03e02c5f89580bec997d0e3f18a44c2241d1",
+        "parent": "DBE-SHADOW-002",
+        "recovered_from_zip": [
+          "A.replay.json",
+          "B.replay.json"
+        ],
+        "trial_id": "DBE-SHADOW-003",
+        "unverified": []
+      },
+      {
+        "count": 27,
+        "loose_mismatches": [],
+        "manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+        "parent": "DBE-SHADOW-003",
+        "recovered_from_zip": [
+          "A.replay.json",
+          "B.replay.json",
+          "build_manifest.py",
+          "equal_portfolios_exhausted.opb",
+          "equal_portfolios_opt.opb",
+          "equal_portfolios_strictly_better.opb",
+          "joint_alternatives_exhausted.opb",
+          "joint_alternatives_opt.opb",
+          "joint_alternatives_strictly_better.opb",
+          "no_feasible_gate_exhausted.opb",
+          "no_feasible_gate_opt.opb",
+          "no_feasible_gate_strictly_better.opb",
+          "overlapping_witnesses_exhausted.opb",
+          "overlapping_witnesses_opt.opb",
+          "overlapping_witnesses_strictly_better.opb",
+          "revised_objective_exhausted.opb",
+          "revised_objective_opt.opb",
+          "revised_objective_strictly_better.opb",
+          "shared_prereqs_exhausted.opb",
+          "shared_prereqs_opt.opb",
+          "shared_prereqs_strictly_better.opb"
+        ],
+        "trial_id": "DBE-SHADOW-004",
+        "unverified": []
+      },
+      {
+        "count": 6,
+        "loose_mismatches": [],
+        "manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+        "parent": "DBE-SHADOW-004",
+        "recovered_from_zip": [
+          "build_manifest.py"
+        ],
+        "trial_id": "DBE-SHADOW-005",
+        "unverified": []
+      },
+      {
+        "count": 16,
+        "loose_mismatches": [],
+        "manifest_sha256": "bdb7017774674d70c2c6c55a2b54926875b4a46c370a20954ced2ed3824e9602",
+        "parent": "DBE-SHADOW-005",
+        "recovered_from_zip": [
+          "A.log",
+          "A.replay.json",
+          "A.replay.log",
+          "A.replay.time.txt",
+          "A.time.txt",
+          "B.log",
+          "B.replay.json",
+          "B.replay.log",
+          "B.replay.time.txt",
+          "B.time.txt"
+        ],
+        "trial_id": "DBE-SHADOW-006",
+        "unverified": []
+      }
+    ],
+    "previous_completed_daily_runs": 5,
+    "prior_completed_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12"
+    ],
+    "recovered_from_zip": 34,
+    "review_due": false,
+    "trial001_separate_baseline": true,
+    "verified_artifacts": 59
+  },
+  "coverage": {
+    "deduplication": "A follows Trial 006, not novel theorem; B extends earlier scope audit to reusable adjoints; C distinct sparse factor modification",
+    "external_probes": {
+      "DBE-P001": "historical catalogue only; not rescanned",
+      "DBE-P002": "historical catalogue only; not rescanned",
+      "DBE-P003": "historical catalogue only; not rescanned",
+      "DBE-P004": "historical catalogue only; not rescanned",
+      "DBE-P005": "historical catalogue only; not rescanned"
+    },
+    "internal": "M001/M004/M006/M008/M010 tested/related; M003/M009 exploratory; others deferred, no repeat scan",
+    "left_to_solve_library": "prior navigation exposure only; no new declaration verified"
+  },
+  "date": "2026-12-13",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "head_check": {
+    "PR32": {
+      "sha": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+      "state": "open draft"
+    },
+    "PR34": {
+      "sha": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "state": "open draft"
+    },
+    "handoff_present": true,
+    "newer_reviewed_head_established": false
+  },
+  "internal_documents": [
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "a929aed2b6937c127743745542c32334d8369fd2",
+      "path": "docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+      "path": "docs/SDBES/research/trials/README.md",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/README.md"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "914579a6199179f691c652a5390814bfcaf9fc33",
+      "path": "docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "076e82aad023cde683857f24988f23389061ebfb",
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "2250798381a612617d69d6a058eb74b08c40a721",
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "path": "docs/SDBES/research/catalog.json",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/catalog.json"
+    },
+    {
+      "coverage": "connector content retrieved; selected excerpts inspected",
+      "git_blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "path": "docs/SDBES/ROADMAP.md",
+      "revision": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/ROADMAP.md"
+    }
+  ],
+  "next_decision": "After seven recorded completed daily cycles perform comparative review; then predeclare mixed tolerance native fallback workload and evaluate equal quality costs.",
+  "original_trial_input_pin": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "parent_receipt": {
+    "count": 16,
+    "loose_mismatches": [],
+    "manifest_sha256": "bdb7017774674d70c2c6c55a2b54926875b4a46c370a20954ced2ed3824e9602",
+    "parent": "DBE-SHADOW-005",
+    "recovered_from_zip": [
+      "A.log",
+      "A.replay.json",
+      "A.replay.log",
+      "A.replay.time.txt",
+      "A.time.txt",
+      "B.log",
+      "B.replay.json",
+      "B.replay.log",
+      "B.replay.time.txt",
+      "B.time.txt"
+    ],
+    "trial_id": "DBE-SHADOW-006",
+    "unverified": []
+  },
+  "parent_trial_id": "DBE-SHADOW-006",
+  "primary_external_artifacts_selected": 1,
+  "proposed_archive": "docs/SDBES/research/trials/DBE-SHADOW-007/",
+  "resources": {
+    "A_process_cpu_components_s": [
+      2.42,
+      1.95,
+      2.1,
+      1.94,
+      1.97
+    ],
+    "A_total_cpu_s_approx": 10.38,
+    "B_process_cpu_components_s": [
+      1.23,
+      0.85,
+      0.82,
+      0.83,
+      0.95
+    ],
+    "B_total_cpu_s_approx": 4.68,
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python shadow007.py A A.json (or B B.json); Q36 sensitivity archived; python verify.py",
+    "environment": {
+      "numpy": "2.3.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "scipy": "1.17.0"
+    },
+    "formal_proof_assistant_executed": false,
+    "independent_human_review": false,
+    "integrated_validation": false,
+    "intermediate_B_logs": "Q36 B intermediate overwritten; values logged above; final and pilot retained",
+    "measurement": "usr/bin/time user+system, rounded; includes pilot and replay; per-shape wall timing in A.json",
+    "unmeasured": [
+      "retrieval",
+      "authoring",
+      "external environment setup",
+      "human review",
+      "durable persistence"
+    ]
+  },
+  "retrieval_failures": [
+    "research/catalog.json 404; resolved docs/SDBES/research/catalog.json",
+    "veripb, cakepb and roundingsat not installed; no native proof-log execution",
+    "raw external bytes not retained"
+  ],
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "scope": {
+    "claim_bindings": [],
+    "held_out_cases": 0,
+    "max_primary_artifacts": 6,
+    "new_pillars": 0,
+    "production_changes": false,
+    "protected_leads": 1,
+    "repository_writes": 0,
+    "schedule_changes": false,
+    "scientific_promotions": 0,
+    "selected_investigations": 2,
+    "selected_primary_artifacts": 1
+  },
+  "source_log": [
+    {
+      "authors": [
+        "Timothy A. Davis",
+        "William W. Hager"
+      ],
+      "coverage": "publisher abstract; no full-paper verification",
+      "disposition": "untested transfer hypothesis",
+      "doi": "10.1137/S0895479899357346",
+      "exposure": "new lead, distinct from prior fixed matrix reuse and DAG reconstruction",
+      "hash": null,
+      "mechanism": "sparse rank-r SPD factor modification",
+      "reason": "potential conditional reuse across model revisions",
+      "title": "Multiple-Rank Modifications of a Sparse Cholesky Factorization",
+      "url": "https://epubs.siam.org/doi/10.1137/S0895479899357346",
+      "year": 2001
+    }
+  ],
+  "source_queries": [
+    {
+      "query": "Davis Hager multiple rank modifications sparse Cholesky factorization 2001 paper",
+      "reason": "find established native low-rank update mechanism for model revision"
+    },
+    {
+      "query": "repeated right hand sides adjoint linear functional solution error bounds numerical linear algebra adjoint reuse certified reduced basis primal dual",
+      "reason": "check whether a distinct reusable consumer-specific mechanism was needed; no additional primary source selected"
+    }
+  ],
+  "status": "SHADOW_TRIAL_DEVELOPMENT_FIXTURES",
+  "trial_id": "DBE-SHADOW-007"
+}

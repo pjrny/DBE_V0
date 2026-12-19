@@ -1,0 +1,114 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-011",
+  "date": "2026-12-18",
+  "parent_trial_id": "DBE-SHADOW-010",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "active_input_pin": "74ded88a4400b1af63227a8829622250cf85e648",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "scope": "research_only_standalone",
+  "archive": {
+    "path": "artifacts.tar.xz",
+    "git_blob_sha": "248433126b5f6ef3b21c11f3b08876a6e780a869",
+    "sha256": "17057a259f48ce161b6e11c6fba89e930a4db92d2f3108e9f3d7e592c07d80bf",
+    "bytes": 8000,
+    "full_manifest": "manifest.json inside archive"
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism_id": "bounded-diagrams",
+      "research_ids": [
+        "DBE-M002",
+        "DBE-M004",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "methods": [
+        "GATES",
+        "AIRBD",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.5",
+        "V9.6"
+      ],
+      "bounds_checked": 96,
+      "queries": 24,
+      "tight": 52,
+      "loose_upper": 44,
+      "suboptimal_lower": 23,
+      "strict_prunes": 18,
+      "false_prunes": 0,
+      "negative_control": {
+        "upper": 19,
+        "exact": 10
+      },
+      "F": "informal dominance argument",
+      "E": "standalone development",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high within finite scope",
+      "creativity": "moderate",
+      "cpu_seconds": 0.534758488,
+      "wall_seconds": 0.472229411,
+      "peak_rss_kib": 125704
+    },
+    {
+      "id": "MLE-002",
+      "status": "tested_scoped_observable_preservation_full_inverse_falsified",
+      "rule_matrix": {
+        "normalization": "PASS",
+        "declared_marginal_preservation": "PASS",
+        "full_reconstruction_from_marginal": "FAIL",
+        "coherence_preservation": "FAIL",
+        "division_algebra": "NOT_APPLICABLE",
+        "arbitrary_complex_state_test": "UNTESTED",
+        "tensor_network_scaling": "UNTESTED"
+      },
+      "F": "exact finite counterexample",
+      "E": "standalone fixture",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high counterexample; low scaling",
+      "creativity": "moderate",
+      "cpu_seconds": 0.000736995,
+      "initial_cpu_seconds_at_clock_resolution": 0,
+      "wall_seconds": 0.0011774,
+      "peak_rss_kib": 95644,
+      "relaxed_axiom": null,
+      "promotion_ready": false
+    }
+  ],
+  "source_log": [
+    {
+      "query": "decision diagrams restricted relaxed width bounded optimization Bergman Cire van Hoeve exact merging bounds",
+      "url": "https://doi.org/10.1287/educ.2024.0276",
+      "revision": "2024-10-17",
+      "coverage": "indexed definitions and abstract only",
+      "exposure": "repeated from 010 for new merge test",
+      "source_sha256": null
+    }
+  ],
+  "limits": {
+    "priority_candidates": 1,
+    "protected_MLE": 1,
+    "cpu_per_candidate_s": 60,
+    "held_out": 0,
+    "legacy_bindings": [],
+    "scientific_promotions": 0,
+    "production_changes": false
+  },
+  "artifact_hashes": {
+    "bounds.py": "8e1678dac16789fce89b195d625bf9f9a06b57cbf082bf7b640ec23d9e5fd00a",
+    "bounds.json": "630c0f5d0582287978bbaa70cae5e62cd90fedeb61d98d3dd1cd8ae49d00a7fe",
+    "mle002.py": "aadc51465976b73abf87f38c8e7a45af0adfe02259679a9c9e7df484764930b6",
+    "mle002.json": "3b251ff147a4ac3b1ba0930a315a3b3278ad747c1d873a3a6a15fd589fa2ba62",
+    "mle002_initial.py": "4966ab4dfe3018f6d99b2bcd6e971cb82cdd90f587103817ca8e3ce07434f9e3",
+    "mle002_initial.json": "514e32849310618173a215e6a7034d83c0c35319e411abef0a6e309c8e20e757"
+  },
+  "unmeasured": "external retrieval, review, publication; no matched end-to-end efficiency claim"
+}

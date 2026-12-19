@@ -1,0 +1,344 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-009",
+  "date": "2026-12-15",
+  "status": "completed standalone development fixture; not integrated",
+  "parent_trial_id": "DBE-SHADOW-008",
+  "parent_receipt": {
+    "trial_id": "DBE-SHADOW-008",
+    "available": true,
+    "manifest_sha256": "21415431278c96a94eb86581086874aae2f1bfd1fcfe64dd4a6e684aff548d5f",
+    "manifest_copy_matches": true,
+    "artifact_checks": {
+      "A.json": true,
+      "A.replay.json": true,
+      "A.replay.time.txt": true,
+      "A.time.txt": true,
+      "README.md": true,
+      "make_manifest.py": true,
+      "review.json": true,
+      "review.py": true,
+      "shadow008.py": true
+    },
+    "passed": 9,
+    "total": 9,
+    "archive_sha256": "fe9b7b6a0fde712c0e053387a1a6b8d5955542e888a311388747be761039d82b"
+  },
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "original_trial_input_pin": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "head_check": {
+    "PR32": "open draft unchanged",
+    "PR34": "open draft unchanged",
+    "handoff_comment_verified": true,
+    "new_reviewed_head_adopted": false,
+    "CI_not_rechecked": "heads unchanged; integration not assessed"
+  },
+  "internal_documents": [
+    {
+      "path": "docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "git_blob_sha": "a929aed2b6937c127743745542c32334d8369fd2",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/trials/README.md",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/README.md",
+      "git_blob_sha": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "git_blob_sha": "914579a6199179f691c652a5390814bfcaf9fc33",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "git_blob_sha": "076e82aad023cde683857f24988f23389061ebfb",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "git_blob_sha": "2250798381a612617d69d6a058eb74b08c40a721",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "git_blob_sha": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/research/catalog.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/catalog.json",
+      "git_blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    },
+    {
+      "path": "docs/SDBES/ROADMAP.md",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/ROADMAP.md",
+      "git_blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "coverage": "retrieved; relevant sections or excerpts inspected",
+      "reason": "required pinned baseline and scope reconciliation, not new primary research"
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "path": "research/catalog.json",
+      "error": "404",
+      "resolved_to": "docs/SDBES/research/catalog.json"
+    }
+  ],
+  "coverage": {
+    "external_physics_probes": "DBE-P001 through P005 carried forward from pinned manifest, not rescanned",
+    "left_to_solve_library": "prior exposure index only; not rescanned; no Lean declaration checked",
+    "prior_receipts": "all seven ZIPs verified; see continuity.json",
+    "source_bytes": "external abstracts only, not retained"
+  },
+  "scope": {
+    "priority_candidates": 1,
+    "protected_leads": 1,
+    "max_primary_artifacts": 6,
+    "new_primary_artifacts": 2,
+    "held_out_cases": 0,
+    "claim_bindings": [],
+    "scientific_promotions": 0,
+    "new_pillars": 0,
+    "production_changes": false,
+    "repository_writes": false,
+    "schedule_changes": false
+  },
+  "source_queries": [
+    "Darwiche Marquis knowledge compilation map 2002 conditioning model enumeration optimization DNNF primary paper",
+    "knowledge compilation algebraic model counting Kimmig Van den Broeck De Raedt 2017 primary paper"
+  ],
+  "source_log": [
+    {
+      "title": "A Knowledge Compilation Map",
+      "revision": "2002 journal publication",
+      "url": "https://doi.org/10.1613/jair.989",
+      "retrieval_url": "https://mlanthology.org/jair/2002/darwiche2002jair-knowledge/",
+      "coverage": "abstract only",
+      "sha256": null,
+      "reason": "Identify representation-size versus query tradeoffs for compiled structural scope",
+      "exposure": "new selection relative to prior recorded summaries"
+    },
+    {
+      "title": "Algebraic model counting",
+      "revision": "2017 journal publication",
+      "url": "https://doi.org/10.1016/j.jal.2016.11.031",
+      "retrieval_url": "https://escholarship.org/uc/item/2w76d6hr",
+      "coverage": "abstract only",
+      "sha256": null,
+      "reason": "Evaluate possible common query abstraction without treating scalar counts as complete portfolio evidence",
+      "exposure": "new selection relative to prior recorded summaries"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism": "scope-keyed finite gate truth table reuse; fresh budget and objective evaluation",
+      "dedup": "consolidates 002,003,004,007 structural and scope mechanisms; not a new mathematical identity",
+      "methods": [
+        "DBE-M001",
+        "DBE-M002",
+        "DBE-M003",
+        "DBE-M005",
+        "DBE-M008",
+        "DBE-M010"
+      ],
+      "phase": [
+        "V3",
+        "V9.0",
+        "V9.1",
+        "V9.2",
+        "V9.4",
+        "V9.6"
+      ],
+      "bottleneck": "repeated joint-premise/alternative portfolio evaluation",
+      "assumptions": "finite Boolean tasks; integer nonnegative costs, weights and budgets; exact AND/OR semantics; all tied task assignments retained; cache key includes structural state",
+      "transfer": "gate model to exact eligible rows and gate matrix; query-specific objective and budget recomputed; authorization separate",
+      "alternatives": [
+        "fresh vectorized enumeration",
+        "native HiGHS with no-good cuts"
+      ],
+      "checker": "separate stdlib direct enumeration; exact equality of objective and all optimal portfolio IDs",
+      "falsifier": "any wrong objective/portfolio set, stale scope or inferior matched resource cost",
+      "decision": "conditional cache only; no stable runtime advantage; use fresh enumeration as small-case baseline",
+      "stop_reopen": "stop after replay; reopen with frozen larger constrained workloads, persistent native solver, compiler and eviction baseline",
+      "budget_cpu_s": 60,
+      "actual_total_process_cpu_s": 17.17,
+      "F": "informal finite derivation",
+      "E": "24 synthetic queries, all checked",
+      "A": "not validated",
+      "clarity": "high",
+      "confidence": "high only in tested correctness; low on efficiency generalization",
+      "creativity": "moderate",
+      "negative": "stale control wrong on 5/24; first run cache slower; exponential storage",
+      "original": {
+        "cached_cpu": 0.020234164000002774,
+        "fresh_cpu": 0.01903551900000111,
+        "milp_cpu": 7.078813523000002,
+        "oracle_cpu": 0.2368490370000016,
+        "cache_builds": 12,
+        "fresh_builds": 24,
+        "optimal_portfolios": 520,
+        "cache_hits": 12,
+        "milp_calls": 544,
+        "queries": 24
+      },
+      "replay": {
+        "cached_cpu": 0.01875723300000054,
+        "fresh_cpu": 0.03225571500000002,
+        "milp_cpu": 6.897931363000002,
+        "oracle_cpu": 0.2487915619999983,
+        "cache_builds": 12,
+        "fresh_builds": 24,
+        "optimal_portfolios": 520,
+        "cache_hits": 12,
+        "milp_calls": 544,
+        "queries": 24
+      }
+    },
+    {
+      "id": "C",
+      "mechanism": "knowledge compilation / algebraic model counting",
+      "dedup": "new protected representation lead, related to finite cache not novel mathematics",
+      "methods": [
+        "DBE-M006",
+        "DBE-M008",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "phase": [
+        "V4 R2",
+        "V9.2",
+        "V9.4",
+        "V9.6"
+      ],
+      "bottleneck": "exponential explicit state storage; heterogeneous typed queries",
+      "assumptions": "suitable decomposable/deterministic representation and valid typed algebra; projected tie identities retained; resource constraints and scope accounted",
+      "transfer": "compile route eligibility, evaluate compatible objective/count queries",
+      "alternatives": [
+        "native persistent MILP",
+        "full enumeration"
+      ],
+      "checker": "proposed circuit-equivalence check and exact assignment oracle",
+      "falsifier": "wrong projected portfolios, double counts or worse matched total cost",
+      "decision": "protected untested lead",
+      "stop_reopen": "pinned compiler and checker with frozen matched contract",
+      "budget_cpu_s": 60,
+      "actual_cpu_s": 0,
+      "F": "source-reported",
+      "E": "pending",
+      "A": "pending",
+      "clarity": "moderate",
+      "confidence": "low for transfer",
+      "creativity": "moderate-high"
+    }
+  ],
+  "resources": {
+    "commands": [
+      "python freeze.py",
+      "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -f 'user=%U system=%S elapsed=%e peak_kib=%M' -o A.time.txt timeout 45s python shadow009.py A.json",
+      "same command with A.replay.time.txt and A.replay.json",
+      "python verify.py --write",
+      "python verify.py"
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "process_cpu_s": 17.17,
+    "wall_s": 10.5,
+    "peak_rss_kib": 134588,
+    "method_times": "process_time incl local compilation, query and key for candidate; native incl encoding; oracle separate; import and serialization included only in process totals",
+    "unmeasured": [
+      "source retrieval",
+      "authoring",
+      "freeze and artifact verification setup cost",
+      "human review",
+      "durable persistence",
+      "recovery"
+    ],
+    "timing_limitations": "two fixed-order runs; no controlled statistical timing comparison"
+  },
+  "continuity": {
+    "prior_completed_records": 7,
+    "prior_completed_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "prior_artifact_hashes_passed": 92,
+    "prior_artifact_hashes_total": 92,
+    "semantic_replay_passed": true,
+    "previous_review": "DBE-SHADOW-008",
+    "next_window_delivered_results": 1,
+    "current_record_completion": "not yet recorded at time of artifact creation"
+  },
+  "proposed_archive": "docs/SDBES/research/trials/DBE-SHADOW-009/",
+  "next_decision": "freeze larger workloads and benchmark compact compiled representations and persistent native solvers at matched all-ties coverage and memory budget; no automatic changes",
+  "artifact_hashes": {
+    "A.json": {
+      "sha256": "a24fd71823c4ab0f0edacd3926e529aa5378a2690d5586f1f542a25535c93279",
+      "bytes": 24162
+    },
+    "A.replay.json": {
+      "sha256": "89b3d0d5ab6d77989cbfed743547189de527aab1e01b7181344e128a5387ea63",
+      "bytes": 24128
+    },
+    "A.replay.time.txt": {
+      "sha256": "f1e684733a1449c1220cc9c7844559861df7adef4b28315a61dc4c358fb5410e",
+      "bytes": 51
+    },
+    "A.time.txt": {
+      "sha256": "9e60bbcd091445aaaced8d4b2c95632e714c33298b6f84e60e55b2f1e4ce02a5",
+      "bytes": 51
+    },
+    "README.md": {
+      "sha256": "bfbe18e613bfa37489931dc23898b8e69ad3765efc738a01ad003fccb3278345",
+      "bytes": 7581
+    },
+    "continuity.json": {
+      "sha256": "8aa4f2a11bd81097c3f508cb8c096695d3fd1a8b5ef7ccbbef92d752b62ae018",
+      "bytes": 5761
+    },
+    "freeze.py": {
+      "sha256": "c76cde0d1521fe5afe2ceb4479988edde17b72ff291b29d5e923e8e975040a97",
+      "bytes": 1008
+    },
+    "inputs.json": {
+      "sha256": "3d71b370e811d3384b8a712eb86e2eaca49f3e3e26688e3116bf7e2470c17faf",
+      "bytes": 39004
+    },
+    "make_manifest.py": {
+      "sha256": "cc0b561ba7734f2a56e0f1b8a476f3b4e072429bc71f2255f6d8d893b54f85b1",
+      "bytes": 8267
+    },
+    "shadow009.py": {
+      "sha256": "2edf1c45bb6c6d3be2e16af5e567bc22e1cb074761a83090658e9565186bec4f",
+      "bytes": 5185
+    },
+    "verify.py": {
+      "sha256": "026c29a7eb69afda574658a49aea4a20e905ca019e24f36d185981948ae6b487",
+      "bytes": 2167
+    }
+  }
+}
