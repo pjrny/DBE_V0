@@ -1,0 +1,25 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath,amssymb}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit,calc}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=11mm, text width=3.0cm, inner sep=2pt},
+  safe/.style={box, fill=red!8}, learn/.style={box, fill=blue!8}, plant/.style={box, fill=gray!12},
+  arr/.style={-{Stealth[length=2mm]}, thick}, lab/.style={font=\scriptsize\itshape, text=black!70, align=center}]
+\node[box]   (est)   at (0,0)     {State estimate\\ \scriptsize $\hat T,\hat n_e,\hat\beta_N,\ldots$};
+\node[box]   (lyap)  at (4.6,0)   {Lyapunov burn law\\ \scriptsize GS22 + fuel tailoring};
+\node[learn] (rl)    at (9.2,0)   {RL residual $\Delta u$\\ \scriptsize bounded (ablation: pure RL)};
+\node[safe]  (cbf)   at (13.8,0)  {Safety layer\\ \scriptsize CBF-QP / shield: $h_1$--$h_6\ge0$ on state predicted $d$ ahead; fuelling floor};
+\node[plant] (plant) at (13.8,-3.0) {Plasma + actuators\\ \scriptsize 0-D v2 model; TORAX check};
+\node[box]   (diag)  at (4.6,-3.0)  {Diagnostics\\ \scriptsize Thomson $\sim$10\,ms; He and isotope ratio: latency scanned 0.1--1\,s};
+\node[box]   (pcs)   at (9.2,-4.9)  {Fast PCS / DMS (not learned)\\ \scriptsize VDE, ELM pacing, MGI; ms};
+\draw[arr] (est) -- (lyap);
+\draw[arr] (lyap) -- node[above, lab]{$u_{\mathrm{nom}}$} (rl);
+\draw[arr] (rl) -- node[above, lab]{$u_{\mathrm{nom}}+\Delta u$} (cbf);
+\draw[arr] (cbf) -- node[left, lab, text width=3.6cm, align=right]{$u_{\mathrm{safe}}$ every 0.25\,s; plasma response: EC 20\,ms, NBI 80\,ms (+0.5\,s), IC 200\,ms, pellets 0.1\,s} (plant);
+\draw[arr] (plant) -- node[above, lab]{measure} (diag);
+\draw[arr] (diag.west) -| (est.south);
+\draw[arr] (est.north) -- ++(0,0.5) -| node[pos=0.25, above, lab]{state} (rl.north);
+\draw[arr, dashed] (pcs.east) -| (plant.south);
+\end{tikzpicture}
+\end{document}
