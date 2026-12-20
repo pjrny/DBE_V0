@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "status": "research_hypotheses_only",
   "transfers": [
     {
@@ -53,6 +53,22 @@
       "condition": "fixed scope, all ties, capacity-only relaxation, native and exact oracle checks; synthetic economics",
       "status": "development_only",
       "receipt": "DBE-SHADOW-012/manifest-summary.json"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "013",
+      "target": "Budgeted engineering and research selection with threshold gates",
+      "condition": "monotone finite constraints, checked bound containment, actual feasible witness; reconstruct tied routes separately",
+      "status": "synthetic_holdout_only",
+      "receipt": "DBE-SHADOW-013/manifest-summary.json"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "MLE-004",
+      "target": "Scoped sensitivity calculations for smooth polynomial surrogate",
+      "condition": "exact quotient Taylor coefficients, declared order, nonzero constant for inverse, no Boolean truth substitution",
+      "status": "exploratory_hypothesis_only",
+      "receipt": "math-learning/MLE-004-ATTEMPT-001.json"
     }
   ],
   "scientific_promotion": false

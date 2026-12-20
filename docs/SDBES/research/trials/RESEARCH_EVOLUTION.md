@@ -22,3 +22,7 @@ Conservative min-cost/max-score abstraction bracketed all 96 finite knapsack que
 ## 012 — typed-route constraints and lineage projection (2026-12-19)
 
 45 portfolio queries from five pinned historical availability masks with synthetic objectives, costs and constraints; 90/90 order comparisons preserved all ties against native MILP and direct enumeration. 132 strict bound prunes, zero false prunes. Non-strict negative control lost 274 winner incidences in 62/90 despite equal numeric objectives. MLE-005: 165 records survive reversible bitmask encoding, truth projection collapses to 81 groups (194 distinct-route pair collisions); route-only projection loses context. No real graph, memory-cap, persistent solver or applied crossover established. [Receipt](DBE-SHADOW-012/manifest-summary.json).
+
+## 013 — actual layer width cap and exact jet truncation (2026-12-20)
+
+180/180 conservative bound checks and 10,440 feasible coverage incidences across 12 synthetic V3 threshold-gate portfolios; 12/12 native optimum matches. Frozen score ranking closes 5/6 synthetic holdout intervals at W=16; 157 upper values infeasible and 105 restricted lower values not upper bounds. Width cap is not total memory cap and relaxed coverage is not tie enumeration. MLE-004 exact rational jets preserve 96/96 Taylor coefficients across three cases but discard higher-degree terms; zero divisors invalidate global division. [Receipt](DBE-SHADOW-013/manifest-summary.json). No promotion.

@@ -47,3 +47,7 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 | ID | Status | Artifacts | Next useful decision |
 | --- | --- | --- | --- |
 | DBE-SHADOW-012 | Standalone typed-route portfolio and MLE lineage projection; no integration | [Report](DBE-SHADOW-012/README.md), [manifest](DBE-SHADOW-012/manifest-summary.json), [exact artifacts](DBE-SHADOW-012/artifacts.tar.xz), [MLE attempt](math-learning/MLE-005-ATTEMPT-001.json) | Real typed graph, actual memory cap, persistent solver, preserve ties and context |
+
+### 013 — width-capped typed-gate bounds and Taylor jets (2026-12-20)
+
+[Report](DBE-SHADOW-013/README.md) · [manifest](DBE-SHADOW-013/manifest-summary.json) · [exact artifacts](DBE-SHADOW-013/artifacts.tar.xz) · [MLE-004](math-learning/MLE-004-ATTEMPT-001.json). Synthetic holdout only; 180/180 bounds and coverage, 96/96 exact Taylor coefficients; no promotion.

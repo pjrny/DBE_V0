@@ -1,0 +1,85 @@
+{
+  "id": "MLE-004-ATTEMPT-001",
+  "idea": "MLE-004",
+  "trial_id": "DBE-SHADOW-013",
+  "linked_mechanisms": [
+    "bounded-diagrams"
+  ],
+  "prior_attempt": null,
+  "source": "seed 2300, three gates (target 6 mask 18 threshold 2; target 3 mask 7 threshold 1; target 5 mask 23 threshold 1), raw results in trial archive",
+  "domain": "dimensionless Q[h1,...,hd]/(monomials total degree > k); unit iff nonzero constant; not a division algebra",
+  "formula": "f=(1+g)^3+sum w_i*x_i^2; g=sum over binary subsets satisfying threshold of product x_i or (1-x_i); Taylor coefficients D^alpha f/alpha!",
+  "baseline": "torch.func.jacfwd float64 with tensor extraction; exact SymPy expansion",
+  "cases": [
+    {
+      "d": 2,
+      "k": 2,
+      "base": [
+        "1/4",
+        "1/2"
+      ],
+      "coefficients": 6,
+      "max_error": 0,
+      "jet_cpu": 0,
+      "sympy_cpu": 0.027998293,
+      "torch_cpu": 0.710380688
+    },
+    {
+      "d": 3,
+      "k": 3,
+      "base": [
+        "1/5",
+        "2/5",
+        "3/5"
+      ],
+      "coefficients": 20,
+      "max_error": 3.552713678800501e-15,
+      "jet_cpu": 0,
+      "sympy_cpu": 0.63183829,
+      "torch_cpu": 0.080014117
+    },
+    {
+      "d": 4,
+      "k": 4,
+      "base": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "coefficients": 70,
+      "max_error": 1.7763568394002505e-15,
+      "jet_cpu": 0.007984849,
+      "sympy_cpu": 14.102222276,
+      "torch_cpu": 0.775949941
+    }
+  ],
+  "rules": {
+    "coefficient_preservation": "PASS 96/96",
+    "unit_inverse_both_sides": "PASS 3/3",
+    "nonunit_rejection": "PASS 3/3",
+    "zero_divisor": "PASS 3/3",
+    "distributivity_spot": "PASS 3/3",
+    "general_implementation_associativity_commutativity": "UNTESTED",
+    "closure_identity": "established quotient ring, limited implementation checks",
+    "full_polynomial_inverse": "FAIL in general",
+    "global_division": "FAIL",
+    "norm_positivity": "NA",
+    "relaxation": "none"
+  },
+  "information_loss": "terms of total degree > k",
+  "F": "established quotient construction; no novel theorem",
+  "E": "three exact synthetic development cases from one graph",
+  "A": "unvalidated",
+  "clarity": "high",
+  "confidence": "high finite scope; low scaling",
+  "creativity": "moderate",
+  "cpu_seconds": 20.99,
+  "wall_seconds": 21.01,
+  "peak_rss_kib": 374408,
+  "internal_cpu": 16.340394033,
+  "negative": "no whole polynomial recovery; nilpotent nonunit; no warm matched timing; two jet timings below resolution",
+  "reopen": "independent graph/dataset, matched warm native AD, larger orders and defined derivative consumer",
+  "canonical_promotion": false,
+  "receipt": "../DBE-SHADOW-013/manifest-summary.json"
+}

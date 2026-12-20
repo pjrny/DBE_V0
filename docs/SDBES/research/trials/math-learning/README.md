@@ -54,3 +54,7 @@ MLE idea ID; source amplifier insight; relationship/method/axiom; previous attem
 ## 2026-12-19 — MLE-005 attempt 001
 
 [Attempt receipt](MLE-005-ATTEMPT-001.json) · [Trial 012](../DBE-SHADOW-012/README.md). 165 contextual optimal route records recovered exactly from bitmask encoding. Truth-only projection gives 81 groups and 194 distinct-route pair collisions; route-only context recovery fails. No category-theoretic theorem, algebraic relaxation, held-out evidence or promotion. MLE-005 tested in this scoped fixture; canonical seed remains a question.
+
+### MLE-004-ATTEMPT-001 — 2026-12-20
+
+[Receipt](MLE-004-ATTEMPT-001.json): exact rational truncated Taylor jets, 96/96 coefficients match, unit inverse checks 3/3 and nilpotent rejection 3/3. Exploratory only; no global division, novel algebra, or performance claim.

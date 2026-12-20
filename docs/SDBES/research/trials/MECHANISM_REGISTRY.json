@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
   "status": "research_only_replay_backfill_archives_published",
   "note": "Seven recovered exact original ZIPs and seven fresh replay ZIPs remotely verified; 106 original manifest-listed hashes checked locally and 11 fresh candidate comparisons matched. Two original archives remain missing, reconstructed experiments separate. Unexecuted proposals not promoted.",
@@ -47,6 +47,11 @@
           "trial_id": "DBE-SHADOW-012",
           "receipt": "DBE-SHADOW-012/manifest-summary.json",
           "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        },
+        {
+          "trial_id": "DBE-SHADOW-013",
+          "receipt": "DBE-SHADOW-013/manifest-summary.json",
+          "scope": "actual retained width cap on synthetic V3 threshold gates; 180/180 bounds and coverage, no full tie enumeration or memory/production validation"
         }
       ]
     },
@@ -313,6 +318,13 @@
       ],
       "replay_paths": [
         "DBE-SHADOW-009/REPLAY-20261217.json"
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-013",
+          "receipt": "DBE-SHADOW-013/manifest-summary.json",
+          "scope": "actual retained width cap on synthetic V3 threshold gates; 180/180 bounds and coverage, no full tie enumeration or memory/production validation"
+        }
       ]
     },
     {
@@ -397,6 +409,19 @@
           "trial_id": "DBE-SHADOW-012",
           "receipt": "DBE-SHADOW-012/manifest-summary.json",
           "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        },
+        {
+          "trial_id": "DBE-SHADOW-013",
+          "receipt": "DBE-SHADOW-013/manifest-summary.json",
+          "scope": "actual retained width cap on synthetic V3 threshold gates; 180/180 bounds and coverage, no full tie enumeration or memory/production validation"
+        }
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-004",
+          "receipt": "math-learning/MLE-004-ATTEMPT-001.json",
+          "status": "exact_scoped_jet_coefficients_global_division_falsified",
+          "canonical_promotion": false
         }
       ]
     }
