@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -1196,6 +1196,197 @@
         "OI-048"
       ],
       "fastestPath": "n/a (coverage note)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261220-01",
+      "date": "2026-12-20",
+      "paper": "both",
+      "section": "Observatory intake",
+      "kind": "discovery",
+      "title": "No Observatory run has merged since 16 Dec; no Observatory PR for 19 or 20 Dec exists; PRs #54 and #56 are still open and unchanged. The 19 Dec discovery pass left no report or PR",
+      "summary_plain": "The automatic literature reviewer has still added nothing to the catalog since 16 Dec. Its unfinished runs for 16 Dec (rerun, PR #54) and 17 Dec (PR #56) are still open and unchanged, and no run for 19 or 20 Dec appeared. Also, yesterday's (19 Dec) discovery pass collected search files but never wrote a report, updated its state or opened a PR, so today's pass covers both days. Nothing here changes any Q=1000 number.",
+      "detail": "Base origin/feature/research-grade-physics at 04af0b7 (merge of PR #59, discoveries 18 Dec, 18 Dec 10:39 CT); no commits on this branch since. Last merged Observatory run remains 2026-12-16 (PR #53, c3d3c51); research/runs/ holds logs up to 2026-12-16.json. PR #54 (head acdcfd9, last updated 16 Dec 12:08 CT), PR #56 (head 14d6a5e, last updated 17 Dec 06:27 CT) and draft PR #57 (UCF-DRP v3.2 dossier, base SDBES, last updated 17 Dec 08:50 CT) are open with unchanged heads. No branch or PR titled Observatory 2026-12-18, -19 or -20 exists. The SDBES branch sdbes/v9-foundations-observatory-roadmap received 0d88bbc (19 Dec 08:20 CT, shadow 012) and dc5c157 (20 Dec 08:22 CT, shadow 013); not on the Q=1000 branch and not inspected further. Local scratch /workspace/dbe/discovery/run1219/ holds files written 19 Dec 10:25-11:17 CT (arXiv, OAI-PMH, Nuclear Fusion, Palomar and a PlasmaLean build), but there is no 2026-12-19.md, no log.jsonl line for 19 Dec, state.json still says lastRun 2026-12-18, and no discoveries/2026-12-19 branch or PR exists. All inspected read-only.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #56 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/56"
+        },
+        {
+          "title": "Observatory PR #54 (open, unmerged)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/54"
+        },
+        {
+          "title": "PR #57 UCF-DRP v3.2 dossier (draft)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/57"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "gh pr list and git fetch; under 1 minute",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261220-02",
+      "date": "2026-12-20",
+      "paper": "both",
+      "section": "Confinement and exhaust beams, ICF and MTF pathways (OI-001, OI-005, OI-008, OI-009, OI-033)",
+      "kind": "discovery",
+      "title": "Nuclear Fusion papers not yet logged: Heliotron J high-density internal transport barriers (aece1b), alpha-particle preheating in fast ignition raises the ignition areal density about 30% (aed0cc), General Fusion LM26 compressional heating (aec4ed), DIII-D Alfven eigenmodes in turbulence-suppressed plasmas (aeceae)",
+      "summary_plain": "Four journal papers that earlier passes had not logged. On the Heliotron J stellarator, experimenters found a regime where strong gas puffing at high density still produced internal transport barriers (regions where heat leaks out much more slowly) in both the ion and electron temperatures, without the MHD instabilities or core impurity build-up that often spoil such regimes. That touches the tension between a dense, detached exhaust and a hot core, but it is a middle-sized device with no fusion burn. A fast-ignition simulation finds that alpha particles escaping the hot spot preheat the surrounding fuel and raise the fuel areal density needed for ignition by about 30%; large-angle collisions partly offset this and speed up the burn wave by about 30%. General Fusion reports its first 11 compression shots on LM26: electron temperature more than tripled and density and poloidal field rose about tenfold under a threefold radial compression. None of these reports a gain, and none moves Q=1000.",
+      "detail": "Abstract level only; none is in the catalog. aece1b (Heliotron J, accepted manuscript online 14 Dec 2026): high-density ITBs in both ion and electron temperature under strong gas puffing with energetic-particle-driven electron heating, in a high-density, high-collisionality region; no degrading MHD and no core impurity accumulation observed; the authors link it to burning-plasma control with alpha heating, a radiative divertor and fuelling. Bears on OI-005 (profile shaping / hot-ion regimes not in the 0-D model), OI-008 and OI-009 (density, detachment and impurities). No confinement factor or triple product is stated in the abstract. aed0cc (accepted manuscript online 18 Dec 2026; missed by the 18 Dec pass): kinetic modelling (LAPINS) of isochoric fast ignition; at rho about 300 g/cm3 and T about 9 keV the alpha preheating zone increases the areal density required for ignition by about 30% versus the no-preheating model; large-angle Coulomb collisions shorten the alpha range, mitigate that increase, create suprathermal ions and raise the burn-wave speed by about 30%. Bears on the ICF pathway and on alpha energy deposition (OI-033 is about alpha channeling, related only loosely). aec4ed (LM26, General Fusion, published 11 Dec 2026): more than threefold increase in electron temperature, tenfold in density and tenfold in poloidal field from threefold radial compression by an imploding solid lithium liner; D plasma; model reconstructions match essential observations. MTF pathway; no gain reported in the abstract. aeceae (DIII-D, accepted manuscript online 15 Dec 2026): in the AE-driven ITG-suppression regime, AE amplitudes increase, radial eigenfunctions shrink and more modes are unstable; transport/confinement characterisation. aecc5a (published 17 Dec 2026) is a 2D velocity diagnostic for a 10 kJ laser facility, not Q-relevant. HH70 (Energy Singularity) company-reported 19,835 s plasma discharge on 11 Dec 2026 at 18.7 kA plasma current (CASRAI news, 12 Dec): a duration record claim, not a gain measurement; company-reported, not peer reviewed.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "A high-density regime with internal transport barriers in both ions and electrons can be sustained together with a detached, radiative exhaust in a reactor-relevant device, easing the conflict between core confinement and exhaust recorded in OI-008/OI-009.",
+        "null": "High-density ITB regimes do not survive detachment-level fuelling or reactor-scale conditions, or lose the barrier through MHD or impurity accumulation.",
+        "kill": "If follow-up Heliotron J or larger-device data show the high-density ITB disappears once the divertor detaches, or core impurity accumulation returns, the regime is not counted as a confinement lever for the Q ledger.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "Nuclear Fusion aece1b: Formation of the electron and ion internal transport barriers in high density NBI plasmas of Heliotron J",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aece1b"
+        },
+        {
+          "title": "Nuclear Fusion aed0cc: Large-angle Coulomb collisions: modulation of alpha-particle preheating and burn wave acceleration in isochoric fast ignition",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed0cc"
+        },
+        {
+          "title": "Nuclear Fusion aec4ed: The science of compressional heating on the LM26 magnetized target fusion experiment",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec4ed"
+        },
+        {
+          "title": "Nuclear Fusion aeceae: Properties of Alfven eigenmodes during strong microturbulence suppression",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeceae"
+        },
+        {
+          "title": "Nuclear Fusion aecc5a: two-dimensional velocity field diagnostic at the 10 kJ laser facility",
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc5a"
+        },
+        {
+          "title": "CASRAI: Energy Singularity reports HH70 plasma discharge lasting 19,835 seconds",
+          "url": "https://casrai.org/news/energy-singularity-hh70-19835-second-plasma-record"
+        }
+      ],
+      "openIssues": [
+        "OI-001",
+        "OI-005",
+        "OI-008",
+        "OI-009",
+        "OI-033"
+      ],
+      "fastestPath": "Nuclear Fusion journal homepage and RSS latest-articles feed listed aece1b and aed0cc; about 3 minutes. arXiv had no new plasma submissions after the 18 Dec listing (weekend).",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261220-03",
+      "date": "2026-12-20",
+      "paper": "both",
+      "section": "Formal verification (OI-038)",
+      "kind": "significant-candidate",
+      "title": "lean-plasma follow-up (QL-002): 12 new commits reorganise the library (Plasma/ renamed Alpha/) and upgrade to Lean v4.37.0; rebuilt successfully (13018 jobs), Lawson theorems use only the standard axioms; still no plant-level (Q_eng) statement",
+      "summary_plain": "The public Lean library that formalises plasma physics, including the Lawson criterion (the density-temperature-confinement threshold for a fusion plasma to reach a given gain), was reorganised and moved to a newer Lean version since 18 Dec. I rebuilt it from scratch on the new version and it compiled without errors. The Lawson theorems still rely only on Lean's three standard axioms, with no shortcuts. The fusion files themselves only changed import paths and one lemma name. There is still no statement about plant-level gain (Q_eng), so OI-038 stays as written. A Lean proof shows the stated theorem follows from its assumptions; it does not show the assumptions describe a real reactor.",
+      "detail": "bjbraams/lean-plasma at 99c641d (20 Dec 2026 08:53 CT), 12 commits after 8997d8f (the revision checked on 18 Dec). Main changes: Plasma/ renamed to Alpha/ with the layout of PhyslibAlpha; ForMathlib moved into Alpha/Mathematics; kinetic theory, charged particle and MHD reorganised; new API-map documents and Alpha/Electromagnetism/Kinematics/FieldsOfPotentials.lean and Alpha/Mathematics/SpecialFunctions/EllipticIntegral.lean; toolchain leanprover/lean4:v4.37.0 (was v4.36.0). Fusion modules: Alpha/Plasma/Fusion/LawsonCriterion.lean unchanged in content; PowerBalance, FuelCycle, PressureLimit, ReactivityBounds and ThermalStability changed only in imports (one mathlib lemma renamed exp_nat_mul -> exp_natCast_mul). Build: lake build completed successfully (13018 jobs). #print axioms on Plasma.FusionPlasma.exists_heating_iff, exists_steady_heating_iff, ignition_iff and lawson_totalConfinementTime_iff: [propext, Classical.choice, Quot.sound]. The Lawson theorem states that losses can be covered with external heating at most P_fus/Q0 exactly when a net-heating coefficient is positive and n tau exceeds a threshold; Q0 is a target plasma gain. git grep found no 'engineering gain', 'Q_eng', 'recirculat' or 'wall-plug' in any .lean file. siddhartha-gadgil/PlasmaLean: one new commit b7154f1 (20 Dec 04:53 UTC) edits only the exterior-rigidity manuscript sources (reference, AI paragraph, statements); no Lean change. HengyuLi-Ozaki-lab/quasisymmetry-rigidity-theorem unchanged at 5c85fff. Lake warned that the TauCeti and mathlib dependency checkouts have local changes (missing bench files); build unaffected.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "A public Lean development formalises a statement on the Q=1000 path (Lawson criterion with gain Q, power balance, self-heating fraction, Q_eng ceiling or network bound) and builds with only standard axioms.",
+        "null": "Public Lean plasma formalisations contain no Q-path statement, or fail to build, or use extra axioms.",
+        "kill": "If the library fails to build, uses sorry or non-standard axioms, or its Lawson statement does not involve a fusion gain, the candidate is dropped and OI-038 stays as written.",
+        "result": "Rebuilt at 99c641d on Lean v4.37.0: success (13018 jobs); Lawson theorems use only propext, Classical.choice, Quot.sound. Still no plant-level (Q_eng) statement found."
+      },
+      "sources": [
+        {
+          "title": "GitHub bjbraams/lean-plasma",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        },
+        {
+          "title": "lean-plasma Lawson criterion module (now Alpha/Plasma/Fusion)",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/main/Alpha/Plasma/Fusion/LawsonCriterion.lean"
+        },
+        {
+          "title": "lean-plasma commit 99c641d (20 Dec 2026)",
+          "url": "https://github.com/bjbraams/lean-plasma/commit/99c641d"
+        },
+        {
+          "title": "GitHub siddhartha-gadgil/PlasmaLean",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "gh api commit list for bjbraams/lean-plasma; under 1 minute",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261220-04",
+      "date": "2026-12-20",
+      "paper": "general",
+      "section": "Formal mathematics",
+      "kind": "significant-candidate",
+      "title": "Further Lean formalisations of Brocard-type factorial problems registered on Palomar (19 and 20 Dec), and a Lean-formalised proof of the critical connectivity of Kuramoto networks (arXiv 2612.29420)",
+      "summary_plain": "Two more Lean formalisations about Brocard's problem (for which whole numbers n is n! + 1 a perfect square?) appeared in the Palomar registry of Lean-checked results: one on 19 Dec and one on 20 Dec by a different author, which also treats related factorial problems such as Erdos problem 393. Separately, an arXiv paper gives a Lean-checked proof that a network of identical oscillators is guaranteed to synchronise once each oscillator is linked to at least about 69.3% of the others. None of this bears on fusion gain. They are logged to learn which sources surface machine-checked mathematics fastest. As always, a Lean proof checks a formal statement, not a physical claim, and registry entries are not the same as independent human review.",
+      "detail": "Palomar recent.json (fetched 20 Dec): PALOMAR-2026-12-19-000329 'Brocard's problem, generalized factorial powers n! +/- 1 = m^k, ...' (registered 19 Dec 17:51 CT) and PALOMAR-2026-12-20-000080 'Factorials near squares and products of nearby integers (Brocard-Ramanujan, Erdos 393)' by Jonathan S. Hartley, source jon-hartley/brocard-ramanujan-erdos393, trust level 'high' (registered 20 Dec 07:31 CT). The Hartley abstract says the deep input is the height inequality Spectral.inequality from OpenAI's Lean formalization and that finite ranges are kernel-checked modular scans. Tariolle/brocard-ramanujan: README-only commits cd40dab (18 Dec) and 493a321 (18 Dec 18:30 CT) add the Palomar registration link and streamline the overview; no proof change. Not independently rebuilt here. arXiv 2612.29420 (Ting-Chun Huang, submitted 16 Dec 2026): critical connectivity mu_0 = 0.69290770636958636... for identical Kuramoto oscillators on finite simple graphs; both results formalised in Lean 4; the dynamical theorem takes the Lojasiewicz gradient inequality and a limiting-secant theorem as explicit hypotheses. Lean artifact not located or built here, so SEMANTICALLY UNVERIFIED for the formalisation. Unrelated to Q=1000.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": null,
+      "sources": [
+        {
+          "title": "Palomar registry recent results (JSON)",
+          "url": "https://data.palomar-registry.org/recent.json"
+        },
+        {
+          "title": "Palomar PALOMAR-2026-12-20-000080 Factorials near squares and products of nearby integers",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000080"
+        },
+        {
+          "title": "Palomar PALOMAR-2026-12-19-000329 Brocard's problem, generalized factorial powers",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000329"
+        },
+        {
+          "title": "GitHub jon-hartley/brocard-ramanujan-erdos393",
+          "url": "https://github.com/jon-hartley/brocard-ramanujan-erdos393"
+        },
+        {
+          "title": "GitHub Tariolle/brocard-ramanujan",
+          "url": "https://github.com/Tariolle/brocard-ramanujan"
+        },
+        {
+          "title": "arXiv 2612.29420 A formally verified proof of the critical connectivity of Kuramoto networks",
+          "url": "https://arxiv.org/abs/2612.29420"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "Palomar recent.json keyword scan, about 2 minutes; the Kuramoto paper was in the unfinished 19 Dec arXiv keyword list (run1219/kw.txt) but never logged.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261220-05",
+      "date": "2026-12-20",
+      "paper": "general",
+      "section": "Tooling",
+      "kind": "failure",
+      "title": "Coverage and process gaps: the 19 Dec discovery pass stopped without a report or PR; OSTI API connection failed again; the IAEA fusion portal returns only a JavaScript shell; no arXiv announcement on the weekend",
+      "summary_plain": "Yesterday's scheduled discovery pass gathered search files but never finished: no notes, no state update and no published entries. I covered both days today. The US OSTI database again refused the connection, and the IAEA fusion portal page loads but its content is filled in by JavaScript, so I could not read it. arXiv does not announce new papers on Saturdays or Sundays, so the newest arXiv listing is still Friday 18 Dec. These gaps mean I cannot rule out relevant papers in those sources.",
+      "detail": "run1219 files timestamped 19 Dec 10:25-11:17 CT; no 2026-12-19.md, no log line, state.json lastRun 2026-12-18, no discoveries/2026-12-19 branch. OSTI API https://www.osti.gov/api/v1/records returned HTTP 000 (send failure: broken pipe) on 20 Dec, as TLS failures on earlier days. IAEA: https://nucleus.iaea.org/sites/fusionportal/Pages/Fusion%20Portal.aspx now redirects (302) to /sites/fusion-portal/SitePages/Home.aspx with HTTP 200, but the HTML body text is only 'Home' (JavaScript-rendered). arXiv: latest physics.plasm-ph submission 2612.29363 (17 Dec 18:42 UTC); listing pages show 'Friday, 18 December 2026'. lean-plasma build: the first attempt in this run failed with a git index.lock error while dependencies were checked out; a second build completed successfully. Not a source failure, recorded for tooling.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "arXiv new listings, physics.plasm-ph",
+          "url": "https://arxiv.org/list/physics.plasm-ph/new"
+        },
+        {
+          "title": "Nuclear Fusion latest papers RSS",
+          "url": "https://iopscience.iop.org/journal/rss/1741-4326"
+        }
+      ],
+      "openIssues": [
+        "OI-048"
+      ],
+      "fastestPath": "n/a (negative result)",
       "status": "proposed"
     }
   ]
