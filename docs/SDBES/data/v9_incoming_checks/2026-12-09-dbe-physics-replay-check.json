@@ -1,0 +1,27 @@
+{
+  "artifact_role": "manual_incoming_validation_log",
+  "source_id": "dbe-physics",
+  "source_commit": "cf32182926e23c11046cd8fb909fd39d0902ebf9",
+  "code_commit": "ce9e8a149b0223c6e3d5f45077511e046965ae50",
+  "started_at": "2026-12-09T00:08:09.982688-06:00",
+  "elapsed_wall_seconds": 7.7502751609999905,
+  "execution": "ACTUAL_LIVE_REMOTE_RESOLVER_AND_DURABLE_REPLAY",
+  "method": "Call receive with the same current and previous real source pin into a fresh SQLite database, restore_local by the returned batch ID, compare delta receipt and inspect durable table counts.",
+  "fresh_database": true,
+  "after_counts": {
+    "obs_batches": 1,
+    "obs_snapshots": 1,
+    "obs_pins": 1
+  },
+  "delta_receipt_identical": true,
+  "admission_tables_after": 0,
+  "cursor_acknowledgements": 0,
+  "scientific_promotions": 0,
+  "receipt_file": "2026-12-09-dbe-physics.json",
+  "limitations": [
+    "One pinned no-change source snapshot; changed live source replay was not tested.",
+    "Timing measures this receive call on this host, not token use, aggregate resource cost, network bytes or discovery efficiency.",
+    "No primary artifact admission, scientific assessment, automatic schedule, production queue or promotion was performed.",
+    "The SQLite database remains outside Git; the full returned receipt and replay check are preserved here."
+  ]
+}

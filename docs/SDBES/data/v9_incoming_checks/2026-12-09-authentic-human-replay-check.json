@@ -1,0 +1,33 @@
+{
+  "artifact_role": "manual_incoming_validation_log",
+  "source_id": "authentic-human",
+  "source_commit": "10ceefa3aeffa0edde8d7e31f1472c13f360708c",
+  "code_commit": "ce9e8a149b0223c6e3d5f45077511e046965ae50",
+  "started_at": "2026-12-09T00:07:47.007277-06:00",
+  "elapsed_wall_seconds": 12.790707201000032,
+  "execution": "ACTUAL_LIVE_REMOTE_RESOLVER_AND_DURABLE_REPLAY",
+  "method": "Read existing stored stage and restore_local delta; call receive against the same real pin and database; compare returned stage/delta and post-call restored stage/delta; compare durable table counts.",
+  "before_counts": {
+    "obs_batches": 1,
+    "obs_snapshots": 1,
+    "obs_pins": 1
+  },
+  "after_counts": {
+    "obs_batches": 1,
+    "obs_snapshots": 1,
+    "obs_pins": 1
+  },
+  "stage_receipt_identical": true,
+  "delta_receipt_identical": true,
+  "admission_tables_before": 0,
+  "admission_tables_after": 0,
+  "cursor_acknowledgements": 0,
+  "scientific_promotions": 0,
+  "receipt_file": "2026-12-09-authentic-human.json",
+  "limitations": [
+    "One pinned no-change source snapshot and one existing local SQLite database.",
+    "Timing measures this receive call on this host, not token use, aggregate resource cost, network bytes or discovery efficiency.",
+    "No primary artifact admission, scientific assessment, automatic schedule, production queue or promotion was performed.",
+    "The SQLite database remains outside Git; the full returned receipt and replay check are preserved here."
+  ]
+}
