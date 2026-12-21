@@ -7,6 +7,7 @@ GitHub Pages serves that same branch.
 
 | What | Path |
 | --- | --- |
+| 2026-12-21 | pending | 4 | 11 | 7 | [`research/runs/2026-12-21.json`](2026-12-21.json) | [`research/reviews/2026-12-21/`](../reviews/2026-12-21/) (15) |
 | Paper library (tags, harvest gauges, plain-language notes) | [`research/catalog.json`](../catalog.json) |
 | Scored review cards (machine-readable) | [`research/reviews.json`](../reviews.json) |
 | One review card per paper, grouped by run date | [`research/reviews/<date>/`](../reviews/) |
