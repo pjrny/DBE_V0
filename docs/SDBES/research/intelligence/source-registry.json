@@ -1,0 +1,80 @@
+{
+  "schema": "DBE.IntelligenceSourceRegistry.1",
+  "note": "Read-only locators, not runtime registrations. Reuse existing catalog; no new ledger.",
+  "sources": [
+    {
+      "id": "q1000",
+      "repo": "pjrny/DBE_V0",
+      "branch": "feature/research-grade-physics",
+      "paths": [
+        "research/catalog.json",
+        "research/reviews.json",
+        "research/runs/INDEX.md",
+        "research/runs/YYYY-MM-DD.json",
+        "research/discoveries/discoveries.json"
+      ],
+      "classification": "claim binding + local decision, confidence gates A1–A8, G1–G6; 15-card cap",
+      "feedback": "research/dbe-feedback/"
+    },
+    {
+      "id": "authentic_human",
+      "repo": "pjrny/authentichuman",
+      "branch": "main",
+      "paths": [
+        "data/observatory.tsv",
+        "papers/<ID>.md",
+        "research-paper-draft.md"
+      ],
+      "classification": "21 column TSV, A/B/D/S/E/F, stance/status/evidence/confidence/importance/mission_fit/keep_digging. Draft path documented but unavailable at inspected pin.",
+      "feedback": "data/dbe-feedback/"
+    },
+    {
+      "id": "pes",
+      "repo": "pjrny/PoliSim-DBE-Game",
+      "branch": "main",
+      "paths": [
+        "game/observatory/data/taxonomy.json",
+        "game/observatory/data/quality_gates.json",
+        "game/observatory/data/discovery_state.json",
+        "game/observatory/data/research_program.json",
+        "game/observatory/data/foundations.json",
+        "game/observatory/data/discovery_scholar.json",
+        "game/observatory/data/discovered_online.json",
+        "game/observatory/data/official_datasets.json"
+      ],
+      "classification": "evidence class, pillar, review status and A/B/C/D/U tiers; no coefficient extraction from abstracts; foundations fetch failed at pin.",
+      "feedback": "game/observatory/dbe-feedback/"
+    },
+    {
+      "id": "dbe",
+      "repo": "pjrny/DBE_V0",
+      "branch": "feature/research-grade-physics",
+      "paths": [
+        "research/discoveries/discoveries.json",
+        "research/discoveries/YYYY-MM-DD.md"
+      ],
+      "classification": "discovery entries and scope, open vs verified status; retain original",
+      "feedback": "existing discovery index, not duplicated"
+    },
+    {
+      "id": "amplifier",
+      "repo": "pjrny/DBE_V0",
+      "branch": "sdbes/v9-foundations-observatory-roadmap",
+      "paths": [
+        "docs/SDBES/research/trials/README.md",
+        "docs/SDBES/research/trials/MECHANISM_REGISTRY.json",
+        "docs/SDBES/research/trials/UNRESOLVED_DECISIONS.json",
+        "docs/SDBES/research/trials/CROSS_DOMAIN_TRANSFERS.json"
+      ],
+      "classification": "F/E/A, separate clarity/confidence/creativity, verified mechanism vs MLE hypotheses; original receipts authoritative",
+      "feedback": "existing trials register"
+    }
+  ],
+  "receiver": {
+    "repo": "pjrny/dynamic-discovery-flywheel",
+    "governance": "docs/governance-v2-enacted.md",
+    "pool": "pool/README.md",
+    "exchange": "docs/ledger-exchange.md",
+    "export": "EXPORT-MANIFEST.md"
+  }
+}

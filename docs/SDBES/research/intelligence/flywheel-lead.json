@@ -1,0 +1,42 @@
+{
+  "schema": "DBE.FlywheelLead.1",
+  "lead_id": "DBE-LEAD-20261220-013",
+  "status": "DESK_REVIEW_ONLY",
+  "origin": "DBE-SHADOW-013",
+  "source": {
+    "repo": "pjrny/DBE_V0",
+    "commit": "dc5c1570e68031c3cc6dd1f458ec110cda6243b1",
+    "path": "docs/SDBES/research/trials/DBE-SHADOW-013/README.md",
+    "blob": "9e50486255b83fba9f786d1c9b64fafbe3b8b46d"
+  },
+  "existing_task_refs": [
+    "DBE-M004",
+    "DBE-M005",
+    "DBE-M010"
+  ],
+  "question": "Can width-capped typed-gate bounds preserve exact decision intervals and all ties under a measured memory cap, against a persistent native solver on a new finite graph family?",
+  "scope": "Finite constrained graph optimization, not a proof of an original open conjecture.",
+  "hypothesis": "Sound upper/lower intervals are preserved; width alone does not establish a memory bound.",
+  "baseline": "Exhaustive oracle on small graphs; persistent native solver with matched end-to-end budget",
+  "controls": [
+    "restricted-as-upper must reject",
+    "relaxed-as-feasible must reject",
+    "ties and changed objective must be retained",
+    "measured memory includes setup and verification"
+  ],
+  "falsifier": "Any excluded optimal/tied route, invalid bound, stale-context reuse, or unreported budget overrun.",
+  "evaluator_family_candidate": "OPT",
+  "pool_id": null,
+  "gate": "DESK",
+  "execution_authorized": false,
+  "public_review_required": true,
+  "scientific_promotion": false,
+  "exposure": "prior synthetic fixtures exposed; new family must be held out",
+  "budget": {
+    "candidate_cpu_seconds_max": 60,
+    "external_spend_usd": 0,
+    "recipient_limits_take_precedence": true
+  },
+  "stop": "No compatible evaluator or fidelity review: retain as DESK; any failed control blocks scoring; obey recipient hard stops.",
+  "return_contract": "Only after pool binding and approved execution, use existing ledger-exchange.md with exact pool/version and artefact/script references. No result row now."
+}
