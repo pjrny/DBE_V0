@@ -1,0 +1,70 @@
+{
+  "schema": "DBE.VisualContract.1",
+  "status": "draft",
+  "required": [
+    "visual_id",
+    "format",
+    "run_ref",
+    "taxonomy_version",
+    "source_refs",
+    "evidence_status",
+    "units",
+    "uncertainty",
+    "alt_text"
+  ],
+  "formats": {
+    "bottleneck-map": [
+      "nodes",
+      "directed_dependencies",
+      "baseline",
+      "current",
+      "scope"
+    ],
+    "discovery-bridge": [
+      "source_id",
+      "target_id",
+      "direction",
+      "shared_method",
+      "transfer_assumptions",
+      "edge_evidence"
+    ],
+    "knowledge-gap-matrix": [
+      "row_ids",
+      "column_ids",
+      "cell_state",
+      "denominator",
+      "evidence_refs"
+    ],
+    "simulation-comparison": [
+      "scenario_ids",
+      "baseline",
+      "metric",
+      "units",
+      "time",
+      "uncertainty",
+      "calibration"
+    ],
+    "research-funnel": [
+      "grain",
+      "cohort",
+      "stage_counts",
+      "exclusions",
+      "carryover"
+    ],
+    "method-spotlight": [
+      "method_id",
+      "inputs",
+      "outputs",
+      "native_baseline",
+      "cost",
+      "limitations",
+      "verification"
+    ]
+  },
+  "rules": [
+    "Unknown is null, not zero; no hypothetical values on an evidence figure.",
+    "Keep taxonomy versions fixed or label cross-version breaks.",
+    "Color not sole status cue; include source and accessible alt text.",
+    "No public release without rights and evidence gate."
+  ]
+}
