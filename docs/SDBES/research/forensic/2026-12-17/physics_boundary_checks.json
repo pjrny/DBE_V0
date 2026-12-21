@@ -1,0 +1,193 @@
+{
+  "scope": "Definition checks and exact small constructed example; no original paper experiment rerun",
+  "runtime_versions": {
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "dt_self_heating_assumptions": {
+    "Q_definition": "Q = P_fusion / P_aux; P_aux is deposited external auxiliary plasma heating, with powers in the same units.",
+    "denominator": "Deposited alpha heating plus deposited external auxiliary plasma heating.",
+    "deposited_alpha_power": "P_alpha = (1/5) P_fusion: a 20% D-T alpha-energy approximation with full deposition of that modeled alpha energy.",
+    "exact_fraction_used": "1/5",
+    "formula_under_assumptions": "P_alpha / (P_alpha + P_aux) = Q / (Q + 5)",
+    "qualification": "Incomplete alpha deposition, a more precise reaction-energy partition, or additional heating terms changes the formula. This is not electrical plant gain or a proof that any Q is physically achievable."
+  },
+  "dt_self_heating": [
+    {
+      "Q_scientific": 10,
+      "alpha_self_heating_fraction": 0.6666666666666666,
+      "exact_fraction": "2/3"
+    },
+    {
+      "Q_scientific": 100,
+      "alpha_self_heating_fraction": 0.9523809523809523,
+      "exact_fraction": "20/21"
+    },
+    {
+      "Q_scientific": 1000,
+      "alpha_self_heating_fraction": 0.9950248756218906,
+      "exact_fraction": "200/201"
+    }
+  ],
+  "hypothetical_2_failures_15_billion_independent_trials": {
+    "estimate": 1.3333333333333334e-10,
+    "clopper_pearson_95_two_sided": [
+      1.614728523667221e-11,
+      4.816458444310487e-10
+    ],
+    "assumption": "15 billion independent Bernoulli trials; do not equate to per-round/per-logical-qubit rate without denominator conversion",
+    "numerical_method": "SciPy beta quantiles evaluate the exact-coverage Clopper-Pearson definition; this is not an interval-arithmetic certificate."
+  },
+  "css_4_2_2_counterexample": {
+    "H_X": [
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "H_Z": [
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "commutativity_mod2": [
+      [
+        0
+      ]
+    ],
+    "rank_H_X": 1,
+    "rank_H_Z": 1,
+    "computed_code_parameters": {
+      "n": 4,
+      "k": 2,
+      "d_X": 2,
+      "d_Z": 2
+    },
+    "reference": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible_stabilizer_equivalent": {
+      "correction": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "error_sector": "X",
+      "syndrome": [
+        0
+      ],
+      "difference_from_reference": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "hamming_from_reference": 4,
+      "same_syndrome_as_reference": true,
+      "difference_in_X_stabilizer_row_span": true,
+      "stabilizer_combination_coefficients": [
+        1
+      ],
+      "GF2_reduced_difference": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "logical_class_difference": false
+    },
+    "feasible_nontrivial_logical": {
+      "correction": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "error_sector": "X",
+      "syndrome": [
+        0
+      ],
+      "difference_from_reference": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "hamming_from_reference": 2,
+      "same_syndrome_as_reference": true,
+      "difference_in_X_stabilizer_row_span": false,
+      "stabilizer_combination_coefficients": null,
+      "GF2_reduced_difference": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "logical_class_difference": true
+    },
+    "verification": "Exact GF(2) row reduction; all 16 binary vectors cross-checked against exhaustive stabilizer combinations; both witnesses and code parameters asserted.",
+    "qualification": "Only compares syndrome-consistent X-correction candidates. BP versus OSD reconstruction distance remains a distinct useful feature."
+  },
+  "throughput_is_not_deadline_proof": {
+    "period_us": 1,
+    "slow_service_us": 10,
+    "slow_fraction": 0.05,
+    "lanes": 1,
+    "average_slow_demand_us_per_period": 0.5,
+    "burst_of_slow_jobs": 10,
+    "burst_repetition_period_us": 200,
+    "slow_job_arrival_times_us": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "slow_job_completion_times_us": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "response_times_us": [
+      10,
+      19,
+      28,
+      37,
+      46,
+      55,
+      64,
+      73,
+      82,
+      91
+    ],
+    "relative_deadline_us": 10,
+    "deadline_misses": 9,
+    "last_completion_after_burst_start_us": 100,
+    "qualification": "Ten consecutive slow jobs every 200 one-microsecond periods have mean load below capacity, yet later jobs miss a 10-microsecond relative deadline. This example is not a proof of an unbounded or unstable queue."
+  },
+  "postselection_correct_boundary": {
+    "formula": "expected time per accepted independent attempt = mean attempt time / success probability; include state preparation, transport, readout, reset and selection costs",
+    "qualification": "Not valid unchanged with correlated attempts or heterogeneous state-dependent costs"
+  }
+}

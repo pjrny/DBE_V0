@@ -1,0 +1,107 @@
+{
+  "schema_version": "DBE.ClaimContextProposal.1",
+  "status": "PROPOSED_NOT_INSTALLED",
+  "claim_id": "immutable identifier",
+  "artifact": {
+    "source_uri": "required",
+    "version": "exact revision or UNKNOWN",
+    "content_hash": "hash plus algorithm and byte representation",
+    "license_state": "verified license scope or UNKNOWN"
+  },
+  "meaning": {
+    "object_type": "required",
+    "statement": "required",
+    "representation": "required",
+    "units": "required or N/A",
+    "objective": "required where applicable",
+    "assumptions": [],
+    "consumer": "required before reuse",
+    "evidence_type": "formal proof / certified computation / empirical experiment / simulation / observational data / conceptual analysis"
+  },
+  "time": {
+    "observation_time": "timestamp or UNKNOWN",
+    "first_public_time": "timestamp or UNKNOWN",
+    "ingestion_time": "timestamp",
+    "retrieval_time": "timestamp",
+    "allowed_information_cutoff": "timestamp or N/A"
+  },
+  "evaluation": {
+    "path": [
+      "family",
+      "composite",
+      "benchmark",
+      "split",
+      "metric"
+    ],
+    "direction": "higher/lower",
+    "normalization": "required",
+    "unit_of_independence": "required",
+    "attempted_denominator": "integer or UNKNOWN",
+    "observed_denominator": "integer or UNKNOWN",
+    "valid_abstention_rule": "prespecified or N/A",
+    "missingness_rule": "prespecified, metric-direction-aware",
+    "judge_version": "identifier or N/A",
+    "scope": "local_segment / parent_terminal / whole_trajectory"
+  },
+  "verification": {
+    "witness_uri": "URI or UNKNOWN/N/A",
+    "checker_version": "identifier or UNKNOWN/N/A",
+    "semantic_review": "record or UNKNOWN",
+    "independent_replay": "record or UNKNOWN",
+    "gate_states": {
+      "1": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "2": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "3": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "4": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "5": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "6": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "7": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      },
+      "8": {
+        "status": "UNKNOWN",
+        "reason": "not assessed"
+      }
+    }
+  },
+  "reuse": {
+    "dependency_ids": [],
+    "compatibility_rule": "explicit",
+    "invalidate_on": [
+      "objective",
+      "representation",
+      "source_version",
+      "assumptions",
+      "consumer",
+      "units",
+      "information_cutoff"
+    ],
+    "reopen_condition": "explicit"
+  },
+  "epistemic_values": {
+    "VERIFIED_PRESENT": "Confirmed in the named bounded scope",
+    "VERIFIED_ABSENT": "Searched and missing in a named bounded scope",
+    "UNKNOWN": "Reason: not assessed, unverifiable or withheld",
+    "N/A": "Outside study design; remove from applicable denominator"
+  },
+  "note": "This is a reviewable field proposal, not an executable JSON Schema or a deployed gate."
+}
