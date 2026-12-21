@@ -62,3 +62,7 @@ MLE idea ID; source amplifier insight; relationship/method/axiom; previous attem
 ### MLE-003-ATTEMPT-001 — 2026-12-20 evening
 
 [Receipt](MLE-003-ATTEMPT-001.json) · [Trial 014](../DBE-SHADOW-014/README.md). 48 integer tensor/direct checks, 168/512 basis triples nonassociative, exact 2-of-3 gate requires cubic term without auxiliaries. Established math; scoped exploratory only, no axiom relaxation or promotion.
+
+## Weekly journal and feedback — 2026-12-21
+
+The [December 14–20 evidence log](../journal-lab-notes/2026-12-21-weekly/README.md) links four existing attempts without counting them as independent replications. Living topic journals: [MLE-002](../journal-lab-notes/topics/MLE-002-ATTEMPT-001.md), [MLE-005](../journal-lab-notes/topics/MLE-005-ATTEMPT-001.md), [MLE-004](../journal-lab-notes/topics/MLE-004-ATTEMPT-001.md), [MLE-003](../journal-lab-notes/topics/MLE-003-ATTEMPT-001.md). All await returned review; none is newly promotion-ready. Append feedback and evidence-backed corrections to those pages while retaining the original attempt receipts. MLE-001 and MLE-006 remain proposed; the seeded table above is historical.

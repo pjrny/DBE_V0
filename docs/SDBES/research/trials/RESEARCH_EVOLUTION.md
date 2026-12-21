@@ -30,3 +30,7 @@ Conservative min-cost/max-score abstraction bracketed all 96 finite knapsack que
 ## 014 — supplemental exhaustion and arity checkpoint
 
 Complete disjoint prefix coverage with strict exclusions verified 18 optimal assignments across 12 synthetic typed portfolios; all 72 deliberate mutations rejected, digest-only accepted 48. Native proof logging remains open. MLE-003: cubic term required for exact 2-of-3 gate without auxiliary variables; binary octonion products encoded by structure tensor but 168/512 basis triples nonassociative. No new algebra or applied performance claim. [Receipt](DBE-SHADOW-014/manifest.json).
+
+## Weekly evidence synthesis — 2026-12-21
+
+[December 14–20 log](journal-lab-notes/2026-12-21-weekly/README.md) consolidates 008–014, four linked MLE attempts and the archival replay receipt. [Item journals](journal-lab-notes/README.md#item-journals) retain comparisons, adverse outcomes and review questions. Selected consideration topics are context/lineage contracts, scoped verification, guarded established low-rank reuse, and scoped Taylor jets. These are review recommendations; no canonical promotion, new execution or independent replication occurred. Record returned corrections in the item journal and [weekly feedback](journal-lab-notes/2026-12-21-weekly/feedback.json); the daily review window remains 5/7.

@@ -55,3 +55,7 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 ### 014 — evening supplemental exhaustion certificate and interaction arity (2026-12-20)
 
 [Report](DBE-SHADOW-014/README.md) · [manifest](DBE-SHADOW-014/manifest.json) · [exact archive](DBE-SHADOW-014/artifacts.tar.xz) · [MLE-003](math-learning/MLE-003-ATTEMPT-001.json). 12/12 all-tie portfolio checks, 72/72 corrupted certificates rejected; exploratory arity/dimension separation; not a new daily review count.
+
+## Weekly evidence journal — started 2026-12-21
+
+[Series and item journals](journal-lab-notes/README.md) · [DBE-EVIDENCE-2026-W51: December 14–20](journal-lab-notes/2026-12-21-weekly/README.md) · [digest](journal-lab-notes/2026-12-21-weekly/DIGEST.md) · [feedback](journal-lab-notes/2026-12-21-weekly/feedback.json). This is a source-pinned review compilation, not a new trial, replication or seven-cycle review. Original evidence and scientific statuses are unchanged.
