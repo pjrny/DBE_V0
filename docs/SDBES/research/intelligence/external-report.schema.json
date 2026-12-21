@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dbe:external-report:1",
+  "title": "External report staging envelope; not a contribution or admission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "report_id",
+    "origin",
+    "source",
+    "local_assessment",
+    "claims",
+    "mapping",
+    "exposure",
+    "rights",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "DBE.ExternalReport.1"
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "url",
+        "version",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "local_assessment": {
+      "type": "object",
+      "required": [
+        "native_taxonomy",
+        "native_payload"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "native_taxonomy": {
+          "type": "string"
+        },
+        "native_payload": {
+          "type": "object"
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "local_id",
+          "statement",
+          "evidence_refs",
+          "assumptions",
+          "limitations"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "local_id": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": [
+        "taxonomy_version",
+        "candidate_ids",
+        "rationale"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "taxonomy_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "axes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "F",
+              "E",
+              "A"
+            ]
+          }
+        }
+      }
+    },
+    "exposure": {
+      "type": "string"
+    },
+    "rights": {
+      "type": "string"
+    },
+    "status": {
+      "const": "NOT_ASSESSED"
+    }
+  }
+}
