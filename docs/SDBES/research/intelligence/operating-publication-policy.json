@@ -1,0 +1,199 @@
+{
+  "schema": "DBE.IntelligencePublicationPolicy.1",
+  "version": "2026-12-20.2",
+  "status": "owner_approved_policy_review_implementation",
+  "daily_minutes": {
+    "light": 120,
+    "standard": 240,
+    "extended": 600,
+    "standard_includes_light": true,
+    "extended_requires_explicit_approval": true,
+    "aggregate_across_central_workstreams": true
+  },
+  "allocations": [
+    {
+      "workstream": "external intake",
+      "light": 24,
+      "standard": 48
+    },
+    {
+      "workstream": "canonical",
+      "light": 30,
+      "standard": 60
+    },
+    {
+      "workstream": "shadow",
+      "light": 24,
+      "standard": 48
+    },
+    {
+      "workstream": "math",
+      "light": 18,
+      "standard": 36
+    },
+    {
+      "workstream": "flywheel desk",
+      "light": 12,
+      "standard": 24
+    },
+    {
+      "workstream": "editorial",
+      "light": 12,
+      "standard": 24
+    }
+  ],
+  "task_envelopes": {
+    "discovery_scan": [
+      66,
+      132
+    ],
+    "amplifier": [
+      54,
+      108
+    ]
+  },
+  "intake_allocations": {
+    "Q1000": [
+      5,
+      10
+    ],
+    "Authentic_Human": [
+      5,
+      10
+    ],
+    "PES": [
+      5,
+      10
+    ],
+    "DBE_Grok_broad": [
+      9,
+      18
+    ]
+  },
+  "upstream_allocations": "central intake only; independent projects retain own policy",
+  "runtime": "planning only; report measured vs unknown; checkpoint, no escalation or borrowing without actual receipt",
+  "source_of_truth": "GitHub exact receipt and revision; Drive human-readable delta; website approved public projection",
+  "runtime_rollup": "weekly or approved extended cycle; exception actionable blockers",
+  "event_key": "source repository + exact source revision + immutable run/record ID + content hash",
+  "public_gate": "explicit publication approval, public-safe exact source, evidence scope, rights and correction history; no private content",
+  "social": "paused",
+  "rss": "generate statically from reviewed public records on release, no polling or AI rerun; category and source filters",
+  "categories": [
+    {
+      "id": "governance",
+      "title": "Master Project & governance",
+      "delivery": "policy, architecture, versions and decisions",
+      "trigger": "on approved change",
+      "proposed_relative_path": "governance"
+    },
+    {
+      "id": "daily",
+      "title": "Central Intelligence",
+      "delivery": "material daily evidence changes; run ID, original and DBE classifications, ledger links",
+      "trigger": "material receipt",
+      "proposed_relative_path": "daily"
+    },
+    {
+      "id": "frontier",
+      "title": "Research Frontier",
+      "delivery": "unresolved cells, disagreements, promising methods, search priorities",
+      "trigger": "changed decision",
+      "proposed_relative_path": "frontier"
+    },
+    {
+      "id": "q1000",
+      "title": "Q1000",
+      "delivery": "native observations, classification and DBE feedback",
+      "trigger": "new or corrected receipt",
+      "proposed_relative_path": "observatories/q1000"
+    },
+    {
+      "id": "authentic-human",
+      "title": "Authentic Human",
+      "delivery": "native identity/likeness findings, research and DBE feedback",
+      "trigger": "new or corrected receipt",
+      "proposed_relative_path": "observatories/authentic-human"
+    },
+    {
+      "id": "pes",
+      "title": "Political & Economic Simulator",
+      "delivery": "simulation evidence, calibration, comparisons and DBE feedback",
+      "trigger": "new or corrected receipt",
+      "proposed_relative_path": "observatories/pes"
+    },
+    {
+      "id": "discovery",
+      "title": "DBE Discovery & Amplifiers",
+      "delivery": "broad science, amplifier receipts, mathematical experiments",
+      "trigger": "material research receipt",
+      "proposed_relative_path": "discovery"
+    },
+    {
+      "id": "cross-observatory",
+      "title": "Cross-Observatory Intelligence",
+      "delivery": "bridges, dependency mapping, conflicts and verified transfers",
+      "trigger": "material new crosswalk",
+      "proposed_relative_path": "cross-observatory"
+    },
+    {
+      "id": "journal",
+      "title": "Journal Intelligence",
+      "delivery": "new paper/version/journal changes and evidence status",
+      "trigger": "journal revision or correction",
+      "proposed_relative_path": "journals"
+    },
+    {
+      "id": "long-form",
+      "title": "Long-form publications",
+      "delivery": "reviewed synthesis and research articles with limitations",
+      "trigger": "editorial approval",
+      "proposed_relative_path": "articles"
+    },
+    {
+      "id": "visual",
+      "title": "Visual Intelligence",
+      "delivery": "six existing formats; interactive maps and accessible data",
+      "trigger": "material evidence or visual revision",
+      "proposed_relative_path": "visuals"
+    },
+    {
+      "id": "social",
+      "title": "Social publication queue",
+      "delivery": "draft platform derivatives, rights and citations",
+      "trigger": "manual approval; paused",
+      "proposed_relative_path": "social"
+    },
+    {
+      "id": "synthesis",
+      "title": "Weekly & Monthly Synthesis",
+      "delivery": "new receipts, research progress, cost and coverage review",
+      "trigger": "weekly/monthly only if material",
+      "proposed_relative_path": "synthesis"
+    },
+    {
+      "id": "contributor",
+      "title": "Contributor Standards",
+      "delivery": "schemas, taxonomy crosswalk and submission examples",
+      "trigger": "approved standard change",
+      "proposed_relative_path": "standards"
+    }
+  ],
+  "additional_tags": [
+    "amplifiers",
+    "math-experiments",
+    "simulation-intelligence",
+    "bottlenecks",
+    "shadow-trials",
+    "broad-science",
+    "grok",
+    "evidence",
+    "operational-budget"
+  ],
+  "canonical_paths": {
+    "research": "docs/SDBES/research",
+    "trials": "docs/SDBES/research/trials",
+    "intelligence": "docs/SDBES/research/intelligence",
+    "flywheel": "pjrny/dynamic-discovery-flywheel (desk handoff only)"
+  },
+  "website": "existing Read/Discovery Navigator; blog filters, per-topic RSS, opt-in RSS reader; no deployment"
+}
