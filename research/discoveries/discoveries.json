@@ -1388,6 +1388,175 @@
       ],
       "fastestPath": "n/a (negative result)",
       "status": "proposed"
+    },
+    {
+      "id": "D-20261221-01",
+      "date": "2026-12-21",
+      "paper": "both",
+      "section": "Exhaust & Plant Q_eng (Forensic Deep Dive)",
+      "kind": "discovery",
+      "title": "Forensic deep dive: detached-divertor fuel puffing (~10x core deposition) collapses effective tritium burn efficiency and couples exhaust directly to plant recirculation (arXiv:2606.28043)",
+      "summary_plain": "To keep a reactor's exhaust target (divertor) from melting, engineers puff cold gas into the edge to create a cool 'detached' plasma cushion. Meschini and Moscheni (arXiv:2606.28043) show across tokamaks and stellarators that this puffing averages about 10 times the fuel actually reaching the core. Our independent check at our 675 MW, Q_sci = 1000 reference point shows this cuts effective whole-vessel tritium burn efficiency by 11x: even raising core burn fraction from 1% to 10% still leaves 11.4 kg/day of tritium cycling through pumps (worse than 1% burn with no puffing). Trying to dodge this by puffing mostly deuterium dilutes the core 50:50 D:T mix via recycling and cuts fusion power by 16-36%. This makes exhaust and plant pumping tighter, not looser.",
+      "detail": "Meschini & Moscheni (arXiv:2606.28043, updated 2026-12-17) expand the Moscheni et al. (2026 Nucl. Fusion 66 026008) database across present experiments and next-step reactor simulations, finding mean divertor fuel puffing ratio k = Gamma_puff / Gamma_core_net ≈ 10. Independent numerical audit at the Q=1000 675 MW reference point (E_DT = 17.58 MeV): R_DT = 2.396e20 s^-1, tritium burn rate = 1.200 mg/s = 0.1037 kg/day (37.8 kg/yr). Under 50:50 D:T puffing with k = 10, f_b_eff = f_b / (1 + k) = f_b / 11: at f_b = 1%, f_b_eff = 0.09% (114.1 kg/day throughput vs 10.4 kg/day at k=0); at f_b = 5%, f_b_eff = 0.45% (22.8 kg/day); even at f_b = 10%, f_b_eff = 0.91% (11.4 kg/day). Under D-rich puffing without isotope rebalancing, direct internal recycling (DIR) shifts core tritium fraction f_T down from 0.50: since P_fus scales as 4 f_T (1 - f_T), f_T = 0.30 cuts P_fus by 16% and f_T = 0.20 cuts P_fus by 36%. Bottleneck: detached divertor gas load couples exhaust survival (OI-047) directly to tritium inventory and cryo/vacuum pumping power (OI-051). Catalyst: high-Z radiative impurity seeding or toroidal neutral-capture pump bypass achieving detachment at k < 2 without core dilution. Scored in Observatory PR #64 (blocked from claim binding by A1 because claims.json has no exhaust or plant-TFC claim).",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "At the 675 MW Q_sci=1000 reference point, coupled divertor-TFC modeling with impurity-seeded detachment can achieve k = Gamma_puff / Gamma_core_net <= 2 while keeping peak divertor heat flux <= 10 MW/m^2 and core Z_eff <= 1.8.",
+        "null": "Detachment at 675 MW requires k >= 5 regardless of Ar/Ne/Xe seeding, forcing either >20 kg/day tritium throughput or >15% P_fus dilution under DIR.",
+        "kill": "SOLPS-ITER + TFC coupled runs at P_sep >= 100 MW fail to maintain detachment below k = 5 without core radiation collapse or tritium pumping power pushing Q_eng below the 1.9-6.4 design band.",
+        "result": "Numerical audit completed at 675 MW (Q_sci=1000): k=10 reduces f_b_eff by 11x (11.4 kg/day even at f_b=10%); D-rich puffing without rebalancing cuts P_fus by 16-36%. Coupled SOLPS-ITER + TFC test pending."
+      },
+      "sources": [
+        {
+          "title": "Meschini & Moscheni, On the Relationship Between Plasma and Tritium Fuel Cycle Through Matter Injection and Particle Exhaust (arXiv:2606.28043)",
+          "url": "https://arxiv.org/abs/2606.28043"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-051"
+      ],
+      "fastestPath": "arXiv OAI-PMH ListRecords (physics:physics, from=2026-12-18)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261221-02",
+      "date": "2026-12-21",
+      "paper": "both",
+      "section": "Exhaust, Burn Control & Fueling",
+      "kind": "discovery",
+      "title": "Four peer-reviewed Nuclear Fusion papers (Dec 17-21) target exhaust detachment, SPARC peak heat flux, rotating-RMP divertor load relief, and compact-tokamak pellet fueling",
+      "summary_plain": "Four new peer-reviewed papers in Nuclear Fusion directly address the two biggest physical walls in front of Q=1000: surviving the exhaust heat and fueling the hot core. On EAST, SOLPS-ITER modeling compares helium versus deuterium divertor detachment (aecc57), while experiments show rotating magnetic ripples plus nitrogen seeding cut peak tungsten divertor heat loads during ELMs (aecc58). For SPARC, 3D coil optimization cuts error-field heat-flux hot spots on the divertor (aec96f). And for compact high-field tokamaks (UCR-P), FUSE/PAM modeling tests whether frozen fuel pellets can penetrate deep enough to raise fusion gain (aecc59). None move the R ≈ 5.4-6.7 m exhaust size limit yet, and all four hit our Observatory's A1 block because claims.json still lacks exhaust and burn-control claims.",
+      "detail": "All four articles were harvested via Nuclear Fusion RSS and verified via Crossref (CC-BY-4.0, gold OA) and scored in Observatory PR #64: (1) Li et al., 10.1088/1741-4326/aecc57 (2026-12-21), SOLPS-ITER EAST L-mode He vs D detachment; (2) Munaretto et al., 10.1088/1741-4326/aec96f (2026-12-18), SPARC 3D error-field correction vs localized divertor heat-flux footprints; (3) Yang et al., 10.1088/1741-4326/aecc58 (2026-12-18), EAST rotating n=2 RMP + N2 seeding for simultaneous ELM/divertor/W-impurity control; (4) Carter et al., 10.1088/1741-4326/aecc59 (2026-12-17), UCR-P compact reactor pellet fueling via PAM in FUSE. All four map to OI-047 (and aecc58/aec307 touch OI-050). Standing Q=1000 bounds (ignition minus 0.5%, R ≈ 5.4-6.7 m, Q_eng ≈ 1.9-6.4) remain unchanged.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Combining rotating-RMP footprint spreading with 3D error-field optimization and high-field-side pellet fueling reduces peak divertor heat flux peaking factor by >= 20% at reactor P_sep/R without degrading core confinement H98.",
+        "null": "3D footprint spreading and pellet fueling either fail to scale to reactor P_sep/R >= 20 MW/m or trigger pedestal confinement degradation that offsets the exhaust margin.",
+        "kill": "Reactor-scale (SPARC/ARC/DEMO) coupled 3D-SOL + pellet simulations show peak target heat flux remaining > 15 MW/m^2 or H98 dropping > 10% under combined RMP + pellet actuation.",
+        "result": "Proposed; all four Nuclear Fusion papers scored in Observatory PR #64 (blocked from claim binding by A1 per OI-047)."
+      },
+      "sources": [
+        {
+          "title": "Li et al., He vs D divertor detachment in EAST (Nucl. Fusion, 10.1088/1741-4326/aecc57)",
+          "url": "https://doi.org/10.1088/1741-4326/aecc57"
+        },
+        {
+          "title": "Munaretto et al., Error field correction & peak heat fluxes in SPARC (Nucl. Fusion, 10.1088/1741-4326/aec96f)",
+          "url": "https://doi.org/10.1088/1741-4326/aec96f"
+        },
+        {
+          "title": "Yang et al., Divertor power load mitigation under rotating n=2 RMP + N2 on EAST (Nucl. Fusion, 10.1088/1741-4326/aecc58)",
+          "url": "https://doi.org/10.1088/1741-4326/aecc58"
+        },
+        {
+          "title": "Carter et al., Pellet fueling accessibility in compact reactor UCR-P using PAM in FUSE (Nucl. Fusion, 10.1088/1741-4326/aecc59)",
+          "url": "https://doi.org/10.1088/1741-4326/aecc59"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-050"
+      ],
+      "fastestPath": "Nuclear Fusion RSS + Crossref DOI lookup",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261221-03",
+      "date": "2026-12-21",
+      "paper": "both",
+      "section": "Formal Verification & Stellarator Confinement (Forensic Audit)",
+      "kind": "significant-candidate",
+      "title": "Forensic audit: siddhartha-gadgil/PlasmaLean uses Lean 4.36.0 + AI to formalize a 5-part stellarator contract (C1-C5), with 8 new commits on 2026-12-21",
+      "summary_plain": "Mathematician Siddhartha Gadgil's open-source repo PlasmaLean (Apache-2.0) is actively using Lean 4 and AI to prove mathematical building blocks for stellarator fusion reactors around a 5-part contract: current-free magnetic twist, trapped-particle confinement (omnigeneity), MHD stability, nested magnetic surfaces, and thermal burn. Eight new commits landed today (Dec 21) proving Hamilton-Jacobi period-slope and Diophantine winding-cancellation theorems. Our forensic check confirms this is real Lean 4.36.0 proof work (no Lean axioms declared in Kernel/Vacuum.lean; 4 sorry matches in code search), but semantically it proves geometric and ODE bounds near a circular magnetic axis—not turbulent transport, divertor exhaust, or Q=1000. We queued a full local Lean build + axiom audit in QUEUE_LEDGER.md (QL-003).",
+      "detail": "Repository siddhartha-gadgil/PlasmaLean (Apache-2.0, leanprover/lean4:v4.36.0, pushed 2026-12-21T16:24:51Z) targets a 5-part stellarator contract (C1 current-free rotational transform, C2 omnigeneity, C3 finite-beta MHD stability, C4 existence of nested flux surfaces, C5 thermal performance). Eight commits on 2026-12-21 (head e016c91) prove period ordering by extrema, two-sided Hamilton-Jacobi period slopes, and simultaneous Diophantine period cancellation for pressure selection. Static forensic check via GitHub API: 0 `axiom ` declarations in PlasmaLean/Kernel/Vacuum.lean; 4 `sorry` search hits under PlasmaLean/ (including Design/SolovevBallooningBoxCert.lean and TaskHandlers/Elaborate/README). Semantic status: SEMANTICALLY UNVERIFIED for fusion gain because current certified theorems cover idealized magnetic-well/bounce-action ODE bounds near a circular magnetic axis, not 3D gyrokinetic turbulence, alpha heating, or divertor exhaust. Full `lake build` + `#print axioms` audit queued as QL-003 in /workspace/dbe/unified/weekly/QUEUE_LEDGER.md rather than stalling the daily run.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "PlasmaLean builds cleanly under Lean 4.36.0 with only standard axioms ([propext, Classical.choice, Quot.sound]) on its main C1/C2/C4 magnetic-well and pressure-selection theorems, and its hypotheses match physical MHD equilibrium equations.",
+        "null": "Key stellarator-contract theorems rely on sorry, custom physical axioms, or idealized circular-axis assumptions that do not transfer to realistic finite-beta 3D stellarator equilibria.",
+        "kill": "Local `lake build` + `#print axioms` (QL-003) reveals sorry or non-standard axioms in the core C1-C4 theorems, or semantic audit shows no link to finite-beta plasma confinement or Q.",
+        "result": "Static GitHub audit completed (0 Lean axioms in Kernel/Vacuum.lean; 4 sorry hits under PlasmaLean/); full local lake build + #print axioms queued as QL-003."
+      },
+      "sources": [
+        {
+          "title": "siddhartha-gadgil/PlasmaLean GitHub repository (head e016c91, 2026-12-21)",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        }
+      ],
+      "openIssues": [
+        "OI-040",
+        "OI-041"
+      ],
+      "fastestPath": "GitHub repository search (tokamak OR stellarator OR divertor pushed:>2026-12-18)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261221-04",
+      "date": "2026-12-21",
+      "paper": "general",
+      "section": "Significant-Discovery Candidates & Fusion Tooling",
+      "kind": "significant-candidate",
+      "title": "Monday Dec 21 plasma physics & tooling highlights: exact 3D toroidal MHD equilibria with non-parallel flow (2612.30621), ASDEX Upgrade H-mode pedestal cross-phase collapse (2612.31019), two-color LPI mitigation (2612.31004), and TORAX / Gardenia updates",
+      "summary_plain": "Beyond exhaust and Lean proofs, Monday's arXiv physics.plasm-ph listing and GitHub activity surfaced three notable physics preprints and two active open-source tools. On arXiv, 2612.30621 constructs exact 3D non-axisymmetric toroidal MHD equilibria with nested magnetic surfaces and non-parallel flows (a rare analytic benchmark for stellarators), 2612.31019 shows with full-f gyrokinetics on ASDEX Upgrade that H-mode edge heat flux collapses via turbulence cross-phase shift rather than amplitude drop, and 2612.31004 uses Vlasov-Maxwell simulations to show two-color laser light mitigates laser-plasma instabilities. On GitHub, DeepMind's TORAX tokamak transport solver pushed numerical convergence fixes (Dec 19-21), and nsdmlk/Gardenia explores uncertainty-guided learning for plasma control.",
+      "detail": "Surfaced via arXiv Monday Dec 21 physics.plasm-ph new listings and GitHub search: (1) arXiv:2612.30621 (analytic 3D toroidal MHD equilibria with isotropic pressure, nested surfaces, non-parallel incompressible flow — queued in Observatory unscoredIds); (2) arXiv:2612.31019 (Frei et al., ASDEX Upgrade full-f gyrokinetic pedestal cross-phase collapse — scored in Observatory PR #64 as REJECT reading list); (3) arXiv:2612.31004 (Liu et al., Vlasov-Maxwell two-color shared Langmuir wave decay LPI mitigation — scored in Observatory PR #64 as HOLD on S-L3); (4) google-deepmind/torax commits e5afa19/4d09228/a132713 (Dec 19-21, fixed-point and Newton-Raphson solver convergence + JAX typing); (5) nsdmlk/Gardenia (pushed 2026-12-21, physical models + uncertainty estimates for learning-based plasma control). None change the standing Q=1000 limits.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "The analytic 3D toroidal MHD equilibrium family in 2612.30621 can serve as a non-trivial verification benchmark for 3D equilibrium codes (VMEC/DESC) or PlasmaLean C4 nested-flux-surface theorems.",
+        "null": "The analytic solutions require unphysical boundary shapes or flow profiles that do not overlap reactor-relevant stellarator aspect ratios.",
+        "kill": "Equilibrium reconstruction check shows aspect ratio, beta, or rotational transform outside realistic stellarator parameter space.",
+        "result": "Proposed; arXiv:2612.30621 queued in Observatory unscoredIds for tomorrow's run."
+      },
+      "sources": [
+        {
+          "title": "arXiv:2612.30621, Analytic 3D toroidal MHD equilibria with non-parallel flow",
+          "url": "https://arxiv.org/abs/2612.30621"
+        },
+        {
+          "title": "arXiv:2612.31019, Inhomogeneous Doppler Shift Facilitates the Collapse of Turbulent Transport in H-mode Pedestals",
+          "url": "https://arxiv.org/abs/2612.31019"
+        },
+        {
+          "title": "arXiv:2612.31004, Mitigating Laser-Plasma Instabilities in Two-Color Light via Shared Langmuir Wave Decay",
+          "url": "https://arxiv.org/abs/2612.31004"
+        },
+        {
+          "title": "google-deepmind/torax GitHub repository",
+          "url": "https://github.com/google-deepmind/torax"
+        }
+      ],
+      "openIssues": [
+        "OI-040",
+        "OI-047"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph new listing + GitHub search",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261221-05",
+      "date": "2026-12-21",
+      "paper": "general",
+      "section": "Tooling & Observatory Process",
+      "kind": "failure",
+      "title": "Source & process status: IAEA INIS blocked by HTTP 403 Cloudflare challenge; OSTI API v1 recovered (HTTP 200); stale Observatory PR #54 still open; A1 block forced 5 top exhaust/TFC papers to reading-list REJECT",
+      "summary_plain": "Honest log of what failed or blocked us today: (1) IAEA INIS returned an HTTP 403 Cloudflare challenge ('Just a moment...'), so we could not harvest IAEA records. (2) Good news on OSTI: the US DOE OSTI API v1 recovered and returned HTTP 200 today (surfacing an ARC breeding-blanket tritium transport paper in Fusion Eng. Des., queued for tomorrow). (3) Stale Observatory PR #54 (a duplicate 2026-12-16 rerun) is still open and conflicts with already-merged PR #53; we cut today's Observatory PR #64 cleanly from feature/research-grade-physics. (4) Most importantly for our research workflow: five high-impact exhaust, divertor, fueling, and tritium-cycle papers had to be scored REJECT (reading list) because claims.json still has no exhaust, burn-control, or plant-recirculation claim (OI-047 / OI-051).",
+      "detail": "IAEA INIS endpoint https://inis.iaea.org/api/records?q=tokamak+divertor&size=5 returned HTTP 403 Cloudflare interstitial. OSTI API v1 https://www.osti.gov/api/v1/records returned HTTP 200 (15 records, top fusion item OSTI:17433932 / DOI 10.1016/j.fusengdes.2026.116159 queued in Observatory unscoredIds). Crossref burst of 7 concurrent requests triggered HTTP 429 on 3 DOIs; sequential 0.6s retry resolved all 7 cleanly. OpenAlex and Unpaywall skipped (OPENALEX_API_KEY and DBE_CONTACT_EMAIL unset). Observatory PR #64 (observatory/2026-12-21) opened for Oscar's review (4 HOLD, 11 REJECT, 0 bump). Proposed register change for Oscar's approval: add explicit KEEP/HOLD claim IDs in claims.json for exhaust/divertor detachment, burn control/fueling, and plant recirculation/TFC so A1 stops rejecting the highest-priority Q=1000 papers.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #64 (2026-12-21)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/64"
+        },
+        {
+          "title": "OSTI.GOV API v1",
+          "url": "https://www.osti.gov/api/v1/records"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-051"
+      ],
+      "fastestPath": "n/a (process and source-health audit)",
+      "status": "proposed"
     }
   ]
 }
