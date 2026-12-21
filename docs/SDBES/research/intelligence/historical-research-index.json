@@ -1,7 +1,7 @@
 {
   "schema": "DBE.IntelligenceIndex.1",
   "status": "historical_catalog_only",
-  "notes": "Internal review pointers to existing archives, not new runs. No approved public articles. 002 and 003 original artifacts missing. Also indexes 10 mathematical research families and 5 physics probes as original STAGED_NOT_ASSESSED leads, not evidence or completed experiments.",
+  "notes": "Internal review pointers to existing archives, not new runs. No approved public articles. 002 and 003 original artifacts missing. Also indexes 10 mathematical research families and 5 physics probes as original STAGED_NOT_ASSESSED leads, not evidence or completed experiments. December 21 additive journal update: later Trial 014 and MLE-003 are linked separately from the frozen 31-record article, plus DBE-EVIDENCE-2026-W51 as a derived weekly synthesis. Current pointer count is 34: 14 shadow IDs, 4 MLE attempts, 10 mathematical families, 5 physics probes and 1 synthesis. None is an approved public article; replays, linked attempts and synthesis are not independent replications.",
   "records": [
     {
       "id": "DBE-SHADOW-001",
@@ -416,6 +416,49 @@
       "source_url": "https://github.com/pjrny/DBE_V0/blob/dc5c1570e68031c3cc6dd1f458ec110cda6243b1/docs/SDBES/research/catalog.json",
       "source_revision": "dc5c1570e68031c3cc6dd1f458ec110cda6243b1",
       "source_status": "STAGED_NOT_ASSESSED",
+      "publication_status": "internal_review",
+      "scientific_promotion": false
+    },
+    {
+      "id": "DBE-SHADOW-014",
+      "title": "Completeness receipts and interaction arity",
+      "category": "discovery",
+      "tags": [
+        "amplifiers",
+        "shadow-trials"
+      ],
+      "source_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-014/README.md",
+      "source_revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "source_status": "standalone_development_supplemental_not_new_daily_cycle",
+      "publication_status": "internal_review",
+      "scientific_promotion": false
+    },
+    {
+      "id": "MLE-003-ATTEMPT-001",
+      "title": "Interaction arity and algebraic dimension; scoped exploratory checks",
+      "category": "discovery",
+      "tags": [
+        "math-experiments"
+      ],
+      "source_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/math-learning/MLE-003-ATTEMPT-001.json",
+      "source_revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "source_status": "standalone_development_linked_to_DBE-SHADOW-014",
+      "publication_status": "internal_review",
+      "scientific_promotion": false
+    },
+    {
+      "id": "DBE-EVIDENCE-2026-W51",
+      "title": "Weekly experiment evidence log: December 14–20, 2026",
+      "category": "synthesis",
+      "tags": [
+        "evidence",
+        "amplifiers",
+        "math-experiments",
+        "shadow-trials"
+      ],
+      "source_url": "https://github.com/pjrny/DBE_V0/blob/d9c051621e704b423b74ed44a0b7d0a6136cd38b/docs/SDBES/research/trials/journal-lab-notes/2026-12-21-weekly/README.md",
+      "source_revision": "d9c051621e704b423b74ed44a0b7d0a6136cd38b",
+      "source_status": "derived_compilation_existing_receipts_not_new_run",
       "publication_status": "internal_review",
       "scientific_promotion": false
     }
