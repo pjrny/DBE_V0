@@ -94,6 +94,11 @@ export function App() {
       <a href={`${w23.admission.primary_url}#${w23.assessment.locators[0]}`}>Primary circuit listing</a>
       {" · "}<a href={w23ReceiptUrl} download="V9_W23_CHECKED_DECISION.json">Download checked decision</a>
     </details>}
+    <details className="checked-receipt">
+      <summary>Research intelligence — historical pilot (2026-12-20)</summary>
+      <p>Historical reporting only; not live admission, new scientific results or automatic Flywheel execution.</p>
+      <p><a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/pilot-report.md">Daily intelligence and frontier</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/historical-report.json">Evidence and source feedback</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/visual-contract.json">Visual standards</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/flywheel-lead.json">Governed desk candidate</a></p>
+    </details>
     {surface !== "discovery" && (state.query || filterCount > 0) && <div className="filter-caution"><Icon name="info"/><span>Current filters may hide relevant challenging or null records. Clear filters before interpreting the evidence set.</span><button onClick={() => { state.setQuery(""); state.setDomain("ALL"); state.setClassCode("ALL"); }}>Clear filters</button></div>}
     {surface === "discovery" ? <Suspense fallback={<p role="status">Loading discovery workbench…</p>}><DiscoveryWorkbench/></Suspense> : <><main className={`workspace ${surface === "universe" ? "v8-layout" : ""}`}>
       <div className={`filter-drawer ${filtersOpen ? "open" : ""}`}><Filters domain={state.domain} classCode={state.classCode} onDomain={state.setDomain} onClass={state.setClassCode} onClose={() => setFiltersOpen(false)}/></div>
