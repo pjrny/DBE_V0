@@ -1,4 +1,61 @@
-# Discovery receiving handoff — December 8, 2026
+# Discovery intake and integration handoff
+
+## December 20, 2026 · What to use
+
+Open the [combined research directory](DISCOVERY_RESEARCH_INDEX.md) for 136 paths across the stable foundation, daily research, intelligence pilot and forensic dossier. It links six identical files once and retains both versions of two differing notes. The [intake check](data/v9_incoming_checks/2026-12-20-three-sources.json) and [archive comparison](data/v9_incoming_checks/2026-12-20-discovery-links.json) are development receipts. The [stable run index](data/V9_DISCOVERY_RUNS.json) still owns its ten recorded investigations.
+
+**The manual foundation is available.** [Foundation handoff](FOUNDATION_INTAKE_HANDOFF.md) and [manual source registry](data/OBSERVATORY_SOURCES.json) are on [stable SDBES](https://github.com/pjrny/DBE_V0/tree/bc671606e0a17813ece994c2a8fc39f0c9ad1abd/docs/SDBES). All three source registrations disable automatic reads. The separate operational branch, complete runtime store and automatic feed manifest expected by the daily reader were unavailable in the inspected branches. A temporary replay cannot establish a production cursor. Continue shadow review without advancing a queue.
+
+### Responsibilities and folders
+
+| Work | Owner and write location | What crosses the boundary |
+| --- | --- | --- |
+| Collection and native classification | Q=1000, Authentic Human and PoliSim maintain their own catalogs, reviews and schedules. The central scan also performs the broader DBE search. | Independent source commit, record, native decision, policy, claim and limits. A mirrored report carries the same lineage. |
+| Source verification and recovery | Discovery intake, [PR 40](https://github.com/pjrny/DBE_V0/pull/40). Readers in `sdbes/`, checks in `scripts/` and `tests/`, dated receipts in `docs/SDBES/data/v9_incoming_checks/`. | V0 source snapshots and V0.1 candidate identities, prior revisions, discrepancies and replay evidence. Preserve unbound work and adverse evidence. |
+| Ontology and evaluation | SD-BES framework owners maintain [V1–V9 semantics](ROADMAP.md) and regression gates. Intake proposes matches into existing IDs. | Keep observations, publication versions, claims, methods, evidence and dependencies distinct. V1–V4 own registration, assessment, structure and authorized use. Only reviewed decisions change canonical status. |
+| Research and mathematical learning | Daily Amplifier owns the [trial archive](https://github.com/pjrny/DBE_V0/tree/dc5c1570e68031c3cc6dd1f458ec110cda6243b1/docs/SDBES/research/trials), mechanism registry and `math-learning/`. | Mathematical foundations serve all pillars. Experiments keep prior attempts, limitations, costs and falsifiers. A reconstruction stays separate from an original run. |
+| Interpretation and exploration | [V8 Knowledge Universe](V8_MULTIDIMENSIONAL_KNOWLEDGE_UNIVERSE.md) and [V9 discovery](V9_01_MASTER_SPECIFICATION.md). | Preserve alternatives, outliers, counterexamples and directional hypotheses. Conceptual proximity is an exploration cue. Reopen only affected work when its assumptions or inputs change. |
+| Reporting, feedback and Navigator | [PR 61](https://github.com/pjrny/DBE_V0/pull/61) owns `docs/SDBES/research/intelligence/`. [PR 63](https://github.com/pjrny/DBE_V0/pull/63) owns the stable Navigator link proposal. [PR 57](https://github.com/pjrny/DBE_V0/pull/57) holds the forensic dossier. | Consume pinned receipts and source gaps. Keep proposed Flywheel questions at desk review. No repeated search, simulated admission, publication or trial dispatch. |
+
+### Source verification
+
+Three manual comparisons used the Dec 9 Physics and Authentic Human references and the Dec 7 PoliSim reference. A second pass reconstructed each delta from staged bytes without making duplicate batches. Source freshness follows the file, even when unrelated commits advance the branch.
+
+| Source and reporting alias | Rows now | Added / changed / missing | No DOI or arXiv ID parsed | Finding |
+| --- | ---: | ---: | ---: | --- |
+| [DBE Physics](https://github.com/pjrny/DBE_V0/blob/718267909e14d192cf3c78cd5fa74a277990ec9f/research/catalog.json) · `q1000` | 699 | 92 / 0 / 0 | 7 | Catalog and reviews dated Dec 16. The 92 added rows matched 92 added cards and all local actions agreed, including 64 HOLD and 28 REJECT. Claims and version files retained identical blobs. |
+| [Authentic Human](https://github.com/pjrny/authentichuman/blob/b2b6ce44b06432c29003bc429882ec9520fa75e0/data/observatory.tsv) · `authentic_human` | 61 | 0 / 0 / 0 | 46 | The TSV is byte-identical across the compared commits. This says nothing about unrelated project updates. |
+| [PoliSim](https://github.com/pjrny/PoliSim-DBE-Game/blob/bc09bfc68199004f45ce014ca344a698f6300fa6/game/observatory/data/discovered_online.json) · `pes` | 16 | 0 / 0 / 0 | 0 | All tier U. Preserved the quality policy and directory counts separately. Three optional files were absent, covering foundations, scholar discovery and the foundation registry snapshot. No current nightly completion inferred. |
+
+The 776 observations contain no shared DOI or arXiv identifier **detected across these feeds**. The 53 rows without a parsed identifier and possible aliases limit coverage. Never infer 776 distinct studies. In the reporting registry, `dbe` and `amplifier` are additional reporting inputs. A second route to the same work supplies provenance without adding independent support.
+
+**Primary checks and open exceptions**
+
+- [W23](data/V9_W23_CHECKED_DECISION.json) matched the exact v2 article and appendix listing. The existing ideal circuit checker reproduced the saved decision. The upstream link remains unversioned. The [Helios v3](https://arxiv.org/html/2512.08027v3) check verified the asserted revision and recorded article bytes only.
+- All six [previously identified v2 PDFs](V9_14_ARXIV_REVISION_REVIEW.md) matched the archived lengths and SHA-256 values when fetched again. All six upstream rows still specify v1 with HOLD. Preserve both versions of each work and review the changed scope before changing any judgment. Start with ModeCast's comparison boundary.
+- Two older review references lack matching catalog IDs, `2609.20725` and `2609.20985`. No exact [Kong DOI](V9_15_DIRECT_CONVERSION_SOURCE_REVIEW.md) appeared in the parsed catalog. Resolve aliases before proposing additions. The two [bibliographic holds](data/V9_FOUNDATION_BIBLIOGRAPHY.json) at 14 and 28 remain open.
+- The temporary stage retained three batches, six source pins and four distinct catalog byte streams. No admission tables, acknowledgments or scientific promotions. An unavailable input aborts this fixed replay. It cannot produce a partial success or replace any operational state.
+
+### Branch consolidation sequence
+
+1. **Keep existing history.** Stable `bc671606` contains the #25, #26, #31, #32, #35 and #36 foundation heads and the earlier shared #27/#34 work. #34 subsequently merged into the active daily research line. Do not apply the older patches again. Keep the independent physics, paper, simulation and backup branches separate. PRs 54 and 56 remain pending upstream.
+2. **Use pinned links now.** The active research branch at `dc5c1570` and stable share `347326bc`. Git counted 37 commits exclusive to research and 20 exclusive to stable. A local merge preview against the incoming branch at `b389b549` conflicted on the trials README. Preserve the stable receiving disposition and both trial histories. Trial 001 has an identical Git tree. Stable 002/003 are contributor fixtures. Their hashes differ from the two missing Amplifier originals recorded by Trial 004. Keep the dated reconstructions separate. Match on origin, run ID and manifest hash. A repeated label is insufficient.
+3. **Review by directory.** The preview against #61 also conflicted on `navigator/src/App.tsx`. Review the intelligence directory independently and use the stable-specific #63 proposal for the UI. #57 and #63 each produced a clean individual merge preview against the intake pin. Those checks cover Git paths only. They grant no release approval. Recheck branch heads before any merge.
+4. **Next operational gate.** First establish the actual owner, transaction contract and complete store for the scheduled reader. Exercise interrupted persistence, duplicate restart, changed and withdrawn rows, and the admission budget in isolation. Then link bounded research requests and responses. An unresolved source, a suspended investigation and evidence against a claim remain separate states.
+
+### Repeat these checks
+
+Use Python 3.10+ and Git. The source check reads public Git and arXiv revisions into temporary storage. The directory check needs the pinned commits for stable SDBES, the research branch and the two review branches. No archived trial code runs.
+
+```sh
+python -m unittest tests.test_sdbes_v9_observatory tests.test_sdbes_v9_admission tests.test_sdbes_v9_polisim tests.test_sdbes_v9_w23 -q
+python -m scripts.verify_discovery_intake --verify docs/SDBES/data/v9_incoming_checks/2026-12-20-three-sources.json
+python scripts/verify_discovery_links.py --verify docs/SDBES/data/v9_incoming_checks/2026-12-20-discovery-links.json
+```
+
+The archive check compared seven original and seven replay ZIPs for 004–010 with their recorded Git references, plus three archives for 011–013. It checked the three linked MLE attempts and source aliases. This is an integrity check with zero new scientific runs. The dates and pending work below describe the earlier handoff.
+
+## Original receiving handoff — December 8, 2026
 
 Development only. No merge, deployment, new scheduler, automatic assessment or claim promotion.
 

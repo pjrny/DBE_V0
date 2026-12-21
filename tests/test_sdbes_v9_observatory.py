@@ -301,5 +301,96 @@ class IncomingTests(unittest.TestCase):
             self.assertEqual(receive(self.db, "dbe-physics", A, max_batches=1), first)
 
 
+class IntakeReplayTests(unittest.TestCase):
+    def setUp(self):
+        from unittest.mock import patch
+        from scripts import verify_discovery_intake as audit
+        self.audit = audit
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.db = Path(tmp.name) / "stage.sqlite"
+        self.old = b'{"papers":[{"id":"retired"}]}'
+        self.new = b'{"papers":[{"id":"p","arxiv":"2610.12345v2","bindAction":"HOLD"}]}'
+        self.baseline = audit._artifact(A, self.old)
+
+        def resolve(source, pin, previous):
+            raw = {A: self.old, B: self.new}[pin]
+            return raw, audit.admission._git_blob(raw)
+
+        with patch.object(audit.v9_incoming, "resolve_catalog", side_effect=resolve):
+            self.report = audit.v9_incoming.receive(self.db, "dbe-physics", B, A)
+
+    def replay(self):
+        return self.audit.replay(self.db, "dbe-physics", self.baseline, B, self.report)
+
+    def test_replay_retains_omissions_and_native_dispositions_without_writing_work(self):
+        first, _ = self.replay()
+        second, _ = self.replay()
+        self.assertEqual(first, second)
+        self.assertEqual(first["missing_source_ids"], ["retired"])
+        self.assertEqual(first["changed_or_added_ids"], ["p"])
+        self.assertEqual(first["native_actions_on_changed_or_added"], {"HOLD": 1})
+        self.assertEqual(self.audit._inventory(self.db),
+                         {"obs_batches": 1, "obs_pins": 2, "obs_snapshots": 2})
+
+    def test_tampered_baseline_and_outer_receipt_are_rejected(self):
+        self.baseline["sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "baseline"):
+            self.replay()
+        self.baseline = self.audit._artifact(A, self.old)
+        self.report["delta"]["candidates"][0]["assessment_status"] = "ACCEPTED"
+        with self.assertRaisesRegex(ValueError, "delta mismatch"):
+            self.replay()
+
+    def test_same_identifier_different_revisions_preserves_both_source_rows(self):
+        _, physics = self.replay()
+        tsv = b"id\ttitle\turl\tstatus\nW\tTest\thttps://arxiv.org/abs/2610.12345v1\tpending\n"
+        other = observe(tsv, "authentic-human", A)
+        same = self.audit.shared_identifiers([physics, other])["arxiv:2610.12345"]
+        self.assertEqual([(r["source"], r["record"], r["asserted_arxiv_versions"]) for r in same],
+                         [("dbe-physics", "p", [2]), ("authentic-human", "W", [1])])
+        self.assertEqual(self.audit.shared_identifiers([physics]), {})
+
+    def test_wrong_primary_version_is_rejected_before_or_after_download(self):
+        from unittest.mock import patch
+        article = b'<div id="watermark-tr"> arXiv:2610.12345v1 [math] </div>'
+        with patch.object(self.audit.admission, "_fetch", return_value=article) as fetch:
+            with self.assertRaisesRegex(ValueError, "conflicts"):
+                self.audit.check_primary(self.new, "dbe-physics", B, "p", 1)
+            fetch.assert_not_called()
+            with self.assertRaisesRegex(ValueError, "does not identify"):
+                self.audit.check_primary(self.new, "dbe-physics", B, "p", 2)
+            fetch.assert_called_once()
+
+    def test_polisim_requires_both_paper_and_policy_provenance(self):
+        from unittest.mock import patch
+        module = self.audit.v9_polisim
+        source = self.audit.admission._source("polisim")
+        gates = source["companion_paths"]["quality_gates"]
+        files = {source["catalog_path"]: b"[]", gates: b'{"schemaVersion":1,"defaultTier":"U"}'}
+        resolved = {p: (raw, self.audit.admission._git_blob(raw)) for p, raw in files.items()}
+        with patch.object(module, "resolve_catalog_files", return_value=resolved):
+            report = module.read(B, A, stage_db=self.db)
+        baseline = self.audit._artifact(A, b"[]")
+        self.audit.replay(self.db, "polisim", baseline, B, report)
+        report["source_files"][gates]["previous_blob"] = None
+        with self.assertRaisesRegex(ValueError, "policy provenance"):
+            self.audit.replay(self.db, "polisim", baseline, B, report)
+
+    def test_review_card_join_does_not_hide_unmatched_prior_cards(self):
+        _, view = self.replay()
+        prior = {"id": "old", "paperId": "retired", "action": "INCLUDE"}
+        current = {"id": "new", "paperId": "p", "action": "HOLD"}
+        joined = self.audit.card_join([prior], [prior, current], view["records"], ["p"])
+        self.assertEqual(joined["unmatched_paper_ids"], ["retired"])
+        self.assertEqual(joined["added"], 1)
+        with self.assertRaisesRegex(ValueError, "disagree"):
+            self.audit.card_join([], [dict(current, action="REJECT")], view["records"], ["p"])
+        with self.assertRaisesRegex(ValueError, "one-to-one"):
+            self.audit.card_join([], [current, dict(current, id="other")], view["records"], ["p"])
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            self.audit.card_join([], [current, current], view["records"], ["p"])
+
+
 if __name__ == "__main__":
     unittest.main()
