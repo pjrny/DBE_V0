@@ -20,15 +20,15 @@ Each page preserves its canonical source pin, baseline, negative results, limita
 
 | Item | Topic | Feedback |
 | --- | --- | --- |
-| [DBE-SHADOW-008](topics/DBE-SHADOW-008.md) | Guarded low-rank revisions | Pending review |
-| [DBE-SHADOW-009](topics/DBE-SHADOW-009.md) | Scoped structural compilation | Pending review |
-| [DBE-SHADOW-010](topics/DBE-SHADOW-010.md) | Frontier-aware representation comparison | Pending review |
-| [DBE-SHADOW-011](topics/DBE-SHADOW-011.md) | Bounded representations and consumer semantics | Pending review |
-| [DBE-SHADOW-012](topics/DBE-SHADOW-012.md) | Typed-route portfolios and lineage | Pending review |
-| [DBE-SHADOW-013](topics/DBE-SHADOW-013.md) | Width-capped bounds and scoped Taylor jets | Pending review |
-| [DBE-SHADOW-014](topics/DBE-SHADOW-014.md) | Completeness receipts and interaction arity | Pending review |
-| [MLE-002-ATTEMPT-001](topics/MLE-002-ATTEMPT-001.md) | Observable contract and failed full reconstruction | Pending review |
-| [MLE-005-ATTEMPT-001](topics/MLE-005-ATTEMPT-001.md) | Context and lineage preservation | Pending review |
-| [MLE-004-ATTEMPT-001](topics/MLE-004-ATTEMPT-001.md) | Exact retained Taylor coefficients | Pending review |
-| [MLE-003-ATTEMPT-001](topics/MLE-003-ATTEMPT-001.md) | Interaction arity and algebraic dimension | Pending review |
-| [HISTORICAL-REPLAY-2026-12-17](topics/HISTORICAL-REPLAY-2026-12-17.md) | Historical archive recovery and replay | Pending review |
+| [DBE-SHADOW-008](topics/DBE-SHADOW-008.md) | Guarded low-rank revisions | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-009](topics/DBE-SHADOW-009.md) | Scoped structural compilation | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-010](topics/DBE-SHADOW-010.md) | Frontier-aware representation comparison | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-011](topics/DBE-SHADOW-011.md) | Bounded representations and consumer semantics | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-012](topics/DBE-SHADOW-012.md) | Typed-route portfolios and lineage | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-013](topics/DBE-SHADOW-013.md) | Width-capped bounds and scoped Taylor jets | Request posted; ACK/RETURN pending |
+| [DBE-SHADOW-014](topics/DBE-SHADOW-014.md) | Completeness receipts and interaction arity | Request posted; ACK/RETURN pending |
+| [MLE-002-ATTEMPT-001](topics/MLE-002-ATTEMPT-001.md) | Observable contract and failed full reconstruction | Request posted; ACK/RETURN pending |
+| [MLE-005-ATTEMPT-001](topics/MLE-005-ATTEMPT-001.md) | Context and lineage preservation | Request posted; ACK/RETURN pending |
+| [MLE-004-ATTEMPT-001](topics/MLE-004-ATTEMPT-001.md) | Exact retained Taylor coefficients | Request posted; ACK/RETURN pending |
+| [MLE-003-ATTEMPT-001](topics/MLE-003-ATTEMPT-001.md) | Interaction arity and algebraic dimension | Request posted; ACK/RETURN pending |
+| [HISTORICAL-REPLAY-2026-12-17](topics/HISTORICAL-REPLAY-2026-12-17.md) | Historical archive recovery and replay | Request posted; ACK/RETURN pending |

@@ -1,7 +1,7 @@
 {
   "schema": "DBE.JournalFeedback.1",
   "record_id": "DBE-EVIDENCE-2026-W51",
-  "status": "AWAITING_REVIEW",
+  "status": "REQUESTED_AWAITING_ACK_OR_RETURN",
   "events": [
     {
       "event": "START",
@@ -19,6 +19,35 @@
       "record_id": "DBE-EVIDENCE-2026-W51",
       "new_experiments": 0,
       "aggregate_resources": "unknown; original measured costs remain in pinned reports"
+    },
+    {
+      "event": "FINISH",
+      "recorded_at": "2026-12-21T12:59:03-06:00",
+      "record_id": "DBE-EVIDENCE-2026-W51",
+      "artifact_commit": "d9c051621e704b423b74ed44a0b7d0a6136cd38b",
+      "index_commit": "5792a2beeac5d0362e541f3694466ebcff28f793",
+      "remote_files_verified": 21,
+      "independent_research_validation": false,
+      "aggregate_resources": "unknown"
+    },
+    {
+      "event": "REQUEST_POSTED",
+      "recorded_at": "2026-12-21T18:58:07Z",
+      "record_id": "DBE-EVIDENCE-2026-W51",
+      "transport": "github",
+      "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+      "comment_id": 7923161402,
+      "authenticated_actor": "pjrny",
+      "readback_verified": true,
+      "recipient_ack_received": false,
+      "review_return_received": false
+    },
+    {
+      "event": "FEEDBACK_LISTENER_UNAVAILABLE",
+      "recorded_at": "2026-12-21T12:59:03-06:00",
+      "reason": "Webhook connectors could not be validated before creation.",
+      "listener_created": false,
+      "fallback": "Existing weekly compilation reconciles actual feedback; no extra polling task."
     }
   ],
   "items": [
@@ -26,9 +55,17 @@
       "item_id": "DBE-SHADOW-008",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-008",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-008.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Does the recorded scope justify retaining this established method as a reusable-method candidate while the native update comparison and conditioning checks remain open?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -36,9 +73,17 @@
       "item_id": "DBE-SHADOW-009",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-009",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-009.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Are the structural invalidation conditions and adverse outcomes stated completely, without turning fewer rebuilds into a speedup claim?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -46,9 +91,17 @@
       "item_id": "DBE-SHADOW-010",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-010",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-010.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Does the comparison retain the family/order dependence and distinguish serialized bytes from measured memory?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -56,9 +109,17 @@
       "item_id": "DBE-SHADOW-011",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-011",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-011.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Are upper values, feasible witnesses and preserved alternatives clearly distinguished in the record?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -66,9 +127,17 @@
       "item_id": "DBE-SHADOW-012",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-012",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-012.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Does the journal preserve the distinction between the right numerical optimum and all usable winning routes?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -76,9 +145,17 @@
       "item_id": "DBE-SHADOW-013",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-013",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-013.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Are the two invalid interpretations and the synthetic-only holdout qualification visible enough?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -86,9 +163,17 @@
       "item_id": "DBE-SHADOW-014",
       "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-014",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-014.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Does the evidence support only the stated finite completeness checks, with native proof logging still open?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -96,9 +181,17 @@
       "item_id": "MLE-002-ATTEMPT-001",
       "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-002-ATTEMPT-001",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-001.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Are the positive observable-only result and the failed full-inverse claim separated without implying general compression?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -106,9 +199,17 @@
       "item_id": "MLE-005-ATTEMPT-001",
       "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-005-ATTEMPT-001",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-005-ATTEMPT-001.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Does the journal retain identity, context and alternatives separately from a pass/fail or numeric status?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -116,9 +217,17 @@
       "item_id": "MLE-004-ATTEMPT-001",
       "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-004-ATTEMPT-001",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-004-ATTEMPT-001.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Can established Taylor-jet references be reused while keeping the DBE derivative application and performance claims unverified?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -126,9 +235,17 @@
       "item_id": "MLE-003-ATTEMPT-001",
       "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-003-ATTEMPT-001",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-003-ATTEMPT-001.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Is this classified as a scoped explanatory result rather than a novel algebra or performance mechanism?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     },
@@ -136,13 +253,31 @@
       "item_id": "HISTORICAL-REPLAY-2026-12-17",
       "correlation_id": "DBE-EVIDENCE-2026-W51:HISTORICAL-REPLAY-2026-12-17",
       "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/HISTORICAL-REPLAY-2026-12-17.md",
-      "state": "AWAITING_REVIEW",
+      "state": "REQUESTED_AWAITING_ACK_OR_RETURN",
       "review_question": "Are recovered originals, fresh replays, missing originals and reconstructions distinguished without double-counting evidence?",
-      "request_receipts": [],
+      "request_receipts": [
+        {
+          "transport": "github",
+          "url": "https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402",
+          "comment_id": 7923161402,
+          "created_at": "2026-12-21T18:58:07Z",
+          "readback_verified": true
+        }
+      ],
       "return_receipts": [],
       "disposition": null
     }
   ],
   "writeback_rule": "Append each verified return by source comment ID/revision and correlation ID. Keep reviewer identity, evidence refs, accepted/rejected/unresolved disposition, reason, and exact journal commit. Preserve original findings. Private feedback requires a separately permitted public-safe summary before any public write.",
-  "event_dedupe": "source repository + immutable comment/event ID + source revision/hash + originating record/item ID"
+  "event_dedupe": "source repository + immutable comment/event ID + source revision/hash + originating record/item ID",
+  "feedback_processing": {
+    "weekly_reconciliation_enabled": true,
+    "next_scheduled_local": "2026-12-28T09:00:00-06:00",
+    "timezone": "America/Chicago",
+    "timing": "flexible around 09:00",
+    "instant_listener_active": false,
+    "recipient_ack": "not_received",
+    "review_return": "not_received",
+    "live_gateway_delivery": "not_verified"
+  }
 }

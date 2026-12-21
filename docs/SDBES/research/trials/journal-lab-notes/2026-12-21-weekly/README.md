@@ -82,3 +82,9 @@ Journal/Navigator owns reader integration; Intelligence owns editorial approval;
 - [Mathematical learning catalogue](../../math-learning/README.md)
 
 Source files, source classifications and scientific gates remain authoritative. Returned feedback is appended, never substituted for original trial evidence.
+
+## Handoff receipt — December 21
+
+The [editorial review request](https://github.com/pjrny/DBE_V0/pull/61#issuecomment-7923161402) was posted and read back. The original journal commit is `d9c051621e704b423b74ed44a0b7d0a6136cd38b`; the review-index update is `5792a2beeac5d0362e541f3694466ebcff28f793`. Each item's feedback record now includes the request receipt. **Recipient ACK and returned review remain pending.**
+
+Weekly compilation and feedback reconciliation are enabled for Monday mornings around 09:00 America/Chicago, beginning December 28. A separate instant feedback listener could not be created because webhook connector validation failed; no instant return/writeback is claimed. Current delivery and feedback states are in [feedback.json](feedback.json). Original evidence remains pinned and unchanged.
