@@ -89,5 +89,28 @@
       "efficiency_gain": null,
       "reviewer_burden": null
     }
+  ],
+  "supplemental_shadow_checkpoints": [
+    {
+      "id": "DBE-SHADOW-014",
+      "receipt": "DBE-SHADOW-014/manifest.json",
+      "parent": "DBE-SHADOW-013",
+      "priority_candidates": 1,
+      "protected_MLE": 1,
+      "synthetic_cases": 12,
+      "all_tie_winners": 18,
+      "partition_records": 845,
+      "adversarial_rejections": 72,
+      "adversarial_total": 72,
+      "digest_only_accepts": 48,
+      "mle_samples": 48,
+      "cpu_seconds_measured": 2.08,
+      "held_out_scientific_datasets": 0,
+      "independent_human_reviews": 0,
+      "integrated_validation": 0,
+      "efficiency_gain": null,
+      "reviewer_burden": null,
+      "counted_as_daily": false
+    }
   ]
 }

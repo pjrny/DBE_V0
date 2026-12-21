@@ -26,3 +26,7 @@ Conservative min-cost/max-score abstraction bracketed all 96 finite knapsack que
 ## 013 — actual layer width cap and exact jet truncation (2026-12-20)
 
 180/180 conservative bound checks and 10,440 feasible coverage incidences across 12 synthetic V3 threshold-gate portfolios; 12/12 native optimum matches. Frozen score ranking closes 5/6 synthetic holdout intervals at W=16; 157 upper values infeasible and 105 restricted lower values not upper bounds. Width cap is not total memory cap and relaxed coverage is not tie enumeration. MLE-004 exact rational jets preserve 96/96 Taylor coefficients across three cases but discard higher-degree terms; zero divisors invalidate global division. [Receipt](DBE-SHADOW-013/manifest-summary.json). No promotion.
+
+## 014 — supplemental exhaustion and arity checkpoint
+
+Complete disjoint prefix coverage with strict exclusions verified 18 optimal assignments across 12 synthetic typed portfolios; all 72 deliberate mutations rejected, digest-only accepted 48. Native proof logging remains open. MLE-003: cubic term required for exact 2-of-3 gate without auxiliary variables; binary octonion products encoded by structure tensor but 168/512 basis triples nonassociative. No new algebra or applied performance claim. [Receipt](DBE-SHADOW-014/manifest.json).

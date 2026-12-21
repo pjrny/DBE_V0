@@ -51,3 +51,7 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 ### 013 — width-capped typed-gate bounds and Taylor jets (2026-12-20)
 
 [Report](DBE-SHADOW-013/README.md) · [manifest](DBE-SHADOW-013/manifest-summary.json) · [exact artifacts](DBE-SHADOW-013/artifacts.tar.xz) · [MLE-004](math-learning/MLE-004-ATTEMPT-001.json). Synthetic holdout only; 180/180 bounds and coverage, 96/96 exact Taylor coefficients; no promotion.
+
+### 014 — evening supplemental exhaustion certificate and interaction arity (2026-12-20)
+
+[Report](DBE-SHADOW-014/README.md) · [manifest](DBE-SHADOW-014/manifest.json) · [exact archive](DBE-SHADOW-014/artifacts.tar.xz) · [MLE-003](math-learning/MLE-003-ATTEMPT-001.json). 12/12 all-tie portfolio checks, 72/72 corrupted certificates rejected; exploratory arity/dimension separation; not a new daily review count.

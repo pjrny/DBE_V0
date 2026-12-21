@@ -58,3 +58,7 @@ MLE idea ID; source amplifier insight; relationship/method/axiom; previous attem
 ### MLE-004-ATTEMPT-001 — 2026-12-20
 
 [Receipt](MLE-004-ATTEMPT-001.json): exact rational truncated Taylor jets, 96/96 coefficients match, unit inverse checks 3/3 and nilpotent rejection 3/3. Exploratory only; no global division, novel algebra, or performance claim.
+
+### MLE-003-ATTEMPT-001 — 2026-12-20 evening
+
+[Receipt](MLE-003-ATTEMPT-001.json) · [Trial 014](../DBE-SHADOW-014/README.md). 48 integer tensor/direct checks, 168/512 basis triples nonassociative, exact 2-of-3 gate requires cubic term without auxiliaries. Established math; scoped exploratory only, no axiom relaxation or promotion.

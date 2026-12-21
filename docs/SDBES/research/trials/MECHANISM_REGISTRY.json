@@ -52,6 +52,11 @@
           "trial_id": "DBE-SHADOW-013",
           "receipt": "DBE-SHADOW-013/manifest-summary.json",
           "scope": "actual retained width cap on synthetic V3 threshold gates; 180/180 bounds and coverage, no full tie enumeration or memory/production validation"
+        },
+        {
+          "trial_id": "DBE-SHADOW-014",
+          "receipt": "DBE-SHADOW-014/manifest.json",
+          "scope": "12 finite prefix partitions verified all ties; 72/72 declared corruptions rejected, digest-only 48/72 accepts; no native formal verification or promotion"
         }
       ]
     },
@@ -84,6 +89,14 @@
           "receipt": "DBE-SHADOW-012/manifest-summary.json",
           "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
         }
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-003",
+          "receipt": "math-learning/MLE-003-ATTEMPT-001.json",
+          "status": "ternary_gate_cubic_term_and_binary_octonion_arity_distinguished",
+          "canonical_promotion": false
+        }
       ]
     },
     {
@@ -114,6 +127,11 @@
           "trial_id": "DBE-SHADOW-012",
           "receipt": "DBE-SHADOW-012/manifest-summary.json",
           "scope": "synthetic typed-route portfolio; strict exclusion preserves ties, non-strict falsified; no production or scientific promotion"
+        },
+        {
+          "trial_id": "DBE-SHADOW-014",
+          "receipt": "DBE-SHADOW-014/manifest.json",
+          "scope": "12 finite prefix partitions verified all ties; 72/72 declared corruptions rejected, digest-only 48/72 accepts; no native formal verification or promotion"
         }
       ],
       "related_exploratory_attempts": [
@@ -246,6 +264,13 @@
       ],
       "replay_paths": [
         "DBE-SHADOW-007/REPLAY-20261217.json"
+      ],
+      "additional_research_receipts": [
+        {
+          "trial_id": "DBE-SHADOW-014",
+          "receipt": "DBE-SHADOW-014/manifest.json",
+          "scope": "12 finite prefix partitions verified all ties; 72/72 declared corruptions rejected, digest-only 48/72 accepts; no native formal verification or promotion"
+        }
       ]
     },
     {
