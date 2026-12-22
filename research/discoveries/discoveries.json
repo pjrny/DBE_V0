@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -1544,6 +1544,177 @@
         {
           "title": "Observatory PR #64 (2026-12-21)",
           "url": "https://github.com/pjrny/DBE_V0/pull/64"
+        },
+        {
+          "title": "OSTI.GOV API v1",
+          "url": "https://www.osti.gov/api/v1/records"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-051"
+      ],
+      "fastestPath": "n/a (process and source-health audit)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261222-01",
+      "date": "2026-12-22",
+      "paper": "both",
+      "section": "Burn Control & First-Wall Alpha Exhaust",
+      "kind": "discovery",
+      "title": "Forensic deep dive on SPARC TAE+NTM alpha transport (10.1088/1741-4326/aecf35): 6.1-8.5% fast-alpha loss is benign at SPARC Q~10 (-2% P_fus) but collapses Q_sci=1000 to 56-76 and dumps 8.2-11.5 MW onto the first wall",
+      "summary_plain": "A new peer-reviewed Nuclear Fusion study (Tinguely, Muraca & Bonofiglo, MIT/PPPL) shows that in SPARC (>100 MW), Toroidal Alfven Eigenmodes (TAEs) plus Neoclassical Tearing Modes (NTMs) at conservative amplitude (dB/B ~ 1e-3) cut fusion power by only ~2% (~2 MW), yet synergistically boost localized fast-alpha losses to the first wall by 2-6x (up to ~1.7 MW). Why does SPARC barely notice while Q_sci=1000 breaks? Because SPARC runs with large external heating (P_aux/P_alpha ~ 40-56%), which buffers a ~6-8.5% alpha loss. At our 675 MW, Q_sci=1000 knife-edge (ignition minus 0.5%, P_alpha = 135.08 MW, P_aux = 0.675 MW), there is virtually zero external-heating buffer: compensating a 6.1-8.5% alpha loss requires raising P_aux from 0.675 MW to 8.87-12.16 MW (collapsing Q_sci from 1000 to 55.5-76.1) while dumping 8.20-11.48 MW of localized 3.5 MeV alphas onto the first wall. Holding Q_sci >= 500 requires f_alpha_loss <= 0.500% (<= 0.675 MW); holding Q_sci >= 900 requires f_alpha_loss <= 0.056% (<= 0.075 MW).",
+      "detail": "Forensic verification in Python against our standing 675 MW, Q_sci,0 = 1000 reference point (E_alpha = 3.52 MeV, E_fus = 17.59 MeV, f_alpha = 0.200114, P_alpha = 135.077 MW, P_aux,0 = 0.6750 MW, P_aux,0 / P_alpha = 0.4997%). In SPARC PRD (100-140 MW, P_aux ~ 11.1 MW, P_alpha = 20.01-28.02 MW), 1.7 MW localized wall loss corresponds to f_loss = 6.07-8.50% of P_alpha (4.35-5.46% of total heating P_alpha + P_aux). Under constant-P_fus power balance P_aux(f) = P_aux,0 + f_loss * P_alpha, exact scientific gain is Q_sci(f) = 1 / (1/Q_0 + f_alpha * f_loss). Exact evaluated points at 675 MW: f_loss = 0.10% -> Q_sci = 833.3 (P_wall = 0.14 MW); 0.50% -> Q_sci = 499.9 (0.68 MW); 1.00% -> Q_sci = 333.2 (1.35 MW); 2.00% -> Q_sci = 199.9 (2.70 MW); 5.00% -> Q_sci = 90.9 (6.75 MW); 6.07% -> Q_sci = 76.1 (8.20 MW); 8.50% -> Q_sci = 55.5 (11.48 MW). Bottleneck: alpha-driven TAE + NTM synergy converts a modest core-heating loss into a severe Q_sci collapse and multi-MW localized 3.5 MeV first-wall load. Catalyst: active NTM suppression (ECCD) plus low-shear / high-B TAE stabilization holding f_alpha_loss < 0.25%.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "In a 675 MW, Q_sci=1000 DT reactor, coupled ORBIT+TRANSP (or equivalent fast-ion + MHD) simulations with realistic saturated TAE+NTM amplitudes will yield fast-alpha loss fraction f_alpha_loss > 0.50%, preventing Q_sci >= 500 without active NTM/TAE suppression.",
+        "null": "Self-consistent nonlinear TAE+NTM saturation in a larger R ~ 5.4-6.7 m reactor keeps f_alpha_loss <= 0.25% (P_wall <= 0.34 MW), preserving Q_sci >= 667 and localized first-wall alpha heat flux below material limits.",
+        "kill": "If coupled nonlinear MHD + fast-ion transport at R = 5.4-6.7 m, P_fus = 675 MW shows f_alpha_loss > 1.0% (Q_sci <= 333) or localized 3.5 MeV wall loads > 2 MW/m^2 even with ECCD NTM control, the unmitigated tokamak Q_sci=1000 operating point is falsified.",
+        "result": "open (analytical scaling verified; full nonlinear MHD saturation at R=5.4-6.7 m not yet simulated)"
+      },
+      "sources": [
+        {
+          "title": "Tinguely, Muraca & Bonofiglo, Nuclear Fusion (2026): TAE and NTM-induced alpha transport in SPARC PRD",
+          "url": "https://doi.org/10.1088/1741-4326/aecf35"
+        },
+        {
+          "title": "OSTI Record 17434321",
+          "url": "https://www.osti.gov/biblio/17434321"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-050",
+        "OI-041"
+      ],
+      "fastestPath": "Add f_alpha_loss explicitly to the M1 energy ledger and Q_sci sensitivity table (requires Oscar's approval for main.tex / claims.json); run ORBIT+TRANSP scaling at R=5.4-6.7 m.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261222-02",
+      "date": "2026-12-22",
+      "paper": "both",
+      "section": "Exhaust, Core-Edge Integration & Tritium Fuel Cycle",
+      "kind": "discovery",
+      "title": "Core-edge & tritium trio: DIII-D closed mid-leg pumping divertor (116125), Heliotron J high-density e/i-ITB under gas puffing (aece1b), and ARC FLiBe FESTIM tritium model (116159)",
+      "summary_plain": "Three peer-reviewed papers today directly address yesterday's 10x divertor-puffing tritium bottleneck (arXiv:2606.28043): (1) DIII-D's new tightly baffled upper 'chimney' closed divertor places a pumping duct mid-way up the separatrix leg so recycled neutrals stay near the target for detachment while being pumped out before leaking upstream into the core. If mid-leg pumping cuts the puffing multiplier k from 10 to 2-3, effective whole-vessel tritium burn efficiency f_b,eff = f_b/(1+k) improves by 2.75-3.67x. (2) Heliotron J demonstrated simultaneous electron and ion internal transport barriers (ITBs) at high density under strong gas puffing and energetic-particle electron heating without MHD degradation or core impurity accumulation. (3) MIT/ORNL/Simula published multiphysics FESTIM tritium transport modeling for the compact ARC FLiBe breeding blanket.",
+      "detail": "1) Wilcox et al., Fusion Eng. Des. (DOI 10.1016/j.fusengdes.2026.116125, OSTI:17429257): closed 'chimney' divertor with mid-leg pumping passively stabilizes the detachment front near the pump entrance and lowers upstream detachment-access density. Exact scaling against D-20261221-01: f_b,eff = f_b / (1 + k) rises from 0.0909*f_b (k=10) to 0.250*f_b (k=3, 2.75x gain) or 0.333*f_b (k=2, 3.67x gain). 2) Wang et al., Nuclear Fusion (DOI 10.1088/1741-4326/aece1b, CC-BY-4.0): simultaneous e-ITB and i-ITB in high-density, high-collisionality Heliotron J plasmas under strong gas puffing and electron heating, showing core ITB and radiative/high-density edge need not be mutually exclusive. 3) Dark et al., Fusion Eng. Des. (DOI 10.1016/j.fusengdes.2026.116159, CC-BY-NC-ND-4.0): FESTIM multiphysics tritium inventory, permeation, and extraction modeling for the ARC FLiBe blanket. All three scored REJECT (reading list) in Observatory PR #66 solely due to the A1 missing-claim block (OI-047, OI-051).",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "A tightly baffled closed divertor with mid-leg pumping reduces the detached-divertor puffing multiplier k from ~10 to <= 3 in reactor-scale SOLPS-ITER / BOUT++ simulations, raising f_b,eff by >= 2.75x without losing detachment stability.",
+        "null": "At reactor-scale P_sep/R and helium-ash exhaust rates, neutral compression in a mid-leg baffled slot saturates or overheats baffle tips, leaving k >= 7 and f_b,eff improvement < 1.4x.",
+        "kill": "If DIII-D experimental validation of the mid-leg chimney divertor shows k > 7 at detached target temperatures (T_e < 5 eV) or fails to lower upstream detachment density, mid-leg pumping cannot resolve the 10x TFC throughput penalty.",
+        "result": "open (DIII-D hardware installation and experimental campaign pending)"
+      },
+      "sources": [
+        {
+          "title": "Wilcox et al., Fusion Eng. Des. (2027): Closed divertor with mid-leg pumping in DIII-D",
+          "url": "https://doi.org/10.1016/j.fusengdes.2026.116125"
+        },
+        {
+          "title": "Wang et al., Nuclear Fusion (2026): High-density e/i-ITB in Heliotron J",
+          "url": "https://doi.org/10.1088/1741-4326/aece1b"
+        },
+        {
+          "title": "Dark et al., Fusion Eng. Des. (2027): ARC breeding blanket tritium transport with FESTIM",
+          "url": "https://doi.org/10.1016/j.fusengdes.2026.116159"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-051"
+      ],
+      "fastestPath": "Couple mid-leg pumping k-reduction factor into the TFC recirculation ledger and monitor DIII-D chimney-divertor experimental results.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261222-03",
+      "date": "2026-12-22",
+      "paper": "both",
+      "section": "Real-Time Control & High-Beta Confinement",
+      "kind": "discovery",
+      "title": "Real-time control & transport: EAST 923-1213 fps optical LCFS reconstruction (aeccb6, E-RL HOLD), GENE/CGYRO turbulent Maxwell-stress current transport (aebbd0), and PRX asymptotic turbulent scaling (fpqf-9yc4)",
+      "summary_plain": "Three peer-reviewed papers advance Bus A real-time diagnostics and core confinement theory: (1) On EAST, a lightweight two-stage cascade (MobileNetV2 + 1D geometry net with hard-constrained continuity) reconstructs the X-point (3.49 mm MAE) and 200-point plasma boundary (3.27 mm radial error) from visible-light images at 923-1213 fps without magnetic coils (queued as HOLD on E-RL; diagnostic subsystem, not closed-loop burn control). (2) Independent GENE and CGYRO gyrokinetic benchmarks show that electromagnetic microturbulence (microtearing and kinetic ballooning modes) drives an electron Maxwell-stress current flux strong enough to compete with bootstrap current in high-beta tokamaks. (3) Adkins, Parra, Schekochihin et al. published an asymptotic scaling theory of electrostatic turbulent transport in Physical Review X.",
+      "detail": "1) Fan et al., Nuclear Fusion (2026-12-22, DOI 10.1088/1741-4326/aeccb6, CC-BY-4.0): 2.91M + 1.24M parameter cascade achieves 923 fps with real input synchronization (1213 fps pure CUDA graph) and 4.37 mm held-out radial error, offering a non-magnetic backup LCFS estimator for Bus A (scored HOLD on E-RL in PR #66, G4 fail per OI-050). 2) Sun, Adkins, Ball & Camenen, Nuclear Fusion (2026-12-22, DOI 10.1088/1741-4326/aebbd0, CC-BY-4.0): cross-code verified GENE/CGYRO electromagnetic momentum-flux diagnostics show electron turbulent Maxwell stress exceeds the collisional bootstrap-current maintenance scale, potentially modifying q(r) profiles in high-beta reactors. 3) Adkins et al., Phys. Rev. X (2026-12-18, DOI 10.1103/fpqf-9yc4): first-principles asymptotic scaling theory of electrostatic turbulent transport.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Retaining turbulent Maxwell-stress electron current redistribution in high-beta reactor transport simulations shifts the q(r) profile enough to alter NTM/TAE stability margins by >= 10%.",
+        "null": "Global profile relaxation and inductive/ECCD current drive damp turbulent current redistribution so delta-q/q < 2% across the core.",
+        "kill": "If global electromagnetic gyrokinetic simulations coupled to current diffusion show delta-q/q < 1% at reactor beta_N >= 2.5, turbulent current transport can be omitted from the Q=1000 burn-control ledger.",
+        "result": "open (local flux-tube benchmarks published; global reactor q-profile coupling pending)"
+      },
+      "sources": [
+        {
+          "title": "Fan et al., Nuclear Fusion (2026): Real-time optical plasma boundary reconstruction on EAST",
+          "url": "https://doi.org/10.1088/1741-4326/aeccb6"
+        },
+        {
+          "title": "Sun et al., Nuclear Fusion (2026): Radial transport of electric current by EM microturbulence",
+          "url": "https://doi.org/10.1088/1741-4326/aebbd0"
+        },
+        {
+          "title": "Adkins et al., Phys. Rev. X (2026): Asymptotic scaling theory of electrostatic turbulent transport",
+          "url": "https://doi.org/10.1103/fpqf-9yc4"
+        }
+      ],
+      "openIssues": [
+        "OI-050",
+        "OI-047",
+        "OI-035"
+      ],
+      "fastestPath": "Track EAST optical boundary estimator for Bus A sensor-redundancy architecture; evaluate GENE/CGYRO Maxwell-stress current term against high-beta q-profile stability.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261222-04",
+      "date": "2026-12-22",
+      "paper": "general",
+      "section": "Formal Mathematics & Plasma Verification",
+      "kind": "significant-candidate",
+      "title": "Lean 4 plasma formalization surge: siddhartha-gadgil/PlasmaLean +292 commits to 7b616ec (exterior reciprocity & dipole/pressure correction) and bjbraams/lean-plasma active Dec 22 (8e06d77)",
+      "summary_plain": "Two independent Lean 4 plasma-physics formalization repos saw major activity today: (1) siddhartha-gadgil/PlasmaLean surged by 292 commits since yesterday's audit (e016c91 -> 7b616ec, 300 files touched, pushed 03:11 CST), proving exterior reciprocity, Green identities with regularized sources, Newtonian exterior representation, corrected dipole recovery, finite-jet incident layers, and deriving the incident dipole layer and pressure correction from a charted vacuum field. (2) bjbraams/lean-plasma (Bastiaan Braams) pushed 5 commits today (head 8e06d77, 07:01 CST), explicitly citing PlasmaLean and aligning gyrofrequency, thermal gyroradius, magnetic mirror, Maxwellian, and entropy with PhysLean PRs (#2420, #2466, #2473, #2474). Reminder: Lean formalization alone is not evidence of physical truth; semantic verification and axiom checks remain queued off-box (QL-002, QL-004).",
+      "detail": "Surfaced via authenticated GitHub MCP listCommits / compareCommits / searchRepositories (query: 'plasma OR tokamak OR stellarator language:Lean'). PlasmaLean compare e016c91..7b616ec reports ahead_by=292, files_changed=300 (including PlasmaLean.lean +1438/-0 and CircularAngle* / Exterior / Dipole / Pressure modules). bjbraams/lean-plasma commits on 2026-12-22: 91f2075, 7560629, 9b6c8dc, e26a047, 8e06d77. Why it matters (general): rapid convergence between AI-assisted Lean 4 vacuum-field/stellarator proofs (PlasmaLean) and PhysLean-aligned high-temperature plasma definitions (lean-plasma) is building the first reusable formal library for plasma physics, though neither yet covers turbulent transport, exhaust, or Q_eng. Full lake build + #print axioms for PlasmaLean 7b616ec queued as QL-004 in QUEUE_LEDGER.md.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "PlasmaLean head 7b616ec builds cleanly with zero sorry and standard Lean axioms only, and its charted vacuum-field pressure-correction theorem matches physical MHD equilibrium boundary conditions.",
+        "null": "Rapid AI-generated commit velocity (+292 commits in 24h) introduced sorry stubs, custom axioms, or vacuously satisfied hypotheses in the pressure-correction / dipole-recovery chain.",
+        "kill": "If lake build fails or #print axioms on the main dipole/pressure-correction theorems reports sorryAx or custom physical axioms, the formalization cannot be cited as proved.",
+        "result": "queued (QL-004 in /workspace/dbe/unified/weekly/QUEUE_LEDGER.md)"
+      },
+      "sources": [
+        {
+          "title": "siddhartha-gadgil/PlasmaLean (head 7b616ec)",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        },
+        {
+          "title": "bjbraams/lean-plasma (head 8e06d77)",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-040"
+      ],
+      "fastestPath": "Run off-box Lean 4.36.0 lake build + #print axioms on PlasmaLean 7b616ec (QL-004) and semantic check on lean-plasma 8e06d77 (QL-002) once Oscar's Lean runner trigger is wired.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261222-05",
+      "date": "2026-12-22",
+      "paper": "general",
+      "section": "Tooling & Observatory Process",
+      "kind": "failure",
+      "title": "Source & process status: IAEA INIS 403 persists; arXiv cond-mat.supr-con 429; Crossref 429 on 1 DOI; A1 block forced 6 top fusion journal papers to reading-list REJECT",
+      "summary_plain": "Honest log of today's dead ends and process blocks: (1) IAEA INIS still returns an HTTP 403 Cloudflare block. (2) arXiv cond-mat.supr-con returned HTTP 429 on both attempts, so HTS magnet preprints could not be checked today. (3) Crossref returned HTTP 429 on 10.1063/5.0359373 (negative-triangularity resistive modes, queued in unscoredIds). (4) Unauthenticated GitHub REST API returned HTTP 403 rate-limit; switched cleanly to authenticated GitHub MCP. (5) Local full pytest fails on 9 pre-existing placeholder dbe/ tests (OI-040), while the CI research suite passed 35/35. (6) Most importantly, the missing exhaust/burn-control/recirculation claims in claims.json (OI-047, OI-051) forced 6 peer-reviewed fusion papers (including SPARC alpha transport, DIII-D closed divertor, ARC FESTIM, and PRX turbulent scaling) to REJECT (reading list) in Observatory PR #66.",
+      "detail": "Observatory PR #66 (observatory/2026-12-22) opened for Oscar's review: 12 scored (1 carry-over + 11 new), 3 HOLD (nf-2026-aeccb6 E-RL, 2612.35024 E-RL, 2612.35166 E-QEC; all A7 misses), 9 REJECT, 0 ADD, 0 bump. Open older Observatory PRs #54, #56, and #64 remain unmerged on GitHub; PR #66 was cut cleanly from feature/research-grade-physics and deduplicated against both base and PR #64. Proposed register changes awaiting Oscar's approval: add explicit KEEP/HOLD claims in claims.json for (a) exhaust/divertor detachment, (b) burn control/alpha confinement, and (c) plant recirculation/tritium fuel cycle.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #66 (2026-12-22)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/66"
         },
         {
           "title": "OSTI.GOV API v1",
