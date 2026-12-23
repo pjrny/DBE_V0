@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -1727,6 +1727,175 @@
         "OI-051"
       ],
       "fastestPath": "n/a (process and source-health audit)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261223-01",
+      "date": "2026-12-23",
+      "paper": "both",
+      "section": "Q=1000 Exhaust / Divertor Width (Forensic Deep Dive)",
+      "kind": "test",
+      "title": "SPARC SOLPS-ITER lambda_q definitional ambiguity (2x-3.3x) propagated into Q=1000 exhaust-constrained sizing and Lengyel impurity dilution",
+      "summary_plain": "A brand-new Nuclear Fusion paper by Park, Lore, Lomanowski, Eich & Body (2026-12-23, CC BY 4.0) shows that in 2D SOLPS-ITER scans of SPARC (10 and 29 MW), matching a single scrape-off-layer heat flux width lambda_q leaves particle/heat diffusivity ratio D/chi unconstrained over a 30x span (1/3 to 10), and three standard definitions of lambda_q disagree by typically 2x and up to 3.3x because recycling-driven non-conductive ion flows can either broaden or sharpen the heat footprint. Propagating that 2x-3.3x width ambiguity into the DBE standing Q_sci=1000 operating point (675 MW fusion, 88.2 MW separatrix power, R=5.4-6.7 m) pushes required divertor radiation from 85% to 92.5%-95.5% (or 90% to 95.0%-97.0%), multiplies Lengyel impurity concentration by 4x-10.9x (cutting D-T fusion power by 21%-60% at fixed Argon enrichment), or forces R_min to 10.8-22.1 m if uncompensated. Companion arXiv:2612.35742 (Haubrich et al.) independently applies sparse-grid UQ to GEMX/CST lambda_q predictions.",
+      "detail": "Forensic script (/workspace/dbe/discovery/forensic_2026-12-23.py) audited Park et al. (DOI 10.1088/1741-4326/aecd94) against the DBE standing Q_sci=1000 point (P_fus=675 MW, P_alpha=135 MW, P_aux=0.675 MW, P_sep=88.19 MW at f_rad_core=0.35, P_sep/R = 16.33-13.16 MW/m across R=5.4-6.7 m). Key findings: (1) At fixed R and 10 MW/m^2 target limit, a 2.0x (typical) to 3.3x (max) narrower effective conductive lambda_q raises required f_rad_div from 85.00% to 92.50%-95.45% (or from EU-DEMO-like 90.00% to 95.00%-96.97%, leaving only 3.03% unradiated margin next to the OI-009 detachment bifurcation). (2) Under Lengyel detachment scaling (f_z ~ q_par^2 / n_e,sep^2 ~ lambda_q^-2), required impurity fraction jumps 4.00x (2x) to 10.89x (3.3x); for Argon (Z=18) at fixed core-divertor enrichment from nominal f_Ar_core=0.20% (Z_eff=1.61, fuel dilution (1-Zf)^2=0.929), this drives f_Ar_core to 0.80%-2.18% (Z_eff=3.45-7.66, P_fus multiplier 0.733-0.370), killing Q_sci=1000 unless divertor enrichment improves >5x. (3) Across D/chi in [1/3, 10] (30x span) at fixed chi, upstream lambda_ne ~ D^(0.56-0.59) varies by 6.72x-7.44x. (4) Moves Q=1000 further away until multi-observable SOL calibration (lambda_n + multiple lambda_q + target footprints + global power balance) is added to the exhaust ledger.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "If a 0-D or 2-D Q=1000 exhaust model calibrates {D, chi} to a single upstream lambda_q (ignoring non-conductive flow cancellation), its predicted compact radius R=5.4-6.7 m underestimates required divertor radiation fraction by 5-10 percentage points and underestimates Lengyel impurity dilution by 4x-10.9x.",
+        "null": "Joint multi-observable calibration (lambda_n, upstream/entrance/target lambda_q, and target footprints) in a reactor-scale SOLPS-ITER or coupled 1D/2D Lengyel model keeps target-facing lambda_q within +/-25% of Eich scaling and maintains f_Ar_core <= 0.3% at R <= 6.7 m.",
+        "kill": "Kill the compact R=5.4-6.7 m Q_sci=1000 operating window if a jointly calibrated 2D detached-divertor simulation at P_sep >= 85 MW requires f_rad_div > 95% with core Z_eff > 2.5 or fuel dilution (1-Zf)^2 < 0.80.",
+        "result": "Analytical/numerical propagation completed 2026-12-23 (forensic_2026-12-23.py): 2.0x-3.3x lambda_q narrowing pushes f_rad_div from 85% to 92.5%-95.5% (or 90% to 95.0%-97.0%) and Lengyel f_z by 4.00x-10.89x; reactor-scale 2D SOLPS-ITER verification remains pending."
+      },
+      "sources": [
+        {
+          "title": "Park, Lore, Lomanowski, Eich & Body (Nuclear Fusion, 2026-12-23): SOL decay lengths in SPARC SOLPS-ITER simulations",
+          "url": "https://doi.org/10.1088/1741-4326/aecd94"
+        },
+        {
+          "title": "Haubrich et al. (arXiv:2612.35742, 2026-12-23): Sparse-grid sensitivity analysis of GEMX/CST for power handling",
+          "url": "https://arxiv.org/abs/2612.35742"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008",
+        "OI-009",
+        "OI-034",
+        "OI-035"
+      ],
+      "fastestPath": "Nuclear Fusion RSS (https://iopscience.iop.org/journal/rss/1741-4326) + Crossref DOI API + arXiv physics.plasm-ph RSS",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261223-02",
+      "date": "2026-12-23",
+      "paper": "both",
+      "section": "Q=1000 Advanced Fuels & Direct Energy Conversion",
+      "kind": "discovery",
+      "title": "D-3He tandem-mirror DEC closure (Q_E=1.31 at 440-1400 m) and pure D-D bremsstrahlung knife-edge (ratio 0.984-1.121) reinforce OI-023 and OI-031",
+      "summary_plain": "Two companion preprints by Ford, Kulcinski, Weggel & Weggel announced on arXiv today (2612.35571, 2612.35572) independently reinforce two DBE Q=1000 barriers. First, even a 440-1400 m D-3He tandem mirror using measured ions-only direct energy conversion (eta_ion=0.470) only achieves engineering gain Q_E=1.31 (+850 to +2832 MWe) while requiring an undemonstrated end-plug density ratio n_p/n_c ~ 16 (~4e21 m^-3). Second, in pure deuterium plasmas, charged-particle self-heating equals bremsstrahlung within reactivity uncertainty at 107-109 keV (0.984-1.121 across four routes) and peak fusion-to-bremsstrahlung saturates at 1.589 (108 keV, Z_eff=1), proving pure D-D cannot reach high Q_sci even at infinite confinement.",
+      "detail": "Forensic cross-check (forensic_2026-12-23.py): At Q_E=1.31, recirculating power fraction is 76.3% (under Q_E = P_gross/P_recirc) or 43.3% (under Q_E = P_net/P_recirc), still below the DBE D-T tokamak Q_eng = 1.9-6.4 baseline (f_recirc = 15.6%-52.6% at R=5.4-6.7 m) despite requiring 440-1400 m machine length and an undemonstrated 4e21 m^-3 end plug. Meanwhile, the pure D-D peak fusion/bremsstrahlung ceiling of 1.589 at Z_eff=1 confirms that radiation physics alone caps pure D-D far below Q_sci=1000 regardless of confinement time tau_E. Both papers are bare arXiv preprints (CONDITIONAL, not peer-reviewed) and reinforce OI-023 (DEC adds little for D-T and yields modest Q_E even for D-3He), OI-027 (heterogeneous D-3He networks lower network Q), and OI-031 (advanced fuels).",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "Even with measured ions-only direct energy conversion (eta_ion=0.470), D-3He and pure D-D fusion plants cannot beat the D-T tokamak Q_eng=1.9-6.4 baseline without multi-hundred-meter devices or undemonstrated end-plug densities (~4e21 m^-3).",
+        "null": "An experimentally validated D-3He or D-D concept achieves Q_eng > 3 at compact scale (< 100 m) using demonstrated magnetic/plug hardware and Z_eff >= 1.2 bremsstrahlung+synchrotron accounting.",
+        "kill": "Kill the DBE conclusion that advanced fuels and DEC cannot accelerate Q_eng if a peer-reviewed design closes Q_eng >= 5 for D-3He or D-D with demonstrated plug densities and realistic synchrotron losses.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "Ford, Kulcinski, Weggel & Weggel (arXiv:2612.35571): D-3He Tandem-Mirror Generator with Direct Energy Conversion",
+          "url": "https://arxiv.org/abs/2612.35571"
+        },
+        {
+          "title": "Ford, Kulcinski, Weggel & Weggel (arXiv:2612.35572): Hyperion ST Helium-3 and Tritium Breeder",
+          "url": "https://arxiv.org/abs/2612.35572"
+        }
+      ],
+      "openIssues": [
+        "OI-023",
+        "OI-027",
+        "OI-031"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph RSS (https://rss.arxiv.org/rss/physics.plasm-ph) + OAI-PMH GetRecord",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261223-03",
+      "date": "2026-12-23",
+      "paper": "both",
+      "section": "Q=1000 Plant Subsystems: Tritium, Neutronics & PFC Erosion",
+      "kind": "discovery",
+      "title": "Peer-reviewed plant subsystem tools: TMAP8 tritium fuel-cycle V&V, OpenMC sub-element mesh R2S shutdown dose rate, and main-chamber neutral erosion",
+      "summary_plain": "Three peer-reviewed journal papers surfaced via OSTI/Crossref strengthen the engineering toolchain around DBE's open plant-subsystem issues: (1) Simon et al. (FED 2027) benchmark TMAP8 from component tritium permeation up to full fuel-cycle scale (OI-020/OI-051); (2) Romano et al. (FED 2027) integrate sub-element mesh-material Rigorous 2-Step (R2S) shutdown dose rate calculations directly into OpenMC on CSG/CAD geometries (OI-012); and (3) Haskey et al. (NME 2027) constrain wall-impacting neutral energy/angle distributions for main-chamber PFC erosion (OI-010). Open-source code tracking also shows active Dec 23 commits in OpenMC (00dac76, 7cbf3ba) and TORAX (5726d3d), while PlasmaLean remains at commit 7b616ec (no new commits since 2026-12-22).",
+      "detail": "None of these three papers closes a Q_eng electrical power balance on its own, but together they provide verified open-source/benchmarked computational modules for three uncoupled DBE subsystems: tritium fuel-cycle inventory/processing (TMAP8 -> OI-020), inboard shield/activation/maintenance dose (OpenMC R2S -> OI-012), and main-chamber wall neutral erosion sourcing impurities into the core (Haskey et al. -> OI-010). All three were rejected as off-path reading list in Observatory PR #68 solely because claims.json lacks exhaust/plant-load/neutronics claims (OI-047/OI-051).",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "Coupling TMAP8 tritium-plant throughput and OpenMC R2S shield-thickness constraints into the DBE 675 MW Q_sci=1000 baseline will tighten the inboard build floor (>= 2.6 m) and bound tritium-plant fixed electrical loads within OI-020.",
+        "null": "TMAP8 tritium-plant loads and OpenMC shield-thickness requirements remain within existing DBE nominal assumptions (< 15 MWe tritium plant, <= 1.2 m inboard blanket/shield).",
+        "kill": "Kill the DBE nominal Q_eng=1.9-6.4 window if OpenMC R2S + TMAP8 coupling requires inboard shield thickness forcing R > 7.5 m or tritium-plant electrical loads > 40 MWe.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "Simon et al. (Fusion Eng. Des. 2027): TMAP8 tritium transport V&V from component to fuel cycle scale",
+          "url": "https://doi.org/10.1016/j.fusengdes.2026.116089"
+        },
+        {
+          "title": "Romano et al. (Fusion Eng. Des. 2027): Integrated sub-element mesh-based R2S shutdown dose rate in OpenMC",
+          "url": "https://doi.org/10.1016/j.fusengdes.2026.116095"
+        },
+        {
+          "title": "Haskey et al. (Nucl. Mater. Energy 2027): Wall-impacting neutral energy/angle modeling for main-chamber erosion",
+          "url": "https://doi.org/10.1016/j.nme.2026.102294"
+        },
+        {
+          "title": "OpenMC GitHub repository (Dec 23 commits 00dac76, 7cbf3ba)",
+          "url": "https://github.com/openmc-dev/openmc"
+        }
+      ],
+      "openIssues": [
+        "OI-010",
+        "OI-012",
+        "OI-020",
+        "OI-051"
+      ],
+      "fastestPath": "OSTI.GOV API v1 (https://www.osti.gov/api/v1/records) + Crossref DOI API + authenticated gh api",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261223-04",
+      "date": "2026-12-23",
+      "paper": "general",
+      "section": "Fundamental QEC Theory & Architecture (Unrelated to Q=1000)",
+      "kind": "significant-candidate",
+      "title": "Fundamental QEC breakthroughs: linear-sequential / log-parallel minimum-weight qLDPC decoding (IDLS) and zero-ancilla logical measurements via code-surgery dissection",
+      "summary_plain": "Two high-impact quant-ph preprints announced today tackle the two biggest bottlenecks of fault-tolerant quantum LDPC architectures (Bus B / E-QEC, independent of Q=1000): (1) Zhao, Yuan & Liu (arXiv:2612.37329) introduce the Iterative Deepening Local Search (IDLS) decoder, proving linear expected sequential runtime and logarithmic expected parallel runtime for minimum-weight decoding of general qLDPC codes below threshold; (2) Blackwell, Bonderson, Cross, Yoder et al. (arXiv:2612.37397) show that dissecting logical Pauli operators into low-weight section checks enables fault-tolerant logical measurements with zero auxiliary qubits (preserving phenomenological fault distance) when paired with mid-cycle or morphing check measurements.",
+      "detail": "Why this matters beyond Q=1000: qLDPC codes promise drastic memory-qubit savings over surface codes, but have historically been held back by (a) slow decoding compared to MWPM and (b) large ancilla overheads for logical Pauli measurements via lattice/code surgery. If both results survive peer review and circuit-level noise benchmarks, they remove two major architectural barriers to practical qLDPC quantum computing. Both are bare arXiv preprints (OPEN tier; HOLD on E-QEC in Observatory PR #68, A5/A7 misses). Fastest source/query: official arXiv quant-ph RSS (https://rss.arxiv.org/rss/quant-ph) filtered for qLDPC/decoder/surgery + OAI-PMH GetRecord.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Zhao, Yuan & Liu (arXiv:2612.37329): Minimum-weight decoding of general qLDPC codes with linear sequential and log parallel expected time",
+          "url": "https://arxiv.org/abs/2612.37329"
+        },
+        {
+          "title": "Blackwell, Bonderson, Cross, Yoder et al. (arXiv:2612.37397): Fault-tolerant logical measurements with little to no qubit overhead via dissection",
+          "url": "https://arxiv.org/abs/2612.37397"
+        }
+      ],
+      "openIssues": [
+        "OI-046"
+      ],
+      "fastestPath": "arXiv quant-ph RSS (https://rss.arxiv.org/rss/quant-ph) + OAI-PMH GetRecord",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261223-05",
+      "date": "2026-12-23",
+      "paper": "general",
+      "section": "Source Health, Rate Limits & Register Governance",
+      "kind": "failure",
+      "title": "Source & process audit: export.arxiv.org HTTP 429, IAEA INIS HTTP 403, and 9/12 Observatory papers blocked by A1 (OI-047/OI-051)",
+      "summary_plain": "Honest log of today's failures and dead ends: (1) export.arxiv.org/api/query returned HTTP 429 on both physics.plasm-ph and quant-ph; mitigated cleanly via official rss.arxiv.org feeds + oaipmh.arxiv.org GetRecord (HTTP 200). (2) IAEA INIS API still returns HTTP 403 Cloudflare block. (3) Unauthenticated GitHub REST API returned HTTP 403; switched cleanly to authenticated gh api. (4) Crossref returned one transient HTTP 429 on 10.1016/j.fusengdes.2026.116095, resolved on retry. (5) OpenAlex skipped (OPENALEX_API_KEY unset). (6) Most importantly, the missing exhaust/divertor/advanced-fuel/plant-load claims in claims.json (OI-047, OI-051) forced 9 of 12 scored papers in Observatory PR #68 — including Park et al.'s landmark SPARC SOLPS-ITER Nuclear Fusion paper — to REJECT (off-path reading list).",
+      "detail": "Observatory PR #68 (observatory/2026-12-23, https://github.com/pjrny/DBE_V0/pull/68) opened cleanly from feature/research-grade-physics (deduplicated against base + open Observatory PRs #54, #56, #64, #66) with 12 scored (4 carry-overs cleared + 8 new), 3 HOLD (all A7 misses, all bare arXiv E-QEC), 9 REJECT, 0 ADD, 0 bump; both CI jobs (Python 3.10 and 3.11) passed green. Older Observatory PRs #54, #56, #64, #66 remain open on GitHub awaiting Oscar's review.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #68 (2026-12-23)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/68"
+        },
+        {
+          "title": "arXiv OAI-PMH endpoint",
+          "url": "https://oaipmh.arxiv.org/oai"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-051"
+      ],
+      "fastestPath": "n/a (source-health and governance audit)",
       "status": "proposed"
     }
   ]
