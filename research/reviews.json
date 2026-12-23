@@ -1,6 +1,444 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-23",
   "cards": [
+    {
+      "id": "rev-2026-12-23-nf-2026-aecd94",
+      "paperId": "nf-2026-aecd94",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers SOL exhaust or lambda_q (OI-047); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers SOL exhaust or lambda_q (OI-047); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Peer-reviewed Nuclear Fusion study quantifying 2x-3.3x lambda_q definitional ambiguity in SPARC SOLPS-ITER, but claims.json has no exhaust claim (A1 miss per OI-047). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Performs density scans of 10 MW and 29 MW SPARC SOLPS-ITER scenarios across seven anomalous diffusivity pairs (D/chi = 10, 1, 1/3), showing that matching a single lambda_q does not uniquely constrain {D, chi}, that upstream lambda_ne scales as D^(0.56-0.59), and that recycling-driven non-conductive main-ion parallel flows can broaden or sharpen lambda_q. Across three standard SOLPS lambda_q definitions at chi = 0.03 m^2/s, values typically differ by a factor of 2 and up to 3.3x.",
+        "why": "High-value exhaust paper directly testing OI-006 (divertor capability and compact Q=1000 sizing) and OI-009 (detachment bimodality), but no KEEP or HOLD claim in claims.json covers divertor exhaust or SOL lambda_q (A1 miss per OI-047). Stored as off-path reading list and escalated to Discoveries for forensic audit.",
+        "limit": "2D fluid SOLPS-ITER simulations with spatially uniform {D, chi} rather than self-consistent 3D turbulence; SPARC 10-29 MW scenarios rather than 675 MW Q=1000 burn."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no exhaust/divertor claim in claims.json per OI-047).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 86,
+        "confidence": 88,
+        "popularity": 18
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aecd94. Nuclear Fusion (2026-12-23). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.35742",
+      "paperId": "2612.35742",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers SOL exhaust or lambda_q (OI-047); bare arXiv (A5 miss)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers SOL exhaust or lambda_q (OI-047); bare arXiv (A5 miss).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Sparse-grid UQ of GEMX/CST lambda_q is bare arXiv and unbound in claims.json (A1+A5 miss per OI-047). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Applies sensitivity-driven dimension-adaptive sparse grids to forward uncertainty quantification and global sensitivity analysis of the GEMX/CST gyrokinetic SOL transport model (combining an analytical blob model with SOLPS-ITER background fields) to quantify how blob amplitude, width, and propagation parameters govern the divertor heat-flux falloff length lambda_q.",
+        "why": "Directly relevant to OI-006 divertor lambda_q uncertainty, complementing Park et al. (nf-2026-aecd94), but bare arXiv (A5 miss) and unbound in claims.json (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Bare arXiv preprint using an analytical blob model coupled to fixed SOLPS-ITER equilibrium backgrounds rather than self-consistent full-f edge turbulence."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no exhaust claim in claims.json per OI-047).",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 68,
+        "confidence": 58,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.35742 (physics.plasm-ph, 2026-12-21, announced 2026-12-23). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.35571",
+      "paperId": "2612.35571",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers advanced fuels or direct energy conversion (OI-023/OI-031); bare arXiv (A5 miss)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers advanced fuels or direct energy conversion (OI-023/OI-031); bare arXiv (A5 miss).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "D-3He tandem mirror DEC design study (Q_E = 1.31 at 440-1400 m) is bare arXiv and unbound in claims.json (A1+A5 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Presents a D-3He tandem-mirror power-plant design study in 440 m and 1400 m configurations closing on measured component efficiencies (ions-only direct conversion at eta_ion = 0.470), reaching engineering gain Q_E = 1.31 (+850 to +2832 MWe) at x_He3 = 0.30 contingent on an unverified end-plug density ratio n_p/n_c ~ 16 (~4e21 m^-3).",
+        "why": "Directly corroborates OI-023 (direct energy conversion) and OI-031 (advanced fuels require extreme confinement/size): even a 440-1400 m D-3He tandem mirror with DEC only reaches Q_E = 1.31 under named hardware extrapolations. Unbound in claims.json (A1+A5 miss); off-path reading list.",
+        "limit": "Bare arXiv conceptual design study requiring an undemonstrated end-plug density of ~4e21 m^-3 (n_p/n_c ~ 16) and 440-1400 m linear machine length."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no advanced-fuel/DEC claim in claims.json).",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 72,
+        "confidence": 60,
+        "popularity": 9
+      },
+      "math": "arXiv:2612.35571 (physics.plasm-ph, announced 2026-12-23). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.35572",
+      "paperId": "2612.35572",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers D-D/He-3 breeding or radiation ceilings; bare arXiv (A5 miss)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers D-D/He-3 breeding or radiation ceilings; bare arXiv (A5 miss).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Conceptual ST breeder and pure D-D bremsstrahlung ceiling are bare arXiv and unbound in claims.json (A1+A5 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Presents the Hyperion spherical-tokamak He-3 and tritium breeder concept and establishes that in pure deuterium plasmas, charged-particle self-heating equals bremsstrahlung within reactivity uncertainty at 107-109 keV (ratio 0.984-1.121 across four routes) and peak fusion-to-bremsstrahlung ratio saturates at 1.589 (108 keV, Z_eff=1).",
+        "why": "Quantitatively corroborates OI-031 (advanced fuels radiation/confinement barrier) with a tight pure-D-D bremsstrahlung ceiling, but bare arXiv and unbound in claims.json (A1+A5 miss). Off-path reading list.",
+        "limit": "Bare arXiv conceptual breeder study; pure D-D bremsstrahlung limit assumes Z_eff=1 ideal plasma without impurity or synchrotron losses."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no advanced-fuel/breeder claim in claims.json).",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 70,
+        "confidence": 58,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.35572 (physics.plasm-ph, announced 2026-12-23). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-fed-2026-116089",
+      "paperId": "fed-2026-116089",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers tritium transport or plant loads (OI-051)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers tritium transport or plant loads (OI-051).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "TMAP8 tritium transport V&V is a peer-reviewed FED paper but unbound in claims.json (A1 miss per OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Presents verification, validation, and benchmarking of the MOOSE-based TMAP8 code for tritium transport modeling spanning component-level permeation/retention up to full fusion fuel-cycle scale.",
+        "why": "Carry-over cleared from 2026-12-22. Relevant to OI-020 (tritium plant/fuel-cycle subsystem accounting), but no KEEP or HOLD claim in claims.json covers tritium transport or plant auxiliary loads (A1 miss per OI-051). Off-path reading list.",
+        "limit": "Focuses on tritium transport V&V benchmarks rather than coupled electrical power consumption of the tritium plant for a Q_eng ledger."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no tritium/plant-load claim in claims.json per OI-051).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 64,
+        "confidence": 74,
+        "popularity": 8
+      },
+      "math": "Crossref DOI 10.1016/j.fusengdes.2026.116089 (OSTI:17431983). Fusion Engineering and Design (2027). Licence https://www.elsevier.com/tdm/userlicense/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-fed-2026-116095",
+      "paperId": "fed-2026-116095",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers neutronics or shutdown dose rates."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers neutronics or shutdown dose rates.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "OpenMC R2S shutdown dose rate workflow is peer-reviewed but unbound in claims.json (A1 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Implements an integrated mesh-based Rigorous 2-Step (R2S) shutdown dose rate workflow directly in OpenMC using a mesh-material tally filter and direct microscopic transmutation reaction rates on CSG and CAD models, preserving sub-element material activation and continuous nuclide decay photon spectra.",
+        "why": "Useful open-source neutronics/shielding capability (relevant to OI-012 inboard shield/blanket sizing and maintenance), but unbound by any KEEP or HOLD claim in claims.json (A1 miss). Off-path reading list.",
+        "limit": "Focuses on shutdown dose rate methodology rather than coupled inboard shield thickness optimization or blanket energy multiplication M_blanket."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no neutronics/shielding claim in claims.json).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 60,
+        "confidence": 74,
+        "popularity": 9
+      },
+      "math": "Crossref DOI 10.1016/j.fusengdes.2026.116095 (OSTI:17427248). Fusion Engineering and Design (2027). Licence https://www.elsevier.com/tdm/userlicense/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-nme-2026-102294",
+      "paperId": "nme-2026-102294",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers PFC erosion or tungsten impurity sourcing (OI-047)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers PFC erosion or tungsten impurity sourcing (OI-047).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Main-chamber neutral erosion study is peer-reviewed but unbound in claims.json (A1 miss per OI-047). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Combines experimental constraints with edge-neutral modeling to characterize the energy spectrum and impact angle distribution of wall-impacting charge-exchange neutrals and quantify their contribution to main-chamber plasma-facing component erosion.",
+        "why": "Relevant to OI-010 (tungsten sourcing and main-chamber erosion affecting core impurity fraction), but unbound in claims.json (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Main-chamber neutral erosion study without coupled core radiative dilution or burning-plasma Q ledger evaluation."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no PFC/erosion claim in claims.json per OI-047).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 62,
+        "confidence": 72,
+        "popularity": 7
+      },
+      "math": "Crossref DOI 10.1016/j.nme.2026.102294 (OSTI:17434319). Nuclear Materials and Energy (2027). Licence https://www.elsevier.com/tdm/userlicense/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-pop-2026-50359373",
+      "paperId": "pop-2026-50359373",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers negative-triangularity resistive MHD stability."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers negative-triangularity resistive MHD stability.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Negative-triangularity resistive mode study is peer-reviewed PoP but unbound in claims.json (A1 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Numerically investigates edge-localized resistive tearing and interchange modes in negative-triangularity plasmas, finding the instability persists across equilibrium/flow-shear variations but is stabilized by small perpendicular thermal transport, which induces a finite mode frequency with multiple static error-field resonances.",
+        "why": "Carry-over cleared from 2026-12-22. Relevant to OI-003 (negative-triangularity L-mode confinement) and OI-004 (MHD/error-field stability), but unbound in claims.json (A1 miss). Off-path reading list.",
+        "limit": "Linear resistive MHD/error-field response study without nonlinear disruption or Q-ledger coupling."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no negative-triangularity MHD claim in claims.json).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 58,
+        "confidence": 72,
+        "popularity": 6
+      },
+      "math": "Crossref DOI 10.1063/5.0359373 (OSTI:17434323). Physics of Plasmas (2026-12-01)."
+    },
+    {
+      "id": "rev-2026-12-23-2612.32637",
+      "paperId": "2612.32637",
+      "date": "2026-12-23",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers magnetic cusp confinement; bare arXiv (A5 miss)."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers magnetic cusp confinement; bare arXiv (A5 miss).",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Analytical magnetic cusp particle confinement model is bare arXiv and unbound in claims.json (A1+A5 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Develops an analytical particle confinement time model for magnetic cusp configurations (including Novatron) combining non-adiabatic ion effusion through central field nulls with adiabatic electron diffusion and ambipolar potential constraints.",
+        "why": "Carry-over cleared from 2026-12-22. Alternative magnetic cusp confinement concept unbound by any KEEP/HOLD claim in claims.json and bare arXiv (A1+A5 miss). Off-path reading list.",
+        "limit": "Bare arXiv analytical model without experimental reactor-scale cusp validation or energy-ledger closure."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: no magnetic cusp claim in claims.json).",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 48,
+        "confidence": 52,
+        "popularity": 5
+      },
+      "math": "arXiv:2612.32637 (physics.plasm-ph, 2026-12-19). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.37329",
+      "paperId": "2612.37329",
+      "date": "2026-12-23",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1-G6 pass for E-QEC qLDPC decoding theory; bare arXiv fails A5 and HOLD counts as A7 miss."
+      },
+      "gateNote": "G1-G6 pass for E-QEC qLDPC decoding theory; bare arXiv fails A5 and HOLD counts as A7 miss.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Asymptotic expected-time MWD proof for general qLDPC codes is bare arXiv (A5 miss) without circuit-level hardware benchmarks. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Introduces the Iterative Deepening Local Search (IDLS) decoder for minimum-weight decoding of general qLDPC codes, proving linear expected sequential runtime and logarithmic expected parallel runtime under local stochastic noise below a constant threshold, with exponential logical-error suppression for codes of at least logarithmic distance.",
+        "why": "Directly binds E-QEC (Bus B qLDPC decoding), advancing fast parallel minimum-weight decoding for general qLDPC families. Bare arXiv (A5 miss) and E-QEC stays C4; queued as HOLD (A7 miss).",
+        "limit": "Bare arXiv theoretical proof under local stochastic noise; does not evaluate circuit-level hardware latency or FPGA/ASIC implementation overhead."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss (HOLD). A4 miss (C unchanged). A5 miss (bare arXiv). A7 miss (new HOLD).",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 74,
+        "confidence": 62,
+        "popularity": 11
+      },
+      "math": "arXiv:2612.37329 (quant-ph, 2026-12-22, announced 2026-12-23). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.37397",
+      "paperId": "2612.37397",
+      "date": "2026-12-23",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1-G6 pass for E-QEC fault-tolerant surgery; bare arXiv fails A5 and HOLD counts as A7 miss."
+      },
+      "gateNote": "G1-G6 pass for E-QEC fault-tolerant surgery; bare arXiv fails A5 and HOLD counts as A7 miss.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Zero-ancilla code surgery dissection is bare arXiv (A5 miss) and evaluated at phenomenological distance without hardware demonstration. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Extends quantum code surgery by dissecting target logical Pauli operators into low-weight section checks, constructing explicit examples that preserve full phenomenological fault distance with zero auxiliary qubits when combined with mid-cycle or morphing check measurements.",
+        "why": "Directly binds E-QEC (Bus B fault-tolerant logical operations), reducing ancilla overhead for logical Pauli measurements in qLDPC/surface-code architectures. Bare arXiv (A5 miss) and E-QEC stays C4; queued as HOLD (A7 miss).",
+        "limit": "Bare arXiv preprint demonstrating phenomenological fault distance; full circuit-level threshold and hardware scheduling overhead remain to be benchmarked."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss (HOLD). A4 miss (C unchanged). A5 miss (bare arXiv). A7 miss (new HOLD).",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 75,
+        "confidence": 63,
+        "popularity": 12
+      },
+      "math": "arXiv:2612.37397 (quant-ph, 2026-12-22, announced 2026-12-23). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-23-2612.35183",
+      "paperId": "2612.35183",
+      "date": "2026-12-23",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1-G6 pass for E-QEC qLDPC erasure decoding; bare arXiv fails A5 and HOLD counts as A7 miss."
+      },
+      "gateNote": "G1-G6 pass for E-QEC qLDPC erasure decoding; bare arXiv fails A5 and HOLD counts as A7 miss.",
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Envelope-BP delayed erasure decoder for qLDPC codes is bare arXiv (A5 miss) and simulation-only. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Extends the Pauli-envelope framework for delayed atom-loss erasures in neutral-atom processors to high-rate qLDPC codes via an Envelope-BP belief-propagation decoder that tracks joint detector and logical responses across uncertain gate loss locations.",
+        "why": "Carry-over cleared from 2026-12-22. Directly binds E-QEC (Bus B qLDPC erasure decoding), relevant to neutral-atom fault-tolerant architectures. Bare arXiv (A5 miss) and E-QEC stays C4; queued as HOLD (A7 miss).",
+        "limit": "Bare arXiv preprint evaluated in simulation for neutral-atom delayed erasures without hardware execution."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss (HOLD). A4 miss (C unchanged). A5 miss (bare arXiv). A7 miss (new HOLD).",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 68,
+        "confidence": 58,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.35183 (quant-ph, 2026-12-21). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
     {
       "id": "rev-2026-12-16-2612.19024",
       "paperId": "2612.19024",
