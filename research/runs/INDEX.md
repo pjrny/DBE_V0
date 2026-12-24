@@ -74,5 +74,6 @@ These dates have scored cards under `research/reviews/` but no `research/runs/<d
 | 2026-09-20 | 0 | 1 | 6 INCLUDE, 1 NEW PILLAR | [`research/reviews/2026-09-20/`](../reviews/2026-09-20/) (8) |
 | 2026-09-21 | 4 | 0 | 10 INCLUDE, 1 FREEZE, 1 NEW PILLAR | [`research/reviews/2026-09-21/`](../reviews/2026-09-21/) (16) |
 | 2026-09-22 | 0 | 3 | 11 INCLUDE | [`research/reviews/2026-09-22/`](../reviews/2026-09-22/) (14) |
+| 2026-12-22 | 3 | 9 | 3 HOLD, 9 REJECT | [`research/reviews/2026-12-22/`](../reviews/2026-12-22/) (12) |
 
 A later weekly-freeze pass also recorded additional 2026-09-20 rows in `reviews.json` that are not separate files in that folder. The folder counts above are the on-disk cards.

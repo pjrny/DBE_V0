@@ -1,0 +1,127 @@
+{
+  "runId": "run-2026-12-22-daily",
+  "date": "2026-12-22",
+  "startedAt": "2026-12-22T16:25:00Z",
+  "finishedAt": "2026-12-22T16:35:00Z",
+  "windowStart": "2026-12-21",
+  "windowEnd": "2026-12-22",
+  "sources": [
+    {
+      "id": "arxiv-api-oai",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 8,
+      "returned": 45,
+      "new": 5,
+      "ms": 0,
+      "error": "physics.plasm-ph (30 returned) and quant-ph (15 returned) HTTP 200; cond-mat.supr-con returned HTTP 429 on 2 attempts and was logged. OAI-PMH GetRecord resolved licenses for all 5 scored arXiv papers."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 3,
+      "ms": 0,
+      "error": "3 brand-new Dec 22 Nuclear Fusion articles (aebbd0, aeccb6, aece1b) scored; 7 earlier items already in PR #64 or unscoredIds."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 20,
+      "new": 4,
+      "ms": 0,
+      "error": "Surfaced SPARC TAE/NTM alpha transport (aecf35), DIII-D closed divertor mid-leg pumping (116125), PRX asymptotic turbulent transport (fpqf-9yc4), plus cleared carry-over ARC blanket FESTIM (116159)."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 8,
+      "returned": 7,
+      "new": 0,
+      "ms": 0,
+      "error": "Resolved exact authors, titles, dates, abstracts, and licenses for all 7 scored journal DOIs (10.1063/5.0359373 returned 429 and was queued)."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "HTTP 403 Cloudflare challenge persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    }
+  ],
+  "counts": {
+    "harvested": 75,
+    "duplicates": 7,
+    "merged": 0,
+    "new": 12,
+    "scored": 12,
+    "unscored": 5,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 3,
+    "newPillar": 0,
+    "reject": 9
+  },
+  "paperIds": [
+    "nf-2026-aecf35",
+    "fed-2026-116125",
+    "fed-2026-116159",
+    "nf-2026-aeccb6",
+    "nf-2026-aebbd0",
+    "nf-2026-aece1b",
+    "prx-2026-fpqf-9yc4",
+    "2612.35024",
+    "2612.33395",
+    "2612.34603",
+    "2612.35166",
+    "2612.34751"
+  ],
+  "unscoredIds": [
+    {
+      "id": "10.1063/5.0359373",
+      "reason": "OSTI:17434323 (PoP 2026-12-16): Resistive modes in negative-triangularity plasmas. Crossref 429; queued."
+    },
+    {
+      "id": "10.1016/j.fusengdes.2026.116089",
+      "reason": "OSTI:17431983 (FED 2027): Advanced tritium transport modeling with TMAP8. Queued."
+    },
+    {
+      "id": "2612.32637",
+      "reason": "arXiv physics.plasm-ph (2026-12-19): Particle confinement in magnetic cusp plasmas. Queued."
+    },
+    {
+      "id": "2612.31861",
+      "reason": "arXiv physics.plasm-ph (2026-12-19): Numerical discretization on dissipation scales in ideal MHD turbulence. Queued."
+    },
+    {
+      "id": "2612.35183",
+      "reason": "arXiv quant-ph (2026-12-21): Envelope-BP for delayed erasure decoding in high-rate qLDPC codes. Lower priority than fusion/exhaust."
+    }
+  ],
+  "notes": "Deduplicated against both origin/feature/research-grade-physics and open PR #64 (observatory/2026-12-21). Scored 12 papers (1 carry-over + 11 new) prioritizing burn-control/alpha-confinement, exhaust/divertor/tritium, confinement, and real-time control before E-QEC/E-MZM: 3 HOLD (nf-2026-aeccb6 E-RL, 2612.35024 E-RL, 2612.35166 E-QEC; all A7 misses), 9 REJECT (off-path reading list, including 6 high-value burn-control/exhaust/confinement/tritium journal papers blocked by A1 per OI-047/OI-051). No version bump."
+}
