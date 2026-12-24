@@ -1,0 +1,157 @@
+{
+  "id": "run-2026-12-23-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-23T10:24:00-06:00",
+  "finishedAt": "2026-12-23T10:35:00-06:00",
+  "windowStart": "2026-12-22",
+  "windowEnd": "2026-12-23",
+  "sources": [
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 1,
+      "ms": 0,
+      "error": "1 brand-new Dec 23 article (10.1088/1741-4326/aecd94, SPARC SOLPS-ITER lambda_q) scored; remaining items already in PR #64/#66 or preface."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 2,
+      "returned": 26,
+      "new": 4,
+      "ms": 0,
+      "error": "Surfaced OpenMC R2S (116095), NME main-chamber neutral erosion (102294), plus cleared carry-overs TMAP8 (116089) and PoP negative-triangularity resistive modes (5.0359373)."
+    },
+    {
+      "id": "arxiv-rss-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "partial",
+      "http": 200,
+      "requests": 14,
+      "returned": 145,
+      "new": 7,
+      "ms": 0,
+      "error": "export.arxiv.org/api/query returned HTTP 429 on physics.plasm-ph and quant-ph; fell back to official rss.arxiv.org feeds (HTTP 200) and oaipmh.arxiv.org GetRecord (HTTP 200) to resolve exact authors, dates, abstracts, and licenses for 5 new + 2 carry-over arXiv papers."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": 5,
+      "new": 0,
+      "ms": 0,
+      "error": "Resolved exact DOIs, authors, dates, licenses, and abstracts for all 5 journal papers (10.1016/j.fusengdes.2026.116095 succeeded on retry after 1 transient 429)."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "HTTP 403 Cloudflare challenge persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    }
+  ],
+  "counts": {
+    "harvested": 181,
+    "duplicates": 11,
+    "merged": 0,
+    "new": 12,
+    "scored": 12,
+    "unscored": 5,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 3,
+    "newPillar": 0,
+    "reject": 9
+  },
+  "paperIds": [
+    "nf-2026-aecd94",
+    "2612.35742",
+    "2612.35571",
+    "2612.35572",
+    "fed-2026-116089",
+    "fed-2026-116095",
+    "nme-2026-102294",
+    "pop-2026-50359373",
+    "2612.32637",
+    "2612.37329",
+    "2612.37397",
+    "2612.35183"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.31861",
+      "reason": "Carry-over arXiv physics.plasm-ph (2026-12-19): Numerical discretization on dissipation scales in ideal MHD turbulence. Lower priority than exhaust/fuels."
+    },
+    {
+      "id": "2612.36139",
+      "reason": "arXiv physics.plasm-ph (2026-12-23): Access of a Millimeter-Wave Optical Vortex to the O-X Conversion Window. Queued."
+    },
+    {
+      "id": "2612.37527",
+      "reason": "arXiv physics.plasm-ph (2026-12-23): Review on advances in controlled nuclear fusion (CC BY 4.0). Queued."
+    },
+    {
+      "id": "2612.37460",
+      "reason": "arXiv quant-ph (2026-12-23): Exact distances of bivariate bicycle codes on large tori. Lower priority than fusion/exhaust."
+    },
+    {
+      "id": "2612.36532",
+      "reason": "arXiv quant-ph (2026-12-23): Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations. Lower priority than fusion/exhaust."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 9,
+    "qec": 3
+  },
+  "gateMisses": {
+    "A1": 9,
+    "A2": 9,
+    "A3": 12,
+    "A4": 12,
+    "A5": 7,
+    "A6": 0,
+    "A7": 3,
+    "A8": 0,
+    "G4": 9
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 4
+  },
+  "tests": {
+    "command": "PYTHONPATH=. pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed in 0.27s"
+  },
+  "branch": "observatory/2026-12-23",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Deduplicated against origin/feature/research-grade-physics and open Observatory PRs #54, #56, #64, #66. Scored 12 papers (4 carry-overs cleared from PR #66 + 8 new Dec 23 papers) prioritizing exhaust/power-handling (SPARC SOLPS-ITER lambda_q, GEMX/CST), advanced fuels/DEC (D-3He tandem mirror, Hyperion D-D breeder), tritium/neutronics/PFC/MHD before E-QEC: 3 HOLD (2612.37329, 2612.37397, 2612.35183, all E-QEC bare arXiv, all A7 misses), 9 REJECT (off-path reading list, including 5 peer-reviewed journal papers + 3 fusion preprints blocked by A1 per OI-047/OI-051). No version bump. export.arxiv.org returned HTTP 429; fell back to official arXiv RSS + OAI-PMH. IAEA INIS returned HTTP 403."
+}
