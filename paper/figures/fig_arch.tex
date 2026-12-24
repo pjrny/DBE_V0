@@ -1,0 +1,15 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit}
+\newcommand{\Qsci}{Q_{\mathrm{sci}}}\newcommand{\Qfuel}{Q_{\mathrm{fuel}}}\newcommand{\Qeng}{Q_{\mathrm{eng}}}
+\begin{document}\begin{tikzpicture}[node distance=0.8cm and 0.9cm, box/.style={draw,rounded corners,align=center,minimum width=3.2cm,minimum height=1.0cm,font=\small}]
+\node[box,fill=green!8] (A) {\textbf{Bus A}\\ learned plasma \& burn control\\ (classical, real time)};
+\node[box,fill=gray!10,left=of A] (P) {\textbf{Plant}\\ DIII-D / TCV / KSTAR now;\\ SPARC / stellarator later};
+\node[box,fill=blue!6,below=1.4cm of A] (B) {\textbf{Bus B}\\ offline topological compute\\ ($S_3$ braid+fusion, QEC)};
+\node[box,fill=orange!10,right=of A] (C) {\textbf{Bus C (DBE-S)}\\ barrier-evasion\\ microphysics (HOLD)};
+\node[box,fill=yellow!10,below=1.4cm of C] (L) {\textbf{Energy ledger}\\ $\Qsci$, $\Qfuel$, $\Qeng$};
+\draw[-{Latex},thick] (P) to[bend left=12] node[above,font=\scriptsize]{diagnostics} (A);
+\draw[-{Latex},thick] (A) to[bend left=12] node[below,font=\scriptsize]{actuator cmds} (P);
+\draw[-{Latex},dashed] (B) -- node[right,font=\scriptsize,align=left]{offline: policies,\\ designs, surrogates} (A);
+\draw[-{Latex},dashed] (C) -- node[left,font=\scriptsize,align=right]{$R_{\mathrm{drive}}/R_{\mathrm{th}}$,\\ all powers} (L);
+\draw[-{Latex},dashed] (P.south) -- ++(0,-2.9) -| node[pos=0.25,below,font=\scriptsize]{measured powers} (L.south);
+\end{tikzpicture}\end{document}
