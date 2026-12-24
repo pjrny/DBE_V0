@@ -2,6 +2,298 @@
   "asOf": "2026-12-16",
   "cards": [
     {
+      "id": "rev-2026-12-16-2612.23349",
+      "paperId": "2612.23349",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: CNOT count, CNOT depth and qubit number are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the comparison is on finite square lattices from 4 to 100 qubits. G4 fails: a general Clifford compiler on a grid is not the surface-code or qLDPC error layer. G5 passes: the CNOT counts can be rechecked on a small lattice this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "A connectivity-aware Clifford compiler does not measure a surface-code or qLDPC threshold, so it binds no claim and C does not move.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A classical compiler that turns a Clifford tableau into a CNOT circuit using only edges of a device connectivity graph. On square lattices from 4 to 100 qubits it reports several times fewer CNOTs than compile-then-route, and 26-27% fewer CNOTs than the previous architecture-aware method, with a slightly higher CNOT depth.",
+        "why": "No KEEP or HOLD claim binds. The benchmarks are general Clifford tableaus, not surface-code or qLDPC syndrome circuits, decoders or thresholds, so E-QEC is not bound. Reading list.",
+        "limit": "Bare arXiv. One author. Square-lattice gate counts only. No logical error rate."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 58,
+        "confidence": 55,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.23349v1, 2026-12-14, quant-ph. OAI licence http://creativecommons.org/licenses/by-nc-nd/4.0/. DOI none. journal-ref none. Comment: 10 pages, 10 figures.",
+      "gateNote": "G1 passes: CNOT count, CNOT depth and qubit number are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the comparison is on finite square lattices from 4 to 100 qubits. G4 fails: a general Clifford compiler on a grid is not the surface-code or qLDPC error layer. G5 passes: the CNOT counts can be rechecked on a small lattice this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.25093",
+      "paperId": "2612.25093",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: rates, blocklength and channel parameters are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the claims are inside stated noise families, not an unbounded scale-up. G4 fails: quantum channel capacity is not the surface-code or qLDPC platform. G5 passes: the Pauli examples can be checked numerically this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "A single-letter capacity note, flagged by its author as unfinished and prepared using an LLM, does not tighten a surface-code or qLDPC bound. No claim binds and C does not move.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A note on when local analysis of a quantum channel misses a gain from correlated inputs. Under rank and commutation assumptions an operator comparison is said to mark local optimality; for some Pauli noise the text says codes beat hashing, and for depolarizing noise a code can raise the one-use rate while a product input stays a local maximum. A stronger comparison is claimed to give single-letter capacities for noise-and-erasure channels and flagged mixtures.",
+        "why": "No KEEP or HOLD claim binds. Channel-capacity theory is not a surface-code or qLDPC construction, decoder or device, so E-QEC is not bound. Reading list. The arXiv comment says the manuscript is work in progress and was prepared using an LLM, so it is not evidence.",
+        "limit": "Bare arXiv. The author comment says work in progress, prepared using an LLM. No code, threshold or experiment."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass. Importance 34 and confidence 35 are both under 40, so the low-signal rule also rejects it.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 35,
+        "popularity": 3
+      },
+      "math": "arXiv:2612.25093v1, 2026-12-15, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: Work in progress; prepared using LLM.",
+      "gateNote": "G1 passes: rates, blocklength and channel parameters are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the claims are inside stated noise families, not an unbounded scale-up. G4 fails: quantum channel capacity is not the surface-code or qLDPC platform. G5 passes: the Pauli examples can be checked numerically this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.23130",
+      "paperId": "2612.23130",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: the index and the information-flow fraction are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the 1/m family is stated for integer m at least 2, not an open physical scale-up. G4 fails: lattice anomalies of symmetric short-range-entangled states are not the surface-code or qLDPC platform and not the S3 braid-and-fusion platform. G5 passes: the Clifford no-go can be checked on a small lattice this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "Extensive magic in a symmetric short-range-entangled state is not a surface-code threshold and not an S3 braid-plus-fusion gate. No claim binds and C does not move.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Argues that lattice anomalies can block on-site symmetry operators and still allow symmetric short-range-entangled states, with fractional information flow on the boundary. For Clifford lattice anomalies it proves there is no symmetric stabilizer SRE state and that any symmetric SRE state needs extensive magic. A non-Clifford example is used to name an emergent non-factorizable boundary structure, and a matrix-valued index is defined for sector-dependent flow.",
+        "why": "No KEEP or HOLD claim binds. This is anomaly and magic theory for symmetric short-range-entangled states. It does not construct or threshold a surface code or qLDPC code, and it does not braid or fuse S3 anyons, so neither E-QEC nor E-S3 is bound. Reading list.",
+        "limit": "Bare arXiv. Proofs and an index. No code family, decoder or device."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 46,
+        "confidence": 46,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.23130v1, 2026-12-14, quant-ph, cross-list cond-mat.str-el. OAI licence http://creativecommons.org/licenses/by/4.0/. DOI none. journal-ref none. Comment: 26 pages, 7 figures.",
+      "gateNote": "G1 passes: the index and the information-flow fraction are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the 1/m family is stated for integer m at least 2, not an open physical scale-up. G4 fails: lattice anomalies of symmetric short-range-entangled states are not the surface-code or qLDPC platform and not the S3 braid-and-fusion platform. G5 passes: the Clifford no-go can be checked on a small lattice this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.25100",
+      "paperId": "2612.25100",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: energy flux, axial field and phase velocity are the quantities named. G2 passes: no fusion ledger is closed. The comparisons are fluid versus Fokker-Planck, not a plant Q. G3 passes: the factors 2.6, 10-100 and 4-5 are reported for named discharges, not used as an unbounded scale-up. G4 fails: a weakly ionized discharge column is not the Vlasov hole-burning or SRS/SBS rate platform of S-L3. G5 passes: the nitrogen-column comparison can be rerun this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "A discharge-plasma fluid closure checked against a Fokker-Planck solver does not put hole burning or SRS/SBS into a fusion rate. S-L3 is not bound and C does not move.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Studies electron energy transport in weakly ionized collisional plasma using angular moments of the distribution, which give a Fokker-Planck equation in position and energy. Fluid energy-flux closures are integrals of that distribution; the Allis closure keeps terms usually dropped for a non-Maxwellian distribution. On a nitrogen positive column the peak radial energy flow in the fluid model is up to 2.6 times the kinetic result; in a capacitive discharge the fluid heat flux is one to two orders of magnitude too high; in an argon column a fluid ionization wave can match growth rate and amplitude while its phase velocity is four to five times too low.",
+        "why": "No KEEP or HOLD claim binds. This is low-temperature discharge kinetics, not a Vlasov hole-burning or SRS/SBS rate for S-L3, and it is not a plant controller. Reading list.",
+        "limit": "Bare arXiv. The comment says it is being submitted to Phys. Rev. E; that is not a journal-ref. Weakly ionized discharges, not fusion density and temperature."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. The comment 'Being submitted to Phys Rev E' is not a journal-ref. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 44,
+        "confidence": 48,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.25100v1, 2026-12-15, physics.plasm-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: Being submitted to Phys Rev E.",
+      "gateNote": "G1 passes: energy flux, axial field and phase velocity are the quantities named. G2 passes: no fusion ledger is closed. The comparisons are fluid versus Fokker-Planck, not a plant Q. G3 passes: the factors 2.6, 10-100 and 4-5 are reported for named discharges, not used as an unbounded scale-up. G4 fails: a weakly ionized discharge column is not the Vlasov hole-burning or SRS/SBS rate platform of S-L3. G5 passes: the nitrogen-column comparison can be rerun this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.23322",
+      "paperId": "2612.23322",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: symmetry order, lattice rotation and gapped versus gapless regimes are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the examples are finite lattice models, not an unbounded scale-up. G4 fails: an anyon-permutation symmetry of toric codes is not the S3 braid-and-fusion platform. G5 passes: the coupled-wire spectra can be recomputed this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "An anyon-permutation symmetry of toric codes does not supply the S3 braid-plus-fusion primitive. E-S3 is not bound and C stays C3.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Defines anyonic non-invertible subsystem symmetries in 2+1 dimensions that come from permuting anyons. Examples are an order-four permutation of two toric codes, which the paper says is not a Kramers-Wannier duality, and a permutation in twisted Z12 gauge theory. Lattice models are built, and the underlying coupled-wire chains are reported gapless when the symmetry is unbroken and gapped, with permuted vacua, when it breaks. A 90-degree lattice rotation is said to allow a gapped phase that keeps the non-invertible crystalline symmetry.",
+        "why": "No KEEP or HOLD claim binds. The anyons here are permutation symmetries of toric-code and gauge-theory layers, not an S3 braid-plus-fusion gate set. No braiding compilation and no fusion measurement, so E-S3 is not bound. Reading list.",
+        "limit": "Bare arXiv. Symmetry and anomaly constructions, plus numerical checks on the coupled-wire chains. No computational anyon braid."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 57,
+        "confidence": 53,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.23322v1, 2026-12-14, cond-mat.str-el, cross-list hep-th. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 54+1 pages, 17 figures, 7 tables.",
+      "gateNote": "G1 passes: symmetry order, lattice rotation and gapped versus gapless regimes are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the examples are finite lattice models, not an unbounded scale-up. G4 fails: an anyon-permutation symmetry of toric codes is not the S3 braid-and-fusion platform. G5 passes: the coupled-wire spectra can be recomputed this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.17638",
+      "paperId": "2612.17638",
+      "date": "2026-12-16",
+      "bind": [
+        "E-QEC"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: spider count, surface size and compile time are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the 1000-times size gap is a comparison against a SAT solver on diagrams up to 10^5 spiders, not an unbounded physical scale-up. G4 passes: the objects are surface-code lattice-surgery correlation surfaces, which is the E-QEC platform. G5 passes: BP-OSD on a small ZX diagram can be rerun this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "E-QEC C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "An XOR-SAT encoding of correlation surfaces does not tighten a published surface-code threshold. A bare preprint fails A5. E-QEC stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Shows that correlation surfaces for surface-code lattice surgery, the stabilizer sets that carry logical Paulis across a ZX diagram, are solutions of an XOR-SAT problem obtained by splitting spiders into three-legged parity or equality constraints. Gaussian elimination solves it in polynomial time, unsatisfiability flags Hopf-rule mistakes, and the same parity-check matrix is what belief-propagation with ordered statistics decoding can compile. On diagrams with up to 10^5 spiders, BP-OSD finds every existing surface, is more than two orders of magnitude faster than MaxSAT, and its surfaces are on average 2-8% larger than the minimum, while a SAT solver's surfaces can be more than 1000 times larger.",
+        "why": "E-QEC only. A classical check and a compiler interface for surface-code lattice-surgery diagrams. It does not report a code threshold or a device. A bare preprint cannot raise C. E-QEC stays C4.",
+        "limit": "Bare arXiv. Benchmarks are compile time and surface size on ZX diagrams, not a logical error rate. No hardware."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-QEC only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 74,
+        "confidence": 63,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.17638v1, 2026-12-10, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: none.",
+      "gateNote": "G1 passes: spider count, surface size and compile time are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the 1000-times size gap is a comparison against a SAT solver on diagrams up to 10^5 spiders, not an unbounded physical scale-up. G4 passes: the objects are surface-code lattice-surgery correlation surfaces, which is the E-QEC platform. G5 passes: BP-OSD on a small ZX diagram can be rerun this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.19575",
+      "paperId": "2612.19575",
+      "date": "2026-12-16",
+      "bind": [
+        "E-RL"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: field error, failure rate, probe count and axis shift in centimetres are the quantities named. G2 passes: no fusion ledger is closed. The comparison is a magnetic-axis error against EFIT. G3 passes: the failure rates are for 76 stated faults on one machine, not an unbounded scale-up. G4 fails: a virtual-sensor fault audit is not an actuator attach and reports no disruption-rate or tearing-warning metric. G5 passes: the half-gain probe test can be repeated on archived MAST shots this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "E-RL C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "A virtual-sensor fault audit does not show that an RL or AI controller beats a lab baseline on a disruption metric. G4 fails and a bare preprint fails A5. E-RL stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Compares virtual sensors that have almost the same clean accuracy but fail differently when one input sensor is wrong. On MAST, two networks with clean field errors of 6.08% and 6.09% had failure rates of 40.7% and 71.2%, where failure meant at least one of 76 half-gain probe faults moved the magnetic axis by at least 3 cm versus EFIT and a subspace-residual check did not flag it. On 245 later discharges the same ranking appeared again, 51.0% versus 77.1% on 153 shared eligible discharges.",
+        "why": "E-RL only. It is a fault audit of learned magnetic diagnostics on an operating tokamak, the sensor side of a Bus A attach. It is not a controller: no actuator command, no latency and no disruption-rate comparison, so G4 fails. A bare preprint cannot raise C. E-RL stays C4.",
+        "limit": "Bare arXiv. Primary category cs.LG, cross-listed to physics.plasm-ph. One machine (MAST), half-gain probe faults only, compared with EFIT. No control loop."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-RL only). A2 miss (G4). A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD, counted as an A7 miss under the 2026-12-03 standing rule; the active HOLD count does not rise. A8 pass.",
+      "autoGate": "miss A2, A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 68,
+        "confidence": 62,
+        "popularity": 8
+      },
+      "math": "arXiv:2612.19575v1, 2026-12-12, primary cs.LG, cross-list eess.SP and physics.plasm-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 62 pages including a 30-page Supplementary Information; 4 figures and 1 table in the main text.",
+      "gateNote": "G1 passes: field error, failure rate, probe count and axis shift in centimetres are the quantities named. G2 passes: no fusion ledger is closed. The comparison is a magnetic-axis error against EFIT. G3 passes: the failure rates are for 76 stated faults on one machine, not an unbounded scale-up. G4 fails: a virtual-sensor fault audit is not an actuator attach and reports no disruption-rate or tearing-warning metric. G5 passes: the half-gain probe test can be repeated on archived MAST shots this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
+      "id": "rev-2026-12-16-2612.23522",
+      "paperId": "2612.23522",
+      "date": "2026-12-16",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: energy error, site count and memory are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the error ratios are for 19-site and 37-site Hubbard lattices, not an unbounded scale-up. G4 fails: Majorana-string compression of a Hubbard model is not a Majorana zero-mode qubit and not the S3 platform. G5 passes: the 19-site energy comparison can be rerun this quarter. G6 passes: no Q_eng is stated."
+      },
+      "score": "no claim bound",
+      "action": "REJECT",
+      "route": "REJECT",
+      "version": null,
+      "disputer": "Compressing Majorana strings for a Hubbard model does not show a Majorana zero mode or an S3 gate. E-MZM stays WATCH at C1 and is not bound.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Speeds up Majorana propagation, a truncation of fermionic evolution written as Majorana strings, by storing the string coefficients as a parity-blocked matrix-product state instead of a sparse list. On the triangular-lattice Hubbard model the MPS energy error is reported 6-16 times smaller on 19 sites and 8-11 times smaller on 37 sites than the uncompressed truncation, after earlier sparse runs had reached about 500 GB.",
+        "why": "No KEEP or HOLD claim binds. Majorana here is the string basis for ordinary fermions on a Hubbard model. It is not a Majorana zero-mode qubit, not a braid, and not an S3 fusion measurement. E-MZM is WATCH and is not bound. Reading list.",
+        "limit": "Bare arXiv. Numerical compression on one lattice model. No topological gap and no logical operator."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 miss: E-MZM is WATCH, and no KEEP or HOLD claim binds. A2 miss (G4). A3 miss: REJECT is not INCLUDE. A4 miss: C unchanged. A5 miss: bare arXiv. A6 pass. A7 pass. A8 pass.",
+      "autoGate": "miss A1, A2, A3, A4, A5",
+      "scoreHeuristic": {
+        "importance": 36,
+        "confidence": 42,
+        "popularity": 6
+      },
+      "math": "arXiv:2612.23522v1, 2026-12-14, quant-ph. OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/. DOI none. journal-ref none. Comment: 39 pages, 28 figures, 10 tables, 2 algorithms.",
+      "gateNote": "G1 passes: energy error, site count and memory are the quantities named. G2 passes: no plant ledger is closed. G3 passes: the error ratios are for 19-site and 37-site Hubbard lattices, not an unbounded scale-up. G4 fails: Majorana-string compression of a Hubbard model is not a Majorana zero-mode qubit and not the S3 platform. G5 passes: the 19-site energy comparison can be rerun this quarter. G6 passes: no Q_eng is stated."
+    },
+    {
       "id": "rev-2026-12-16-2612.19024",
       "paperId": "2612.19024",
       "date": "2026-12-16",
