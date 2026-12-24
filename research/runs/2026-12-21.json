@@ -1,0 +1,149 @@
+{
+  "id": "run-2026-12-21-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-21T10:28:00-06:00",
+  "finishedAt": "2026-12-21T10:45:00-06:00",
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-21",
+  "sources": [
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 9,
+      "returned": 91,
+      "new": 8,
+      "ms": 0,
+      "error": "GetRecord for 5 carry-overs from 2026-12-16 plus 2612.31004 and 2612.31019, and ListRecords from=2026-12-18 on physics:physics (82 records, 4 physics.plasm-ph including 2606.28043) and from=2026-12-20 on physics:quant-ph. Also checked Monday 2026-12-21 physics.plasm-ph new listing (5 new submissions)."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 7,
+      "ms": 0,
+      "error": "10 recent Nuclear Fusion articles (2026-12-17 to 2026-12-21). Seven highest-priority exhaust/divertor/burn-control/confinement articles scored; 3 queued in unscoredIds."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 10,
+      "returned": 7,
+      "new": 0,
+      "ms": 0,
+      "error": "Resolved exact authors, titles, publication dates, and CC-BY-4.0 licences for all 7 scored Nuclear Fusion DOIs (3 retried sequentially after initial burst 429)."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 2,
+      "returned": 15,
+      "new": 0,
+      "ms": 0,
+      "error": "OSTI API v1 returned HTTP 200 (recovered from 2026-12-20 connection failure). Top fusion record 10.1016/j.fusengdes.2026.116159 (ARC breeding blanket tritium transport with FESTIM) queued in unscoredIds."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "HTTP 403 Cloudflare challenge ('Just a moment...'). Logged honestly; no data harvested."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset; licences resolved directly from arXiv OAI-PMH and Crossref."
+    }
+  ],
+  "counts": {
+    "harvested": 116,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 7,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 4,
+    "newPillar": 0,
+    "reject": 11
+  },
+  "paperIds": [
+    "2612.25100",
+    "2612.23322",
+    "2612.23349",
+    "2612.23130",
+    "2612.25093",
+    "nf-2026-aecc57",
+    "nf-2026-aec96f",
+    "nf-2026-aecc58",
+    "nf-2026-aecc59",
+    "2606.28043",
+    "nf-2026-aec307",
+    "nf-2026-aec88f",
+    "nf-2026-aec9dd",
+    "2612.31004",
+    "2612.31019"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.30621",
+      "reason": "2026-12-21 physics.plasm-ph: Analytic 3D toroidal MHD equilibria with non-parallel flow. Stellarator/3D equilibrium context. Over the 15-card cap."
+    },
+    {
+      "id": "2612.30965",
+      "reason": "2026-12-21 physics.plasm-ph: Profile effects on yield ratios from shock-driven DT3He ICF implosions. Over the 15-card cap."
+    },
+    {
+      "id": "2612.29787",
+      "reason": "2026-12-21 physics.plasm-ph: Electrical breakdown in plasma focus devices (doctoral thesis). Over the 15-card cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aeca62",
+      "reason": "2026-12-18 Nuclear Fusion: Pellet-induced profile modification on drift-Alfven wave / WCM in I-mode. Over the 15-card cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aeca64",
+      "reason": "2026-12-18 Nuclear Fusion: Thermal ion heating by low-frequency quasi-mode in reversed shear scenarios. Over the 15-card cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aecb83",
+      "reason": "2026-12-18 Nuclear Fusion: Experimental investigation of edge harmonic oscillations in QH-mode. Over the 15-card cap."
+    },
+    {
+      "id": "10.1016/j.fusengdes.2026.116159",
+      "reason": "OSTI:17433932 (Fusion Eng. Des. 2026): Multiphysics tritium transport modelling of the ARC breeding blanket with FESTIM. Over the 15-card cap."
+    }
+  ],
+  "notes": "First unified Observatory run from Q=1000 after HR paused daily-dbe-observatory-run on 2026-12-20. Cleared all 5 carry-overs from 2026-12-16 and scored 10 high-priority exhaust/divertor/burn-control/confinement papers from Nuclear Fusion (Dec 17-21) and arXiv physics.plasm-ph (Dec 17-21): 4 HOLD (2612.23322 E-S3, 2612.23349 E-QEC, nf-2026-aec307 E-RL, 2612.31004 S-L3), 11 REJECT (off-path reading list, including 5 high-value exhaust/fueling/TFC papers blocked by A1 because claims.json has no exhaust/burn-control/plant-recirculation claim per OI-047/OI-051). No version bump. Note: stale PR #54 (2026-12-16 rerun) remains open on GitHub and conflicts with already-merged PR #53; this branch is cut cleanly from feature/research-grade-physics."
+}
