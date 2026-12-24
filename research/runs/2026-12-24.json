@@ -1,0 +1,172 @@
+{
+  "id": "run-2026-12-24-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-24T10:27:00-06:00",
+  "finishedAt": "2026-12-24T11:05:00-06:00",
+  "windowStart": "2026-12-23",
+  "windowEnd": "2026-12-24",
+  "sources": [
+    {
+      "id": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": 351,
+      "new": 4,
+      "error": "RSS for physics.plasm-ph (7 items), quant-ph (190), nucl-th (31), nucl-ex (8), cond-mat.supr-con (32), math-ph (83), announcement of Thu 24 Dec 2026. New physics.plasm-ph: 2612.37804, 2612.39209, 2612.39395, cross-list 2612.39107. export.arxiv.org API id_list lookup worked (HTTP 200) for versions."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 9,
+      "returned": 9,
+      "new": 0,
+      "error": "Resolved authors, dates, abstracts and licences for 5 carry-overs + 4 new arXiv papers."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 1,
+      "error": "1 article not previously catalogued (10.1088/1741-4326/aeca63); preface aeacfb left unscored."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 7,
+      "returned": 31,
+      "new": 1,
+      "error": "Crossref journal listing surfaced 10.1088/1741-4326/aed23c (not in the NF RSS top 10). Resolved metadata for 6 NF DOIs, including 4 discovery-backlog papers (aece1c, aeceaf, aed0cc, aeceae) noted on 2026-12-20 but never scored."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 2,
+      "returned": 80,
+      "new": 0,
+      "error": "No new fusion records since the 2026-12-23 run; OSTI fusion hits were already scored."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "error": "HTTP 403 persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "error": "OPENALEX_API_KEY unset"
+    }
+  ],
+  "counts": {
+    "harvested": 482,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 7,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 2,
+    "newPillar": 0,
+    "reject": 13
+  },
+  "paperIds": [
+    "nf-2026-aece1c",
+    "nf-2026-aeceaf",
+    "nf-2026-aed0cc",
+    "2612.31861",
+    "nf-2026-aeceae",
+    "2612.39395",
+    "nf-2026-aeca63",
+    "nf-2026-aed23c",
+    "2612.36139",
+    "2612.37527",
+    "2612.37804",
+    "2612.39209",
+    "2612.39107",
+    "2612.37460",
+    "2612.36532"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.30621",
+      "reason": "Backlog from 2026-12-21 physics.plasm-ph: Analytic 3D toroidal MHD equilibria with non-parallel flow. Still unscored; over the card budget."
+    },
+    {
+      "id": "2612.30965",
+      "reason": "Backlog from 2026-12-21 physics.plasm-ph: Profile effects on yield ratios from shock-driven DT3He ICF implosions. Still unscored."
+    },
+    {
+      "id": "2612.29787",
+      "reason": "Backlog from 2026-12-21 physics.plasm-ph: Electrical breakdown in plasma focus devices (doctoral thesis). Still unscored."
+    },
+    {
+      "id": "10.1088/1741-4326/aeca62",
+      "reason": "Backlog from 2026-12-18 Nuclear Fusion: Pellet-induced profile modification on drift-Alfven wave / WCM in I-mode. Still unscored."
+    },
+    {
+      "id": "10.1088/1741-4326/aeca64",
+      "reason": "Backlog from 2026-12-18 Nuclear Fusion: Thermal ion heating by low-frequency quasi-mode in reversed shear scenarios. Still unscored."
+    },
+    {
+      "id": "10.1088/1741-4326/aecb83",
+      "reason": "Backlog from 2026-12-18 Nuclear Fusion: Experimental investigation of edge harmonic oscillations in QH-mode. Still unscored."
+    },
+    {
+      "id": "10.1088/1741-4326/aeacfb",
+      "reason": "Nuclear Fusion preface to the 18th Technical Meeting on Energetic Particles special issue (2026-12-21). Editorial, low priority."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 13,
+    "qec": 2
+  },
+  "gateMisses": {
+    "A1": 13,
+    "A2": 13,
+    "A3": 15,
+    "A4": 15,
+    "A5": 9,
+    "A6": 0,
+    "A7": 2,
+    "A8": 0,
+    "G4": 13
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-24",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Branch cut from feature/research-grade-physics (standing order); open Observatory PRs #54, #56, #64, #66, #68 are left for Oscar and were deduplicated against, not stacked on. Scored 15 (15-card cap): 5 carry-overs from PR #68, 4 Nuclear Fusion papers from the discovery backlog (never scored by the Observatory), and 6 new papers (4 arXiv physics.plasm-ph, 2 Nuclear Fusion). Priority: tritium fuel cycle/exhaust, tungsten, alpha/energetic-particle and burn-related papers before E-QEC. 2 HOLD (2612.37460, 2612.36532, both E-QEC bare arXiv, both A7 misses), 13 REJECT (off-path reading list, A1 misses), 0 ADD, 0 bump. IAEA INIS HTTP 403."
+}
