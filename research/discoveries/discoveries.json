@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -1896,6 +1896,195 @@
         "OI-051"
       ],
       "fastestPath": "n/a (source-health and governance audit)",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-01",
+      "date": "2026-12-25",
+      "paper": "both",
+      "section": "Exhaust beam, OI-006, OI-008, OI-009 (Dec 24 catch-up)",
+      "kind": "discovery",
+      "title": "Dec 24 catch-up: JET DTE3 ELM-free partially detached D-T scenario and KSTAR tungsten-divertor nitrogen seeding",
+      "summary_plain": "The Dec 24 discovery pass was interrupted before it finished, so it is included here. Two peer-reviewed Nuclear Fusion exhaust papers bear on the divertor problem that sets the Q_sci = 1000 machine size. On JET in D-T, neon seeding gave a sustained ELM-free, partially detached scenario at 2.5-3.2 MA aimed at the ITER Q = 10 baseline. On KSTAR with a tungsten divertor, nitrogen seeding produced detachment but also on-axis peaking of the core tungsten density, while deuterium fuelling did not detach.",
+      "detail": "Giroud et al., Nuclear Fusion, online 2026-12-24, DOI 10.1088/1741-4326/aec4ee (Crossref; HTTP 200 via doi.org). Abstract: high-triangularity baseline (d = 0.38), closed vertical-vertical divertor, neon seeding, partial detachment, confinement improved close to the L-H threshold, sustained with C_Ne about 1.7% over several confinement times without active detachment control, low tungsten, in D-D and D-T. Hwang et al., Nuclear Fusion, online 2026-12-16, DOI 10.1088/1741-4326/aecaea (Crossref; HTTP 200): carbon main wall, tungsten divertor, 6 MW auxiliary heating; D fuelling gave no clear robust detachment and a small core-radiation rise; N seeding gave pronounced detachment (abrupt collapse of outer target electron temperature), a large core-radiation increase and pronounced on-axis peaking of the W density. Both were scored today in Observatory PR #71 as REJECT (off-path reading list) because no KEEP/HOLD claim covers exhaust (A1 miss, OI-047). Neither abstract gives a heat-flux, lambda_q or Q number, so no propagation into the standing exhaust-limited size R = 5.4-6.7 m is made. Bearing: OI-006 (divertor capability), OI-008 (seeding vs Q ledger: N seeding raises core radiation and core W), OI-009 (detachment), OI-010 (tungsten).",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "An ELM-free partially detached radiative scenario like JET DTE3 can be sustained while keeping the separatrix power within the exhaust limit of the Q_sci = 1000 point without raising core radiation enough to drop Q_sci below 1000.",
+        "null": "The scenario's core radiation and impurity content reduce fusion power or raise separatrix power so that the exhaust-limited size stays at or above the standing R = 5.4-6.7 m.",
+        "kill": "A published extrapolation or experiment shows the partially detached ELM-free regime needs core impurity levels that cut D-T fusion power enough that Q_sci < 1000 at R <= 6.7 m.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "Giroud et al., High performance ELM-free, partially detached inductive scenario sustained at high-current in JET DTE3, Nuclear Fusion (2026)",
+          "url": "https://doi.org/10.1088/1741-4326/aec4ee"
+        },
+        {
+          "title": "Hwang et al., Experimental investigation of deuterium and nitrogen-seeded H-mode plasmas in KSTAR with a tungsten divertor and carbon first wall, Nuclear Fusion (2026)",
+          "url": "https://doi.org/10.1088/1741-4326/aecaea"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008",
+        "OI-009",
+        "OI-010",
+        "OI-047"
+      ],
+      "fastestPath": "Crossref Nuclear Fusion listing sorted by published-online (HTTP 200) surfaced aec4ee on the first query; aecaea was already noted in Discoveries 2026-12-16 (D-20261216-02).",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-02",
+      "date": "2026-12-25",
+      "paper": "both",
+      "section": "Alpha channeling, OI-033; density control, OI-013, OI-050",
+      "kind": "discovery",
+      "title": "Candidate source for alpha channeling (NF aeca64) and cross-machine density control (NF aec613)",
+      "summary_plain": "OI-033 says alpha channeling has no source in the corpus or catalog. A Nuclear Fusion hybrid-simulation paper shows thermal ions heated by a low-frequency quasi-mode made by two reversed-shear Alfven eigenmodes, which the authors link to alpha channeling in burning plasmas. It is a simulation, not a demonstration. Separately, model-based density control was shown across DIII-D and KSTAR; that is density control, not burn control.",
+      "detail": "Cheng, Jia, Todo, Wang & Qiu, Nuclear Fusion, online 2026-12-18, DOI 10.1088/1741-4326/aeca64 (Crossref; HTTP 200). Abstract: thermal ion heating by a low frequency quasi-mode (LFQM) generated by nonlinear coupling of two RSAEs, demonstrated for the first time via hybrid simulation (MEGA, antenna module); LFQM amplitude much lower than the primary RSAEs but heating power comparable because its lower frequency facilitates resonance with thermal ions; 'implies a crucial alpha-channeling mechanism in future burning plasmas'. This is a candidate source for OI-033, which should be re-checked by Oscar before the register text is changed. Pajares et al., Nuclear Fusion, online 2026-12-16, DOI 10.1088/1741-4326/aec613 (HTTP 200): end-to-end model-based density control on DIII-D and KSTAR, adaptive to particle confinement time and fuelling efficiency, combining fast pellets and emulated slow gas puffing. Scored HOLD on E-RL in Observatory PR #71 (A7 miss). Density control does not show burn control at P_aux/P_alpha <= 1/200 (OI-013, OI-050).",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "NF aeca64 is a usable source for alpha channeling in OI-033, i.e. it computes transfer of energetic-particle energy to thermal ions through a wave channel.",
+        "null": "The paper only shows antenna-driven RSAE coupling heating thermal ions, with no energetic-particle (alpha) drive, so it is related but not an alpha-channeling source.",
+        "kill": "Full text shows no energetic-particle population drives the RSAEs or the LFQM, and no channeling fraction is computed.",
+        "result": "Abstract level only: the RSAEs are generated by an antenna module in the simulation, and no alpha population or channeling fraction is stated. Not killed, but not confirmed; OPEN."
+      },
+      "sources": [
+        {
+          "title": "Cheng et al., Thermal ion heating by low frequency quasi-mode generation in reversed shear scenarios, Nuclear Fusion (2026)",
+          "url": "https://doi.org/10.1088/1741-4326/aeca64"
+        },
+        {
+          "title": "Pajares et al., Cross-machine density control experiments in DIII-D and KSTAR with relevance for ITER and FPP, Nuclear Fusion (2026)",
+          "url": "https://doi.org/10.1088/1741-4326/aec613"
+        }
+      ],
+      "openIssues": [
+        "OI-033",
+        "OI-013",
+        "OI-050"
+      ],
+      "fastestPath": "PR #70 unscored backlog listed aeca64; Crossref DOI lookup (HTTP 200) gave the abstract. aec613 came from the Crossref Nuclear Fusion listing of never-catalogued 2026-12-15..17 articles.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-03",
+      "date": "2026-12-25",
+      "paper": "general",
+      "section": "Forensic deep dive: PlasmaLean bounce-action averaging (N-222), OI-038",
+      "kind": "test",
+      "title": "Forensic audit of unfinished Dec 24 PlasmaLean bounce-action work: LoopAction compiles with standard axioms, but C2 on QA2R stays open",
+      "summary_plain": "The Dec 24 run left a partial PlasmaLean build and a note on averaging the bounce action. Today the three relevant Lean files (VacuumParallel, PeriodAveraging, LoopAction) were rebuilt and they compile, using only Lean's three standard axioms and no sorry. But the new zero-mean identity assumes a family of closed orbits and special coordinates that have not been built for a magnetic field, and it does not identify its action with the first-well action. So it is a correct general lemma, not evidence that trapped particles stay confined on QA2R. The stored numerical screen matches the note: over 60 bounces the turning-point action moves by about 5.5e-3, about 5.6 times the earlier margin of 9.96e-4.",
+      "detail": "Local clone /workspace/dbe/lean-dive-1222/PlasmaLean at 0f0a6889 (2026-12-24 07:29 IST = 2026-12-23 19:59 CT), 'N-222: zero-mean identity for the action of closed orbits (Kinetic.LoopAction)'; origin/main is the same commit, no newer commits. run1224/LoopAction.lean is byte-identical to the repo file. run1224/pl_build.log stops mid-build (last line job 12182/12321) with no completion line, so the Dec 24 full build did not finish. Today: lake build PlasmaLean.Theory.Kinetic.LoopAction PlasmaLean.Theory.Kinetic.PeriodAveraging PlasmaLean.Theory.Kinetic.VacuumParallel -> 'Build completed successfully (5881 jobs)', exit 0 (Lean 4.36.0). #print axioms: hasFDerivAt_action, zero_mean, zero_mean_time, example_circle, example_shifted, PeriodAveraging.one_period, chain, chain_gronwall, VacuumParallel.parallel_vacuum, rate_reduced all depend only on [propext, Classical.choice, Quot.sound]. grep sorry: 0 in all three files. Semantic check from the file header: the C2 family of closed orbits is an input; canonical coordinates (alpha, beta, chi) with B = grad alpha x grad beta = grad chi are not a Lean statement; the action is oint p d chi and is not identified with the first-well action integral sqrt(2(h - |B|)) dl. Stored screen results scripts/dommaschk_kam/results/action_drift_20261221.json (untrusted float screen) reproduce the note: J0 = 1.359604; six-bounce oscillation 4066, 4499, 4647 eps at eps = 6.7e-6, 2e-5, 6e-5; 60-bounce turning-point J - J0 at eps = 6.7e-6 ranges -0.018218 to -0.012681, range 0.005537 (826 eps), radial position 0.418 to 0.478; at eps = 2e-5 range 0.030276 (1514 eps). 0.005537 / 9.96e-4 = 5.56. Bottleneck: no C2 family of closed frozen orbits on the magnetic field, no canonical-coordinate theorem, action identification missing, and the turning-point action drift exceeds the N-206 margin. Catalyst: a Lean construction of the closed-orbit family near a regular trapped orbit plus a coordinate-free link from rate_reduced to the zero-mean identity, and a corrected action whose turning-point values stay within the margin over a precession circuit. Lean compilation is not evidence of physical confinement (OI-038).",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The Dec 24 LoopAction zero-mean identity closes clause C2 (averaged bounce-action confinement) on the QA2R field.",
+        "null": "The identity is a general lemma for a supplied canonical system and leaves C2 open.",
+        "kill": "C2 is closed only if Lean constructs the closed-orbit family for the magnetic field, links the canonical system to the vacuum guiding-centre equations, and identifies oint p d chi with the first-well action. The file header states none of these is done, so the hypothesis is killed.",
+        "result": "KILLED as a closure claim: build OK, standard axioms, but the three links are missing by the authors' own statement. C2 remains open. Numerical screen consistent with the note."
+      },
+      "sources": [
+        {
+          "title": "siddhartha-gadgil/PlasmaLean commit 0f0a6889, N-222 zero-mean identity (Kinetic.LoopAction)",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/0f0a6889b4456a0eaaa506af74367cf3c50ff9e3"
+        },
+        {
+          "title": "siddhartha-gadgil/PlasmaLean repository",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "Unfinished Dec 24 scratch in /workspace/dbe/discovery/run1224 (bounce-action-averaging.md, LoopAction.lean, pl_build.log), re-checked against the local PlasmaLean clone and GitHub.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-04",
+      "date": "2026-12-25",
+      "paper": "DBE-S",
+      "section": "Significant candidate: Lean formalization of 3D relativistic Vlasov-Maxwell, S-L3, OI-038",
+      "kind": "significant-candidate",
+      "title": "Goel v4: Lean 4 formalization of parts of a global-smoothness result for 3D relativistic Vlasov-Maxwell without momentum cutoffs",
+      "summary_plain": "A preprint with a Lean 4 formalization (version 4, 24 Dec 2026) claims that localized 3D relativistic thermal plasmas stay smooth for all time without momentum cutoffs, for momentum tails decaying faster than |v|^-3. We rebuilt the Lean project: it compiles, all 10 headline targets and 2 witnesses use only standard axioms, and the frozen-statement checksums match. But the author says the main theorems are not formalized as stated: 8 targets are unconditional partial estimates and 2 are reductions that take hand-proved estimates as inputs. It matters for the DBE-S Vlasov methods claim (S-L3) as mathematics, not for Q = 1000.",
+      "detail": "Repository david44hello/paper_relativistic-vlasov-maxwell-unbounded, head 08375d5 (version 4, 2026-12-24 15:31 -0500 = 14:31 CT). Author Dave Goel per README. Lean 4.35.0, mathlib v4.35.0. Local lake build: 'Build completed successfully (2872 jobs)'. #print axioms on target1..target10 and nonempty_joint_data_k4_zero_eext, nonempty_joint_data_k_gt_4_general_ext: only [propext, Classical.choice, Quot.sound]. No sorry, axiom declarations or native_decide in lean/RVMUnbounded. sha256sum -c notes/FROZEN_STATEMENTS_SHA256SUMS: 6/6 OK. README: 8 of 10 checked statements proved unconditionally; 2 (cutoff-independent bounds on momentum change and field-gradient budget) proved from estimates the paper proves by hand, passed as theorem inputs; Theorems 1.1-1.4 not formalized as stated. target5 and target10 take DisplacementAndEnergyData / GradientBudgetAndConeData records as arguments, consistent with that. Not peer reviewed (preprint servers named in README). Lean formalization is not evidence of physical truth, and the result concerns smoothness of the kinetic equation, not fusion gain.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The Lean development machine-checks the stated global smoothness theorems (Theorems 1.1-1.4) for 3D relativistic Vlasov-Maxwell without momentum cutoffs.",
+        "null": "The Lean development checks only partial estimates and reductions, and the main theorems rest on hand proofs.",
+        "kill": "If the main theorems are not stated as Lean theorems, or key inputs are supplied as hypotheses, the hypothesis is killed.",
+        "result": "KILLED as a full formalization claim, by the README's own statement and by the input records of target5/target10. The partial estimates compile with standard axioms. Mathematical correctness of the paper remains OPEN pending independent review."
+      },
+      "sources": [
+        {
+          "title": "david44hello/paper_relativistic-vlasov-maxwell-unbounded (preprint and Lean 4 formalization, v4)",
+          "url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded"
+        },
+        {
+          "title": "Zenodo record, preprint v4",
+          "url": "https://doi.org/10.5281/zenodo.25608915"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub repository search 'lean fusion OR lean plasma pushed:>2026-12-22' (authenticated gh api), second hit.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-05",
+      "date": "2026-12-25",
+      "paper": "general",
+      "section": "Fusion reactivity formulation, arXiv:2612.40280",
+      "kind": "test",
+      "title": "Levy contact law: the kinematic identity and saddle coefficients check out; lattice-fusion claims not verified",
+      "summary_plain": "A new arXiv paper proposes one formula for fusion rates in cold lattices and hot plasmas. Its core step is algebra: writing the cross section as S(E)/E times the Gamow factor cancels the 1/E. We reproduced the tabulated dimensionless contact strengths, including 0.1676 for total D-D, from the listed S(0) and reduced masses, and confirmed the saddle-point correction 1 + 5/(12 tau) - 35/(288 tau^2) symbolically and numerically. The broader claims about metal-deuteride observations and lattice fusion were not checked.",
+      "detail": "arXiv:2612.40280v1, M. C. Levy, physics.plasm-ph (cross-listed cond-mat.mtrl-sci, nucl-th), created 2026-12-24. Supplementary Note 1 defines P_S(0) = 2 mu S(0)/(pi hbar^2) = 2 (mu c^2) S(0)/(pi (hbar c)^2). Using Supplementary Table 1 values and u c^2 = 931.49410242 MeV, hbar c = 197.3269804 MeV fm, 1 keV b = 0.1 MeV fm^2: computed/table ratios 0.9985 (p+p), 0.9992 (p+d), 1.0000 (d(d,n)), 1.0001 (d(d,p)), 0.9999 (d+d total, 0.1676), 1.0005 (d+t), 1.0002 (d+3He), 1.0001 (3He+3He). S-wave unitarity bound times E equals 2 pi hbar^2/mu, and P_S(0) times that equals 4 S(0), so the contact strength is a rescaled zero-energy S factor. Saddle expansion of Phi = E/T + B_G/sqrt(E): series coefficients delta^2/4 - 5 delta^3/24 + 35 delta^4/192 - 21 delta^5/128 + 77 delta^6/512 match the paper; Laplace expansion gives 1 + 5/(12 tau) - 35/(288 tau^2). Numerical quadrature of the exact integral over the Gaussian saddle: at tau = 6, 8, 10, 15, 25, 40 the second-order formula differs by -0.027%, -0.012%, -0.006%, -0.0019%, -0.0004%, -0.00009%. (An initial symbolic run gave a wrong second-order coefficient, -80395/(1536 tau^2), because the series truncation did not track powers of tau; redoing it in the scaled variable u = delta sqrt(tau) gave the paper's coefficient.) Not checked: the 168-orders collapse, R-matrix unification, fractional-Laplacian bound, and the lattice/metal-deuteride claims. The paper notes the author holds related provisional patent applications. Scored REJECT (off-path reading list) in Observatory PR #71.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "The contact-strength definition and the second-order saddle correction in arXiv:2612.40280 are arithmetically and algebraically correct.",
+        "null": "The tabulated P_S(0) values or the saddle coefficients disagree with independent recomputation.",
+        "kill": "Any tabulated P_S(0) differs from 2 (mu c^2) S(0)/(pi (hbar c)^2) by more than 1%, or the Laplace expansion gives coefficients other than 5/12 and -35/288.",
+        "result": "Not killed: all eight checked P_S(0) values agree within 0.15%, and the coefficients match. Broader physical claims remain unverified."
+      },
+      "sources": [
+        {
+          "title": "M. C. Levy, One quantum contact law unifies lattice and plasma fusion, arXiv:2612.40280",
+          "url": "https://arxiv.org/abs/2612.40280"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "arXiv RSS physics.plasm-ph announcement of Fri 25 Dec 2026 (HTTP 200).",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261225-06",
+      "date": "2026-12-25",
+      "paper": "general",
+      "section": "Failures, sources and process",
+      "kind": "failure",
+      "title": "Failure and process log: Dec 24 discovery unfinished, INIS 403, A1 blocks, QL-003 id clash, tooling errors",
+      "summary_plain": "Honest log of dead ends. The Dec 24 discovery pass stopped before publishing, leaving only scratch files, and its PlasmaLean build log stops partway. IAEA INIS again returned HTTP 403. In today's Observatory run, 14 of 15 scored papers had no matching claim and went to the reading list. The queue ledger uses QL-003 twice and lists both QL-003 and QL-004 as PlasmaLean builds; nothing was renumbered and no job was added. Small tooling errors: system python lacks pytest and sympy, and an early saddle-point calculation was wrong because of series truncation and was redone.",
+      "detail": "Dec 24: no discoveries/2026-12-24 branch and no research/discoveries/2026-12-24.md; run1224 holds Observatory scratch (papers.json, obs_pr_body.md) and PlasmaLean scratch; state.json still said lastRun 2026-12-23 before today's update. Observatory PR #70 itself was completed. IAEA INIS HTTP 403 on 2026-12-25. OpenAlex skipped (OPENALEX_API_KEY unset). GitHub repository search with broad OR queries returned unrelated repos; narrower queries worked. Observatory PR #71: 15 scored, 1 HOLD (nf-2026-aec613, E-RL), 14 REJECT, 0 ADD; 14 A1 misses from the missing exhaust/burn-control claims (OI-047, OI-051). Crossref showed Nuclear Fusion papers from 2026-12-15 to 2026-12-17 that were never catalogued or queued, a backlog gap (OI-048). Killed hypothesis: LoopAction closes C2 (D-20261225-03). Killed hypothesis: the Vlasov-Maxwell Lean project formalizes its main theorems as stated (D-20261225-04). Ledger clash noted, not changed.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #70 (2026-12-24)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/70"
+        },
+        {
+          "title": "Observatory PR #71 (2026-12-25)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/71"
+        }
+      ],
+      "openIssues": [
+        "OI-047",
+        "OI-048",
+        "OI-051"
+      ],
+      "fastestPath": "Local scratch inspection and source status codes recorded during the run.",
       "status": "proposed"
     }
   ]
