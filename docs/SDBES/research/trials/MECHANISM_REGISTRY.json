@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "baseline": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
   "status": "research_only_replay_backfill_archives_published",
   "note": "Seven recovered exact original ZIPs and seven fresh replay ZIPs remotely verified; 106 original manifest-listed hashes checked locally and 11 fresh candidate comparisons matched. Two original archives remain missing, reconstructed experiments separate. Unexecuted proposals not promoted.",
@@ -449,6 +449,37 @@
           "canonical_promotion": false
         }
       ]
+    },
+    {
+      "id": "rank1-sign-observation-connectivity",
+      "trial_ids": [],
+      "mechanism": "Exact rank-one sign-matrix completion count from bipartite observation graph: 2^(c-1) for consistent observations; uniqueness iff connected",
+      "limitation": "All vertices including isolates counted; inconsistent observations have zero completions. Row/column coverage insufficient. Connectivity insufficient for real rank exactly two (explicit infinite family). No higher-rank generic result, cost crossover, DBE physical transfer, or novelty claim.",
+      "evidence_status": "independent_reconstruction_exact_elementary_proof_and_synthetic_replay_not_original_byte_recovery",
+      "F": "Exact elementary derivation and counterexamples; proof assistant and independent human review not performed",
+      "E": "11,776 masks; zero discrepancies; deterministic replay; 1,680/5,776 covering seven-edge 4x4 masks nonunique",
+      "A": "unvalidated; possible observation/representation sufficiency test",
+      "clarity": "high within stated assumptions",
+      "confidence": "high for scoped statement; unknown generic higher rank/transfer",
+      "creativity": null,
+      "legacy_bindings": [],
+      "scientific_promotion": false,
+      "replay_receipt": "math-learning/MLE-002-ATTEMPT-002.json",
+      "archive_paths": [
+        "math-learning/MLE-002-ATTEMPT-002/README.md"
+      ],
+      "replay_paths": [
+        "math-learning/MLE-002-ATTEMPT-002/results.json"
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-002",
+          "receipt": "math-learning/MLE-002-ATTEMPT-002.json",
+          "status": "reproduced_scoped_sign_matrix_completion_count_coverage_falsified_rank2_extension",
+          "canonical_promotion": false
+        }
+      ],
+      "journal_path": "journal-lab-notes/topics/MLE-002-ATTEMPT-002.md"
     }
   ]
 }

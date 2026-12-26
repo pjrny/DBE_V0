@@ -34,3 +34,7 @@ Complete disjoint prefix coverage with strict exclusions verified 18 optimal ass
 ## Weekly evidence synthesis — 2026-12-21
 
 [December 14–20 log](journal-lab-notes/2026-12-21-weekly/README.md) consolidates 008–014, four linked MLE attempts and the archival replay receipt. [Item journals](journal-lab-notes/README.md#item-journals) retain comparisons, adverse outcomes and review questions. Selected consideration topics are context/lineage contracts, scoped verification, guarded established low-rank reuse, and scoped Taylor jets. These are review recommendations; no canonical promotion, new execution or independent replication occurred. Record returned corrections in the item journal and [weekly feedback](journal-lab-notes/2026-12-21-weekly/feedback.json); the daily review window remains 5/7.
+
+## 2026-12-26 — observation connectivity and rank boundaries
+
+MLE-002-ATTEMPT-002 continues the scoped reconstruction question from Trial 011. Exact sign-rank-one completion count 2^(c−1); all 11,776 masks agree with enumeration. Coverage of rows and columns alone is insufficient (1,680/5,776 covering 4×4 seven-edge masks admit two completions). Connected masks do not suffice for real rank two: an explicit infinite family agrees on a five-edge pattern. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-002.md) · [receipt](math-learning/MLE-002-ATTEMPT-002.json). Original source bytes absent, independent recreation; no new daily trial or promotion. Next verify higher-rank algebraic conditions and DBE transfer separately.

@@ -32,3 +32,8 @@ Each page preserves its canonical source pin, baseline, negative results, limita
 | [MLE-004-ATTEMPT-001](topics/MLE-004-ATTEMPT-001.md) | Exact retained Taylor coefficients | Request posted; ACK/RETURN pending |
 | [MLE-003-ATTEMPT-001](topics/MLE-003-ATTEMPT-001.md) | Interaction arity and algebraic dimension | Request posted; ACK/RETURN pending |
 | [HISTORICAL-REPLAY-2026-12-17](topics/HISTORICAL-REPLAY-2026-12-17.md) | Historical archive recovery and replay | Request posted; ACK/RETURN pending |
+| [MLE-002-ATTEMPT-002](topics/MLE-002-ATTEMPT-002.md) | Rank-one sign completion connectivity; exact rank-two boundary | Awaiting review; no request-delivery claim |
+
+## Journal / mathematics hub contract — 2026-12-26
+
+The living journal records the chronological history of every mathematical attempt, including failed and inconclusive results, counterexamples, corrections, reviews and later extensions. The [MLE catalogue](../math-learning/README.md) links each attempt to its reproducible artifact package; the [Mathematical Discovery Substrate](../../../V9_17_LEFT_TO_SOLVE_SUBSTRATE_AND_PILLAR_DISCOVERY.md) and [mechanism registry](../MECHANISM_REGISTRY.json) retain extracted mechanisms, scoped guarantees, limitations and potential amplifiers. Record every attempt at run-close, preserving original evidence and linking exact IDs and revisioned artifacts. A failed replay is recorded as failed, not as validated discovery. Inclusion in these research-only records is not scientific promotion or editorial publication.
