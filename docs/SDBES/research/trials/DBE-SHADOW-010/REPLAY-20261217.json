@@ -1,0 +1,70 @@
+{
+  "trial": "DBE-SHADOW-010",
+  "replay_id": "DBE-SHADOW-010-REPLAY-20261217",
+  "original_zip_sha256": "ac50fa362df2d596a7b9887930c275d4d88d455ea342d1bbd991144c66b85fdd",
+  "original_manifest_sha256": "2f3db5fc8ebc7f485e0bee8eabc0da379ce747be9f8f45c9b424a9d031797117",
+  "original_hashes_verified": 13,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "freeze.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.3699999999999999,
+      "wall_s": 1.871,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 1.13 0.24\n"
+    },
+    {
+      "command": [
+        "python",
+        "shadow010.py",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 2.9299999999999997,
+      "wall_s": 3.747,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 2.80 0.13\n"
+    },
+    {
+      "command": [
+        "python",
+        "verify.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.25,
+      "wall_s": 1.738,
+      "exit": 0,
+      "killed": false,
+      "log": "{\n  \"semantic_replay_passed\": true,\n  \"oracle_agreement\": true,\n  \"families\": [\n    {\n      \"family\": \"paired-12\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 26,\n      \"structural_assignments\": 729,\n      \"local_width\": 2,\n      \"split_width\": 64,\n      \"local_nodes\": 19,\n      \"split_nodes\": 190,\n      \"local_serialized_bytes\": 327,\n      \"split_serialized_bytes\": 3981,\n      \"numpy_table_bytes\": 14580,\n      \"dp_states_local\": 401,\n      \"dp_states_split\": 1118,\n      \"native_calls\": 30\n    },\n    {\n      \"family\": \"paired-16\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 39,\n      \"structural_assignments\": 6561,\n      \"local_width\": 2,\n      \"split_width\": 256,\n      \"local_nodes\": 25,\n      \"split_nodes\": 766,\n      \"local_serialized_bytes\": 445,\n      \"split_serialized_bytes\": 18345,\n      \"numpy_table_bytes\": 157464,\n      \"dp_states_local\": 774,\n      \"dp_states_split\": 4870,\n      \"native_calls\": 43\n    },\n    {\n      \"family\": \"coupled-16\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 5,\n      \"structural_assignments\": 19,\n      \"local_width\": 7,\n      \"split_width\": 81,\n      \"local_nodes\": 60,\n      \"split_nodes\": 371,\n      \"local_serialized_bytes\": 865,\n      \"split_serialized_bytes\": 6740,\n      \"numpy_table_bytes\": 456,\n      \"dp_states_local\": 534,\n      \"dp_states_split\": 1782,\n      \"native_calls\": 9\n    }\n  ],\n  \"timing_resolution_caveat\": \"process CPU clock yielded zeros for short sections; do not infer stable speedup\"\n}\nCPU 1.10 0.15\n"
+    },
+    {
+      "command": [
+        "python",
+        "continuity_check.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.12,
+      "wall_s": 1.361,
+      "exit": 0,
+      "killed": false,
+      "log": "[{'trial': 'DBE-SHADOW-002', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-003', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-004', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-005', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-006', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-007', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-008', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-009', 'status': 'archive unavailable in runtime; library search did not recover it'}]\nCPU 1.02 0.10\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "dff7dce0ff3d8039d83cad51c26bcb1d1b0a5f2ef213776183cbd070e25a8ba9"
+    }
+  },
+  "frozen_input_matches": true,
+  "cpu_by_candidate": {
+    "A": 6.67
+  },
+  "all_commands_pass": true
+}

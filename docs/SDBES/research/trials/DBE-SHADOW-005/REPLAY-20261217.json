@@ -1,0 +1,33 @@
+{
+  "trial": "DBE-SHADOW-005",
+  "replay_id": "DBE-SHADOW-005-REPLAY-20261217",
+  "original_zip_sha256": "7e6ef011fed010208163568e73dc34a4ec097431fe9fefca185872c0e431bffa",
+  "original_manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+  "original_hashes_verified": 6,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "shadow005.py",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 2.05,
+      "wall_s": 2.576,
+      "exit": 0,
+      "killed": false,
+      "log": "{\"adaptive\": {\"checks\": 167, \"cpu\": 0.05592890199999978, \"decisive\": 21, \"matvecs\": 325, \"steps\": 158}, \"assumption_rejections\": 1, \"cases\": 9, \"false_decisions\": 0, \"fixed\": {\"checks\": 9, \"cpu\": 0.033616956000000364, \"decisive\": 21, \"matvecs\": 297, \"steps\": 288}, \"invalid_receipts_rejected\": 27, \"native\": {\"check_cpu\": 0.0, \"decisive\": 24, \"solve_cpu\": 0.007981774999999969}, \"queries\": 27, \"ties\": 3}\n0.13368937599999997\nCPU 1.77 0.28\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "a81a8f2047c0ca3dff76c73120fc1519512d7a75e5f06daabf6445cc2558831d"
+    }
+  },
+  "cpu_by_candidate": {
+    "A": 2.05
+  },
+  "all_commands_pass": true
+}

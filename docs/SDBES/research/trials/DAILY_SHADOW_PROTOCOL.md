@@ -1,0 +1,16 @@
+# Daily bounded amplifier-discovery shadow protocol
+
+Status: reviewable instructions for a separate research task, not production ingestion or an automated scientific promotion mechanism. Start from [Trial 001](DBE-SHADOW-001/README.md).
+
+## Every cycle
+
+1. Read the latest accessible trial receipt and unresolved decisions, and resolve exact catalogue, branch and method revisions. Consult PR #32 handoff and CI for changed scope. Do not repeat unchanged scans unless a distinct test, correction or decision justifies it. Leave the existing Observatory reader and integration-readiness tasks unchanged.
+2. Select at most two decision-relevant amplifier investigations and one protected exploratory lead. Screen no more than six primary artifacts. Open problems are probes, not mandatory solve targets. Preserve exact source URLs, revisions, search queries, lookup rationale, inspected sections, retrieval status and hashes where available. Record failures and incomplete coverage.
+3. Define the mechanism, assumptions, target bottleneck or unserved capability, phase/method IDs, explicit transfer mapping, competing mechanisms, independent checker, falsifier, and stop/reopen conditions. Preserve existing F/E/A distinctions, and keep clarity, confidence and creativity separate. No promotion from source agreement, a passed fixture or graph connectivity.
+4. Execute a small deterministic local test where available, at most 60 CPU seconds per candidate and a bounded fixture size. Compare against the strongest relevant native baseline. Account for search, retrieval, setup, verification, persistence, recovery and human-review costs where measurable. Report the actual command, inputs, checker/environment, script, outputs and costs. If execution is unavailable, label the proposed test, not an executed result. Separate development exposure from held-out evaluation.
+5. Return a reviewable report, machine-readable JSON, and test artifacts where supported. Use a distinct run ID and explicit parent receipt; include proposed archive location and artifact hashes. Keep all negative results and prior scope. If previous outputs or durable storage are unavailable, report learning/persistence continuity unavailable. Do not claim a new archive has been published unless verified. Do not perform automatic repository writes, production cursor or queue changes, upstream submissions, scientific promotions, merges, deployments or new schedules.
+6. End once the budget or decision-relevant stopping rule is met. A no-change result is valid. Do not change scoring, model or release policy automatically. Reuse checked instruments and avoid duplicated work; suggest policy changes for review.
+
+## Assess improvement without inventing a benchmark
+
+Track new versus repeated sources/mechanisms, verified scoped outputs and decisions changed, independent checker coverage, adverse findings retained, actual end-to-end resource vectors and reviewer burden. Use comparable task families, budgets and baselines before claiming efficiency improvement. Partial operation-count reductions and unpaired runtimes are not measured discovery gains. After seven completed cycles, summarize useful decisions, costs, duplicates, failures and proposed refinements, with denominators and missing observations disclosed. No automatic expansion beyond the bounded daily trial.

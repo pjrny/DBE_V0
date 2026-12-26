@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "date": "2026-12-20",
+  "status": "research_hypotheses_only",
+  "transfers": [
+    {
+      "mechanism": "incremental-reconstruction",
+      "source": "004",
+      "target": "Dependency/evidence lineage in research workflows",
+      "condition": "pure DAG with consumer-complete lineage and revision checks",
+      "status": "development_only"
+    },
+    {
+      "mechanism": "residual-bounds",
+      "source": "005–007",
+      "target": "Linear network diffusion and scenario decisions",
+      "condition": "declared contraction or diagonal dominance and exact residual",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "low-rank-update",
+      "source": "008",
+      "target": "Grounded electrical networks and steady-state heat models",
+      "condition": "nonsingular correction, declared DD class, fresh residual and native fallback",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "spectral-sparsification",
+      "source": "008",
+      "target": "Graph-linear quadratic-form consumers",
+      "condition": "spectral containment on non-null subspace and full-model consumer recheck",
+      "status": "unexecuted"
+    },
+    {
+      "mechanism": "structural-compilation",
+      "source": "009–010",
+      "target": "Finite research portfolio, resource scheduling and engineering selection",
+      "condition": "explicit Boolean structure, integer objective, budget and tied optimum contract",
+      "status": "synthetic_only"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "010",
+      "target": "Budget-bounded search and resource selection",
+      "condition": "restricted feasible incumbent and relaxed dominating upper bound; strict exclusion, original constraints, no witness inferred from bound; typed graph transfer untested",
+      "status": "synthetic_knapsack_bound_checked_applied_transfer_unvalidated",
+      "receipt": "DBE-SHADOW-011/manifest-summary.json"
+    },
+    {
+      "mechanism": "scoped-pruning",
+      "source": "012",
+      "target": "Budgeted AND/OR research portfolios with alternative evidence routes",
+      "condition": "fixed scope, all ties, capacity-only relaxation, native and exact oracle checks; synthetic economics",
+      "status": "development_only",
+      "receipt": "DBE-SHADOW-012/manifest-summary.json"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "013",
+      "target": "Budgeted engineering and research selection with threshold gates",
+      "condition": "monotone finite constraints, checked bound containment, actual feasible witness; reconstruct tied routes separately",
+      "status": "synthetic_holdout_only",
+      "receipt": "DBE-SHADOW-013/manifest-summary.json"
+    },
+    {
+      "mechanism": "bounded-diagrams",
+      "source": "MLE-004",
+      "target": "Scoped sensitivity calculations for smooth polynomial surrogate",
+      "condition": "exact quotient Taylor coefficients, declared order, nonzero constant for inverse, no Boolean truth substitution",
+      "status": "exploratory_hypothesis_only",
+      "receipt": "math-learning/MLE-004-ATTEMPT-001.json"
+    },
+    {
+      "mechanism": "witness-revalidation",
+      "source": "014",
+      "target": "All-tie resource portfolios and research alternative lineage",
+      "condition": "complete disjoint prefix partition, strict score exclusion, positive costs, checked context; no native formal proof",
+      "status": "synthetic_only",
+      "receipt": "DBE-SHADOW-014/manifest.json"
+    },
+    {
+      "mechanism": "complementarity",
+      "source": "MLE-003",
+      "target": "Three-way threshold gate and bracket-sensitive composition",
+      "condition": "explicit arity, algebra, bracketing and consumer; no inference of speed or equivalence",
+      "status": "exploratory_hypothesis_only",
+      "receipt": "math-learning/MLE-003-ATTEMPT-001.json"
+    }
+  ],
+  "scientific_promotion": false
+}

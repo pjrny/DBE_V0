@@ -1,0 +1,276 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-013",
+  "date": "2026-12-20",
+  "parent_trial_id": "DBE-SHADOW-012",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "active_input_pin": "0d88bbc4d5aaa40b683ab9938de50c878ff4dffb",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "archive": {
+    "path": "artifacts.tar.xz",
+    "bytes": 9548,
+    "sha256": "527f2cad4456d8f93d87b8e119ad352d5a099b56285f9c5750a91565f5ed4b44",
+    "git_blob_sha": "976bdff97cf4a5c1c952cf8d0421054e59bf0bc0",
+    "files": {
+      "bounded.py": "017a5499aa8dc33a3820b026b2bd02fa4c40fb7e6d6c0d7bcba065e2a69441a4",
+      "results.json": "3d5963451ff4e395ac2dd4a5a90687682cdc7471d47582fe4b09c53a8a52c82e",
+      "process-time.txt": "ba1ef4cc88b2a2ecbc937bc8cfb5671d2ea36ab5e729b99ec052482cc75d734e",
+      "mle004.py": "74bb4b383bce18dc36b183be98b86ed41bb8f17c1432909fdd5aa78d1ff0960e",
+      "mle004.json": "1829622f91c2096a2f5ef220f63257ef3ed6037857d857faff4efb1988e2b9c4",
+      "mle-process-time.txt": "6656b6996b1e82c15c9119c18fa210d0f1fff1f49da85ff278c922090f4be09d"
+    }
+  },
+  "source_log": [
+    {
+      "url": "https://arxiv.org/abs/2612.28741",
+      "revision": "indexed abstract 2026-12-17; version not retrieved",
+      "query": "decision diagram optimization bounded width variable ordering exact restricted relaxed decision diagrams dynamic programming 2026 research",
+      "coverage": "abstract only; bound-based ranking lead, not replication",
+      "sha256": null
+    },
+    {
+      "url": "https://github.com/pjrny/DBE_V0/blob/0d88bbc4d5aaa40b683ab9938de50c878ff4dffb/docs/SDBES/V3_DEPENDENCY_MATHEMATICS_STRUCTURAL_SEMANTICS.md",
+      "git_blob": "c781df579ab855fea3c365c59a8cbc9f614dbccb",
+      "coverage": "gate semantics; synthetic data"
+    }
+  ],
+  "internal_blobs": {
+    "DAILY_SHADOW_PROTOCOL.md": "a929aed2b6937c127743745542c32334d8369fd2",
+    "README.md@archive": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+    "AMPLIFIER_TRIAL_HANDOFF.md": "914579a6199179f691c652a5390814bfcaf9fc33",
+    "DBE-SHADOW-001/manifest.json": "076e82aad023cde683857f24988f23389061ebfb",
+    "DBE-SHADOW-001/dbe_shadow_trial.py": "2250798381a612617d69d6a058eb74b08c40a721",
+    "DBE-SHADOW-001/dbe_shadow_trial_results.json": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+    "catalog.json": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+    "ROADMAP.md": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+    "DBE-SHADOW-012/manifest-summary.json": "4cf5284ede87a7b383ea8194f718b3b8f39f494f",
+    "UNRESOLVED_DECISIONS.json": "291ee26909bbd0a8a569e189bbf128c5289d42c4",
+    "MECHANISM_REGISTRY.json": "b040ec541d8288d00013b8198d38bc21695328d8",
+    "FOUNDATION_INTAKE_HANDOFF.md": "af84fb409218862781f81c18491e87d2565cc8f1"
+  },
+  "coverage": "012 local execution files 4/4 hash match remote summary; active branch ahead of merge by 32 commits, no divergence; PR32 open/unmerged; reconstruction receipt at active input 404; exact PR32 reconstruction input synthetic. Original 002/003 missing. Physics probes, Left to Solve and other observatories deferred; no duplicate scan. 10 prior completed task records; 5/7 second review window on completion.",
+  "limits": {
+    "priority": 1,
+    "protected_MLE": 1,
+    "selected_external_primary_artifacts": 1,
+    "cpu_per_candidate_s": 60,
+    "legacy_bindings": [],
+    "scientific_promotions": 0,
+    "production_changes": false
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism_ids": [
+        "bounded-diagrams",
+        "structural-compilation",
+        "scoped-pruning"
+      ],
+      "research_ids": [
+        "DBE-M002",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "methods": [
+        "GATES",
+        "AIRBD",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.6"
+      ],
+      "bottleneck": "budgeted combinatorial selection under joint gates",
+      "assumptions": "12 binary variables, acyclic threshold gates, integer additive scores and positive integer costs, fixed budget",
+      "formula": "merge=(intersection must, union may, minimum cost, maximum score); L<=V*<=U",
+      "transfer": "V3 AND/OR/k-of-n semantic pattern; synthetic graphs only, no scientific or production interpretation",
+      "baseline": "native SciPy HiGHS MILP optimum and exhaustive 4096 assignments per seed; 3 ranking policies",
+      "checker": "each feasible assignment covered by final relaxed state; restricted witnesses checked; native optimum agreement; retained cap W, transient <=2W",
+      "falsifier": "lost feasible path, invalid bound or witness, cap breach",
+      "decision": "retain width-capped envelope candidate; do not infer feasible witness from upper bound or route recovery from abstract coverage",
+      "reopen": "actual typed graph, persistent solver, matched memory, all-tie reconstruction",
+      "F": "elementary containment argument, not machine checked",
+      "E": "six development and six predeclared synthetic holdout seeds",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high finite scope; low real-world generalization",
+      "creativity": "moderate",
+      "seeds": {
+        "development": [
+          1300,
+          1301,
+          1302,
+          1303,
+          1304,
+          1305
+        ],
+        "holdout": [
+          2300,
+          2301,
+          2302,
+          2303,
+          2304,
+          2305
+        ]
+      },
+      "checks": 180,
+      "native_matches": 12,
+      "coverage_incidences": 10440,
+      "negative": {
+        "restricted_as_upper_fails": 105,
+        "relaxed_as_feasible_fails": 157
+      },
+      "widths": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "frozen_policy": "score at all widths",
+      "holdout_total_gap": {
+        "score": [
+          158,
+          126,
+          92,
+          50,
+          17
+        ],
+        "cost": [
+          305,
+          282,
+          254,
+          199,
+          158
+        ],
+        "density": [
+          199,
+          172,
+          159,
+          115,
+          52
+        ]
+      },
+      "holdout_closed_score": [
+        0,
+        0,
+        0,
+        1,
+        5
+      ],
+      "cpu_seconds": 1.92,
+      "wall_seconds": 1.85,
+      "peak_rss_kib": 126096,
+      "internal_cpu": 0.252314374,
+      "native_cpu": 0.054630882,
+      "oracle_cpu": 0.081833084,
+      "dd_cpu": 0.08631712,
+      "audit_cpu": 0.021526316
+    },
+    {
+      "id": "MLE-004-ATTEMPT-001",
+      "idea": "MLE-004",
+      "trial_id": "DBE-SHADOW-013",
+      "linked_mechanisms": [
+        "bounded-diagrams"
+      ],
+      "prior_attempt": null,
+      "source": "seed 2300, three gates (target 6 mask 18 threshold 2; target 3 mask 7 threshold 1; target 5 mask 23 threshold 1), raw results in trial archive",
+      "domain": "dimensionless Q[h1,...,hd]/(monomials total degree > k); unit iff nonzero constant; not a division algebra",
+      "formula": "f=(1+g)^3+sum w_i*x_i^2; g=sum over binary subsets satisfying threshold of product x_i or (1-x_i); Taylor coefficients D^alpha f/alpha!",
+      "baseline": "torch.func.jacfwd float64 with tensor extraction; exact SymPy expansion",
+      "cases": [
+        {
+          "d": 2,
+          "k": 2,
+          "base": [
+            "1/4",
+            "1/2"
+          ],
+          "coefficients": 6,
+          "max_error": 0,
+          "jet_cpu": 0,
+          "sympy_cpu": 0.027998293,
+          "torch_cpu": 0.710380688
+        },
+        {
+          "d": 3,
+          "k": 3,
+          "base": [
+            "1/5",
+            "2/5",
+            "3/5"
+          ],
+          "coefficients": 20,
+          "max_error": 3.552713678800501e-15,
+          "jet_cpu": 0,
+          "sympy_cpu": 0.63183829,
+          "torch_cpu": 0.080014117
+        },
+        {
+          "d": 4,
+          "k": 4,
+          "base": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "coefficients": 70,
+          "max_error": 1.7763568394002505e-15,
+          "jet_cpu": 0.007984849,
+          "sympy_cpu": 14.102222276,
+          "torch_cpu": 0.775949941
+        }
+      ],
+      "rules": {
+        "coefficient_preservation": "PASS 96/96",
+        "unit_inverse_both_sides": "PASS 3/3",
+        "nonunit_rejection": "PASS 3/3",
+        "zero_divisor": "PASS 3/3",
+        "distributivity_spot": "PASS 3/3",
+        "general_implementation_associativity_commutativity": "UNTESTED",
+        "closure_identity": "established quotient ring, limited implementation checks",
+        "full_polynomial_inverse": "FAIL in general",
+        "global_division": "FAIL",
+        "norm_positivity": "NA",
+        "relaxation": "none"
+      },
+      "information_loss": "terms of total degree > k",
+      "F": "established quotient construction; no novel theorem",
+      "E": "three exact synthetic development cases from one graph",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high finite scope; low scaling",
+      "creativity": "moderate",
+      "cpu_seconds": 20.99,
+      "wall_seconds": 21.01,
+      "peak_rss_kib": 374408,
+      "internal_cpu": 16.340394033,
+      "negative": "no whole polynomial recovery; nilpotent nonunit; no warm matched timing; two jet timings below resolution",
+      "reopen": "independent graph/dataset, matched warm native AD, larger orders and defined derivative consumer",
+      "canonical_promotion": false,
+      "receipt": "../DBE-SHADOW-013/manifest-summary.json"
+    }
+  ],
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -v -o process-time.txt bash -c 'ulimit -S -t 59; ulimit -H -t 60; exec python bounded.py'",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -v -o mle-process-time.txt bash -c 'ulimit -S -t 59; ulimit -H -t 60; exec python mle004.py'"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.10.0+cpu",
+    "sympy": "1.14.0"
+  },
+  "resources": {
+    "total_process_cpu": 22.91,
+    "total_process_wall": 22.86,
+    "includes": "startup/import/check/output",
+    "unmeasured": "research setup, retrieval, publication, human review; no equal-memory or warm solver comparison"
+  },
+  "review": "5/7; no efficiency gain or promotion"
+}

@@ -1,0 +1,7 @@
+# DBE-SHADOW-012 — typed route portfolio and lineage projection
+
+2026-12-19; parent 011; research only. Five historical availability masks from the pinned synthetic foundation reconstruction receipt; costs, objective weights, budgets and portfolio semantics synthetic. 45 queries, two orders. Native HiGHS MILP enumerated all optimal ties with no-good cuts; independent direct route oracle checked optimum and all winners. 90/90 order comparisons agreed; 132 strict bound prunes covered 240 feasible descendant incidences, zero false prunes. Non-strict exclusion lost 274 winner incidences in 62/90 comparisons despite correct numerical optimum in all. Route-first 2161 nodes; target-first 2129; no universal ordering conclusion. CPU 1.028818 s, wall 0.393593 s; process peak 127376 KiB. No width cap or persistent solver; no integrated validation.
+
+MLE-005: 165 contextual optimal records, 165 reversible bitmask records; truth projection yields 81 groups, 38 collision groups and 194 distinct-route collision pairs independently counted. Same route across distinct contexts: 930 pairs. Truth-only lineage inverse and route-only context inverse fail; native tuple baseline, microtimes below resolution. CPU 0.004001 s. No theorem, algebra, novelty or promotion claim.
+
+[Manifest](manifest-summary.json) · [Exact executed artifacts](artifacts.tar.xz). Unpack and run commands from manifest. Preserve original 002/003 missing status, all prior negative evidence, zero legacy bindings and no production changes.

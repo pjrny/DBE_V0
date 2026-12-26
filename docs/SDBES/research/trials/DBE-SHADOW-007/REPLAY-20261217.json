@@ -1,0 +1,84 @@
+{
+  "trial": "DBE-SHADOW-007",
+  "replay_id": "DBE-SHADOW-007-REPLAY-20261217",
+  "original_zip_sha256": "3acb9d79c2ef7221f21a36455dd0377e99fd98d3067b18882cf082aafaf76fa6",
+  "original_manifest_sha256": "2dfe1b436123802448ed15b81de63392620d12a448c6ef00b6e44208e9128673",
+  "original_hashes_verified": 24,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "shadow007.py",
+        "A",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 3.2600000000000002,
+      "wall_s": 5.438,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 3.06 0.20\n"
+    },
+    {
+      "command": [
+        "python",
+        "shadow007.py",
+        "B",
+        "B.replay.json"
+      ],
+      "candidate": "B",
+      "cpu_s": 1.38,
+      "wall_s": 1.851,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 1.21 0.17\n"
+    },
+    {
+      "command": [
+        "python",
+        "shadow007.py",
+        "A",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 3.24,
+      "wall_s": 3.539,
+      "exit": 0,
+      "killed": false,
+      "log": "CPU 3.14 0.10\n"
+    },
+    {
+      "command": [
+        "python",
+        "verify.py"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.08,
+      "wall_s": 1.126,
+      "exit": 0,
+      "killed": false,
+      "log": "semantic replay matched A\nsemantic replay matched B\nsemantic replay matched precision36/A\nCPU 0.99 0.09\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "fd8d0b29293037b558d23dc73dd2e64fea6153c3ae9b87a3672213f34360d8b0"
+    },
+    "B": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "63b2c8313681a2b64a4765210045d4fe706d1bd886caeb945731f1e371237e1c"
+    },
+    "precision36/A": {
+      "executed": true,
+      "original_vs_new_equal": true
+    }
+  },
+  "cpu_by_candidate": {
+    "A": 7.58,
+    "B": 1.38
+  },
+  "all_commands_pass": true
+}

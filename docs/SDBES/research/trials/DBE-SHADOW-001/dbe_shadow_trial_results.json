@@ -1,0 +1,153 @@
+{
+  "label": "SHADOW_TRIAL_DEVELOPMENT_FIXTURES",
+  "pinned_reference": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "python": "3.13.5",
+  "pruning": [
+    {
+      "weights": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "oracle_leaves": 256,
+      "oracle_dot_product_terms": 2048,
+      "optimum": 44,
+      "optimal_ties": 1,
+      "suffix_setup_steps": 8,
+      "nodes": 17,
+      "bound_checks": 17,
+      "child_value_updates": 16,
+      "leaf_evaluations": 1,
+      "prune_receipts": 8,
+      "audited_descendants": 255,
+      "false_prunes": 0,
+      "retained_all_optima": true
+    },
+    {
+      "weights": [
+        9,
+        -8,
+        7,
+        -6,
+        5,
+        -4,
+        3,
+        -2
+      ],
+      "oracle_leaves": 256,
+      "oracle_dot_product_terms": 2048,
+      "optimum": 24,
+      "optimal_ties": 1,
+      "suffix_setup_steps": 8,
+      "nodes": 57,
+      "bound_checks": 57,
+      "child_value_updates": 56,
+      "leaf_evaluations": 14,
+      "prune_receipts": 15,
+      "audited_descendants": 242,
+      "false_prunes": 0,
+      "retained_all_optima": true
+    },
+    {
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oracle_leaves": 256,
+      "oracle_dot_product_terms": 2048,
+      "optimum": 0,
+      "optimal_ties": 256,
+      "suffix_setup_steps": 8,
+      "nodes": 511,
+      "bound_checks": 511,
+      "child_value_updates": 510,
+      "leaf_evaluations": 256,
+      "prune_receipts": 0,
+      "audited_descendants": 0,
+      "false_prunes": 0,
+      "retained_all_optima": true
+    },
+    {
+      "weights": [
+        3,
+        0,
+        -2,
+        0,
+        5,
+        0,
+        -1,
+        0
+      ],
+      "oracle_leaves": 256,
+      "oracle_dot_product_terms": 2048,
+      "optimum": 8,
+      "optimal_ties": 16,
+      "suffix_setup_steps": 8,
+      "nodes": 91,
+      "bound_checks": 91,
+      "child_value_updates": 90,
+      "leaf_evaluations": 28,
+      "prune_receipts": 18,
+      "audited_descendants": 228,
+      "false_prunes": 0,
+      "retained_all_optima": true
+    }
+  ],
+  "invalid_bound_counterexample": {
+    "feasible_scores": {
+      "00": 0,
+      "10": 5,
+      "01": 10
+    },
+    "prefix": "0",
+    "current_value": 0,
+    "incumbent": 5,
+    "descendant_maximum": 10,
+    "current_node_bound_is_unsafe": true
+  },
+  "equivalence": {
+    "wires": 3,
+    "max_gate_count": 3,
+    "circuits": 259,
+    "distinct_transformations": 82,
+    "redundant_representations": 177,
+    "false_merges": 0,
+    "false_splits": 0,
+    "basis_gate_applications": 2178,
+    "truth_gate_applications": 5808,
+    "verification_inputs": 2072,
+    "scope": "CNOT-only, fixed ordered wires, no phases or measurement"
+  },
+  "phase_counterexample": {
+    "basis_label_permutation_equal": true,
+    "I_on_plus": [
+      1,
+      1
+    ],
+    "Z_on_plus": [
+      1,
+      -1
+    ],
+    "equal_up_to_global_phase": false
+  },
+  "wall_seconds": 0.005524225999998578,
+  "process_cpu_seconds": 0.00551289300000013,
+  "peak_rss_kib_linux": 95740,
+  "limitations": [
+    "Development fixtures selected after reading source; no held-out evaluation.",
+    "Oracle audit is included in runtime; operation counts exclude overhead and are not speedups.",
+    "No actual DBE implementation, physical model, Golay circuit or external theorem executed.",
+    "Same author wrote candidate and oracle; independent reviewer pending."
+  ]
+}

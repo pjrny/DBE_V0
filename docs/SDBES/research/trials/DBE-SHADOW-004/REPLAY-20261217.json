@@ -1,0 +1,68 @@
+{
+  "trial": "DBE-SHADOW-004",
+  "replay_id": "DBE-SHADOW-004-REPLAY-20261217",
+  "original_zip_sha256": "feb523392c100744e9a3412f5e51a7aa49cba40c4bfa0c1b467aeb6723ce346f",
+  "original_manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+  "original_hashes_verified": 27,
+  "steps": [
+    {
+      "command": [
+        "python",
+        "shadow004.py",
+        "A",
+        "A.replay.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.84,
+      "wall_s": 4.153,
+      "exit": 0,
+      "killed": false,
+      "log": "A cases 6 CPU 0.5192814280000001 wall 1.1682090740000604\nCPU 1.57 0.27\n"
+    },
+    {
+      "command": [
+        "python",
+        "shadow004.py",
+        "B",
+        "B.replay.json"
+      ],
+      "candidate": "B",
+      "cpu_s": 1.1400000000000001,
+      "wall_s": 1.626,
+      "exit": 0,
+      "killed": false,
+      "log": "B cases 16 CPU 0.14264170999999992 wall 0.18158003300004566\nCPU 1.06 0.08\n"
+    },
+    {
+      "command": [
+        "python",
+        "check_opb.py",
+        "A.replay.json",
+        "opb_audit.json"
+      ],
+      "candidate": "A",
+      "cpu_s": 1.2599999999999998,
+      "wall_s": 1.942,
+      "exit": 0,
+      "killed": false,
+      "log": "audited 6 cases 57696 assignments 0.10687173299999997 CPU\nCPU 1.14 0.12\n"
+    }
+  ],
+  "comparisons": {
+    "A": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "6cedc6685d9743d3a2208a44067103c28af2ad46a0bc15571e559ca504e3b795"
+    },
+    "B": {
+      "executed": true,
+      "original_vs_new_equal": true,
+      "fresh_sha256": "add42a6c31d2a168525f9530c37c7d3fa09ea7eb781f2c018c0fa5b485cda74d"
+    }
+  },
+  "cpu_by_candidate": {
+    "A": 3.0999999999999996,
+    "B": 1.1400000000000001
+  },
+  "all_commands_pass": true
+}

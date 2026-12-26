@@ -283,6 +283,14 @@ def _catalog_records(data: bytes, limits: ReconcileLimits) -> list[dict[str, Any
     return records
 
 
+def inspect_catalog_bytes(data: bytes, limits: ReconcileLimits | None = None) -> list[dict[str, Any]]:
+    """Shared bounded metadata parser; associations are not verified identity or evidence."""
+    limits = limits or ReconcileLimits()
+    if not isinstance(data, bytes) or len(data) > limits.max_catalog_bytes:
+        raise ValueError("Catalog bytes exceed limit or are not bytes")
+    return _catalog_records(data, limits)
+
+
 def _version_result(hints: dict[str, Any], record: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     bases = {entry["id"] for entry in record["arxiv"]}
     local = [entry for entry in hints["arxiv"] if entry["id"] in bases]
