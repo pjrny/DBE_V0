@@ -1,0 +1,269 @@
+{
+  "id": "run-2026-12-26-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-26T10:25:00-06:00",
+  "finishedAt": "2026-12-26T10:29:28-06:00",
+  "windowStart": "2026-12-25",
+  "windowEnd": "2026-12-26",
+  "sources": [
+    {
+      "id": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": 0,
+      "new": 0,
+      "error": "RSS for physics.plasm-ph, quant-ph, nucl-th, nucl-ex, cond-mat.supr-con and math-ph: HTTP 200, Saturday 26 Dec 2026 feed with no items (arXiv skips Saturday announcements). export.arxiv.org API (physics.plasm-ph, newest submitted first, 40 results) HTTP 200: newest submission is 2612.40280 (2026-12-24), already scored in PR #71; no new submission since the last run. arXiv OAI ListRecords physics.plasm-ph from 2026-12-24 HTTP 200: 16 records, all datestamped 2026-12-24 or 2026-12-25; uncatalogued ones are older papers with replacement versions (e.g. 2608.21179 ELM energy scalings, 2609.01366). API id_list: 2612.39968 and the nine queued E-QEC candidates are v1; 2608.21179 is v1; 2609.01366 is v2."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 4,
+      "returned": 16,
+      "new": 0,
+      "error": "GetRecord resolved authors, dates, abstract and licence for 2612.39968 (and 2608.21179, 2609.01366 for screening)."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 0,
+      "error": "Identical to the 2026-12-25 feed; no new article."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/journals/1741-4326/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 23,
+      "returned": 60,
+      "new": 0,
+      "error": "Nuclear Fusion listing (60 newest by published-online): no article online after 2026-12-24. The deeper listing (yesterday used 40) showed older Nuclear Fusion articles from 2026-12-09..16 never catalogued or queued, including exhaust papers aec615, aec6af, aec726 (scored today) and aec96e, aec6ae, aec96d (queued). Resolved metadata for 31 NF DOIs (11 copied from the 2026-12-25 run's Crossref files, 20 fetched today). Additional Crossref listings for Plasma Physics and Controlled Fusion and Physics of Plasmas (25 each) showed PPCF fusion papers not catalogued; five exhaust-related PPCF papers are queued."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 50,
+      "new": 0,
+      "error": "Returned XML. Records entered 2026-12-26 are unrelated to fusion (additive manufacturing, building energy, astrophysics); fusion records entered 2026-12-22..24 were already seen on 2026-12-25. No new fusion publication in the window."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "error": "HTTP 403 persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "local-intake",
+      "url": "/workspace/dbe/user_papers",
+      "status": "ok",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "error": "No new local intake file; no papers from Oscar submitted in chat since the last run."
+    }
+  ],
+  "counts": {
+    "harvested": 120,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 29,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 0,
+    "newPillar": 0,
+    "reject": 15
+  },
+  "paperIds": [
+    "2612.39968",
+    "nf-2026-aed30f",
+    "nf-2026-aed310",
+    "nf-2026-aed312",
+    "nf-2026-aec4ef",
+    "nf-2026-aec891",
+    "nf-2026-aec892",
+    "nf-2026-aec894",
+    "nf-2026-aeccf9",
+    "nf-2026-aec6b2",
+    "nf-2026-aecc5a",
+    "nf-2026-aec88e",
+    "nf-2026-aec615",
+    "nf-2026-aec6af",
+    "nf-2026-aec726"
+  ],
+  "unscoredIds": [
+    {
+      "id": "10.1088/1741-4326/aec96e",
+      "reason": "Exhaust-related backlog, Nuclear Fusion 2026-12-15, never catalogued or queued: Long-pulse sustainment of ELM suppression via integrated RMP control in KSTAR. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec6ae",
+      "reason": "Exhaust backlog, Nuclear Fusion 2026-12-16, never catalogued or queued (covered in Discoveries 2026-12-17): The power exhaust constrained SPARC separatrix operational space. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec96d",
+      "reason": "Exhaust-related backlog, Nuclear Fusion 2026-12-16, never catalogued or queued: Gyrokinetic calculations of pedestal transport in neon-seeded JET-ITER baseline plasmas. Over the cap."
+    },
+    {
+      "id": "10.1088/1361-6587/aec7fa",
+      "reason": "Plasma Physics and Controlled Fusion 2026-12-21, not catalogued: multi-machine small-ELM energy scaling and extrapolations to SPARC and ITER (arXiv:2608.21179 updated 2026-12-25). Exhaust-related; over the cap."
+    },
+    {
+      "id": "10.1088/1361-6587/aed03e",
+      "reason": "Plasma Physics and Controlled Fusion 2026-12-17, not catalogued: strike point position and drifts on detachment and target heat loads in the HL-3 upper closed divertor. Exhaust; over the cap."
+    },
+    {
+      "id": "10.1088/1361-6587/aec8ac",
+      "reason": "Plasma Physics and Controlled Fusion 2026-12-18, not catalogued: tungsten radiation induced plasma decay and recovery in W7-X. Over the cap."
+    },
+    {
+      "id": "10.1088/1361-6587/aec800",
+      "reason": "Plasma Physics and Controlled Fusion 2026-12-18, not catalogued: density scaling and inward migration of radiated power in the HSX non-resonant divertor. Exhaust; over the cap."
+    },
+    {
+      "id": "10.1088/1361-6587/aec7fb",
+      "reason": "Plasma Physics and Controlled Fusion 2026-12-09, not catalogued: scrape-off layer current in W7-X and its effect on the target heat flux. Exhaust; over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec3be",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: kinetic instabilities in a dynamically forming resonant distribution. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec970",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: phase locking and zonal flow amplification driven by localized ion temperature gradient enhancement. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec616",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: nonlinear saturation of toroidal Alfven eigenmode due to thermal plasma nonlinearities. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec420",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: novel disruption mechanism during current ramp-down in ADITYA-U. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aecae9",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: irradiation effects in FeAl/Al2O3 tritium permeation barrier. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec848",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: ML surrogate models for nonlinear energetic-particle transport in ITER. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec88d",
+      "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: hot electron generation via low-coherence lasers. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec725",
+      "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued or queued: fuelling and heating pattern vs core density collapses in LHD. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec577",
+      "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued or queued: multi-fluid equilibria in rotating p-11B plasmas, fusion power and bremsstrahlung. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec4ed",
+      "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued (covered in Discoveries 2026-12-20): compressional heating on LM26. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec4ec",
+      "reason": "Nuclear Fusion 2026-12-10 backlog, never catalogued or queued: runaway electron mitigation coil for TCV. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aecc56",
+      "reason": "Nuclear Fusion 2026-12-09 backlog, never catalogued or queued: neoclassical dynamics and pitch-angle scattering on runaway electron avalanche. Over the cap."
+    },
+    {
+      "id": "2612.39954",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): surface-code search for spin-sector collapse noise on an ion trap. E-QEC scored after burn-control/exhaust; over the cap."
+    },
+    {
+      "id": "2612.40063",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.40289",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): tile codes on semi-hyperbolic tiles. Over the cap."
+    },
+    {
+      "id": "2612.40386",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+    },
+    {
+      "id": "2612.40645",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+    },
+    {
+      "id": "2612.40682",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+    },
+    {
+      "id": "2612.40740",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): real-time dynamic decoding for fast transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.41187",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+    },
+    {
+      "id": "2612.41411",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 15
+  },
+  "gateMisses": {
+    "A1": 15,
+    "A2": 15,
+    "A3": 15,
+    "A4": 15,
+    "A5": 1,
+    "A6": 0,
+    "A7": 0,
+    "A8": 0,
+    "G4": 15
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-26",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Branch cut from feature/research-grade-physics 65aae72 (standing order); open Observatory PRs #54, #56, #64, #66, #68, #70 and #71 are left for Oscar and were deduplicated against, not stacked on. Saturday: arXiv RSS feeds had no items and the arXiv API showed no physics.plasm-ph submission newer than 2612.40280 (scored in PR #71). Nuclear Fusion RSS unchanged; Crossref showed no NF article online after 2026-12-24. Carry-overs are the unscored backlog of PR #71, following the established practice (PR #71 scored PR #70's unscored backlog first). Scored 15 (15-card cap): the 12 non-E-QEC carry-overs from PR #71 (2612.39968, NF aed30f, aed310, aed312, aec4ef, aec891, aec892, aec894, aeccf9, aec6b2, aecc5a, aec88e), none of which is burn-control or exhaust, then, before E-QEC, three exhaust papers from the Nuclear Fusion backlog that had never been catalogued or queued: aec615 (JET near-SOL decay lengths in D, T, DT), aec6af (SPARC PFC loads by lost alphas), aec726 (J-TEXT bias and SOL width), oldest first. 0 HOLD, 15 REJECT (off-path reading list, A1 misses), 0 ADD, 0 bump, 0 A7 misses. No E-QEC card fit under the cap; the 9 E-QEC candidates stay queued. score.py requires a --bind claim id, so unbound REJECT papers were routed by the A1 rule without a score.py call. NF front matter (aec5e4 list of reviewers, aec890 editorial) was not queued. IAEA INIS HTTP 403."
+}
