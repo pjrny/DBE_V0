@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:15:00-06:00",
+  "generatedAt": "2026-12-26T10:29:28-06:00",
   "lookback": "1y+",
   "northStar": "Q=1000",
   "feeds": [
@@ -30414,9 +30414,1037 @@
       "bindAction": "REJECT",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "2612.39968",
+      "arxiv": "2612.39968",
+      "arxivVersion": "v1",
+      "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
+      "authors": [
+        "Cosmas Heiß",
+        "Francesco Carpanese",
+        "Antoine Merle"
+      ],
+      "year": 2026,
+      "date": "2026-12-23",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.39968",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "equilibrium",
+        "free-boundary",
+        "edge-current",
+        "meq",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 55,
+      "popularity": 4,
+      "coreIdea": "Presents a sub-grid profile integration method for free-boundary tokamak equilibrium solvers on Cartesian grids, so that narrow edge current features from H-mode pedestals are handled without finer grids. Cell-wise integration of the toroidal current density improves handling of non-zero edge currents, but the dynamic plasma response can stay sensitive to grid alignment, so a cloud-in-cell formulation that preserves first-order spatial moments is added. Both are implemented in the MEQ suite; reduced grid sensitivity of vertical instability growth-rate predictions is shown for a synthetic TCV plasma, and the effect of localized edge currents on the boundary is illustrated for ITER-like equilibria.",
+      "whyItMatters": "Numerical equilibrium tooling for vertical-stability prediction. It gives no confinement, exhaust, burn-control or Q result, and no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Method paper on solver discretization; synthetic TCV and ITER-like equilibria only, no experimental validation reported in the abstract.",
+      "source": "arXiv RSS physics.plasm-ph 2026-12-25 (queued unscored in PR #71); OAI GetRecord 2026-12-26",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.39968",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aed30f",
+      "doi": "10.1088/1741-4326/aed30f",
+      "title": "Electromagnetic filament coalescence as magnetic island merging with diamagnetic effects",
+      "authors": [
+        "Souvik Mondal",
+        "Nirmal Bisai",
+        "Abhijit Sen",
+        "Indranil Bandyopadhyay"
+      ],
+      "year": 2026,
+      "date": "2026-12-24",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aed30f",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "elm",
+        "filament",
+        "reconnection",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Studies nonlinear coalescence of two current-carrying ELM filaments with a 3D electromagnetic fluid model. In the flat-density limit coalescence shows magnetic-island-like reconnection with X-point formation, current sheets and Sweet-Parker-like resistive scaling. A blob-like density perturbation leaves the peak reconnection rate nearly unchanged when weak, but lowers and delays it when larger, with a transition from resistive to density-dependent advective dynamics and stronger post-compression filament sloshing.",
+      "whyItMatters": "Edge filament dynamics related to ELM exhaust transients, but a fundamental fluid study with no heat-flux or detachment result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Idealized two-filament fluid model; no experimental comparison or divertor heat-load numbers in the abstract.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aed30f",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aed310",
+      "doi": "10.1088/1741-4326/aed310",
+      "title": "Neural stitching framework for locally observed broadband turbulence in DIII-D",
+      "authors": [
+        "Semin Joung",
+        "Jaewook Kim",
+        "Anirban Samaddar",
+        "Sandeep Madireddy",
+        "Seung-Hoe Ku",
+        "Lothar Schmitz",
+        "Samuel David Stewart",
+        "Kevin Singh Gill",
+        "Christopher J Hansen",
+        "George R McKee",
+        "Z Yan",
+        "Benedikt Geiger",
+        "David R Smith",
+        "Fatima Ebrahimi"
+      ],
+      "year": 2026,
+      "date": "2026-12-24",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aed310",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "turbulence",
+        "machine-learning",
+        "diii-d",
+        "diagnostic",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 38,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Develops a plasma-context-conditioned neural stitching framework that reconstructs broadband (50-200 kHz) turbulence quantities (velocity, density fluctuation amplitude, band-averaged wavenumber and coherence) outside the viewing window of local turbulence diagnostics, using global plasma context and local flux coordinate rho. Trained on mostly ELM-free discharges (256 positive- and 197 negative-triangularity) from DIII-D, with conformal prediction for empirical uncertainties.",
+      "whyItMatters": "Turbulence diagnostic reconstruction. No confinement, exhaust or burn-control result, and no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Reconstruction method; synthetic coherence comparison only as a step toward combining simulation and experiment.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aed310",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aed312",
+      "doi": "10.1088/1741-4326/aed312",
+      "title": "Two-fluid effects on the nonlinear dynamics of RFP relaxation",
+      "authors": [
+        "Wentan Yan",
+        "Ping Zhu",
+        "Hong Li",
+        "Wandong Liu",
+        "Bing Luo"
+      ],
+      "year": 2026,
+      "date": "2026-12-24",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aed312",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "rfp",
+        "two-fluid",
+        "relaxation",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 32,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Studies two-fluid MHD effects during magnetic relaxation in reversed-field pinch plasmas. In the multiple-helicity regime, two-fluid simulations produce distinct sawtooth oscillations, unlike the sawtooth-free single-fluid state. Tearing modes collectively generate a dynamo electric field sustaining relaxation, analogous to tokamak flux pumping; stronger two-fluid effects give more pronounced sawteeth, interpreted as a Hall-mediated bifurcation between steady flux pumping and quasi-periodic sawtooth relaxation.",
+      "whyItMatters": "RFP relaxation physics, not a tokamak exhaust, burn-control or Q result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Simulation study in RFP geometry; parameter range limited to those considered.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aed312",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec4ef",
+      "doi": "10.1088/1741-4326/aec4ef",
+      "title": "Nonlinear evolution of perturbatively driven kinetic instabilities far from marginal stability",
+      "authors": [
+        "Emma G. Devin",
+        "Vinícius N. Duarte"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec4ef",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "kinetic-instability",
+        "energetic-particles",
+        "alfven",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Considers a kinetic instability with perturbative drive far from its instability threshold, motivated by Alfvenic instabilities driven by energetic particles in tokamaks. The mode grows linearly, undergoes a fast strongly nonlinear transition that flattens the distribution around the resonance, then evolves nonlinearly to saturation. A closed-form solution for the nonlinear phase and a compact continuous solution for the whole evolution are constructed and agree closely with nonlinear kinetic simulations.",
+      "whyItMatters": "Energetic-particle instability theory relevant to burning-plasma alpha drive in principle, but gives no alpha-loss or Q number. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Reduced perturbative model; no device-specific prediction in the abstract.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec4ef",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec891",
+      "doi": "10.1088/1741-4326/aec891",
+      "title": "Electromagnetic pressure-gradient-driven instabilities with moderately high mode numbers in tokamak plasmas",
+      "authors": [
+        "Y. Narbutt",
+        "K. Aleynikova",
+        "M. Borchardt",
+        "T. Hayward-Schneider",
+        "R. Kleiber",
+        "A. Könies",
+        "A. Mishchenko",
+        "C. Nührenberg",
+        "E. Sánchez"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec891",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "gyrokinetic",
+        "kbm",
+        "itg",
+        "stability",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 36,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Investigates pressure-gradient-driven instabilities in tokamaks with the global gyrokinetic code EUTERPE, focusing on moderately high mode numbers. The sudden ITG-to-KBM transition seen as beta rises can disappear when the equilibrium is recomputed consistently for each beta; in several cases the transition appears only with inconsistent equilibria. Gyrokinetic and MHD stability results agree for moderate temperature-to-density gradient ratios and small ion gyro-radius; otherwise diamagnetic stabilization and ion wave-particle resonance matter.",
+      "whyItMatters": "Core stability methodology. No exhaust, burn-control or Q result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Linear stability focus; abstract gives no transport or performance numbers.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec891",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec892",
+      "doi": "10.1088/1741-4326/aec892",
+      "title": "Numerical simulation of vapor deposition during beta-layering process in the cryogenic ICF D–T targets",
+      "authors": [
+        "Jiaqi Zhang",
+        "Akifumi Iwamoto",
+        "Keisuke Shigemori",
+        "Masanori Hara",
+        "Kohei Yamanoi"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec892",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "icf",
+        "fuels",
+        "dt",
+        "beta-layering",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Develops a 3D numerical model of isotopic fractionation during vapor deposition in cryogenic D-T ICF targets. Vapor deposition produces stronger fractionation than liquid solidification because the vapor-solid transition superimposes vapor-liquid and liquid-solid fractionation. The D-atom fraction ranges from 0.459 to 0.616 across the solid layer, and reaches 71.0% in the vapor in equilibrium with the inner surface; repeated sublimation-deposition cycles are expected to enhance local fractionation.",
+      "whyItMatters": "ICF fuel-layer fabrication (fuels). Not magnetic-confinement exhaust or burn control, and no Q result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Simulation only; effect on implosion performance not quantified in the abstract.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec892",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec894",
+      "doi": "10.1088/1741-4326/aec894",
+      "title": "Fluid modeling of electron–neutral collisions with non-Maxwellian electron kinetics for tokamak plasma start-up",
+      "authors": [
+        "Min-Gu Yoo"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec894",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "startup",
+        "electron-neutral",
+        "fluid-model",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 32,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Uses the kinetic code BREAK to resolve energy-dependent electron-neutral collision channels during the electron avalanche of tokamak start-up, then formulates a three-moment fluid model whose reaction-rate coefficients are tabulated from the kinetic simulations without assuming a Maxwellian electron distribution. The fluid model reproduces the kinetic results to within a few percent while running orders of magnitude faster, and forms the atomic-reaction component of the RAPID2D start-up framework.",
+      "whyItMatters": "Start-up modelling. No exhaust, burn-control or Q result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Benchmarked in spatially local simulations that isolate electron-neutral collisions.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec894",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aeccf9",
+      "doi": "10.1088/1741-4326/aeccf9",
+      "title": "Experimental identification of cross-scale nonlinear interactions and turbulence transport modulation via flow perturbations in high-temperature plasma",
+      "authors": [
+        "M.Y. Wang",
+        "A.D. Liu",
+        "X.R. Zhang",
+        "G. Zhuang",
+        "J.Q. Dong",
+        "X.L. Zou",
+        "C. Zhou",
+        "X. Feng",
+        "J. Zhang",
+        "X.M. Zhong",
+        "R.B. Zhang",
+        "Y.H. Wang",
+        "J.X. Yang",
+        "Y.B. Wu",
+        "J. Wu",
+        "H. Li",
+        "T. Lan",
+        "J.L. Xie",
+        "H.L. Zhao",
+        "H.Q. Liu",
+        "Y.M. Wang",
+        "Z.X. Liu",
+        "W.Z. Mao",
+        "W.X. Ding",
+        "W.D. Liu"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aeccf9",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "turbulence",
+        "pedestal",
+        "mtm",
+        "tem",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Reports experimental observations of correlated fluctuations between microtearing modes and trapped electron modes in the H-mode pedestal, whose spatial scales differ by about an order of magnitude. MTMs appear to influence TEMs by altering local shear flows: the estimated flow shear rate more than doubles during the negative half-cycle of MTMs relative to the positive half-cycle, with a significant TEM intensity decrease, suggesting an indirect MTM effect on particle transport.",
+      "whyItMatters": "Pedestal turbulence cross-scale coupling, relevant to transport prediction but with no exhaust or Q number. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Correlation-based inference; the abstract does not name the device.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aeccf9",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec6b2",
+      "doi": "10.1088/1741-4326/aec6b2",
+      "title": "Theory of correlation short pulse reflectometry",
+      "authors": [
+        "O. Krutkin",
+        "S. Brunner",
+        "S. Coda"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec6b2",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "diagnostic",
+        "reflectometry",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 28,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Analytical 1D model of short pulse reflectometry for measuring the radial correlation length of electron density fluctuations. Cross-correlation functions of pulse delays and widths show dominance of small-scale fluctuations, unlike conventional reflectometry; 2D full-wave simulations confirm the 1D results but show sensitivity to nonlinear effects. A single-frequency method is proposed and tested numerically, giving an order-of-magnitude estimate of the radial correlation length in 1D-like geometries.",
+      "whyItMatters": "Diagnostic theory. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Affected by nonlinear effects and probing geometry.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec6b2",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aecc5a",
+      "doi": "10.1088/1741-4326/aecc5a",
+      "title": "Research on two-dimensional velocity field diagnostic technique based on four-phase polarization interference at the 10 kJ laser facility",
+      "authors": [
+        "Zanyang Guan",
+        "Xiaoshi Peng",
+        "Feng Wang",
+        "Yulong Li",
+        "Mingke Lei",
+        "Lei Zhang",
+        "Huaquan Gan",
+        "Xinyu Long"
+      ],
+      "year": 2026,
+      "date": "2026-12-17",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aecc5a",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "icf",
+        "diagnostic",
+        "visar",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 26,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Introduces a single-path 2D velocity interferometer based on polarization interference (PI-VISAR) that acquires four quadrature-phase interferograms in one shot with pixel-level registration. Verified at the 10 kJ laser facility with 2 ps probe pulses; a 2D velocity field was obtained and 10 um-scale perturbation structures with a maximum spatial velocity difference of 400 m/s were observed.",
+      "whyItMatters": "ICF diagnostic technique. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Diagnostic demonstration; no fusion performance result.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aecc5a",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec88e",
+      "doi": "10.1088/1741-4326/aec88e",
+      "title": "Time-frequency-informed Bayesian soft x-ray tomography for direct reconstruction of multi-scale and multi-helicity MHD structures",
+      "authors": [
+        "Sen Xu",
+        "Wei Chen",
+        "Tianbo Wang",
+        "Dong Li",
+        "Yunbo Dong",
+        "Hongjia Ouyang",
+        "Min Jiang",
+        "Tengfei Sun",
+        "Xiaolong Zhu",
+        "Yunpeng Zou",
+        "Jiquan Li"
+      ],
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec88e",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "diagnostic",
+        "mhd",
+        "tomography",
+        "hl-3",
+        "carry-over from PR #71 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 30,
+      "confidence": 80,
+      "popularity": 4,
+      "coreIdea": "Presents a time-frequency-informed Bayesian soft x-ray tomography framework that directly reconstructs multi-scale, multi-helicity MHD structures from line-integrated measurements, with Gaussian-process priors for uncertainty. Validated on synthetic HL-3 phantoms and applied to HL-3 data, reconstructing n = 1-4 harmonics and a 2/1 tearing mode in agreement with Mirnov and ECE diagnostics.",
+      "whyItMatters": "MHD diagnostic method. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Method validated on one device; no performance or exhaust result.",
+      "source": "Crossref DOI metadata (Nuclear Fusion); carry-over from PR #71 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec88e",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec615",
+      "doi": "10.1088/1741-4326/aec615",
+      "title": "Near scrape-off layer decay lengths in D, T and DT plasmas on JET",
+      "authors": [
+        "P.J. Ryan",
+        "H.J. Sun",
+        "D. Moulton",
+        "S. Henderson",
+        "M. Faitsch",
+        "D. Silvagni",
+        "M. Dunne",
+        "L. Garzotti",
+        "D. Frigione",
+        "D. Van Eester",
+        "C. Challis",
+        "J. Hobirk",
+        "A. Kappatou",
+        "E. Lerche",
+        "A. Huber",
+        "G. Sergienko",
+        "I.S. Carvalho",
+        "D.B. King",
+        "D.L. Keeling",
+        "P.J. Lomas",
+        "M. Lennholm",
+        "M. Maslov",
+        "K. Kirov",
+        "P. Jacquet",
+        "C.G. Lowry",
+        "S. Silburn",
+        "J. Flanagan",
+        "D. Kos",
+        "J. Mailloux",
+        "C. Maggi",
+        "N. Vianello"
+      ],
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec615",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "exhaust",
+        "sol",
+        "jet",
+        "isotope",
+        "qce",
+        "exhaust backlog",
+        "reading-list"
+      ],
+      "importance": 72,
+      "confidence": 84,
+      "popularity": 4,
+      "coreIdea": "Compares near-SOL decay lengths of electron temperature, density and pressure in D, T and DT plasmas on JET, in ELMy and quasi-continuous exhaust (QCE) regimes, against the turbulence control parameter alpha_t. lambda_T and lambda_p increased with alpha_t and did not contradict the Eich et al. ASDEX Upgrade scalings within uncertainty; lambda_n showed more scatter. Tritium pulses had lower electron temperatures and higher electron densities at separatrix and pedestal top than reference deuterium pulses. Divertor configuration affected decay lengths, indicating a target-recycling role not captured by alpha_t. Separatrix quantities were consistent with the separatrix operational space model.",
+      "whyItMatters": "Exhaust: near-SOL decay lengths set peak divertor heat flux and constrain reactor operational space (OI-006, OI-010). Isotope dependence in D-T is relevant to the exhaust-constrained size, but the abstract gives no decay-length values. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list; mapped in Discoveries.",
+      "limitation": "Abstract gives trends only, no numeric decay lengths; separatrix position relies on Spitzer-Harm conduction assumption.",
+      "source": "Crossref Nuclear Fusion backlog (online 2026-12-10..11), never catalogued or queued before; scored after the PR #71 carry-overs because exhaust papers come before E-QEC",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec615",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec6af",
+      "doi": "10.1088/1741-4326/aec6af",
+      "title": "Heat and particle loading of SPARC PFCs by lost fusion alphas",
+      "authors": [
+        "A. LeViness",
+        "T. Looby",
+        "D.J. Battaglia",
+        "T. Body",
+        "A.J. Creely",
+        "A. Lehn-Bradshaw",
+        "C.E. Myers",
+        "S.D. Scott",
+        "P.B. Snyder"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec6af",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "exhaust",
+        "pfc",
+        "alpha-loss",
+        "sparc",
+        "tungsten",
+        "exhaust backlog",
+        "reading-list"
+      ],
+      "importance": 70,
+      "confidence": 84,
+      "popularity": 4,
+      "coreIdea": "Simulates losses of unconfined fusion alphas and the resulting plasma-facing-component loads in SPARC (aiming at up to 140 MW fusion power, Q > 10) with ASCOT5, using CAD models of TF coils and PFCs and misalignments within SPARC assembly tolerances. Peak alpha-induced heat loads are predicted between 2.5 and 22 MW/m^2 depending on TF and PFC alignment. Temperature rise, recrystallization and sputtering of tungsten PFCs are calculated; even with the worst alpha loads, high-performance pulses of 5-10 s are judged possible, with restrictions if alignment is poor.",
+      "whyItMatters": "Exhaust/PFC loading by lost alphas in a burning-plasma device (OI-006, OI-033 alpha losses). SPARC Q > 10 design, not Q_sci = 1000; the heat-load range is a PFC constraint, not a ledger term. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list; mapped in Discoveries.",
+      "limitation": "Simulation with alignment tolerances; pulse-length conclusion is for SPARC pulses, not steady state.",
+      "source": "Crossref Nuclear Fusion backlog (online 2026-12-10..11), never catalogued or queued before; scored after the PR #71 carry-overs because exhaust papers come before E-QEC",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec6af",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec726",
+      "doi": "10.1088/1741-4326/aec726",
+      "title": "Effects of negative bias on turbulence behaviors and scrape-off-layer width in J-TEXT tokamak",
+      "authors": [
+        "Hai Liu",
+        "Zihao Zhang",
+        "LiYang Zhang",
+        "Junren Shao",
+        "Yuhong Xu",
+        "Zhipeng Chen",
+        "Jun Cheng",
+        "Haifeng Liu",
+        "Xianqu Wang",
+        "Xin Zhang",
+        "Jie Huang",
+        "Wei Li",
+        "Yucai Li",
+        "Hong Zhou",
+        "Xiang Su",
+        "Yonghua Ding",
+        "Nengchao Wang"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec726",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-26",
+        "exhaust",
+        "sol",
+        "lambda-q",
+        "j-text",
+        "bias",
+        "exhaust backlog",
+        "reading-list"
+      ],
+      "importance": 66,
+      "confidence": 82,
+      "popularity": 4,
+      "coreIdea": "Studies negative biasing effects on turbulence and SOL width on J-TEXT. As the bias voltage increases, edge turbulence intensity, transport and spreading are suppressed and E x B shear near the LCFS strengthens; heat flux width lambda_q and density decay length lambda_ne contract, with a maximum reduction of 30%. At 0 V lambda_q is comparable to the radial turbulence correlation length; at -400 V, with strong shear, lambda_q approaches the heuristic drift model prediction.",
+      "whyItMatters": "Exhaust: SOL heat-flux width lambda_q is the key input to the exhaust-constrained size (OI-010). A narrower lambda_q would tighten, not relax, the exhaust limit, but J-TEXT is a small device and no absolute lambda_q is given. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list; mapped in Discoveries.",
+      "limitation": "Small ohmic device; relative change only; no reactor extrapolation in the abstract.",
+      "source": "Crossref Nuclear Fusion backlog (online 2026-12-10..11), never catalogued or queued before; scored after the PR #71 carry-overs because exhaust papers come before E-QEC",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec726",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-26-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-26T10:25:00-06:00",
+      "finishedAt": "2026-12-26T10:29:28-06:00",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-26",
+      "sources": [
+        {
+          "id": "arxiv-rss",
+          "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+          "status": "ok",
+          "http": 200,
+          "requests": 6,
+          "returned": 0,
+          "new": 0,
+          "error": "RSS for physics.plasm-ph, quant-ph, nucl-th, nucl-ex, cond-mat.supr-con and math-ph: HTTP 200, Saturday 26 Dec 2026 feed with no items (arXiv skips Saturday announcements). export.arxiv.org API (physics.plasm-ph, newest submitted first, 40 results) HTTP 200: newest submission is 2612.40280 (2026-12-24), already scored in PR #71; no new submission since the last run. arXiv OAI ListRecords physics.plasm-ph from 2026-12-24 HTTP 200: 16 records, all datestamped 2026-12-24 or 2026-12-25; uncatalogued ones are older papers with replacement versions (e.g. 2608.21179 ELM energy scalings, 2609.01366). API id_list: 2612.39968 and the nine queued E-QEC candidates are v1; 2608.21179 is v1; 2609.01366 is v2."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 4,
+          "returned": 16,
+          "new": 0,
+          "error": "GetRecord resolved authors, dates, abstract and licence for 2612.39968 (and 2608.21179, 2609.01366 for screening)."
+        },
+        {
+          "id": "nuclear-fusion-rss",
+          "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 10,
+          "new": 0,
+          "error": "Identical to the 2026-12-25 feed; no new article."
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/journals/1741-4326/works",
+          "status": "ok",
+          "http": 200,
+          "requests": 23,
+          "returned": 60,
+          "new": 0,
+          "error": "Nuclear Fusion listing (60 newest by published-online): no article online after 2026-12-24. The deeper listing (yesterday used 40) showed older Nuclear Fusion articles from 2026-12-09..16 never catalogued or queued, including exhaust papers aec615, aec6af, aec726 (scored today) and aec96e, aec6ae, aec96d (queued). Resolved metadata for 31 NF DOIs (11 copied from the 2026-12-25 run's Crossref files, 20 fetched today). Additional Crossref listings for Plasma Physics and Controlled Fusion and Physics of Plasmas (25 each) showed PPCF fusion papers not catalogued; five exhaust-related PPCF papers are queued."
+        },
+        {
+          "id": "osti",
+          "url": "https://www.osti.gov/api/v1/records",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 50,
+          "new": 0,
+          "error": "Returned XML. Records entered 2026-12-26 are unrelated to fusion (additive manufacturing, building energy, astrophysics); fusion records entered 2026-12-22..24 were already seen on 2026-12-25. No new fusion publication in the window."
+        },
+        {
+          "id": "iaea-inis",
+          "url": "https://inis.iaea.org/api/records",
+          "status": "failed",
+          "http": 403,
+          "requests": 1,
+          "returned": 0,
+          "new": 0,
+          "error": "HTTP 403 persists."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "local-intake",
+          "url": "/workspace/dbe/user_papers",
+          "status": "ok",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "error": "No new local intake file; no papers from Oscar submitted in chat since the last run."
+        }
+      ],
+      "counts": {
+        "harvested": 120,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 29,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 0,
+        "newPillar": 0,
+        "reject": 15
+      },
+      "paperIds": [
+        "2612.39968",
+        "nf-2026-aed30f",
+        "nf-2026-aed310",
+        "nf-2026-aed312",
+        "nf-2026-aec4ef",
+        "nf-2026-aec891",
+        "nf-2026-aec892",
+        "nf-2026-aec894",
+        "nf-2026-aeccf9",
+        "nf-2026-aec6b2",
+        "nf-2026-aecc5a",
+        "nf-2026-aec88e",
+        "nf-2026-aec615",
+        "nf-2026-aec6af",
+        "nf-2026-aec726"
+      ],
+      "unscoredIds": [
+        {
+          "id": "10.1088/1741-4326/aec96e",
+          "reason": "Exhaust-related backlog, Nuclear Fusion 2026-12-15, never catalogued or queued: Long-pulse sustainment of ELM suppression via integrated RMP control in KSTAR. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec6ae",
+          "reason": "Exhaust backlog, Nuclear Fusion 2026-12-16, never catalogued or queued (covered in Discoveries 2026-12-17): The power exhaust constrained SPARC separatrix operational space. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec96d",
+          "reason": "Exhaust-related backlog, Nuclear Fusion 2026-12-16, never catalogued or queued: Gyrokinetic calculations of pedestal transport in neon-seeded JET-ITER baseline plasmas. Over the cap."
+        },
+        {
+          "id": "10.1088/1361-6587/aec7fa",
+          "reason": "Plasma Physics and Controlled Fusion 2026-12-21, not catalogued: multi-machine small-ELM energy scaling and extrapolations to SPARC and ITER (arXiv:2608.21179 updated 2026-12-25). Exhaust-related; over the cap."
+        },
+        {
+          "id": "10.1088/1361-6587/aed03e",
+          "reason": "Plasma Physics and Controlled Fusion 2026-12-17, not catalogued: strike point position and drifts on detachment and target heat loads in the HL-3 upper closed divertor. Exhaust; over the cap."
+        },
+        {
+          "id": "10.1088/1361-6587/aec8ac",
+          "reason": "Plasma Physics and Controlled Fusion 2026-12-18, not catalogued: tungsten radiation induced plasma decay and recovery in W7-X. Over the cap."
+        },
+        {
+          "id": "10.1088/1361-6587/aec800",
+          "reason": "Plasma Physics and Controlled Fusion 2026-12-18, not catalogued: density scaling and inward migration of radiated power in the HSX non-resonant divertor. Exhaust; over the cap."
+        },
+        {
+          "id": "10.1088/1361-6587/aec7fb",
+          "reason": "Plasma Physics and Controlled Fusion 2026-12-09, not catalogued: scrape-off layer current in W7-X and its effect on the target heat flux. Exhaust; over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec3be",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: kinetic instabilities in a dynamically forming resonant distribution. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec970",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: phase locking and zonal flow amplification driven by localized ion temperature gradient enhancement. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec616",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: nonlinear saturation of toroidal Alfven eigenmode due to thermal plasma nonlinearities. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec420",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: novel disruption mechanism during current ramp-down in ADITYA-U. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aecae9",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: irradiation effects in FeAl/Al2O3 tritium permeation barrier. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec848",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: ML surrogate models for nonlinear energetic-particle transport in ITER. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec88d",
+          "reason": "Nuclear Fusion 2026-12-15 backlog, never catalogued or queued: hot electron generation via low-coherence lasers. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec725",
+          "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued or queued: fuelling and heating pattern vs core density collapses in LHD. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec577",
+          "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued or queued: multi-fluid equilibria in rotating p-11B plasmas, fusion power and bremsstrahlung. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec4ed",
+          "reason": "Nuclear Fusion 2026-12-11 backlog, never catalogued (covered in Discoveries 2026-12-20): compressional heating on LM26. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aec4ec",
+          "reason": "Nuclear Fusion 2026-12-10 backlog, never catalogued or queued: runaway electron mitigation coil for TCV. Over the cap."
+        },
+        {
+          "id": "10.1088/1741-4326/aecc56",
+          "reason": "Nuclear Fusion 2026-12-09 backlog, never catalogued or queued: neoclassical dynamics and pitch-angle scattering on runaway electron avalanche. Over the cap."
+        },
+        {
+          "id": "2612.39954",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): surface-code search for spin-sector collapse noise on an ion trap. E-QEC scored after burn-control/exhaust; over the cap."
+        },
+        {
+          "id": "2612.40063",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+        },
+        {
+          "id": "2612.40289",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): tile codes on semi-hyperbolic tiles. Over the cap."
+        },
+        {
+          "id": "2612.40386",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+        },
+        {
+          "id": "2612.40645",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+        },
+        {
+          "id": "2612.40682",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+        },
+        {
+          "id": "2612.40740",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): real-time dynamic decoding for fast transversal architectures. Over the cap."
+        },
+        {
+          "id": "2612.41187",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+        },
+        {
+          "id": "2612.41411",
+          "reason": "New 2026-12-25 quant-ph E-QEC candidate (queued in PR #71): classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "plasma": 15
+      },
+      "gateMisses": {
+        "A1": 15,
+        "A2": 15,
+        "A3": 15,
+        "A4": 15,
+        "A5": 1,
+        "A6": 0,
+        "A7": 0,
+        "A8": 0,
+        "G4": 15
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 0
+      },
+      "tests": {
+        "command": "PYTHONPATH=. pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+        "result": "pass",
+        "summary": "22 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-26",
+      "pr": null,
+      "suspiciousContent": [],
+      "notes": "Branch cut from feature/research-grade-physics 65aae72 (standing order); open Observatory PRs #54, #56, #64, #66, #68, #70 and #71 are left for Oscar and were deduplicated against, not stacked on. Saturday: arXiv RSS feeds had no items and the arXiv API showed no physics.plasm-ph submission newer than 2612.40280 (scored in PR #71). Nuclear Fusion RSS unchanged; Crossref showed no NF article online after 2026-12-24. Carry-overs are the unscored backlog of PR #71, following the established practice (PR #71 scored PR #70's unscored backlog first). Scored 15 (15-card cap): the 12 non-E-QEC carry-overs from PR #71 (2612.39968, NF aed30f, aed310, aed312, aec4ef, aec891, aec892, aec894, aeccf9, aec6b2, aecc5a, aec88e), none of which is burn-control or exhaust, then, before E-QEC, three exhaust papers from the Nuclear Fusion backlog that had never been catalogued or queued: aec615 (JET near-SOL decay lengths in D, T, DT), aec6af (SPARC PFC loads by lost alphas), aec726 (J-TEXT bias and SOL width), oldest first. 0 HOLD, 15 REJECT (off-path reading list, A1 misses), 0 ADD, 0 bump, 0 A7 misses. No E-QEC card fit under the cap; the 9 E-QEC candidates stay queued. score.py requires a --bind claim id, so unbound REJECT papers were routed by the A1 rule without a score.py call. NF front matter (aec5e4 list of reviewers, aec890 editorial) was not queued. IAEA INIS HTTP 403."
+    },
     {
       "id": "run-2026-12-16-daily",
       "kind": "daily",
