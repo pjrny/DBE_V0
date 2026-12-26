@@ -38,3 +38,7 @@ Complete disjoint prefix coverage with strict exclusions verified 18 optimal ass
 ## 2026-12-26 — observation connectivity and rank boundaries
 
 MLE-002-ATTEMPT-002 continues the scoped reconstruction question from Trial 011. Exact sign-rank-one completion count 2^(c−1); all 11,776 masks agree with enumeration. Coverage of rows and columns alone is insufficient (1,680/5,776 covering 4×4 seven-edge masks admit two completions). Connected masks do not suffice for real rank two: an explicit infinite family agrees on a five-edge pattern. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-002.md) · [receipt](math-learning/MLE-002-ATTEMPT-002.json). Original source bytes absent, independent recreation; no new daily trial or promotion. Next verify higher-rank algebraic conditions and DBE transfer separately.
+
+## 2026-12-26 — rank-two identifiability boundary
+
+MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular pairs, 32 repeated roots; same-budget cross control unique in 256; observation-equivalence quotient fails under right column swap in 224. No novelty, performance, physical transfer or promotion. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-003.md) · [receipt](math-learning/MLE-002-ATTEMPT-003.json).

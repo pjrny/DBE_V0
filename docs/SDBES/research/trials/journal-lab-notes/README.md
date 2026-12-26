@@ -37,3 +37,7 @@ Each page preserves its canonical source pin, baseline, negative results, limita
 ## Journal / mathematics hub contract — 2026-12-26
 
 The living journal records the chronological history of every mathematical attempt, including failed and inconclusive results, counterexamples, corrections, reviews and later extensions. The [MLE catalogue](../math-learning/README.md) links each attempt to its reproducible artifact package; the [Mathematical Discovery Substrate](../../../V9_17_LEFT_TO_SOLVE_SUBSTRATE_AND_PILLAR_DISCOVERY.md) and [mechanism registry](../MECHANISM_REGISTRY.json) retain extracted mechanisms, scoped guarantees, limitations and potential amplifiers. Record every attempt at run-close, preserving original evidence and linking exact IDs and revisioned artifacts. A failed replay is recorded as failed, not as validated discovery. Inclusion in these research-only records is not scientific promotion or editorial publication.
+
+## 2026-12-26 — mathematical experiment continuation
+
+[MLE-002-ATTEMPT-003](topics/MLE-002-ATTEMPT-003.md): local versus global reconstruction; exact positive and negative controls. Awaiting review.

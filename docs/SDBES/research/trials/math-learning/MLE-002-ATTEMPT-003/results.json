@@ -1,0 +1,76 @@
+{
+  "id": "MLE-002-ATTEMPT-003",
+  "status": "PASS",
+  "counts": {
+    "cases": 256,
+    "two_distinct": 224,
+    "repeated_root": 32,
+    "regular_two_solution": 224,
+    "rank_checks": 512,
+    "offdiagonal_agreement": 256,
+    "extra_diagonal_resolves": 224,
+    "cross_mask_unique": 256,
+    "cross_minor_checks": 1024,
+    "quotient_multiplication_failures": 224
+  },
+  "example": {
+    "first": [
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        4,
+        5,
+        3,
+        1
+      ],
+      [
+        5,
+        9,
+        1,
+        4
+      ]
+    ],
+    "second": [
+      [
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        4,
+        5,
+        1,
+        1
+      ],
+      [
+        5,
+        9,
+        1,
+        2
+      ]
+    ],
+    "jacobians": [
+      10,
+      -10
+    ],
+    "common_scale": 25
+  },
+  "integer_domain": "all x,y,z,w in {1,2,3,4}; exact bounded safe integer arithmetic; alternate rational entries represented by scale L=(z+y)(x+w)"
+}

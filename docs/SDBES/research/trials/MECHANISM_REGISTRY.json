@@ -480,6 +480,48 @@
         }
       ],
       "journal_path": "journal-lab-notes/topics/MLE-002-ATTEMPT-002.md"
+    },
+    {
+      "id": "rank2-local-global-identifiability-boundary",
+      "trial_ids": [],
+      "mechanism": "Invertible observed cross gives exact rank-two completion; full local Jacobian rank does not ensure global uniqueness",
+      "limitation": "Scoped rank-two exact noiseless family; 12-entry off-diagonal mask gives two real regular solutions in 224 designed cases; observational quotient fails under column permutation; no novelty or applied claim",
+      "evidence_status": "elementary_proof_and_exact_finite_test_same_runtime_repeat",
+      "F": "Elementary block elimination and quadratic proof; not proof-assistant checked",
+      "E": {
+        "cases": 256,
+        "two_distinct": 224,
+        "repeated_root": 32,
+        "regular_two_solution": 224,
+        "rank_checks": 512,
+        "offdiagonal_agreement": 256,
+        "extra_diagonal_resolves": 224,
+        "cross_mask_unique": 256,
+        "cross_minor_checks": 1024,
+        "quotient_multiplication_failures": 224
+      },
+      "A": "Unvalidated transfer",
+      "clarity": "high within assumptions",
+      "confidence": "high scoped",
+      "creativity": null,
+      "legacy_bindings": [],
+      "scientific_promotion": false,
+      "replay_receipt": "math-learning/MLE-002-ATTEMPT-003.json",
+      "archive_paths": [
+        "math-learning/MLE-002-ATTEMPT-003/README.md"
+      ],
+      "replay_paths": [
+        "math-learning/MLE-002-ATTEMPT-003/results.json"
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-002",
+          "receipt": "math-learning/MLE-002-ATTEMPT-003.json",
+          "status": "scoped_local_global_counterexample",
+          "canonical_promotion": false
+        }
+      ],
+      "journal_path": "journal-lab-notes/topics/MLE-002-ATTEMPT-003.md"
     }
   ]
 }
