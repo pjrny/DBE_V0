@@ -1,6 +1,548 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-25",
   "cards": [
+    {
+      "id": "rev-2026-12-25-2612.30621",
+      "paperId": "2612.30621",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Constructs exact non-axisymmetric 3D MHD equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows that are not parallel to the magnetic field, extending the analytic equilibrium family of Landreman (arXiv:2609.26742) and its non-stellarator-symmetric generalization (Issan et al., arXiv:2610.07304). A shared first integral of the magnetic and velocity fields defines common invariant surfaces, and under resonance conditions distinct secondary families of nested magnetic and stream surfaces coexist.",
+        "why": "Analytic 3D equilibrium theory for stellarator-like configurations. It gives no confinement, exhaust, burn-control or Q result, and no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Ideal MHD equilibria with isotropic pressure and incompressible flow; no stability, transport or experimental comparison."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 42,
+        "confidence": 55,
+        "popularity": 4
+      },
+      "math": "arXiv:2612.30621v1 (physics.plasm-ph, 2026-12-18). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
+    {
+      "id": "rev-2026-12-25-2612.30965",
+      "paperId": "2612.30965",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Uses 1D HYADES radiation-hydrodynamic simulations to assess how spatially and temporally varying ion temperature and density in shock-driven DT3He-gas-filled ICF implosions bias nuclear yield ratios, and develops a data-based correction that works for all but the D3He-to-DT ratio in the implosion with the largest simulated ion-temperature variance. Comparison with OMEGA data suggests that more than hydrodynamic profile effects are at play.",
+        "why": "ICF diagnostic and nuclear-reactivity methodology. Relevant to inferring reactivities, but it gives no burn, exhaust or Q result for magnetic fusion and no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "1D radiation-hydrodynamics; the residual discrepancy with OMEGA data is not explained."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 45,
+        "confidence": 60,
+        "popularity": 5
+      },
+      "math": "arXiv:2612.30965v1 (physics.plasm-ph, 2026-12-18). OAI licence http://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-2612.29787",
+      "paperId": "2612.29787",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Doctoral thesis (Sofia University, 2009; English translation) on electrical breakdown and surface ionization waves in plasma focus devices, using a self-consistent MC-FEM-PIC kinetic model applied to PF-1000 in deuterium. The calculated ionization wave velocity of about 3.8e6 m/s agrees with the experimental range of 2.5 to 4.5e6 m/s.",
+        "why": "Low-temperature discharge initiation in plasma focus devices, not a fusion-reactor confinement, exhaust or burn topic. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Early breakdown phase only; discrepancies in breakdown delay point to missing resonance radiation transport."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 30,
+        "confidence": 50,
+        "popularity": 3
+      },
+      "math": "arXiv:2612.29787v1 (physics.plasm-ph, 2026-12-17). OAI licence http://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aeca62",
+      "paperId": "nf-2026-aeca62",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Uses EAST experimental profiles with the HPI2 pellet ablation and deposition code to obtain post-pellet profiles, then linear and nonlinear BOUT++ six-field simulations to study how pellet-induced density and temperature profile changes affect drift-Alfven wave and weakly coherent mode activity in I-mode, a regime whose relatively low density limits the fusion reaction rate.",
+        "why": "Edge stability and confinement in I-mode with pellet fuelling. Bears loosely on density limits of high-confinement regimes, but no KEEP or HOLD claim binds edge modes (A1 miss). Off-path reading list.",
+        "limit": "Predicted (simulated) post-pellet profiles rather than measured ones; simulation study."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 50,
+        "confidence": 80,
+        "popularity": 5
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aeca62. Nuclear Fusion (online 2026-12-18). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aeca64",
+      "paperId": "nf-2026-aeca64",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Hybrid MEGA simulations show, for the first time in such a simulation, thermal ion heating by a low-frequency quasi-mode (LFQM) generated by nonlinear coupling of two reversed-shear Alfven eigenmodes driven by a new antenna module. Although the LFQM amplitude is much lower than that of the primary RSAEs, its lower frequency helps resonance with thermal ions, so it can contribute a heating power comparable to the primary RSAEs; the authors link this to alpha channeling in future burning plasmas.",
+        "why": "Bears on OI-033 (alpha channeling has no source in the corpus or catalog): this is a candidate source for an alpha-channeling mechanism, via simulation only. No KEEP or HOLD claim binds alpha channeling (A1 miss). Off-path reading list; mapped in Discoveries.",
+        "limit": "Hybrid simulation with antenna-driven RSAEs; no experimental demonstration and no alpha-particle channeling computed directly."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 62,
+        "confidence": 80,
+        "popularity": 5
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aeca64. Nuclear Fusion (online 2026-12-18). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aecb83",
+      "paperId": "nf-2026-aecb83",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Characterizes edge harmonic oscillations (low toroidal mode numbers n = 1-4, multiple harmonics) during the inter-ELM phase of type-I ELMy H-mode in an RF-heated EAST discharge, including phase coupling, amplitude modulation and temporal correlations with turbulence, and their effects on edge transport.",
+        "why": "Edge transport physics relevant to ELM control, but no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Single RF-heated EAST discharge context; no exhaust or Q link."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 45,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aecb83. Nuclear Fusion (online 2026-12-18). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aeacfb",
+      "paperId": "nf-2026-aeacfb",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Editorial preface with no abstract in Crossref and no scientific result; no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Editorial preface to the Nuclear Fusion special issue on the 18th Technical Meeting on Energetic Particles in Magnetic Confinement Systems. Crossref carries no abstract.",
+        "why": "Editorial, no scientific result of its own. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "No abstract in Crossref; content not assessed beyond the title."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 15,
+        "confidence": 80,
+        "popularity": 2
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aeacfb. Nuclear Fusion (online 2026-12-21). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aec4ee",
+      "paperId": "nf-2026-aec4ee",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "JET-ILW experiments at 2.5-3.2 MA advanced core-pedestal-exhaust integration for the ITER Q = 10 baseline. With a high-triangularity baseline and closed vertical-vertical divertor, neon seeding enabled radiative divertor operation with partial detachment while improving confinement close to the L-H power threshold; sustained plasmas with high neon content (C_Ne about 1.7%) were maintained over several confinement times without active detachment control, aided by low tungsten levels, in both D-D and D-T.",
+        "why": "Exhaust/divertor integration in D-T: bears on OI-006 (divertor capability), OI-008 (core impurity seeding vs Q ledger) and OI-009 (detachment bimodality). No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list; mapped in Discoveries.",
+        "limit": "Supports the ITER Q = 10 baseline, not a Q_sci = 1000 exhaust solution; abstract gives no detachment-front or heat-flux numbers."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 80,
+        "confidence": 86,
+        "popularity": 10
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec4ee. Nuclear Fusion (online 2026-12-24). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aecaea",
+      "paperId": "nf-2026-aecaea",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "KSTAR experiments with a carbon main wall and tungsten divertor compare H-mode detachment and tungsten transport under deuterium fuelling and nitrogen seeding at 6 MW auxiliary heating. Deuterium fuelling gave no clear robust detachment and only a small rise in core radiation, while nitrogen seeding triggered pronounced detachment with an abrupt collapse of the outer target electron temperature, a large increase in core radiation and pronounced on-axis peaking of the tungsten density.",
+        "why": "Exhaust and tungsten: bears on OI-008 (seeding conflicts with the Q ledger) and OI-010 (tungsten content). No KEEP or HOLD claim covers exhaust or tungsten (A1 miss per OI-047). Off-path reading list; noted in Discoveries 2026-12-16 (D-20261216-02) but never scored by the Observatory.",
+        "limit": "Carbon main wall; abstract gives no numeric tungsten concentration."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 70,
+        "confidence": 84,
+        "popularity": 6
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aecaea. Nuclear Fusion (online 2026-12-16). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aed311",
+      "paperId": "nf-2026-aed311",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Implements beryllium physical and chemically assisted sputtering yields from molecular dynamics as tabulated inputs to the ERO2.0 impurity transport code. The MD beryllium sputtering yield exceeds the SDTrimSP (binary collision approximation) prediction for electron temperatures of about 2-15 eV, where molecular sputtering contributes significantly.",
+        "why": "Plasma-wall interaction and impurity source modelling; bears loosely on wall lifetime and impurity influx. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Beryllium, not tungsten; modelling chain without new experimental erosion data in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 55,
+        "confidence": 82,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aed311. Nuclear Fusion (online 2026-12-24). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aec893",
+      "paperId": "nf-2026-aec893",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Spectroscopic (1.5-4.5 um) and infrared-microscopy measurements of ITER-grade tungsten reproduce the reported emissivity hysteresis under thermal cycling and find an initially elevated emissivity that disappears after heating to 1800-1900 C.",
+        "why": "Divertor infrared diagnostic calibration, relevant to measuring divertor heat loads but not to exhaust physics itself. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Diagnostic material property; no plasma result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 45,
+        "confidence": 82,
+        "popularity": 3
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec893. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aec613",
+      "paperId": "nf-2026-aec613",
+      "date": "2026-12-25",
+      "bind": [
+        "E-RL"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1-G6 pass for E-RL plasma density control; journal venue passes A5, but the action is HOLD, C is unchanged, and the new HOLD counts as an A7 miss."
+      },
+      "gateNote": "G1-G6 pass for E-RL plasma density control; journal venue passes A5, but the action is HOLD, C is unchanged, and the new HOLD counts as an A7 miss.",
+      "score": "E-RL C4 T3 D3 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "Density control on DIII-D and KSTAR is plasma control, not burn control at high Q (OI-050, OI-013); it adds no burn-control evidence. E-RL stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Cross-machine experiments on DIII-D and KSTAR demonstrate end-to-end model-based plasma density control based on particle-balance models. The controller adapts to uncertainty in global particle confinement time and actuator fuelling efficiency and combines fast deuterium pellet injection with emulated slow gas puffing; it was simulation-tested before the experiments.",
+        "why": "Binds E-RL (plant-attach plasma control, Bus A), consistent with earlier density/pellet control HOLDs (2611.32647, 2612.19795). Density control is not burn control (OI-050, OI-013). Journal venue, but C is unchanged and a new HOLD counts as an A7 miss. E-RL stays C4.",
+        "limit": "Density control only; no burn or temperature control at high Q, and no Q value."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (E-RL only). A2 pass. A3 miss (HOLD). A4 miss (C unchanged). A5 pass (Nuclear Fusion journal). A7 miss (new HOLD).",
+      "autoGate": "miss A3, A4, A7",
+      "scoreHeuristic": {
+        "importance": 68,
+        "confidence": 84,
+        "popularity": 6
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec613. Nuclear Fusion (online 2026-12-16). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aed30d",
+      "paperId": "nf-2026-aed30d",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Designs, fabricates and tests for about 5,000 hours a hybrid cold trap with multiple annular flow paths and wire-mesh packing for purifying Pb-16Li, the coolant and breeder of liquid breeding blankets, from corrosion and oxide impurities.",
+        "why": "Blanket coolant chemistry for tritium breeding; bears loosely on OI-020 (fixed plant loads such as tritium are inferred). No KEEP or HOLD claim covers plant or blanket systems (A1 miss per OI-051). Off-path reading list.",
+        "limit": "Impurity purification test; no tritium extraction or breeding result in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 48,
+        "confidence": 82,
+        "popularity": 3
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aed30d. Nuclear Fusion (online 2026-12-24). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-nf-2026-aed30e",
+      "paperId": "nf-2026-aed30e",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "First systematic EAST study of I-mode under boronized walls, compared with a lithium-conditioned I-mode database at |B_t| = 2.47 T. The boronized dataset spans a broader density range, Greenwald fraction f_GW = 0.26-0.77 versus 0.35-0.54 under lithiation, with line-averaged densities about (1.8-6.0)e19 versus (2.8-4.2)e19 m^-3.",
+        "why": "Confinement regime at higher density, relevant to reactor operating windows, but no KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Confinement regime study; no exhaust or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 55,
+        "confidence": 82,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aed30e. Nuclear Fusion (online 2026-12-24). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-25-2612.40280",
+      "paperId": "2612.40280",
+      "date": "2026-12-25",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Argues that equating the s-wave scattering cross section to the low-energy Gamow form cancels the 1/E flux factor, isolating a dimensionless short-range nuclear contact strength P_S(0) = 2 mu S(0)/(pi hbar^2) (0.168 for d+d), so that the rate is Lambda = nu_att P_S(0) exp(-tau). Claims this collapses 168 orders of magnitude of barrier-suppressed rates onto one parameter-free curve, matches the constant-S(0) Maxwellian integral within 0.14% up to 10 keV, and bounds recent metal-deuteride observations within standard quantum mechanics.",
+        "why": "Fusion reactivity formulation. The contact-strength identity is elementary kinematics, and the lattice-fusion framing does not bear on a burning plasma's Q. No KEEP or HOLD claim binds (A1 miss). Off-path reading list; checked in Discoveries.",
+        "limit": "Bare arXiv, single author; the headline claims about lattice fusion and Schwinger's paradox are not verifiable from the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 50,
+        "confidence": 45,
+        "popularity": 5
+      },
+      "math": "arXiv:2612.40280v1 (physics.plasm-ph, 2026-12-24). OAI licence http://arxiv.org/licenses/nonexclusive-distrib/1.0/."
+    },
     {
       "id": "rev-2026-12-16-2612.19024",
       "paperId": "2612.19024",
