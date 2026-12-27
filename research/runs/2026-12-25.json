@@ -1,0 +1,237 @@
+{
+  "id": "run-2026-12-25-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-25T10:27:00-06:00",
+  "finishedAt": "2026-12-25T11:20:00-06:00",
+  "windowStart": "2026-12-24",
+  "windowEnd": "2026-12-25",
+  "sources": [
+    {
+      "id": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": 283,
+      "new": 2,
+      "error": "RSS for physics.plasm-ph (7 items), quant-ph (160), nucl-th (25), nucl-ex (9), cond-mat.supr-con (10), math-ph (72), announcement of Fri 25 Dec 2026 (the feed did carry a Friday announcement). New physics.plasm-ph: 2612.39968, 2612.40280 (cross-listed nucl-th). export.arxiv.org API id_list lookup HTTP 200: all five arXiv papers scored or queued are v1."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 5,
+      "returned": 5,
+      "new": 0,
+      "error": "Resolved authors, dates, abstracts and licences for 3 carry-overs + 2 new arXiv papers."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 1,
+      "error": "1 article not previously catalogued (10.1088/1741-4326/aec4ee, JET DTE3, 2026-12-24); preface aeacfb still unscored until this run."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/journals/1741-4326/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 23,
+      "returned": 40,
+      "new": 6,
+      "error": "Crossref Nuclear Fusion listing (40 newest by published-online) surfaced 7 new 2026-12-24 articles (aec4ee, aed30d, aed312, aed30f, aed30e, aed310, aed311: 7 total) and older Nuclear Fusion articles from 2026-12-15..17 never catalogued or queued (aecaea, aec613, aec893, aec4ef, aec891, aec892, aec894, aeccf9, aec6b2, aecc5a, aec88e). Resolved metadata for 22 NF DOIs."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 50,
+      "new": 0,
+      "error": "Returned XML. Fusion records entered 2026-12-22..24 were older publications (e.g. NF aec4ef, PPCF aeb97a, Phys. Plasmas 10.1063/5.0349929) or already scored; no new fusion publication in the window beyond the Nuclear Fusion items."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "error": "HTTP 403 persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "local-intake",
+      "url": "/workspace/dbe/user_papers",
+      "status": "ok",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "error": "No new local intake file newer than the 2026-12-23 run; no papers from Oscar submitted in chat."
+    }
+  ],
+  "counts": {
+    "harvested": 383,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 21,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 1,
+    "newPillar": 0,
+    "reject": 14
+  },
+  "paperIds": [
+    "2612.30621",
+    "2612.30965",
+    "2612.29787",
+    "nf-2026-aeca62",
+    "nf-2026-aeca64",
+    "nf-2026-aecb83",
+    "nf-2026-aeacfb",
+    "nf-2026-aec4ee",
+    "nf-2026-aecaea",
+    "nf-2026-aed311",
+    "nf-2026-aec893",
+    "nf-2026-aec613",
+    "nf-2026-aed30d",
+    "nf-2026-aed30e",
+    "2612.40280"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.39968",
+      "reason": "New 2026-12-25 physics.plasm-ph: Sub-grid integration of narrow edge current profiles for free-boundary tokamak equilibrium calculations. Over the 15-card cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aed30f",
+      "reason": "New 2026-12-24 Nuclear Fusion: Electromagnetic filament coalescence as magnetic island merging with diamagnetic effects. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aed310",
+      "reason": "New 2026-12-24 Nuclear Fusion: Neural stitching framework for locally observed broadband turbulence in DIII-D. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aed312",
+      "reason": "New 2026-12-24 Nuclear Fusion: Two-fluid effects on the nonlinear dynamics of RFP relaxation. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec4ef",
+      "reason": "Nuclear Fusion 2026-12-15 (OSTI entry 2026-12-24), never catalogued: Nonlinear evolution of perturbatively driven kinetic instabilities far from marginal stability. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec891",
+      "reason": "Nuclear Fusion 2026-12-15, never catalogued: Electromagnetic pressure-gradient-driven instabilities with moderately high mode numbers. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec892",
+      "reason": "Nuclear Fusion 2026-12-15, never catalogued: Vapor deposition during beta-layering in cryogenic ICF D-T targets. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec894",
+      "reason": "Nuclear Fusion 2026-12-15, never catalogued: Fluid modeling of electron-neutral collisions with non-Maxwellian kinetics for tokamak start-up. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aeccf9",
+      "reason": "Nuclear Fusion 2026-12-15, never catalogued: Cross-scale nonlinear interactions and turbulence transport modulation via flow perturbations. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec6b2",
+      "reason": "Nuclear Fusion 2026-12-16, never catalogued: Theory of correlation short pulse reflectometry. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aecc5a",
+      "reason": "Nuclear Fusion 2026-12-17, never catalogued: 2D velocity field diagnostic (PI-VISAR) at the 10 kJ laser facility. Over the cap."
+    },
+    {
+      "id": "10.1088/1741-4326/aec88e",
+      "reason": "Nuclear Fusion 2026-12-15, never catalogued: Time-frequency-informed Bayesian soft x-ray tomography of MHD structures. Over the cap."
+    },
+    {
+      "id": "2612.39954",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: proposed surface-code search for spin-sector collapse noise on an ion trap. E-QEC scored after burn-control/exhaust; over the cap."
+    },
+    {
+      "id": "2612.40063",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.40289",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: tile codes on semi-hyperbolic tiles. Over the cap."
+    },
+    {
+      "id": "2612.40386",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+    },
+    {
+      "id": "2612.40645",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+    },
+    {
+      "id": "2612.40682",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+    },
+    {
+      "id": "2612.40740",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: real-time dynamic decoding for fast transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.41187",
+      "reason": "New 2026-12-25 quant-ph E-QEC candidate: TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+    },
+    {
+      "id": "2612.41411",
+      "reason": "New 2026-12-25 quant-ph/math-ph E-QEC candidate: classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 15
+  },
+  "gateMisses": {
+    "A1": 14,
+    "A2": 14,
+    "A3": 15,
+    "A4": 15,
+    "A5": 4,
+    "A6": 0,
+    "A7": 1,
+    "A8": 0,
+    "G4": 14
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-25",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Branch cut from feature/research-grade-physics de16fe0 (standing order); open Observatory PRs #54, #56, #64, #66, #68 and #70 are left for Oscar and were deduplicated against, not stacked on. The 2026-12-24 discovery pass was interrupted, but Observatory PR #70 was completed, so its unscored backlog is the carry-over scored first here. Scored 15 (15-card cap): all 7 carry-overs from PR #70 (2612.30621, 2612.30965, 2612.29787, NF aeca62, aeca64, aecb83, preface aeacfb), then burn-control/exhaust papers before E-QEC: NF aec4ee (JET DTE3 partially detached, new), aecaea (KSTAR tungsten divertor, discovery backlog), aed311 (Be erosion, new), aec893 (tungsten emissivity for ITER divertor diagnostics, backlog), aec613 (DIII-D/KSTAR density control, backlog), aed30d (Pb-16Li cold trap, new), aed30e (EAST I-mode under boron, new), and arXiv 2612.40280 (fusion contact law, new). 1 HOLD (nf-2026-aec613, E-RL density control, journal, A7 miss), 14 REJECT (off-path reading list, A1 misses), 0 ADD, 0 bump. No E-QEC card fit under the cap; 9 new E-QEC candidates are queued. Crossref also showed Nuclear Fusion papers from 2026-12-15..17 that were never catalogued or queued; the exhaust/control ones were scored, the rest are queued. IAEA INIS HTTP 403."
+}

@@ -1,0 +1,325 @@
+{
+  "id": "run-2026-12-16-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-16T05:54:00-06:00",
+  "finishedAt": "2026-12-16T06:15:00-06:00",
+  "windowStart": "2026-12-15",
+  "windowEnd": "2026-12-16",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "failed",
+      "http": 429,
+      "requests": 7,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "id_list query for the eight run-2026-12-15 unscoredIds returned 429 on every attempt with 5s, 10s, 20s and 40s backoff, and a later single-id probe also returned 429. The eight carry-overs were resolved through arXiv OAI-PMH GetRecord instead (arxiv-oai)."
+    },
+    {
+      "id": "arxiv-window-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "failed",
+      "http": 429,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Not attempted after the id_list query kept returning 429. The window was harvested through OAI-PMH ListRecords instead (arxiv-oai-listrecords)."
+    },
+    {
+      "id": "arxiv-oai-listrecords",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 4,
+      "returned": 2457,
+      "new": 7,
+      "ms": 0,
+      "error": "ListRecords metadataPrefix=arXiv from=2026-12-15 on sets physics:quant-ph (599), physics:cond-mat (763), physics:hep-th (349) and physics:physics (746): 1,997 unique records. 251 have new ids in the program categories (quant-ph, physics.plasm-ph, cond-mat.str-el, cond-mat.mes-hall, hep-th, primary or cross-list) and were not in the catalog or the 2026-12-15 window; created dates 2026-12-14 to 2026-12-15. Seven were scored and five queued in unscoredIds. No exact id or DOI duplicate, and no fuzzy-title match reached 0.85. ingest.py and fetch_arxiv.py were not executed."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 23,
+      "returned": 23,
+      "new": 8,
+      "ms": 0,
+      "error": "GetRecord (arXiv) for the eight carry-overs, then GetRecord (arXivRaw) for all 15 scored ids for versions, licence, DOI and journal-ref, one request per at least 4 seconds. All 15 are v1 and every record had a licence. 2612.19933 carries the DOI of its Japanese JSAI 2026 conference version; 2612.24997 carries a DOI and the journal-ref Phys. Plasmas 33, 122704 (2026). The others have no DOI or journal-ref."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. The two DOIs came from arXiv metadata and were not checked against Crossref."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Wednesday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 1997,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 5,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 8,
+    "newPillar": 0,
+    "reject": 7
+  },
+  "paperIds": [
+    "2612.19024",
+    "2612.22713",
+    "2612.20408",
+    "2612.22653",
+    "2612.19933",
+    "2612.19980",
+    "2612.20118",
+    "2612.18700",
+    "2612.23715",
+    "2612.24639",
+    "2612.24858",
+    "2612.23181",
+    "2612.24191",
+    "2612.24658",
+    "2612.24997"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.23349",
+      "reason": "2026-12-14 E-QEC candidate. PACS architecture-aware Clifford synthesis from tableaus. Compilation tool; check for a QEC-circuit role. Over the cap."
+    },
+    {
+      "id": "2612.25093",
+      "reason": "2026-12-15 E-QEC candidate. Single-letter quantum capacity and the limits of local analysis. Information theory; the comment says work in progress, prepared using an LLM; may be reading list. Over the cap."
+    },
+    {
+      "id": "2612.23130",
+      "reason": "2026-12-14 E-QEC candidate. Lattice anomalies with extensive magic for symmetric short-range-entangled states. Likely reading list. Over the cap."
+    },
+    {
+      "id": "2612.25100",
+      "reason": "2026-12-15 S-L3 candidate. Electron energy flow in collisional plasma, fluid closures against a Fokker-Planck kinetic description. Low-temperature discharge plasma; likely reading list. Over the cap."
+    },
+    {
+      "id": "2612.23322",
+      "reason": "2026-12-14 E-S3 candidate. Anyonic non-invertible subsystem symmetries and their anomalies. Check whether it reaches non-abelian braiding or fusion. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "tqc": 8,
+    "plasma": 7
+  },
+  "gateMisses": {
+    "A1": 7,
+    "A2": 8,
+    "A3": 15,
+    "A4": 15,
+    "A5": 14,
+    "A6": 0,
+    "A7": 8,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 8,
+    "G5": 0,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-16",
+  "pr": "https://github.com/pjrny/DBE_V0/pull/53",
+  "suspiciousContent": [],
+  "scoreRoutes": [
+    {
+      "paper": "2612.19024",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22713",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.20408",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.22653",
+      "bind": null,
+      "cliBind": "E-S3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19933",
+      "bind": "E-RL",
+      "cliBind": "E-RL",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19980",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.20118",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.18700",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.23715",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.24639",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.24858",
+      "bind": "S-L3",
+      "cliBind": "S-L3",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.23181",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.24191",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.24658",
+      "bind": null,
+      "cliBind": "E-S3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.24997",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "PASS"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Scored all eight carry-overs from run-2026-12-15 first, in queue order, then the seven highest-ranked new papers from the 2026-12-15 arXiv announcement, which fills the 15-card cap. Eight HOLDs and seven REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is recorded as an A7 miss and the active HOLD count does not rise. The arXiv search API (export.arxiv.org/api/query) returned 429 on every attempt this morning, so the harvest used arXiv OAI-PMH instead: ListRecords from datestamp 2026-12-15 on the quant-ph, cond-mat, hep-th and physics sets (1,997 unique records), filtered to the program categories and to ids not already in the catalog or in the 2026-12-15 window. New submissions run to 2026-12-15 17:59 UTC. Carry-overs: three bind E-QEC as code theory and are HOLD (2612.19024 permutation-invariant code bounds, 2612.22713 invariant theory and qutrit distillation, 2612.20408 CSS and stabilizer capacity at the hashing bound). 2612.19933, a PINN Grad-Shafranov solver of the kaltsas-2026 kind, binds E-RL as HOLD with G4 failing because it is an offline solver check, not a plant attach; its DOI is the Japanese JSAI 2026 conference version and the arXiv text is the authors' own English version. Four carry-overs are REJECT and reading list: 2612.22653 (abelian Chern-insulator inverse design), 2612.19980 (fluid ITG turbulence), 2612.20118 (XCoil stellarator coils; the separate Discoveries track flagged its coil database, which does not change this decision) and 2612.18700 (FLIPEC equilibria with flows). New HOLDs: 2612.23715 (single-ion spin-cat logical qubit with projected >96% erasure fraction and strong bias, E-QEC), 2612.24639 (hierarchical device-noise fits to syndrome data from four hardware platforms, E-QEC), 2612.23181 (GKP qudit preparation via indefinite causal order, E-QEC) and 2612.24858 (QSVT block encodings for linearized Vlasov dynamics that reproduce Landau damping, S-L3; linearized, so it cannot test hole burning or repopulation). None has a journal version and a bare preprint cannot raise C. New REJECTs, all reading list: 2612.24191 (ThinCurr-GPEC dynamic error fields for SPARC), 2612.24658 (abelian Jain-edge heat and charge noise) and 2612.24997 (Ohmic versus drag heating in laser-driven isochoric plasmas, which has a journal version, Phys. Plasmas 33, 122704). Five further candidates are queued in unscoredIds. 2612.25019 (holographic codes) is E-HOL denylist material and was not queued. Licences: 2612.23181, 2612.23715, 2612.24658, 2612.20118 and 2612.22653 are CC BY 4.0, 2612.24191 is CC BY-SA 4.0, 2612.19024 is CC BY-NC-SA 4.0, 2612.24997 is CC BY-NC-ND 4.0, and the rest are the arXiv non-exclusive licence. No PDF is cached or committed. OpenAlex, Crossref and Unpaywall were skipped because their key or contact email was unset. No requested action needs Oscar's decision. Nothing in the fetched text tried to change the rules, files, or targets."
+}

@@ -370,6 +370,69 @@
       ],
       "disputer": "NIF Q_sci \u2248 4.13 (Apr 2025); JET Q \u2248 0.67; no MCF Q_sci > 1; plant Q unshown.",
       "kill": "Any stack whose energy ledger omits drive, pumping, and conversion \u2192 reject the number."
+    },
+    {
+      "id": "E-EXH",
+      "doc": "DBE",
+      "name": "Divertor exhaust and multi-observable detachment",
+      "claim": "A detached or partially detached divertor can keep target heat loads within limits at the Q_sci = 1000 point (675 MW fusion) while preserving core fusion power. Exhaust calibration must use several observables: density decay length, multiple definitions of the heat-flux width lambda_q, target footprints and the global power balance (OI-006, OI-008, OI-009, OI-047).",
+      "status": "HOLD",
+      "C": "C2",
+      "T": "T2",
+      "D": "D1",
+      "A": "A2",
+      "bus": null,
+      "verdict": "HOLD. Added 2026-12-27 with Oscar's approval so Observatory gate A1 can bind divertor exhaust, lambda_q, detachment, impurity-seeding and helium-ash papers. Research tracking only; not an Engine part. PLAUSIBLE / CONDITIONAL.",
+      "evidence": [
+        "nf-2026-aecd94",
+        "nf-2026-aec4ee",
+        "nf-2026-aecaea",
+        "fed-2026-116125"
+      ],
+      "disputer": "Park et al. (10.1088/1741-4326/aecd94) found in SPARC SOLPS-ITER simulations that three standard lambda_q definitions typically differ by 2x and by up to 3.3x. Our conditional Lengyel estimate gives 4.0-10.9x the impurity fraction if the effective width is that much narrower; transfer to the 675 MW point is not shown.",
+      "kill": "A pre-registered, jointly calibrated 2D detached-divertor simulation at P_sep >= 85 MW requires a divertor radiated fraction above 95% together with core Z_eff > 2.5 or fuel dilution (1-Zf)^2 < 0.80: withdraw the compact R = 5.4-6.7 m window (thresholds proposed in D-20261223-01)."
+    },
+    {
+      "id": "E-BURN",
+      "doc": "DBE",
+      "name": "Burn control and fuelling precision",
+      "claim": "Feedback on heating and fuelling can hold a burning plasma near Q_sci = 1000, where P_aux/P_alpha = 1/200, with sufficient precision in stored energy, density and isotope mix (OI-002, OI-013, OI-050).",
+      "status": "HOLD",
+      "C": "C2",
+      "T": "T2",
+      "D": "D1",
+      "A": "A2",
+      "bus": null,
+      "verdict": "HOLD. Added 2026-12-27 with Oscar's approval to bind burn-control and core-fuelling papers. Separate from E-RL, whose C4 evidence is magnetic, tearing and detachment control. Research tracking only; not an Engine part. UNKNOWN / OPEN.",
+      "evidence": [
+        "2611.32647",
+        "nf-2026-aec613",
+        "nf-2026-aecc59",
+        "nf-2026-aecf35"
+      ],
+      "disputer": "Q_sci is extremely sensitive near ignition: x = Q/(Q+5), dlnQ/dlnx = 201 at Q = 1000. Existing density-control and ITER-benchmark controllers do not demonstrate burn control at P_aux/P_alpha <= 1/200.",
+      "kill": "No controller arm reaches at least 0.5 success at P_aux/P_alpha <= 1/200 under the exhaust constraint in the pre-registered OI-013 test: Q_sci = 1000 operation is OPEN-FAIL in simulation."
+    },
+    {
+      "id": "E-PLANT",
+      "doc": "DBE",
+      "name": "Plant recirculation and tritium fuel cycle",
+      "claim": "Coolant pumping, fixed plant loads and the tritium fuel cycle allow positive net electricity and a sustainable tritium inventory at Q_sci = 1000. Report Q_eng and Q_wall separately from Q_sci (OI-018, OI-020, OI-051).",
+      "status": "HOLD",
+      "C": "C2",
+      "T": "T2",
+      "D": "D1",
+      "A": "A2",
+      "bus": null,
+      "verdict": "HOLD. Added 2026-12-27 with Oscar's approval to bind plant-recirculation, coolant-pumping, fixed-load and tritium fuel-cycle papers. Research tracking only; not an Engine part. PLAUSIBLE / CONDITIONAL. Current design-dependent Q_eng is about 1.9-6.4 at 675 MW and Q_sci = 1000 (Phase 7 restatement, 2026-12-09).",
+      "evidence": [
+        "2606.28043",
+        "fed-2026-116125",
+        "fed-2026-116159",
+        "fed-2026-116089"
+      ],
+      "disputer": "Q_eng is bounded by conversion efficiency over coolant pumping. Meschini and Moscheni (10.1088/1741-4326/aece1c; arXiv:2606.28043v2) find that divertor puffing averages about ten times net core fuel deposition, increasing tritium throughput.",
+      "kill": "A coupled divertor and tritium fuel-cycle calculation shows that the tritium inventory or pumping power required for detached operation violates tritium self-sufficiency or leaves no positive net electricity."
     }
   ]
 }
