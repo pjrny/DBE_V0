@@ -42,3 +42,7 @@ MLE-002-ATTEMPT-002 continues the scoped reconstruction question from Trial 011.
 ## 2026-12-26 — rank-two identifiability boundary
 
 MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular pairs, 32 repeated roots; same-budget cross control unique in 256; observation-equivalence quotient fails under right column swap in 224. No novelty, performance, physical transfer or promotion. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-003.md) · [receipt](math-learning/MLE-002-ATTEMPT-003.json).
+
+## 2026-12-26 — future-observable sufficiency and candidate project transfers
+
+MLE-002-ATTEMPT-004 repairs the prior failed unrestricted observational equality: a declared linear operator family induces an invariant row-span closure; its rank is the least number of independent linear summary scalars. 14,280 exact state-pair checks and 2,160 summary transitions agree; raw observation unsafe in 58/105 contexts, seven strict linear savings vs coordinate closure. One-step agreement can fail at step two; changed operators can increase required rank. SDBES current-equality and DDF tie retention candidate controls passed only on synthetic project analogues; DBE measurement placement, Q=1000 observable analogy, Discovery Amplifier retention remain proposed. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-004.md) · [receipt](math-learning/MLE-002-ATTEMPT-004.json) · [transfer registry](CROSS_DOMAIN_TRANSFERS.json). No new promotion or score/axiom/production change; prior rank-two planned experiment remains open.

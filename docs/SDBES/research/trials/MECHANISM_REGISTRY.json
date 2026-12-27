@@ -522,6 +522,45 @@
         }
       ],
       "journal_path": "journal-lab-notes/topics/MLE-002-ATTEMPT-003.md"
+    },
+    {
+      "id": "future-observable-linear-closure",
+      "trial_ids": [],
+      "mechanism": "Least invariant observation row-span closure for exact known linear update families; rank equals minimum independent linear summary scalars",
+      "limitation": "Unrestricted vector state, linear observations and known linear operators, all finite words, exact arithmetic. Not full identity; changing operator/observable scope can invalidate reduction; nonlinear/noisy/physical transfer and resource crossover untested. Established observability foundations, no novelty claim.",
+      "evidence_status": "elementary_linear_proof_and_exact_finite_bfs_oracle_same_runtime_repeat",
+      "F": "Exact elementary proof, not proof-assistant checked",
+      "E": {
+        "contexts": 105,
+        "pair_comparisons": 14280,
+        "summary_transition_checks": 2160,
+        "disagreements": 0,
+        "unsafe_raw_observation_contexts": 58,
+        "strict_linear_vs_coordinate_savings_contexts": 7,
+        "synthetic_project_candidate_controls": 2
+      },
+      "A": "Synthetic SDBES/DDF analogues, applied transfer unvalidated",
+      "clarity": "high scoped",
+      "confidence": "high algebraic theorem and F2 finite checks, unknown actual applied cost",
+      "creativity": null,
+      "legacy_bindings": [],
+      "scientific_promotion": false,
+      "replay_receipt": "math-learning/MLE-002-ATTEMPT-004.json",
+      "archive_paths": [
+        "math-learning/MLE-002-ATTEMPT-004/README.md"
+      ],
+      "replay_paths": [
+        "math-learning/MLE-002-ATTEMPT-004/results.json"
+      ],
+      "related_exploratory_attempts": [
+        {
+          "idea": "MLE-002",
+          "receipt": "math-learning/MLE-002-ATTEMPT-004.json",
+          "status": "future_observable_equivalence_scoped_linear_closure_checked",
+          "canonical_promotion": false
+        }
+      ],
+      "journal_path": "journal-lab-notes/topics/MLE-002-ATTEMPT-004.md"
     }
   ]
 }

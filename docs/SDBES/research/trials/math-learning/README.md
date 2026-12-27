@@ -76,3 +76,7 @@ The [December 14–20 evidence log](../journal-lab-notes/2026-12-21-weekly/READM
 ## 2026-12-26 — MLE-002-ATTEMPT-003
 
 MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular pairs, 32 repeated roots; same-budget cross control unique in 256; observation-equivalence quotient fails under right column swap in 224. No novelty, performance, physical transfer or promotion. [Receipt](MLE-002-ATTEMPT-003.json) · [package](MLE-002-ATTEMPT-003/README.md) · [journal](../journal-lab-notes/topics/MLE-002-ATTEMPT-003.md).
+
+## 2026-12-26 — MLE-002-ATTEMPT-004
+
+[Receipt](MLE-002-ATTEMPT-004.json) · [reproducible package](MLE-002-ATTEMPT-004/README.md) · [journal](../journal-lab-notes/topics/MLE-002-ATTEMPT-004.md). Linear row-span closure gives the minimum independent linear summary for all words in declared operators; exact 14,280 pair controls, 2,160 update checks and zero disagreements. Current observations unsafe in 58/105 contexts; seven strict savings versus coordinate closure. Candidate synthetic SDBES/DDF fixtures, proposed DBE/Q=1000/Discovery Amplifier applications in [transfer registry](../CROSS_DOMAIN_TRANSFERS.json). No novel theorem claim, actual domain validation or scientific promotion. Larger research question: what minimum information preserves current and specified future decisions? Prior rank-two mask/Jacobian proposal still open.

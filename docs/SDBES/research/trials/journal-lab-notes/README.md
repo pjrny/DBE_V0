@@ -41,3 +41,5 @@ The living journal records the chronological history of every mathematical attem
 ## 2026-12-26 — mathematical experiment continuation
 
 [MLE-002-ATTEMPT-003](topics/MLE-002-ATTEMPT-003.md): local versus global reconstruction; exact positive and negative controls. Awaiting review.
+
+[MLE-002-ATTEMPT-004](topics/MLE-002-ATTEMPT-004.md): minimum sufficient information under declared future operations; exact composition counterexample; SDBES/DDF candidate tests and three retained proposed applications. Awaiting review.
