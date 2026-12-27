@@ -1,0 +1,19 @@
+{
+  "schema": "DBE.AssumptionDomainPack.proposed.v0.1",
+  "id": "ADP-DEMO-MATRIX-NONCOMMUTATIVE",
+  "version": "0.1.0",
+  "stage": "PROPOSED_EXAMPLE",
+  "parent": "ADP-DEMO-REAL-SCALAR-ALGEBRA",
+  "scope": "2x2 real matrices with ordinary matrix addition and multiplication",
+  "overlay": {
+    "replace": ["scalar domain with 2x2 real matrix domain", "commutative multiplication with associative generally noncommutative multiplication", "nonzero division with inversion only when determinant is nonzero"],
+    "retain": ["real entry arithmetic", "distributivity", "associativity", "identity"]
+  },
+  "pedigree": {"status": "ILLUSTRATIVE_ONLY", "note": "Established elementary matrix algebra; full referenced historical pedigree and dependency registry require review before pack admission."},
+  "proof_obligations": ["show multiplication noncommutativity via explicit counterexample", "check invertibility condition", "do not infer arbitrary division algebra"],
+  "physical_transfer": "UNVALIDATED",
+  "verification": "exact matrix arithmetic and independent proof review",
+  "mandatory_vetoes": ["unlabeled scope changes", "proof contradiction", "unsupported physical transfer"],
+  "production_activation": false,
+  "scientific_promotion": false
+}

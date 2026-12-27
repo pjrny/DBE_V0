@@ -60,3 +60,9 @@ No live integration, automatic source ingestion, agent leases, public submission
 ## Living mathematical mechanism registry (2026-12-17)
 
 The [mechanism registry](research/trials/MECHANISM_REGISTRY.json) is the cumulative research-only index of mathematical amplifiers extracted from daily trials. It records reusable mathematics, transfer hypotheses, limitations and negative findings. The initial backfill is explicitly summary-derived; original artifacts and independent verification must precede any evidence upgrade. Keep F/E/A and clarity/confidence/creativity separate, preserve source revisions and trial IDs, and link existing method owners. Future authorized daily research pushes may update this registry and trial evidence on this research branch only. No production activation, scientific promotion, new pillar or legacy binding follows from publication.
+
+### Research-only continuation (2026-12-26)
+
+[MLE-002-ATTEMPT-005](research/trials/math-learning/MLE-002-ATTEMPT-005/README.md) records a scoped follow-up to the future-observable linear closure mechanism in the existing register, including an adverse DDF objective-revision test. [DBE-BENCH-SURPRISE-001](research/trials/benchmarks/DBE-BENCH-SURPRISE-001/README.md) is an approved synthetic discovery selection benchmark. Neither establishes actual project transfer, independent formal replication nor scientific promotion.
+
+[Assumption Domain Packs](research/trials/assumption-domain-packs/README.md) — proposed explicit, versioned assumption overlays and separately adjustable exploration policy. Conditional results remain scoped; mathematical, physical and engineering transfer gates are not interchangeable.

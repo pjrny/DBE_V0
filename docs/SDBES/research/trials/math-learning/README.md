@@ -80,3 +80,7 @@ MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular p
 ## 2026-12-26 — MLE-002-ATTEMPT-004
 
 [Receipt](MLE-002-ATTEMPT-004.json) · [reproducible package](MLE-002-ATTEMPT-004/README.md) · [journal](../journal-lab-notes/topics/MLE-002-ATTEMPT-004.md). Linear row-span closure gives the minimum independent linear summary for all words in declared operators; exact 14,280 pair controls, 2,160 update checks and zero disagreements. Current observations unsafe in 58/105 contexts; seven strict savings versus coordinate closure. Candidate synthetic SDBES/DDF fixtures, proposed DBE/Q=1000/Discovery Amplifier applications in [transfer registry](../CROSS_DOMAIN_TRANSFERS.json). No novel theorem claim, actual domain validation or scientific promotion. Larger research question: what minimum information preserves current and specified future decisions? Prior rank-two mask/Jacobian proposal still open.
+
+## 2026-12-26 — MLE-002-ATTEMPT-005
+
+[Receipt](MLE-002-ATTEMPT-005.json) · [package](MLE-002-ATTEMPT-005/README.md) · [journal](../journal-lab-notes/topics/MLE-002-ATTEMPT-005.md). Five synthetic transfer controls after owner approval: candidate SDBES/DDF; proposed DBE/Q=1000/Amplifier. DDF all-current-ties insufficient on unrestricted revision, quantum and sensor analogues scoped, actual applied validation pending.

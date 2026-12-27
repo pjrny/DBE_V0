@@ -46,3 +46,10 @@ MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular p
 ## 2026-12-26 — future-observable sufficiency and candidate project transfers
 
 MLE-002-ATTEMPT-004 repairs the prior failed unrestricted observational equality: a declared linear operator family induces an invariant row-span closure; its rank is the least number of independent linear summary scalars. 14,280 exact state-pair checks and 2,160 summary transitions agree; raw observation unsafe in 58/105 contexts, seven strict linear savings vs coordinate closure. One-step agreement can fail at step two; changed operators can increase required rank. SDBES current-equality and DDF tie retention candidate controls passed only on synthetic project analogues; DBE measurement placement, Q=1000 observable analogy, Discovery Amplifier retention remain proposed. [Journal](journal-lab-notes/topics/MLE-002-ATTEMPT-004.md) · [receipt](math-learning/MLE-002-ATTEMPT-004.json) · [transfer registry](CROSS_DOMAIN_TRANSFERS.json). No new promotion or score/axiom/production change; prior rank-two planned experiment remains open.
+
+## 2026-12-26 — protected alternatives and scope revisions
+
+[MLE-002-ATTEMPT-005](math-learning/MLE-002-ATTEMPT-005/README.md) extends the prior result in five designed fixtures; all-current-ties alone can still prune the future winner. [DBE-BENCH-SURPRISE-001](benchmarks/DBE-BENCH-SURPRISE-001/README.md) introduces an approved matched-assay-budget surprise-retention pilot: protect initially low-plausibility hypotheses without conflating plausibility, independent validity, hit rate or diversity. Synthetic only; no production changes.
+
+## Assumption Domain Packs and adjustable exploration
+[Proposed pack contract](assumption-domain-packs/README.md) and [synthetic sensitivity sweep](benchmarks/DBE-BENCH-SURPRISE-001/sensitivity/README.md). Different assumptions may be scoped into separate research branches; formal correctness, empirical validity, engineering feasibility and hard safety gates remain separate. Neither the illustrative pack nor sweep is production policy.

@@ -43,3 +43,9 @@ The living journal records the chronological history of every mathematical attem
 [MLE-002-ATTEMPT-003](topics/MLE-002-ATTEMPT-003.md): local versus global reconstruction; exact positive and negative controls. Awaiting review.
 
 [MLE-002-ATTEMPT-004](topics/MLE-002-ATTEMPT-004.md): minimum sufficient information under declared future operations; exact composition counterexample; SDBES/DDF candidate tests and three retained proposed applications. Awaiting review.
+
+## 2026-12-26 — authorized follow-through
+
+[MLE-002-ATTEMPT-005](topics/MLE-002-ATTEMPT-005.md): five synthetic transfer controls and revision safety; parent replayed. [DBE-BENCH-SURPRISE-001](topics/DBE-BENCH-SURPRISE-001.md): surprise-retention benchmark, reproducible synthetic pilot. Actual project/domain evaluation and independent reviews pending.
+
+[Assumption Domain Packs proposal](../assumption-domain-packs/README.md) and [protected exploration sensitivity](../benchmarks/DBE-BENCH-SURPRISE-001/sensitivity/README.md): research-only revision to the surprise-retention benchmark, no applied or production promotion.
