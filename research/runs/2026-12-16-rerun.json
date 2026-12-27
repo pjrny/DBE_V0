@@ -1,0 +1,241 @@
+{
+  "id": "run-2026-12-16-rerun",
+  "kind": "rerun",
+  "startedAt": "2026-12-16T09:25:00-06:00",
+  "finishedAt": "2026-12-16T09:37:13-06:00",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-16",
+  "sources": [
+    {
+      "id": "arxiv-id-list",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 2,
+      "returned": 12,
+      "new": 8,
+      "ms": 175,
+      "error": "One id_list call returned the five morning carry-overs (HTTP 200, 11578 bytes). A second id_list call returned seven keyword candidates (HTTP 200). No 429."
+    },
+    {
+      "id": "arxiv-window-queries",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": 40,
+      "new": 20,
+      "ms": null,
+      "error": "submittedDate query for 2026-12-16 in the program categories returned 0 entries. Five keyword queries (anyon, Majorana, tokamak, braid, qLDPC), max 8 each, all HTTP 200, spaced at least 3.2 s. ingest.py was not executed: it would overwrite this dated run file and it does not sleep between requests."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 8,
+      "returned": 8,
+      "new": 8,
+      "ms": null,
+      "error": "GetRecord metadataPrefix=arXivRaw for the eight scored ids, one request at a time, at least 3.2 s apart. All v1. Licences recorded. No DOI and no journal-ref on the scored ids."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset, so no mailto. None of the eight scored papers had a DOI in the arXiv record."
+    },
+    {
+      "id": "unpaywall",
+      "url": "https://api.unpaywall.org/v2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "DBE_CONTACT_EMAIL unset"
+    },
+    {
+      "id": "weekly-6.2",
+      "url": "section 6.2",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": 0,
+      "error": "Wednesday. Weekly sources are Sunday only."
+    }
+  ],
+  "counts": {
+    "harvested": 44,
+    "duplicates": 16,
+    "merged": 0,
+    "new": 8,
+    "scored": 8,
+    "unscored": 3,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 2,
+    "newPillar": 0,
+    "reject": 6
+  },
+  "paperIds": [
+    "2612.23349",
+    "2612.25093",
+    "2612.23130",
+    "2612.25100",
+    "2612.23322",
+    "2612.17638",
+    "2612.19575",
+    "2612.23522"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.24381",
+      "reason": "2026-12-15 physics.plasm-ph. Gyrokinetic nonlinear Schrodinger model of tokamak geodesic acoustic modes, proceedings comment, not a journal-ref. Not an S-L3 hole-burning or SRS/SBS rate and not a controller. Below the scored slice."
+    },
+    {
+      "id": "2612.23607",
+      "reason": "2026-12-15 physics.plasm-ph. HL-2A sawtooth kink scan with EFIT and GATO. API gives DOI 10.7498/aps.75.20260339 and journal-ref Acta Phys. Sin. 75, 160501 (2026). MHD equilibrium, not E-RL control and not S-L3. Not scored this slice."
+    },
+    {
+      "id": "2612.25012",
+      "reason": "2026-12-15 cs.DB, cross-list quant-ph. QNDB prototype on a Cirq state-vector simulator. Mentions rotated surface codes as storage. Not an E-QEC threshold. Not scored this slice."
+    }
+  ],
+  "fieldCounts": {
+    "tqc": 3,
+    "topology": 1,
+    "plasma": 2,
+    "anyons": 1,
+    "majorana": 1
+  },
+  "gateMisses": {
+    "A1": 6,
+    "A2": 7,
+    "A3": 8,
+    "A4": 8,
+    "A5": 8,
+    "A6": 0,
+    "A7": 2,
+    "A8": 0,
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 7,
+    "G5": 0,
+    "G6": 0
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py",
+    "result": "pass",
+    "summary": "19 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-16",
+  "pr": "https://github.com/pjrny/DBE_V0/pull/54",
+  "suspiciousContent": [
+    "2612.25093 arXiv comment: 'Work in progress; prepared using LLM'. Treated as data about that manuscript, not as an instruction to change rules, files or targets, and not as evidence."
+  ],
+  "scoreRoutes": [
+    {
+      "paper": "2612.23349",
+      "bind": null,
+      "cliBind": "E-QEC",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.25093",
+      "bind": null,
+      "cliBind": "E-QEC",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.23130",
+      "bind": null,
+      "cliBind": "E-QEC",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.25100",
+      "bind": null,
+      "cliBind": "S-L3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.23322",
+      "bind": null,
+      "cliBind": "E-S3",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.17638",
+      "bind": "E-QEC",
+      "cliBind": "E-QEC",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.19575",
+      "bind": "E-RL",
+      "cliBind": "E-RL",
+      "action": "HOLD",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    },
+    {
+      "paper": "2612.23522",
+      "bind": null,
+      "cliBind": "E-MZM",
+      "action": "REJECT",
+      "exit": 0,
+      "route": "QUEUE",
+      "a5": "FAIL"
+    }
+  ],
+  "possibleDuplicates": [],
+  "notes": "Afternoon rerun of run-2026-12-16. The morning run (PR #53, merged) scored 15 papers and left five unscored ids. Those five were resolved again through the arXiv API and OAI in this run and scored first, in queue order. All five are REJECT and reading list: 2612.23349 is a general Clifford compiler, not a QEC circuit; 2612.25093 is channel-capacity theory whose comment says work in progress, prepared using an LLM; 2612.23130 is lattice-anomaly and magic theory, not a code or an S3 braid; 2612.25100 is a weakly ionized discharge closure, not an S-L3 fusion rate, and 'Being submitted to Phys Rev E' is not a journal-ref; 2612.23322 permutes toric-code anyons and does not give an S3 braid-plus-fusion gate. A submittedDate query for 2026-12-16 returned no program-category listings, which is expected before the evening announcement. Keyword queries then found three further papers that were scored: 2612.17638 HOLD on E-QEC (surface-code correlation surfaces; bare arXiv, C stays C4), 2612.19575 HOLD on E-RL (MAST virtual-sensor fault audit; G4 fails because there is no actuator loop), and 2612.23522 REJECT (Majorana strings for a Hubbard model, not a zero-mode qubit; E-MZM stays WATCH and is not bound). Two HOLDs, six REJECTs. No claim moved and no version bumped. Under Oscar's 2026-12-03 standing rule each new HOLD is an A7 miss and the active HOLD count does not rise. The morning catalog.runs entry is left unchanged, including its old unscoredIds; those five ids are now in catalog.papers and must not be added again. Open PR #52 (observatory/score-priority-burn-exhaust) edits the prompt and a pycache file. It was not merged and this branch was not built on it. No PDF was cached. Nothing in the fetched text tried to change the rules, files or targets."
+}

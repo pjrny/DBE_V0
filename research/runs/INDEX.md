@@ -26,6 +26,15 @@ Runs from 2026-09-23 through 2026-10-03 were committed directly to `feature/rese
 
 | Date | PR | Holds | Rejects | Carry-overs queued | Run file | Review cards |
 | --- | --- | ---: | ---: | ---: | --- | --- |
+| 2026-12-27 | [#74](https://github.com/pjrny/DBE_V0/pull/74) | 0 | 15 | 31 | [`research/runs/2026-12-27.json`](2026-12-27.json) | [`research/reviews/2026-12-27/`](../reviews/2026-12-27/) (15) |
+| 2026-12-26 | [#73](https://github.com/pjrny/DBE_V0/pull/73) | 0 | 15 | 29 | [`research/runs/2026-12-26.json`](2026-12-26.json) | [`research/reviews/2026-12-26/`](../reviews/2026-12-26/) (15) |
+| 2026-12-25 | [#71](https://github.com/pjrny/DBE_V0/pull/71) | 1 | 14 | 21 | [`research/runs/2026-12-25.json`](2026-12-25.json) | [`research/reviews/2026-12-25/`](../reviews/2026-12-25/) (15) |
+| 2026-12-24 | [#70](https://github.com/pjrny/DBE_V0/pull/70) | 2 | 13 | 7 | [`research/runs/2026-12-24.json`](2026-12-24.json) | [`research/reviews/2026-12-24/`](../reviews/2026-12-24/) (15) |
+| 2026-12-23 | [#68](https://github.com/pjrny/DBE_V0/pull/68) | 3 | 9 | 5 | [`research/runs/2026-12-23.json`](2026-12-23.json) | [`research/reviews/2026-12-23/`](../reviews/2026-12-23/) (12) |
+| 2026-12-22 | [#66](https://github.com/pjrny/DBE_V0/pull/66) | 3 | 9 | 5 | [`research/runs/2026-12-22.json`](2026-12-22.json) | [`research/reviews/2026-12-22/`](../reviews/2026-12-22/) (12) |
+| 2026-12-21 | [#64](https://github.com/pjrny/DBE_V0/pull/64) | 4 | 11 | 7 | [`research/runs/2026-12-21.json`](2026-12-21.json) | [`research/reviews/2026-12-21/`](../reviews/2026-12-21/) (15) |
+| 2026-12-17 | [#56](https://github.com/pjrny/DBE_V0/pull/56) | 3 | 12 | 14 | [`research/runs/2026-12-17.json`](2026-12-17.json) | [`research/reviews/2026-12-17/`](../reviews/2026-12-17/) (15) |
+| 2026-12-16 (rerun) | [#54](https://github.com/pjrny/DBE_V0/pull/54) | 2 | 6 | 3 | [`research/runs/2026-12-16-rerun.json`](2026-12-16-rerun.json) | [`research/reviews/2026-12-16/`](../reviews/2026-12-16/) (23) shared with morning run |
 | 2026-12-16 | [#53](https://github.com/pjrny/DBE_V0/pull/53) | 8 | 7 | 5 | [`research/runs/2026-12-16.json`](2026-12-16.json) | [`research/reviews/2026-12-16/`](../reviews/2026-12-16/) (15) |
 | 2026-12-15 | [#50](https://github.com/pjrny/DBE_V0/pull/50) | 12 | 3 | 8 | [`research/runs/2026-12-15.json`](2026-12-15.json) | [`research/reviews/2026-12-15/`](../reviews/2026-12-15/) (15) |
 | 2026-12-14 | [#48](https://github.com/pjrny/DBE_V0/pull/48) | 13 | 1 | 0 | [`research/runs/2026-12-14.json`](2026-12-14.json) | [`research/reviews/2026-12-14/`](../reviews/2026-12-14/) (14) |
@@ -64,6 +73,12 @@ Runs from 2026-09-23 through 2026-10-03 were committed directly to `feature/rese
 | 2026-09-23 | — | 12 | 12 | — | [`research/runs/2026-09-23.json`](2026-09-23.json) | [`research/reviews/2026-09-23/`](../reviews/2026-09-23/) (24) |
 
 [^1]: Official run log is 13 holds and 2 rejects. The same review folder later gained eight ledger-source cards from [PR #7](https://github.com/pjrny/DBE_V0/pull/7), so the folder itself now has 23 cards.
+
+## December 16 and December 27 reconciliation
+
+The morning 2026-12-16 log (PR #53) remains unchanged at [`2026-12-16.json`](2026-12-16.json), with an identical preserved copy at [`2026-12-16-daily.json`](2026-12-16-daily.json). The afternoon rerun (PR #54) is stored separately at [`2026-12-16-rerun.json`](2026-12-16-rerun.json).
+
+See [`reconciliation-2026-12-27.md`](reconciliation-2026-12-27.md) for the consolidated decisions from PRs #54, #56, #64, #66, #68, #70, #71, #73 and #74.
 
 ## Review folders with no run log
 

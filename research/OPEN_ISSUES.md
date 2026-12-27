@@ -1,6 +1,6 @@
 # Q = 1000 open issues and known limitations register
 
-As of 2026-12-06. Generated from `research/open_issues.json` by `research/render_open_issues.py`; edit the JSON, not this file.
+As of 2026-12-27. Generated from `research/open_issues.json` by `research/render_open_issues.py`; edit the JSON, not this file.
 
 Machine-readable list of outstanding issues and known limitations of currently known confinement, exhaust, plant and mathematics, from the two 2026-12-06 studies (Part I Industrial Dossier, Part II Pillar). Not part of the Observatory score; no claim in claims.json is changed by this file.
 
@@ -28,8 +28,8 @@ Studies: `research/studies/2026-12-06-q1000-industrial/dossier.md`, `research/st
 | fuels | 4 | 4 |
 | mathematics & modeling | 8 | 8 |
 | data & provenance | 4 | 4 |
-| Observatory process | 7 | 7 |
-| **all** | **52** | **52** |
+| Observatory process | 5 | 7 |
+| **all** | **50** | **52** |
 
 Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 
@@ -92,6 +92,7 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Quantified gap:** Divertor limit x3/x4 hit the same floor (~3.0 m at H98 1.2): another constraint then binds; ARC size needs x2 with H98 >= 1.2, or x3 with H98 >= 1.1
 - **Source:** Federici 2024 NF 64 036025 p6; phase8_industrial/dark_region.json (S1); pillar/beams_stack.json
 - **Test:** hypothesis: A two-point SOL + detachment model coupled to core seeding predicts published ITER, EU-DEMO 2018, ARC and SPARC P_fus within |ln ratio| <= 0.3 and supports x2 divertor; null: Coupled model moves R_min by > 30% or fails any design; kill: Coupled model moves R_min by > 30%: withdraw the 0-D headline radii (proposed (ours), not sourced)
+- **History:** 2026-12-27 Park et al., SPARC SOLPS-ITER simulations (10 and 29 MW): three standard definitions of lambda_q typically differ by 2x and by up to 3.3x at chi = 0.03 m^2/s. Matching a single lambda_q does not uniquely constrain particle and heat transport; recycling-driven flows can broaden or sharpen the width. CONDITIONAL 0-D sensitivity, assuming the same narrowing applies at 675 MW and Q_sci = 1000: if the effective width is 2.0-3.3x narrower, the required divertor radiated fraction rises from 85% to 92.5-95.5% (from 90% to 95.0-97.0%), and the Lengyel impurity fraction rises 4.0-10.9x. Transfer from SPARC to this point is not shown. The standing R = 5.4-6.7 m is unchanged pending a jointly calibrated reactor-scale simulation.
 
 ### OI-007 · Helium ash exhaust rho* <= 5 at reactor scale
 
@@ -111,6 +112,7 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Quantified gap:** R_min +24% mean (range +4% to +238%); Q=1000 lost in 8 of 128 stacks
 - **Source:** pillar/floor_diag.json; pillar/beams_stack.json
 - **Test:** hypothesis: Radiating in the divertor/SOL instead of the core removes most of the 24% penalty within the divertor limit; null: Penalty remains >= 15%; kill: No placement keeps both the divertor limit and R_min within 5% of the unseeded stack: detachment and Q=1000 stay in conflict; method: Paired over the 120 feasible stacks, Wilcoxon signed-rank p < 0.05 (proposed (ours), not sourced)
+- **History:** 2026-12-27 Park et al., SPARC SOLPS-ITER simulations (10 and 29 MW): three standard definitions of lambda_q typically differ by 2x and by up to 3.3x at chi = 0.03 m^2/s. Matching a single lambda_q does not uniquely constrain particle and heat transport; recycling-driven flows can broaden or sharpen the width. CONDITIONAL Lengyel estimate (f_z proportional to lambda_q^-2): a 2.0-3.3x narrower effective width needs 4.0-10.9x the impurity fraction. At fixed core-divertor enrichment, core argon would rise from 0.20% to 0.80-2.18%, reducing D-T fusion power by about 21-60% relative to that baseline. This is our sensitivity estimate, not a result reported by Park et al.
 
 ### OI-009 · Detachment is bimodal near the operating point
 
@@ -120,6 +122,7 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Statement:** The detachment surrogate splits into a hot and a cold mode; point estimates average across a bifurcation. Chen 2026 shows DIII-D detachment control within 2% on hardware, but not at reactor P_sep/R.
 - **Quantified gap:** Chen 2026: within 2% (DIII-D); no reactor-scale data
 - **Source:** 2609.28116 abstract; Chen 2026 NF 66 036014
+- **History:** 2026-12-27 Park et al., SPARC SOLPS-ITER simulations (10 and 29 MW): three standard definitions of lambda_q typically differ by 2x and by up to 3.3x at chi = 0.03 m^2/s. Matching a single lambda_q does not uniquely constrain particle and heat transport; recycling-driven flows can broaden or sharpen the width. CONDITIONAL: on a 90% EU-DEMO-like radiated baseline, a 3.3x narrower width would require 96.97% divertor radiation, leaving about 3% of exhaust power unradiated. This narrows the operating margin near detachment; it does not by itself establish where the detachment bifurcation lies. The Lengyel impurity requirement rises 4.0-10.9x under the same assumption.
 
 ### OI-010 · Tungsten content and He-induced tungsten damage not coupled to Q
 
@@ -129,6 +132,7 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Statement:** jne-04 (PSI-2 linear device) shows helium causes tungsten bubbles. The Part I Phase-5 DAG carries c_W <= 2e-4 as an OPEN premise; the underlying source of that threshold was not re-verified in this run.
 - **Quantified gap:** c_W <= 2e-4 (carried from Part I DAG; source not re-verified)
 - **Source:** jne-04 (corpus); Part I dossier Phase 5
+- **History:** 2026-12-27 WEST, abstract-level only: in lower-single-null discharges with 4 MW of lower-hybrid power, nitrogen injection suppressed the lower-divertor tungsten sources. The tungsten-coated lower-hybrid antenna limiters appeared to dominate core tungsten content; the smaller divertor contribution came mainly from the inner target. The abstract gives no numeric tungsten fraction. Bottleneck: main-chamber sources can add core tungsten and radiation losses. Catalyst: a reactor-scale model coupling wall, antenna-limiter and divertor tungsten sources to Q_sci = 1000. Kill criterion: core tungsten exceeds the radiative collapse threshold under detached high-power operation.
 
 ## magnets
 
@@ -342,14 +346,15 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Quantified gap:** 5-7 orders of intensity; ICRH +0.7%
 - **Source:** PRC 110 034614 p1; ZEUS 103107 p2; 062503 p6
 
-### OI-033 · Alpha channeling has no source in the corpus or catalog
+### OI-033 · Alpha channeling has only a candidate simulation source
 
-*A method to steer fusion alpha energy into useful places is on the list, but we have no paper on it.*
+*One simulation paper discusses a mechanism related to steering alpha-particle energy, but it does not calculate alpha channeling itself.*
 
 - **Status:** open · **Tier:** OPEN · **Kind:** gap · **Studies:** II
-- **Statement:** No hit for "alpha channel*" in the 289 PDFs or the 607-paper catalog. Not quantified (evidence tier E0).
+- **Statement:** Candidate source added 2026-12-27: Cheng et al., 10.1088/1741-4326/aeca64 (simulation-only, antenna-driven, pending full-text check). The 2026-12-06 search found no hit for "alpha channel*" in the 289 PDFs or the 607-paper catalog. Not quantified.
 - **Quantified gap:** not quantified
-- **Source:** pillar/inventory.json; keyword search over phase8_industrial/txt (not shipped) and research/catalog.json
+- **Source:** pillar/inventory.json; keyword search over phase8_industrial/txt (not shipped) and research/catalog.json; https://doi.org/10.1088/1741-4326/aeca64
+- **History:** 2026-12-27 Candidate alpha-channeling source, simulation-only and antenna-driven, pending full-text check: hybrid MEGA simulations show thermal ion heating by a low-frequency quasi-mode generated by two reversed-shear Alfven eigenmodes driven by an antenna. The authors relate this to alpha channeling in future burning plasmas. The abstract reports no channeling fraction and no direct computation of alpha-particle channeling.
 
 ## mathematics & modeling
 
@@ -390,14 +395,15 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 - **Quantified gap:** n = 320, seed 20261206
 - **Source:** phase8_industrial/voi_mc.py, voi_mc_results.json, voi_analysis.json
 
-### OI-038 · No formal (Lean) artifact touches the Q path
+### OI-038 · Formal (Lean) artifacts cover only 0-D parts of the Q path
 
-*Nothing in the Q = 1000 chain has been machine-proved; compiled code would not equal confidence anyway.*
+*An external Lean library proves parts of a simplified fusion model, but nothing machine-proved covers a whole power plant.*
 
 - **Status:** open · **Tier:** SEMANTICALLY UNVERIFIED · **Kind:** gap · **Studies:** I
-- **Statement:** There is no Lean in the repo. The only formal artifact (openai/math #362 Vlasov-Maxwell at fd4aeeb2e) binds S-L3 as background only. The SEMANTICALLY UNVERIFIED tier is empty for the Q path.
-- **Quantified gap:** 0 formal artifacts on the Q path
-- **Source:** Part I dossier Phase 5; research/claims.json (S-L3)
+- **Statement:** External bjbraams/lean-plasma (8e06d77) compiles with standard axioms and covers the 0-D Lawson criterion, burn stability and 0-D divertor algebra. It has no plant terms and is SEMANTICALLY UNVERIFIED for whole-plant Q = 1000. PlasmaLean's stellarator clause C2 remains open. The earlier openai/math #362 Vlasov-Maxwell artifact (fd4aeeb2e) binds S-L3 as background only.
+- **Quantified gap:** External 0-D formalization only; 0 formal artifacts covering whole-plant Q_eng or Q_wall
+- **Source:** https://github.com/bjbraams/lean-plasma/commit/8e06d77; research/discoveries/discoveries.json D-20261220-03, D-20261222-04, D-20261225-03; Part I dossier Phase 5
+- **History:** 2026-12-27 External bjbraams/lean-plasma at 8e06d77 (Lean v4.37.0) rebuilt successfully (13,016 jobs); the checked theorems use only the standard axioms propext, Classical.choice and Quot.sound, with no sorry and no custom axioms. It formalizes the 0-D Lawson criterion, burn stability and 0-D divertor algebra. Bottleneck: the 0-D model has no plant terms (coolant pumping, fixed loads, recirculation, Q_eng) and omits 2-D/3-D exhaust, helium ash, pedestal, tungsten and fast-alpha physics, so it is SEMANTICALLY UNVERIFIED for whole-plant Q = 1000. Catalyst: a coupled plasma and plant formalization, or coupling to validated 2-D/3-D transport and exhaust bounds. Kill criterion: 2-D/3-D or plant-coupled physics falsifies the model premises.; 2026-12-27 PlasmaLean at 0f0a6889: the three relevant bounce-action files rebuilt and the 10 checked theorems use only standard axioms. KILLED: the claim that this closes clause C2 (trapped-particle confinement) of PlasmaLean's stellarator contract. The file states that the family of closed orbits for the magnetic field, the special coordinates and the identification with the first-well action are still missing. A stored numerical check found turning-point action variation of 0.005537 over 60 bounces, 5.56 times the earlier margin of 9.96e-4. C2 remains open.
 
 ### OI-039 · Paper abstract Q = 1000 radius conflicts with the exhaust-constrained result
 
@@ -480,11 +486,12 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 
 *The Observatory has no slot for the papers that matter most for Q = 1000, so they are rejected on a technicality.*
 
-- **Status:** open · **Tier:** OPEN · **Kind:** gap · **Studies:** I · **Blueprint:** B3
-- **Statement:** 123 of 493 cards have no claim bound; claims.json has E-S3, E-QEC, E-RL, E-MZM, E-TC, E-FR, E-HOL, E-5, S-L1..S-L4, S-Q only. Exhaust (H3), He exhaust (H4) and burn control (H5) have no claim ID, so Auto-Gate A1 misses.
+- **Status:** in-progress · **Tier:** OPEN · **Kind:** gap · **Studies:** I · **Blueprint:** B3
+- **Statement:** 123 of 493 cards have no claim bound; claims.json has E-S3, E-QEC, E-RL, E-MZM, E-TC, E-FR, E-HOL, E-5, S-L1..S-L4, S-Q only. Exhaust (H3), He exhaust (H4) and burn control (H5) have no claim ID, so Auto-Gate A1 misses. Update 2026-12-27: E-EXH and E-BURN now exist as HOLD claims.
 - **Quantified gap:** 123/493 unbound cards
 - **Source:** research/reviews.json; research/claims.json; Part I dossier Master Index
 - **Test:** hypothesis: Adding HOLD claims E-EXH, E-HE, E-BURN raises the share of cards binding H2-H5 to >= 30% over the next 8 runs; null: No change versus the last 8 runs; Fisher exact one-sided p >= 0.05; kill: No OPEN premise moves to CONDITIONAL in 8 runs (proposed (ours), not sourced)
+- **History:** 2026-12-27 HOLD claims E-EXH (divertor exhaust, including helium ash) and E-BURN (burn control and fuelling) were added to claims.json, so future papers on these topics can pass gate A1. No separate E-HE claim was added. Earlier REJECT decisions are retained and cataloged; they were not rescored. Left open to evaluate the pre-registered test over the next runs.
 
 ### OI-048 · Backlog and cadence: harvest exceeds scoring capacity every run
 
@@ -518,10 +525,11 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 
 *Power-plant self-use limits electricity gain more than plasma gain does, but the Observatory does not track it.*
 
-- **Status:** open · **Tier:** OPEN · **Kind:** gap · **Studies:** II · **Blueprint:** NB1
-- **Statement:** Part II shows Q_eng is capped at 3.75-4.6 by eta_th/f_pump regardless of Q_sci. No claim or review binds plant loads.
+- **Status:** in-progress · **Tier:** OPEN · **Kind:** gap · **Studies:** II · **Blueprint:** NB1
+- **Statement:** Part II shows Q_eng is capped at 3.75-4.6 by eta_th/f_pump regardless of Q_sci. No claim or review binds plant loads. Update 2026-12-27: E-PLANT now exists as a HOLD claim.
 - **Quantified gap:** ceiling 3.75-4.6
 - **Source:** pillar/qeng.json; research/claims.json
+- **History:** 2026-12-27 Meschini and Moscheni find that divertor fuel puffing in detached plasmas averages about ten times the net core fuel deposition, across tokamaks and stellarators. CONDITIONAL arithmetic at 675 MW, Q_sci = 1000 (tritium burn 0.1037 kg/day): for 50:50 D:T puffing and k = 10, f_b,eff = f_b/(1+k) = f_b/11, giving 114.1 kg/day throughput at f_b = 1% (10.4 kg/day at k = 0) and 11.4 kg/day at f_b = 10%. If D-rich puffing without isotope rebalancing lowered the core tritium fraction from 0.50 to 0.30 or 0.20, P_fus would fall by 16% or 36%. Bottleneck: detachment increases tritium throughput and inventory. Catalyst: closed mid-leg or high-neutral-compression divertors, stronger impurity seeding, or isotope-balanced fuelling that reduce k. Kill criterion: tritium inventory or pumping power breaks tritium self-sufficiency or Q_eng viability under detached operation.; 2026-12-27 HOLD claim E-PLANT (plant recirculation and tritium fuel cycle) was added to claims.json. Earlier REJECT decisions are retained and were not rescored.
 
 ### OI-052 · Protocol methods are transplanted from other fields (G4 platform mismatch)
 
@@ -545,10 +553,10 @@ Premise-DAG tiers: PROVED 9, SEMANTICALLY UNVERIFIED 1, CONDITIONAL 22, OPEN 20.
 | PC-07 | I | M2 section: add the estimability caveat and pre-register B1 (M2 v3). | proposed, awaiting approval | OI-014, OI-013 |
 | PC-08 | I | sim/m2/sim.py: abort on not sol.success (results unchanged; 0 failures observed). | proposed, awaiting approval | OI-015 |
 | PC-09 | I | dbe/: label plasma.py, risk.py and controller.py as placeholders; drop the FractonMemory dependency (E-FR is CUT). | proposed, awaiting approval | OI-040 |
-| PC-10 | I | Observatory: add E-EXH, E-HE and E-BURN HOLD claims; narrow E-QEC; state that E-RL C4 is magnetic, tearing and detachment control, not burn control. | proposed, awaiting approval | OI-047, OI-046, OI-050 |
+| PC-10 | I | Observatory: add E-EXH, E-HE and E-BURN HOLD claims; narrow E-QEC; state that E-RL C4 is magnetic, tearing and detachment control, not burn control. | partially applied 2026-12-27 (Oscar-approved): E-EXH and E-BURN added as HOLD; E-HE, E-QEC narrowing and E-RL wording not applied | OI-047, OI-046, OI-050 |
 | PC-11 | II | Network-identity paragraph: side-by-side Q is a fusion-weighted harmonic mean; cascades are recirculation; Q_eng does not depend on routing. | proposed, awaiting approval | OI-024, OI-025 |
 | PC-12 | II | Q_eng ceiling eta_th/f_pump with the elasticity table; Q_eng = 1000 needs pumping <= 0.04% of thermal power and Q_sci >= 4,300-5,500. | proposed, awaiting approval | OI-018 |
 | PC-13 | II | Beam inventory with evidence tiers and minimal sets (23 T magnets necessary at ARC size; 2.6 m floor from the inboard build). | proposed, awaiting approval | OI-011, OI-012 |
 | PC-14 | II | Seeding caveat: +24% radius on average, and Q = 1000 lost in 8 of 128 stacks. | proposed, awaiting approval | OI-008 |
 | PC-15 | II | Catalog note for 2610.11080: record the up-to-50% cross section, the 33/50% heating saving and the ~6 kg/day/GW figure with pages; flag the commercial affiliation; keep the REJECT and add no claim unless the user decides otherwise. | proposed, awaiting approval | OI-030 |
-| PC-16 | II | Observatory: consider a HOLD claim for plant recirculation (pumping, fixed loads), which now limits Q_eng more than Q_sci does. | proposed, awaiting approval | OI-051 |
+| PC-16 | II | Observatory: consider a HOLD claim for plant recirculation (pumping, fixed loads), which now limits Q_eng more than Q_sci does. | applied 2026-12-27 (Oscar-approved): E-PLANT added as HOLD | OI-051 |
