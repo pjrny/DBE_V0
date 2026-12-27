@@ -1,6 +1,546 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-27",
   "cards": [
+    {
+      "id": "rev-2026-12-27-nf-2026-aec96e",
+      "paperId": "nf-2026-aec96e",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Reports integrated 3D-field (RMP) control of ELMs in long-pulse KSTAR operation, with discharges lasting up to 45 s. The scheme combines core-edge spectrum optimization with multiple rows of 3D coils, preemptive initiation from an ML detector of the L-H transition, adaptive amplitude control driven by real-time ELM detection, and operational optimization to keep access to ELM-suppressed regimes. Besides suppressing transient edge heat fluxes, minimizing unnecessary 3D field components is reported to mitigate steady-state thermal loads and fast-ion losses and to restore confinement in RMP scenarios.",
+        "why": "Exhaust-related: ELM suppression protects divertor targets and the integrated control is relevant to plant control (E-RL), but the abstract gives no heat-flux, confinement or Q numbers, and KSTAR pulses are far from burning-plasma conditions. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list; mapped in Discoveries.",
+        "limit": "Abstract-level only; no numeric heat-flux reduction or confinement factor; superconducting long pulse, not a burning plasma."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 66,
+        "confidence": 82,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec96e. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec6ae",
+      "paperId": "nf-2026-aec6ae",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Extrapolates the separatrix operational space (SepOS) to SPARC and adds detachment access criteria to form a power-exhaust-constrained SepOS (PE-SepOS), using SPARC SOLPS-ITER datasets. It links exhaust quantities (perpendicular heat flux, target electron temperature, separatrix neon concentration) to SepOS parameters. Reported trade-offs: high impurity radiation lowers separatrix density (for example 50% reductions at separatrix neon concentration 2%), and QCE access at high density and high alpha_t requires a compromise between radiative fraction and density/neutral pressure.",
+        "why": "Exhaust: directly about the exhaust-constrained operational space that sets compact size (OI-006, OI-008, OI-009, OI-010). Covered earlier in Discoveries 2026-12-17. The trade-offs tighten, not relax, the exhaust constraint. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Projections for SPARC subject to validation in early SPARC operation; no reactor-size number in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 72,
+        "confidence": 82,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec6ae. Nuclear Fusion (online 2026-12-16). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec96d",
+      "paperId": "nf-2026-aec96d",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Compares pedestal transport across three H-mode JET-ILW pulses with increasing neon seeding, designed to explore ITER baseline features including a radiative divertor. Seeding raised pedestal temperatures and lowered densities, with an overall increased confinement time and reduced divertor power load. Gyrokinetic calculations identify the key transport parameters, and the positive trend is found consistent with processes mainly in the scrape-off layer that lower pedestal density and favour ELM-free states.",
+        "why": "Exhaust-related: impurity seeding for divertor heat-load control versus confinement (OI-008). Qualitative at abstract level; no numbers for confinement or heat load. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Three pulses; qualitative agreement only; abstract gives no numeric confinement or heat-load change."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 60,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec96d. Nuclear Fusion (online 2026-12-16). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-ppcf-2026-aec7fa",
+      "paperId": "ppcf-2026-aec7fa",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Shows that the ELM energy loss normalized by stored energy for high-density small/QCE ELM regimes scales inversely with the separatrix turbulence parameter alpha_t, while pedestal-top collisionality does not organize the data well. A seven-tokamak database with normalized ELM losses from 0.5% to 14% is analysed. For small/QCE ELMs, f_ELM [Hz] = 46 exp(2.25 alpha_t) and dE_ELM/W [%] = 1.6 exp(-alpha_t/1.8). For SPARC-relevant alpha_t = 0.46 and ITER high-fuelling alpha_t = 0.64 it predicts 1.3 +/- 0.56% and 1.1 +/- 0.49%, and below 1% for alpha_t > 1.",
+        "why": "Exhaust-related: ELM energy loss sets transient divertor loads (OI-006). The scaling is an initial step and the authors call for broader datasets. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Authors describe it as an initial step; type-I ELM population insufficient for a robust scaling."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 62,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1361-6587/aec7fa. Plasma Physics and Controlled Fusion (online 2026-12-21). Licence https://creativecommons.org/licenses/by/4.0/. Journal version of arXiv:2608.21179 (OAI doi link)."
+    },
+    {
+      "id": "rev-2026-12-27-ppcf-2026-aed03e",
+      "paperId": "ppcf-2026-aed03e",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Uses SOLPS-ITER to study strike-point position and drifts on detachment and target heat loads in the HL-3 upper closed divertor, comparing X-point slot closed (XSC), common-SOL (CSOL) and far-SOL (FSOL) strike points. Without drifts at P_SOL = 15 MW and neon injection 1.0e20 s^-1, XSC and CSOL are near-detached (about 3 eV, 2.5 MW/m2 and about 7 eV, 3.8 MW/m2) while FSOL stays attached (about 21 eV, 6.8 MW/m2). FSOL is drift-sensitive: under unfavourable Bt, target Te rises to about 79 eV and heat flux to about 22.3 MW/m2. Recommends keeping the strike point within +/-3.5 cm of the V-shaped corner for high-power D-T operation on HL-3.",
+        "why": "Exhaust: divertor configuration and drift effects on target loads (OI-006, OI-009). Simulation for HL-3, not a reactor; numbers are device-specific. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "SOLPS-ITER simulation only; HL-3 geometry; no reactor extrapolation."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 64,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1361-6587/aed03e. Plasma Physics and Controlled Fusion (online 2026-12-17). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-ppcf-2026-aec8ac",
+      "paperId": "ppcf-2026-aec8ac",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Studies tungsten-induced plasma termination in W7-X by injecting massive tungsten with tracer-encapsulated solid pellets. Termination occurred when the radiated energy loss from injected tungsten approached or exceeded the combined stored and heating energy; recovery occurred when central heating compensated radiative losses. Termination is governed by inward-propagating cold fronts from ionization radiation of inward-moving tungsten, supported by STRAHL transport modelling.",
+        "why": "Impurity resilience and tungsten radiation (OI-010), relevant to burn survival but not a Q or exhaust-width result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Stellarator, deliberately massive injection; threshold stated qualitatively."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 45,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1361-6587/aec8ac. Plasma Physics and Controlled Fusion (online 2026-12-18). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-ppcf-2026-aec800",
+      "paperId": "ppcf-2026-aec800",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Investigates the density dependence of edge radiated power in the HSX non-resonant divertor with absolute EUV photodiode arrays and EMC3-EIRENE modelling. Radiated power increases linearly with density across wall conditions and working gases. Radiation is localized near strike lines at lower densities but penetrates inside the last-closed flux surface at higher densities, constraining the maximum achievable edge radiation. Patterns share features with W7-X and LHD.",
+        "why": "Exhaust: radiative power exhaust limits in stellarators (OI-006, OI-008). Small experiment; no reactor numbers. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Small stellarator; linear scaling stated without coefficients in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 50,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1361-6587/aec800. Plasma Physics and Controlled Fusion (online 2026-12-18). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-ppcf-2026-aec7fb",
+      "paperId": "ppcf-2026-aec7fb",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Presents the first detailed experimental study of parallel scrape-off-layer currents in W7-X and their effect on sheath drop and divertor heat fluxes. Significant parallel currents occur in long connection length regions under attached conditions; upper/lower divertor current profiles are asymmetric at low density, correlating with pressure asymmetries and consistent with E_r x B drift flows. SOL currents modify floating potential and sheath drop, and corrected sheath transmission coefficients show a redistribution of divertor heat flux.",
+        "why": "Exhaust: heat-flux distribution on stellarator divertors (OI-006). No reactor relevance quantified. No KEEP or HOLD claim covers exhaust (A1 miss per OI-047). Off-path reading list.",
+        "limit": "Attached plasmas only; redistribution described qualitatively."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 48,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1361-6587/aec7fb. Plasma Physics and Controlled Fusion (online 2026-12-09). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec3be",
+      "paperId": "nf-2026-aec3be",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Studies energetic-particle-driven instabilities when the resonant distribution forms on a timescale comparable to the mode growth, rather than being fully established beforehand. Saturation at large omega_b/nu_eff, normally linked to strongly driven excitation, can occur even if the mode stays near its nonlinear stability threshold. Analytic models are extended to a time-dependent linear growth rate and agree with nonlinear kinetic simulations; differences are strongest for diffusively relaxing distributions. An experimentally measurable figure of merit for proximity to nonlinear threshold is proposed.",
+        "why": "Energetic-particle stability in burning plasmas, background physics for alpha confinement, but no Q, loss or exhaust number. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Theory and reduced kinetic simulation; no device comparison numbers in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 40,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec3be. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec970",
+      "paperId": "nf-2026-aec970",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Extends a picture of zonal-flow generation in ITG turbulence (modulational instability versus Kuramoto-type phase synchronization) to internal transport barrier conditions. Global gyrokinetic simulations show modulational instability with phase locking among modes in a narrow high-gradient region embedded in a broad low-gradient background; as the region broadens the mechanism transitions to phase synchronization. Phase locking strengthens across R0/L_Tc = 7, 9 and 12, and the zonal-flow shear progressively reduces ion heat diffusivity.",
+        "why": "Confinement physics (ITB formation), not a Q-ledger or exhaust result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Idealized global gyrokinetic setup; abstract gives trends, no diffusivity values."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 38,
+        "confidence": 78,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec970. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec616",
+      "paperId": "nf-2026-aec616",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Studies nonlinear saturation of a single-n toroidal Alfven eigenmode from thermal plasma nonlinearities with gyrokinetic PIC simulations at ITPA parameters, with and without n = 0 zonal fields. Without zonal fields, saturation is governed by thermal plasma nonlinearities for gamma_L/omega_n > 0.47%, with weak dependence on growth rate; the TAE frequency decreases as amplitude grows due to phase-space zonal structures, and saturation occurs when the mode merges into the continuum. Including zonal fields raises the saturation level by roughly a factor of 2.",
+        "why": "Energetic-particle mode saturation, background for alpha losses, no Q or loss fraction. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Single-n, ITPA benchmark parameters."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 40,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec616. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec420",
+      "paperId": "nf-2026-aec420",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Characterizes MHD-driven disruptions during current ramp-down in ADITYA-U that are not described by the conventional locked-mode mechanism. Over hundreds of discharges, when certain parameters exceed a threshold rate, the disruption is preceded by a steady rise then sudden cessation of MHD mode-rotation frequency before the current quench. Occurrence depends mainly on current decay rate and magnitude and edge safety factor; core radiation rises during decay, indicating a hollow temperature profile that destabilizes the mainly 2/1 drift-tearing mode.",
+        "why": "Disruption physics during termination (OI-004 context), small device, no energy or runaway numbers. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "ADITYA-U only; mechanism described qualitatively."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 36,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec420. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aecae9",
+      "paperId": "nf-2026-aecae9",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Studies irradiation effects on FeAl/Al2O3 tritium permeation barrier coatings about 250 nm thick on 304 stainless steel, irradiated by 800 keV Ar2+ ions at 450 degrees C. Irradiation introduces vacancy-type defects and the barrier performance decays rapidly, but the coatings keep a deuterium permeation reduction factor above 10^6 at 500 degrees C after irradiation to 2e16 ions cm^-2 (5.9 dpa).",
+        "why": "Tritium retention in plant materials; not a plasma Q or exhaust result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Ion irradiation surrogate, deuterium permeation as tritium proxy."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aecae9. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec848",
+      "paperId": "nf-2026-aec848",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Develops Gaussian-process and hierarchical neural-network surrogate models for nonlinear energetic beam and alpha-particle transport fluxes, with uncertainty estimates, for an ITER steady-state scenario, trained on nonlinear FAR3d gyrofluid simulations. Both reproduce the transport fluxes with high accuracy; surrogate evaluation is about five to six orders of magnitude faster than a full FAR3d simulation, but predicts the instantaneous transport response rather than evolving the nonlinear system.",
+        "why": "Modelling speed-up for energetic-particle transport; no new physics result or Q number. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Proof of concept; surrogate of FAR3d, inherits its model limits."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 38,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec848. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "id": "rev-2026-12-27-nf-2026-aec88d",
+      "paperId": "nf-2026-aec88d",
+      "date": "2026-12-27",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic (OI-047/OI-051); G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fusion/plasma paper, but claims.json has no KEEP or HOLD claim that binds it exactly (A1 miss per OI-047/OI-051). Off-path reading list.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Experimentally demonstrates enhanced hot-electron generation with instantaneous low-coherence lasers of 0.2% and 0.6% bandwidth at 2-8e14 W cm^-2 and energies up to 620 J. Hot-electron temperature and hard x-ray yield increase compared with a narrowband laser; the 0.6% broadband laser has about 4 times the hot-electron energy conversion efficiency of the narrowband laser, reaching a maximum of 2.8%.",
+        "why": "ICF/high-energy-density laser-plasma physics; off the magnetic-confinement Q path. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+        "limit": "Hot-electron source study; no fusion yield."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 25,
+        "confidence": 80,
+        "popularity": 4
+      },
+      "math": "Crossref DOI 10.1088/1741-4326/aec88d. Nuclear Fusion (online 2026-12-15). Licence https://creativecommons.org/licenses/by/4.0/."
+    },
     {
       "id": "rev-2026-12-16-2612.19024",
       "paperId": "2612.19024",
