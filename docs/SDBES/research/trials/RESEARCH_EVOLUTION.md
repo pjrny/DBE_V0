@@ -53,3 +53,7 @@ MLE-002-ATTEMPT-004 repairs the prior failed unrestricted observational equality
 
 ## Assumption Domain Packs and adjustable exploration
 [Proposed pack contract](assumption-domain-packs/README.md) and [synthetic sensitivity sweep](benchmarks/DBE-BENCH-SURPRISE-001/sensitivity/README.md). Different assumptions may be scoped into separate research branches; formal correctness, empirical validity, engineering feasibility and hard safety gates remain separate. Neither the illustrative pack nor sweep is production policy.
+
+## 2026-12-26 — discovery scan journal and action continuation
+
+[Scan-routing package](discovery-scan-routing/2026-12-26/README.md): 10 P1, 9 P2, 3 P3 candidate actions. Source triage and designed controls only. B04 links the prior surprise-retention experiment; AlienLab and Digital Tycho share one active rival-law development fixture. Preserve actual run/evidence, hidden-law scope, source data vintage and scenario limits; no canonical status changes.

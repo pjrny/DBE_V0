@@ -1,0 +1,171 @@
+{
+  "controls": {
+    "DBE-1226-04": {
+      "cases": [
+        {
+          "evidence_complete": false,
+          "execution_complete": false,
+          "scientific_completion": false
+        },
+        {
+          "evidence_complete": true,
+          "execution_complete": false,
+          "scientific_completion": false
+        },
+        {
+          "evidence_complete": false,
+          "execution_complete": true,
+          "scientific_completion": false
+        },
+        {
+          "evidence_complete": true,
+          "execution_complete": true,
+          "scientific_completion": true
+        }
+      ],
+      "false_pass_execution_only": 1
+    },
+    "DBE-1226-05": {
+      "actual_harness_comparison_executed": false,
+      "corruptions_rejected": 3,
+      "receipt_gate_checks": 4
+    },
+    "DBE-1226-06": {
+      "active_probe": 2,
+      "active_probe_classes": 3,
+      "ambiguous_probe_classes": 1,
+      "heldout_contexts": [
+        3,
+        4
+      ],
+      "rivals": 3,
+      "trials": [
+        {
+          "heldout_pass": true,
+          "hidden_evaluator_id": 0,
+          "survivors": [
+            0
+          ]
+        },
+        {
+          "heldout_pass": true,
+          "hidden_evaluator_id": 1,
+          "survivors": [
+            1
+          ]
+        },
+        {
+          "heldout_pass": true,
+          "hidden_evaluator_id": 2,
+          "survivors": [
+            2
+          ]
+        }
+      ]
+    },
+    "DBE-1226-08": {
+      "coal_stock_million_tons": 101,
+      "coal_stock_mom_change_pct": 4.1,
+      "net_generation_yoy_change_pct": 3.0,
+      "observation_only": true,
+      "observation_period": "2026-10",
+      "release_date": "2026-12-22",
+      "source": "https://www.eia.gov/electricity/monthly/update/archive/december2026/"
+    },
+    "DBE-1226-B02": {
+      "common_design_loss": 5,
+      "ideal_independent_design_loss": 0,
+      "mechanical_constraints_and_cost_unmodeled": true
+    },
+    "DBE-1226-B03": {
+      "anionic_redox_validation": false,
+      "equal_net_spin": 0,
+      "pair_correlation_sums": [
+        0,
+        -4
+      ]
+    },
+    "DBE-1226-B05": {
+      "illustrative_balances": [
+        {
+          "change": 5,
+          "local_conversion": -2,
+          "net_transport": 7
+        },
+        {
+          "change": -1,
+          "local_conversion": 2,
+          "net_transport": -3
+        }
+      ],
+      "local_only_wrong_sign": 2,
+      "real_PIC_MMS_reanalysis": false
+    },
+    "DBE-1226-C03": {
+      "agent_comparison_executed": false,
+      "exact_reciprocal_squared_index_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "invalid_7_rejected": true
+    },
+    "DBE-1226-C04": {
+      "no_duplicate_trial": true,
+      "shared_control": "DBE-1226-06"
+    },
+    "DBE-1226-C05": {
+      "actual_quantum_system_tested": false,
+      "delta_F_at_T1": "1",
+      "delta_F_at_T3": "-1"
+    },
+    "DBE-1226-C06": {
+      "filter_data_reanalysis": false,
+      "operational_rank": [
+        "B",
+        "A"
+      ],
+      "proxy_rank": [
+        "A",
+        "B"
+      ]
+    },
+    "DBE-1226-C07": {
+      "implied_requirement_MW": 158712,
+      "not_prediction_or_calibration": true,
+      "reported_FRR_UCAP_MW": 10933,
+      "reported_combined_UCAP_MW": 142399,
+      "reported_peak_load_forecast_MW": 171916,
+      "reported_reliability_shortfall_MW": 16313,
+      "reported_secured_UCAP_MW": 131466,
+      "reported_target_IRM_pct": 20.4,
+      "reported_total_RTO_IRM_pct": 8.0,
+      "source": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+      "static_gap_scenarios": [
+        {
+          "fraction_gap_closed": 0.0,
+          "remaining_shortfall_UCAP_MW": 16313.0
+        },
+        {
+          "fraction_gap_closed": 0.25,
+          "remaining_shortfall_UCAP_MW": 12234.75
+        },
+        {
+          "fraction_gap_closed": 0.5,
+          "remaining_shortfall_UCAP_MW": 8156.5
+        },
+        {
+          "fraction_gap_closed": 1.0,
+          "remaining_shortfall_UCAP_MW": 0.0
+        }
+      ]
+    }
+  },
+  "development_only": true,
+  "id": "DBE-SCAN-ROUTING-20261226-CONTROLS-001",
+  "scientific_promotion": false
+}

@@ -66,3 +66,5 @@ The [mechanism registry](research/trials/MECHANISM_REGISTRY.json) is the cumulat
 [MLE-002-ATTEMPT-005](research/trials/math-learning/MLE-002-ATTEMPT-005/README.md) records a scoped follow-up to the future-observable linear closure mechanism in the existing register, including an adverse DDF objective-revision test. [DBE-BENCH-SURPRISE-001](research/trials/benchmarks/DBE-BENCH-SURPRISE-001/README.md) is an approved synthetic discovery selection benchmark. Neither establishes actual project transfer, independent formal replication nor scientific promotion.
 
 [Assumption Domain Packs](research/trials/assumption-domain-packs/README.md) — proposed explicit, versioned assumption overlays and separately adjustable exploration policy. Conditional results remain scoped; mathematical, physical and engineering transfer gates are not interchangeable.
+
+[Recent scan routing and bounded controls](research/trials/discovery-scan-routing/2026-12-26/README.md) link proposed active rival-law discrimination, hidden relationships and exact numerical tool verification to the research trail. These are not new canonical mathematical mechanisms; actual holdout and review are required.

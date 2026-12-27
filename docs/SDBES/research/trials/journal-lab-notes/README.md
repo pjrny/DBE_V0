@@ -49,3 +49,11 @@ The living journal records the chronological history of every mathematical attem
 [MLE-002-ATTEMPT-005](topics/MLE-002-ATTEMPT-005.md): five synthetic transfer controls and revision safety; parent replayed. [DBE-BENCH-SURPRISE-001](topics/DBE-BENCH-SURPRISE-001.md): surprise-retention benchmark, reproducible synthetic pilot. Actual project/domain evaluation and independent reviews pending.
 
 [Assumption Domain Packs proposal](../assumption-domain-packs/README.md) and [protected exploration sensitivity](../benchmarks/DBE-BENCH-SURPRISE-001/sensitivity/README.md): research-only revision to the surprise-retention benchmark, no applied or production promotion.
+
+## 2026-12-26 — reconstructed discovery scan history and approved action routing
+
+- [14:24 checkpoint](topics/DBE-SDBES-2026-12-26-1424.md) — eight candidate routes.
+- [17:20 checkpoint](topics/DBE-SDBES-2026-12-26-1720.md) — seven candidate routes.
+- [20:20 checkpoint](topics/DBE-SDBES-2026-12-26-2020.md) — seven candidate routes.
+
+[Shared route register and reproducible controls](../discovery-scan-routing/2026-12-26/README.md). Original checkpoint bytes unavailable; reconstructed history, not original scan receipts. All 22 routes approved for research investigation, no scientific promotion or gateway ACK. For future scans append each unique checkpoint before routing; retain source revisions, evidence classes, adverse results, action status and return receipts; avoid rerunning linked completed work.

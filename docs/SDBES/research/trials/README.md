@@ -59,3 +59,7 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 ## Weekly evidence journal — started 2026-12-21
 
 [Series and item journals](journal-lab-notes/README.md) · [DBE-EVIDENCE-2026-W51: December 14–20](journal-lab-notes/2026-12-21-weekly/README.md) · [digest](journal-lab-notes/2026-12-21-weekly/DIGEST.md) · [feedback](journal-lab-notes/2026-12-21-weekly/feedback.json). This is a source-pinned review compilation, not a new trial, replication or seven-cycle review. Original evidence and scientific statuses are unchanged.
+
+## Discovery scan backtracking (2026-12-26)
+
+[Three recovered scan checkpoints and action-routing package](discovery-scan-routing/2026-12-26/README.md) retain source references, action dispositions and bounded controls. These are discovery scan/research routing records, not new numbered shadow trials. Original scan bytes are unavailable; no promotion.
