@@ -1,0 +1,306 @@
+{
+  "schema": "SDBES.FoundationLeads.1",
+  "status": "STAGED_UNVERIFIED_SOURCE_LEADS",
+  "scientific_promotions": 0,
+  "method_records": [
+    {
+      "id": "naive-bayes",
+      "kind": "METHOD",
+      "title": "Naive Bayes",
+      "primitives": [
+        "conditional-probability",
+        "factorization",
+        "likelihood",
+        "decision-rule"
+      ],
+      "references": [
+        "Bayes (1763), An Essay towards Solving a Problem in the Doctrine of Chances",
+        "Minsky (1961), Steps Toward Artificial Intelligence",
+        "Duda and Hart (1973), Pattern Classification and Scene Analysis",
+        "Domingos and Pazzani (1997), On the Optimality of the Simple Bayesian Classifier under Zero-One Loss",
+        "McCallum and Nigam (1998), A Comparison of Event Models for Naive Bayes Text Classification"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1023/A:1007413511361",
+      "transfer_hypothesis": "Text classification baseline; correlated evidence not independent",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "perceptron",
+      "kind": "METHOD",
+      "title": "Perceptron",
+      "primitives": [
+        "affine-score",
+        "threshold",
+        "margin",
+        "update-rule"
+      ],
+      "references": [
+        "McCulloch and Pitts (1943), A Logical Calculus of the Ideas Immanent in Nervous Activity",
+        "Rosenblatt (1958), The Perceptron",
+        "Widrow and Hoff (1960), Adaptive Switching Circuits",
+        "Novikoff (1962), On Convergence Proofs on Perceptrons",
+        "Minsky and Papert (1969), Perceptrons"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1037/h0042519",
+      "transfer_hypothesis": "Eligibility baseline; no scientific gate substitution",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "linear-regression",
+      "kind": "METHOD",
+      "title": "Linear regression",
+      "primitives": [
+        "affine-score",
+        "least-squares",
+        "projection",
+        "regularization"
+      ],
+      "references": [
+        "Legendre (1805), Nouvelles methodes pour la determination des orbites des cometes",
+        "Gauss (1809), Theoria Motus Corporum Coelestium",
+        "Galton (1886), Regression Towards Mediocrity in Hereditary Stature",
+        "Hoerl and Kennard (1970), Ridge Regression",
+        "Tibshirani (1996), Regression Shrinkage and Selection via the Lasso"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
+      "transfer_hypothesis": "Cost prediction; distinguish estimator and solver",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "knn",
+      "kind": "METHOD",
+      "title": "K-nearest neighbors",
+      "primitives": [
+        "metric",
+        "representation",
+        "neighborhood",
+        "aggregation"
+      ],
+      "references": [
+        "Fix and Hodges (1951), Discriminatory Analysis: Nonparametric Discrimination",
+        "Cover and Hart (1967), Nearest Neighbor Pattern Classification",
+        "Stone (1977), Consistent Nonparametric Regression",
+        "Weinberger and Saul (2009), Distance Metric Learning for Large Margin Nearest Neighbor Classification",
+        "Malkov and Yashunin (2018), Efficient and Robust Approximate Nearest Neighbor Search Using HNSW Graphs"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1109/TIT.1967.1053964",
+      "transfer_hypothesis": "Retrieval; similarity is not equivalence",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "neural-networks",
+      "kind": "METHOD",
+      "title": "Neural networks",
+      "primitives": [
+        "affine-score",
+        "composition",
+        "nonlinearity",
+        "gradient"
+      ],
+      "references": [
+        "Rumelhart, Hinton and Williams (1986), Learning Representations by Back-Propagating Errors",
+        "Cybenko (1989), Approximation by Superpositions of a Sigmoidal Function",
+        "LeCun et al. (1998), Gradient-Based Learning Applied to Document Recognition",
+        "Krizhevsky et al. (2012), ImageNet Classification with Deep Convolutional Neural Networks",
+        "Vaswani et al. (2017), Attention Is All You Need"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1038/323533a0",
+      "transfer_hypothesis": "Candidate generation; independent verification required",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "pca",
+      "kind": "METHOD",
+      "title": "Principal component analysis",
+      "primitives": [
+        "centering",
+        "covariance",
+        "svd",
+        "eigen-decomposition",
+        "projection"
+      ],
+      "references": [
+        "Pearson (1901), On Lines and Planes of Closest Fit to Systems of Points in Space",
+        "Hotelling (1933), Analysis of a Complex of Statistical Variables into Principal Components",
+        "Jolliffe (1966), Latent Roots and Vectors of Random Data [bibliographic mismatch: verify before admission]",
+        "Tipping and Bishop (1999), Probabilistic Principal Component Analysis",
+        "Jolliffe and Cadima (2016), Principal Component Analysis: A Review and Recent Developments"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1080/14786440109462720",
+      "transfer_hypothesis": "Representation baseline; low variance does not justify deletion",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "svm",
+      "kind": "METHOD",
+      "title": "Support vector machines",
+      "primitives": [
+        "margin",
+        "kernel",
+        "regularization",
+        "constrained-optimization"
+      ],
+      "references": [
+        "Aizerman, Braverman and Rozonoer (1964), Theoretical Foundations of the Potential Function Method",
+        "Boser, Guyon and Vapnik (1992), A Training Algorithm for Optimal Margin Classifiers",
+        "Cortes and Vapnik (1995), Support-Vector Networks",
+        "Drucker et al. (1997), Support Vector Regression Machines",
+        "Scholkopf et al. (2001), Estimating the Support of a High-Dimensional Distribution"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1007/BF00994018",
+      "transfer_hypothesis": "Boundary-based baseline; scope and calibration separate",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "gradient-descent",
+      "kind": "METHOD",
+      "title": "Gradient descent",
+      "primitives": [
+        "objective",
+        "gradient",
+        "step-rule",
+        "convergence"
+      ],
+      "references": [
+        "Cauchy (1847), Methode generale pour la resolution des systemes d'equations simultanees",
+        "Robbins and Monro (1951), A Stochastic Approximation Method",
+        "Polyak (1964), Some Methods of Speeding Up the Convergence of Iteration Methods",
+        "Nesterov (1983), A Method for Solving the Convex Programming Problem with Convergence Rate O(1/k^2)",
+        "Kingma and Ba (2015), Adam: A Method for Stochastic Optimization"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1214/aoms/1177729586",
+      "transfer_hypothesis": "Optimization component; no universal convergence",
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "logistic-regression",
+      "kind": "METHOD",
+      "title": "Logistic regression",
+      "primitives": [
+        "affine-score",
+        "logit",
+        "likelihood",
+        "log-loss",
+        "calibration"
+      ],
+      "references": [
+        "Verhulst (1838), Notice sur la loi que la population suit dans son accroissement",
+        "Berkson (1944), Application of the Logistic Function to Bio-Assay",
+        "Cox (1958), The Regression Analysis of Binary Sequences",
+        "Nelder and Wedderburn (1972), Generalized Linear Models",
+        "Jaakkola and Jordan (1997), A Variational Approach to Bayesian Logistic Regression Models and Their Extensions"
+      ],
+      "primary_reference_lead": "https://doi.org/10.1111/j.2517-6161.1972.tb00292.x",
+      "transfer_hypothesis": "Estimate scoped outcomes only after calibration",
+      "assessment_status": "NOT_ASSESSED"
+    }
+  ],
+  "integration_reference_leads": [
+    "Wolpert (1992), Stacked Generalization, https://doi.org/10.1016/S0893-6080(05)80023-1",
+    "Jacobs et al. (1991), Adaptive Mixtures of Local Experts, https://doi.org/10.1162/neco.1991.3.1.79",
+    "Settles (2009), Active Learning Literature Survey, https://minds.wisconsin.edu/handle/1793/60660",
+    "Snoek et al. (2012), Practical Bayesian Optimization of Machine Learning Algorithms, https://arxiv.org/abs/1206.2944",
+    "Kipf and Welling (2017), Semi-Supervised Classification with Graph Convolutional Networks, https://arxiv.org/abs/1609.02907"
+  ],
+  "existing_research_register": "../V9_03_MATHEMATICAL_RESEARCH_REGISTER.md",
+  "resources": [
+    {
+      "id": "uci",
+      "kind": "dataset_repository",
+      "url": "https://archive.ics.uci.edu/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "matbench",
+      "kind": "benchmark_suite",
+      "url": "https://github.com/materialsproject/matbench",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "materials-project",
+      "kind": "scientific_database",
+      "url": "https://materialsproject.org/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "open-catalyst",
+      "kind": "benchmark_suite",
+      "url": "https://facebookresearch.github.io/fairchem/open-catalyst-project/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "jarvis",
+      "kind": "scientific_database",
+      "url": "https://jarvis.nist.gov/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "supercon",
+      "kind": "scientific_database",
+      "url": "https://supercon.nims.go.jp/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "openalex",
+      "kind": "bibliographic_index",
+      "url": "https://openalex.org/",
+      "access_license_version": "UNVERIFIED"
+    },
+    {
+      "id": "openai-math",
+      "kind": "mathematical_artifact_collection",
+      "url": "https://github.com/openai/math",
+      "access_license_version": "UNVERIFIED"
+    }
+  ],
+  "open_problem_leads": [
+    {
+      "id": "refined-bmv-general-lower-bound",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/refined-bmv-general-lower-bound",
+      "method": "noncommutative-inequalities",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    },
+    {
+      "id": "couette-2d-global-stability-reynolds",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/couette-2d-global-stability-reynolds",
+      "method": "stability-certificates",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    },
+    {
+      "id": "ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet",
+      "method": "many-body-bounds",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    },
+    {
+      "id": "golay-logical-zero-five-cnot-layers",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/golay-logical-zero-five-cnot-layers",
+      "method": "combinatorial-search",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    },
+    {
+      "id": "minimum-symmetric-qubit-code-three-errors",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/minimum-symmetric-qubit-code-three-errors",
+      "method": "coding-theory",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    },
+    {
+      "id": "standard-map-no-invariant-circles-above-greene-threshold",
+      "kind": "OPEN_PROBLEM",
+      "url": "https://lefttosolve.com/physics/p/standard-map-no-invariant-circles-above-greene-threshold",
+      "method": "nonlinear-dynamics",
+      "activation": "DEFERRED",
+      "statement_verifier_status": "UNVERIFIED"
+    }
+  ]
+}

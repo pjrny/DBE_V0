@@ -1,0 +1,13 @@
+# DBE/SDBES discovery scan recovery and P1-P3 action routing
+2026-12-26. Owner approved all listed actions. Three scan reports (14:24, 17:20, 20:20, project-local checkpoint labels) reconstructed from accessible prior response excerpts and reconciled with public primary publisher/arXiv/government/operator locators. Original checkpoint JSON bytes not accessible; original hashes, original source snapshots and exact source-specific evidence grades cannot be recovered and are not fabricated. These records are reconstructed, not original receipts; historical publication dates are distinct from scan labels. Evidence class is descriptive, not a validated strength grade; primary landing-page/abstract review is not full-text forensic review. No raw copyrighted datasets or full articles copied. B04 links the previous completed benchmark without rerun. Do not advance intake cursor, scientific claims, production deployment, or model/solver coefficients from this action.
+
+Each row has original candidate identifier, priority, destination, source, action, bounded work completed and explicit next gate. P1 means near-term research priority, not automatic permission to run cloud inference. P2/P3 also remain owner-approved for investigation. All are staged destination requests and journal entries, not acknowledged official gateway deliveries. Actual recipient ACK requires authorized agent identity, project/channel scope and receipt verification.
+
+[Machine-readable register](routes.json) · [development controls](controls.py) · [results](results.json).
+Run: python3 controls.py > replay.json; cmp results.json replay.json; sha256sum -c SHA256SUMS.
+One shared designed control covers AlienLab and Digital Tycho rather than double-counting. P1 receipts, toy controls and public-source checks were performed; none is independent replication of a paper. Every item has a next gate, including P2/P3 actions which cannot be fully validated from abstracts or toy controls. No date-specific actual raw source bytes available for the missing original checkpoints.
+
+## Priority next gates
+1. P1: qualify actual DDF runner and frozen evaluator; prepare separate execution/evidence receipts, stage-specific harness comparisons, direct/tool calculation arms, hidden-law active observations, actual surprise retention, independent design and energy-accounting audits, and PES scenario input validation.
+2. P2: extract original data and source-revision conditions for distinct interface, mediator, energy efficiency, detection, long-range relationship and proxy-performance investigations.
+3. P3: pin EIA data vintage, geothermal flux bounds and Wigner phase constraints. Keep adverse evidence and no-change decisions.

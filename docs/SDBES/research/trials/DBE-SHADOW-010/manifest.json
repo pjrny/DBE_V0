@@ -1,0 +1,397 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-010",
+  "date": "2026-12-16",
+  "status": "standalone_development_completed",
+  "parent_trial_id": "DBE-SHADOW-009",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "original_trial_input_pin": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "head_check": {
+    "pr32": "open draft unchanged",
+    "pr34": "open draft unchanged",
+    "new_reviewed_head_adopted": false,
+    "handoff_verified": true
+  },
+  "internal_documents": [
+    {
+      "path": "docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "git_blob_sha": "a929aed2b6937c127743745542c32334d8369fd2",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/trials/README.md",
+      "git_blob_sha": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/README.md",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "git_blob_sha": "914579a6199179f691c652a5390814bfcaf9fc33",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "git_blob_sha": "076e82aad023cde683857f24988f23389061ebfb",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "git_blob_sha": "2250798381a612617d69d6a058eb74b08c40a721",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "git_blob_sha": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/research/catalog.json",
+      "git_blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/catalog.json",
+      "rationale": "required immutable baseline, scope and method mapping"
+    },
+    {
+      "path": "docs/SDBES/ROADMAP.md",
+      "git_blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/ROADMAP.md",
+      "rationale": "required immutable baseline, scope and method mapping"
+    }
+  ],
+  "retrieval_failures": [
+    "research/catalog.json 404; resolved docs/SDBES/research/catalog.json",
+    "DBE-SHADOW-002 zip absent; library search no matching archive",
+    "native persistent HiGHS, native BDD toolchains unavailable locally"
+  ],
+  "source_queries": [
+    "Bergman Cire van Hoeve Hooker decision diagrams optimization exact binary decision diagrams longest path variable ordering width paper",
+    "decision diagram optimization knapsack resource constraints exact decision diagram dynamic programming Bergman Cire",
+    "Bergman Cire van Hoeve Hooker Variable ordering for application of BDDs to maximum independent set problem 2012 doi"
+  ],
+  "source_log": [
+    {
+      "title": "Variable Ordering for the Application of BDDs to the Maximum Independent Set Problem",
+      "revision": "CPAIOR 2012, pp. 34\u201349",
+      "url": "https://doi.org/10.1007/978-3-642-29828-8_3",
+      "retrieval": "search abstract and bibliography",
+      "rationale": "Order sensitivity",
+      "exposure": "new relative to parent; global novelty unverified",
+      "mechanism": "frontier ordering",
+      "source_sha256": null
+    },
+    {
+      "title": "Discrete Optimization with Decision Diagrams",
+      "revision": "INFORMS J. Computing 28(1), 2016",
+      "url": "https://doi.org/10.1287/ijoc.2015.0648",
+      "retrieval": "search abstract/metadata",
+      "rationale": "Conservative relaxed/restricted bounds",
+      "exposure": "new relative to parent",
+      "mechanism": "width-limited upper/lower bounds",
+      "source_sha256": null
+    },
+    {
+      "title": "An Introduction to Decision Diagrams for Optimization",
+      "revision": "2024-10-17",
+      "url": "https://doi.org/10.1287/educ.2024.0276",
+      "retrieval": "search abstract only",
+      "rationale": "Supporting caveat on exponential exact diagrams",
+      "exposure": "new relative to parent",
+      "mechanism": "same as preceding source; not a separate discovery",
+      "source_sha256": null
+    }
+  ],
+  "primary_external_artifacts_selected": 2,
+  "supporting_tutorials": 1,
+  "coverage": {
+    "internal": "Trial 001 protocol, register, manifest, original script/results, handoff, catalogue, roadmap; read only",
+    "external_physics_probes": "all five deferred as unchanged in immediate scope, not rescanned",
+    "left_to_solve_library": "deferred, no fresh lemma check",
+    "deduplication": "follow-on to 009 structural reuse; 2016 bounds and 2024 tutorial overlap; no new theorem claimed"
+  },
+  "scope": {
+    "priority_investigations": 1,
+    "protected_leads": 1,
+    "primary_artifact_cap": 6,
+    "cpu_budget_seconds_per_candidate": 60,
+    "claim_bindings": [],
+    "scientific_promotions": 0,
+    "new_pillars": 0,
+    "production_changes": false,
+    "held_out_cases": 0
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism": "exact frontier decision diagram and budget DP",
+      "research_ids": [
+        "DBE-M001",
+        "DBE-M002",
+        "DBE-M005",
+        "DBE-M008",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "method_ids": [
+        "EQUIV",
+        "GATES",
+        "AIRBD",
+        "REUSE",
+        "SUBSTRATE",
+        "BENCHMARK"
+      ],
+      "phase_ids": [
+        "V3",
+        "V9.0",
+        "V9.2",
+        "V9.3",
+        "V9.4",
+        "V9.5",
+        "V9.6"
+      ],
+      "bottleneck": "exponential explicit portfolio storage",
+      "assumptions": "finite fixed ordered binary tasks; CNF hard constraints, additive integer utilities and nonnegative integer costs; budget tracked separately",
+      "transfer": "AND/OR prerequisites/conflicts encoded as clauses; fresh DP for weights/costs/budget; no full typed semantics or authorization transfer",
+      "alternatives": [
+        "cached NumPy",
+        "fresh NumPy",
+        "SciPy HiGHS cold MILP with no-good cuts",
+        "direct tuple oracle"
+      ],
+      "checker": "independent implementation of exhaustive literal evaluation; same author; no formal proof logging",
+      "falsifier": "any missing/extra optimum or feasible count, loss of scope/provenance, or matched-cost disadvantage",
+      "decision": "diagnose frontier width/order and feasible table size before conditional selection; do not integrate yet",
+      "stop_reopen": "stop after original and replay; reopen on unseen typed dependencies, native persistent solver and matched memory budgets",
+      "evidence": {
+        "F": "informal finite derivation",
+        "E": "development fixture executed",
+        "A": "unvalidated"
+      },
+      "assessment": {
+        "clarity": "high",
+        "confidence": "high only within fixture scope",
+        "creativity": "moderate"
+      },
+      "verification": "verification.json",
+      "negative_findings": [
+        "128x width change with order",
+        "coupled family small explicit table; JSON vs raw bytes not equal memory measures",
+        "CPU clock too coarse; no stable speed claim"
+      ]
+    },
+    {
+      "id": "C",
+      "mechanism": "width-limited relaxed/restricted diagram bounds",
+      "research_ids": [
+        "DBE-M002",
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "method_ids": [
+        "GATES",
+        "AIRBD",
+        "TRANSFER",
+        "SUBSTRATE",
+        "BENCHMARK"
+      ],
+      "phase_ids": [
+        "V3",
+        "V4 R2",
+        "V9.2",
+        "V9.3",
+        "V9.5",
+        "V9.6"
+      ],
+      "bottleneck": "exact compilation exceeds budget",
+      "assumptions": "restricted feasible subset, relaxed feasible superset; identical objective and budget; attained optimum",
+      "transfer": "stage portfolio bounds and prune strictly below feasible incumbent; no scientific status inferred",
+      "alternatives": [
+        "native branch and bound",
+        "exact diagram",
+        "explicit enumeration"
+      ],
+      "checker": "proposed exhaustive inclusion and bound oracle",
+      "falsifier": "false exclusion or invalid bound/incumbent, lost tie, cost exceeds native baseline",
+      "decision": "protected staged lead only",
+      "stop_reopen": "no execution; reopen after predeclared width cap, merge contract and adversarial fixtures",
+      "evidence": {
+        "F": "source reported, informal inclusion argument",
+        "E": "not executed",
+        "A": "unvalidated"
+      },
+      "assessment": {
+        "clarity": "moderate",
+        "confidence": "low for DBE transfer",
+        "creativity": "moderate-high"
+      }
+    }
+  ],
+  "resources": {
+    "original_cpu_seconds": 2.01,
+    "replay_cpu_seconds": 2.01,
+    "total_measured_execution_cpu_seconds": 4.02,
+    "original_wall_seconds": 1.78,
+    "replay_wall_seconds": 1.8,
+    "peak_process_rss_kib": 139064,
+    "cpu_soft_limit_each_process": 25,
+    "cpu_hard_limit_each_process": 26,
+    "unmeasured": [
+      "retrieval",
+      "freeze and development",
+      "separate archive verification",
+      "human review",
+      "durable persistence",
+      "per-method memory"
+    ],
+    "commands": [
+      "python freeze.py",
+      "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -f \"user=%U sys=%S wall=%e rss_kib=%M\" -o original.time python shadow010.py A.json",
+      "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -f \"user=%U sys=%S wall=%e rss_kib=%M\" -o replay.time python shadow010.py A.replay.json",
+      "python verify.py",
+      "python continuity_check.py"
+    ]
+  },
+  "continuity": {
+    "task_history_completed_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "recorded_completed_count": 8,
+    "current_cycle": "delivered package; not yet completed in task history",
+    "first_review": "DBE-SHADOW-008",
+    "second_window_delivered_including_this": 2,
+    "artifacts": [
+      {
+        "trial": "DBE-SHADOW-002",
+        "status": "archive unavailable in runtime; library search did not recover it"
+      },
+      {
+        "trial": "DBE-SHADOW-003",
+        "status": "verified",
+        "manifest_sha256": "520df04f357b7f8a2f405290071c03e02c5f89580bec997d0e3f18a44c2241d1",
+        "checks": 6,
+        "passed": 6,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-004",
+        "status": "verified",
+        "manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+        "checks": 27,
+        "passed": 27,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-005",
+        "status": "verified",
+        "manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+        "checks": 6,
+        "passed": 6,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-006",
+        "status": "verified",
+        "manifest_sha256": "bdb7017774674d70c2c6c55a2b54926875b4a46c370a20954ced2ed3824e9602",
+        "checks": 16,
+        "passed": 16,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-007",
+        "status": "verified",
+        "manifest_sha256": "2dfe1b436123802448ed15b81de63392620d12a448c6ef00b6e44208e9128673",
+        "checks": 24,
+        "passed": 24,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-008",
+        "status": "verified",
+        "manifest_sha256": "21415431278c96a94eb86581086874aae2f1bfd1fcfe64dd4a6e684aff548d5f",
+        "checks": 9,
+        "passed": 9,
+        "bad": []
+      },
+      {
+        "trial": "DBE-SHADOW-009",
+        "status": "verified",
+        "manifest_sha256": "18c2e585906e4c0acb6aed13336b23d0557e1e4a6886e9b0d2f205bf1ba62520",
+        "checks": 11,
+        "passed": 11,
+        "bad": []
+      }
+    ],
+    "checks": 99,
+    "passed": 99
+  },
+  "next_decision": "preregister unseen gate families and compare conditional exact/width-limited/native strategies with complete ties, scope, and matched memory/cost; no policy changes",
+  "proposed_archive": "docs/SDBES/research/trials/DBE-SHADOW-010/",
+  "artifact_hashes": {
+    "A.json": {
+      "sha256": "cb2cd27ddb725b6447ab1eb0df802b7e0583b4bb5560cfd93fdbcc138ef23422",
+      "bytes": 25853
+    },
+    "A.replay.json": {
+      "sha256": "aafc05aee561d7610f2441fc1245ad84bbb79b6cec238abb2e318693383bb142",
+      "bytes": 25834
+    },
+    "README.md": {
+      "sha256": "d2f722d28edf5a80a178e9aca08fad80016e75507741a242888a35f867022bd2",
+      "bytes": 10045
+    },
+    "build_manifest.py": {
+      "sha256": "b233b034c1ab28f7e5756243cfc8a0f6ee586d96915189a2310e468b3697156f",
+      "bytes": 8036
+    },
+    "continuity.json": {
+      "sha256": "7d3e2210f5b1062d19a15477e0b08204f16f9ae14a7c1dca6572e448c89886d9",
+      "bytes": 2116
+    },
+    "continuity_check.py": {
+      "sha256": "9559ffeb6db763130d38c480eb5a90d02b96963d7591cbf23f45239084ce5b93",
+      "bytes": 1249
+    },
+    "freeze.py": {
+      "sha256": "2b65c4f780d36c148bdc54776968cee885c5a1ab6541460524fd876564fd808c",
+      "bytes": 991
+    },
+    "inputs.json": {
+      "sha256": "01948b00f0458478193c7f911f7394a82c1feafbf9d72f9fde91a1112db42de1",
+      "bytes": 10525
+    },
+    "original.time": {
+      "sha256": "64fce08b94c0eed6fcea99dea5695255002541ee11c408cafb8e6b37efe7b770",
+      "bytes": 44
+    },
+    "replay.time": {
+      "sha256": "d546b784009d8aa86e5efbc40676ba62346107d638535a8095e05ac9b5884fad",
+      "bytes": 44
+    },
+    "shadow010.py": {
+      "sha256": "612aaf50cc148d562875c9ea03f6beb54b189fb275226bedcb74e59aa4f0f75b",
+      "bytes": 6253
+    },
+    "verification.json": {
+      "sha256": "44c518203a583766257e1162e3a0b3d395044eaa456a165dca8725c632efd172",
+      "bytes": 1476
+    },
+    "verify.py": {
+      "sha256": "5c73c5fe7e0e5181680c75e7f54994b9cef6a142bf5536cc7fd01644ae1b6f2e",
+      "bytes": 2151
+    }
+  }
+}

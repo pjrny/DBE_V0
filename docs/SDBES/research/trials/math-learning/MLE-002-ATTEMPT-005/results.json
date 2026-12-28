@@ -1,0 +1,127 @@
+{
+  "DBE": {
+    "calibrated_physical_validation": false,
+    "cost_units": "synthetic relative units",
+    "mean_and_gradient_minimum_cost": [
+      2,
+      [
+        "node1"
+      ],
+      2
+    ],
+    "mean_only_minimum_cost": [
+      1,
+      [
+        "mean"
+      ],
+      1
+    ],
+    "sensor_subsets_per_target": 15
+  },
+  "DDF": {
+    "full_archive_required_for_unconstrained_revisions": true,
+    "initial_ties": [
+      "A",
+      "B",
+      "C"
+    ],
+    "matched_runtime_cost_measured": false,
+    "revision_checks": [
+      {
+        "all_current_ties": [
+          "B"
+        ],
+        "all_ties_preserves_full": false,
+        "full": [
+          "D"
+        ],
+        "keep_first": [
+          "A"
+        ],
+        "objective": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "all_current_ties": [
+          "C"
+        ],
+        "all_ties_preserves_full": false,
+        "full": [
+          "D"
+        ],
+        "keep_first": [
+          "A"
+        ],
+        "objective": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "all_current_ties": [
+          "C"
+        ],
+        "all_ties_preserves_full": false,
+        "full": [
+          "D"
+        ],
+        "keep_first": [
+          "A"
+        ],
+        "objective": [
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "tied_only_future_winners": [
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ]
+  },
+  "Discovery Amplifier": {
+    "declared_consumer_disagreements": 0,
+    "independent_scalars": 2,
+    "metadata_archive_recovery_overhead_unmeasured": true,
+    "pair_checks": 3240,
+    "raw_scalars": 4,
+    "revision_false_equivalences": 135,
+    "state_count": 81,
+    "summary_classes": 15
+  },
+  "Q=1000": {
+    "oracle_disagreements": 0,
+    "rank_after_y_rotation_added": 3,
+    "rank_under_x_rotation": 2,
+    "raw_z_false_equivalences": 81,
+    "scope": "ideal qubit; exact probabilities, not finite shots or fusion",
+    "state_pair_checks": 351,
+    "valid_density_states": 27
+  },
+  "SDBES": {
+    "current_equal_pairs": 3,
+    "equal_payload_distinct_provenance_pair": [
+      "evidence-A",
+      "evidence-C"
+    ],
+    "identity_merge_authorized": false,
+    "pair_checks": 3,
+    "revision_distinguishes_pairs": 2
+  },
+  "attempt": "MLE-002-ATTEMPT-005",
+  "exposure": "new designed synthetic development fixtures; not held out",
+  "production_change": false,
+  "promotion": false
+}

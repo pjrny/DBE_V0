@@ -1,0 +1,75 @@
+{
+  "id": "MLE-005",
+  "attempt": "MLE-005-ATTEMPT-001",
+  "mechanism_ids": [
+    "projected-enumeration",
+    "scoped-pruning"
+  ],
+  "research_ids": [
+    "DBE-M001",
+    "DBE-M008"
+  ],
+  "methods": [
+    "EQUIV",
+    "REUSE",
+    "BENCHMARK"
+  ],
+  "phases": [
+    "V1",
+    "V9.0",
+    "V9.6"
+  ],
+  "bottleneck": "loss of proof or route identity under projection",
+  "assumptions": "finite immutable tuples; five Boolean route bits; reversible integer bitmask encoding with context retained; algebra/division not applicable",
+  "formula": "decode(encode(record))=record; truth projection many-to-one",
+  "transfer": "retain revision/objective/budget and route witness alongside status, never infer proof equivalence",
+  "baseline": "native tuple set",
+  "checker": "all pairs collision count independent of grouping; exact roundtrip",
+  "falsifier": "distinct records collapse under claimed inverse",
+  "decision": "bitmask reversible in schema; truth-only and route-only context reconstruction falsified",
+  "stop_reopen": "165 records; reopen on actual proof DAG or held-out typed graph",
+  "F": "finite exact counterexample",
+  "E": "same development fixture, separate question",
+  "A": "unvalidated",
+  "clarity": "high",
+  "confidence": "high finite counterexample",
+  "creativity": "moderate",
+  "rules": {
+    "exact_packed_roundtrip": "PASS",
+    "declared_truth_preservation": "PASS",
+    "truth_only_lineage_reconstruction": "FAIL",
+    "route_only_context_reconstruction": "FAIL",
+    "category_theory_formal_equivalence": "UNTESTED",
+    "algebraic_axioms": "NOT_APPLICABLE"
+  },
+  "records": 165,
+  "truth_groups": 81,
+  "collision_groups": 38,
+  "truth_collision_pairs": 194,
+  "same_route_cross_context_pairs": 930,
+  "cpu_seconds": 0.004000662,
+  "wall_seconds": 0.003754108,
+  "peak_rss_kib": 122120,
+  "relaxed_axiom": null,
+  "promotion_ready": false,
+  "date": "2026-12-19",
+  "trial_id": "DBE-SHADOW-012",
+  "source_pin": "85d53d490fec15f1c1a77ae999d47f5740f456c8",
+  "source_receipt": "DBE-SHADOW-012/manifest-summary.json",
+  "archive": "../DBE-SHADOW-012/artifacts.tar.xz",
+  "counterexample": {
+    "revision": "baseline",
+    "objective": 0,
+    "budget": 2,
+    "route_a": "search-alternative",
+    "route_b": "search-first",
+    "truth": [
+      0,
+      1,
+      0
+    ],
+    "value": 4
+  },
+  "native_cpu_below_resolution": true,
+  "packed_cpu_below_resolution": true
+}

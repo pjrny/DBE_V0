@@ -1,0 +1,20 @@
+{
+  "schema": "SDBES.ShadowAutomationReceipt.1",
+  "trial_id": "DBE-SHADOW-001",
+  "title": "DBE amplifier trial",
+  "automation_id": "6b177b62cef881919f5807b0b22f4e88",
+  "run_id": "13b30c7d-7dc8-8326-bee2-2a44f422968e",
+  "status": "completed",
+  "scheduled_for_utc": "2026-12-08T03:39:06Z",
+  "started_at_utc": "2026-12-08T03:40:10.790869Z",
+  "completed_at_utc": "2026-12-08T03:42:09.243119Z",
+  "schedule": "BEGIN:VEVENT\nDTSTART:20261208T033906Z\nEND:VEVENT",
+  "schedule_status": "finished",
+  "enabled": false,
+  "run_duration_seconds": 118.453,
+  "original_prompt": "Run one bounded, read-only automated research trial for DBE/SDBES and deliver the resulting research report to me. This is an isolated amplifier-discovery shadow test, not the existing daily DBE Discovery Scan or integration-readiness task; do not change those tasks, run upstream agents, merge or deploy code, or activate production ingestion. Use pjrny/DBE_V0 pinned commit 8ba1f0a3b0db05a82698568e754c59cac1715837 (draft PR #34, sdbes/v9-left-to-solve-substrate-leads); read docs/SDBES/research/README.md, catalog.json, PROOF_STARTERS.md, ROADMAP.md, V9_17_LEFT_TO_SOLVE_SUBSTRATE_AND_PILLAR_DISCOVERY.md, and only the relevant method/phase specifications. Confirm the pinned catalogue and distinguish any newer branch state. Check the foundation-intake handoff and CI status, but treat absent handoff, inaccessible code execution, or missing durable storage as explicit blockers to a real integrated run. Never bypass R1–R5 gates or fabricate a checkpoint. Inspect the 10 internal mathematical research families and 5 external physics probes. Select at most two decision-relevant candidate amplifiers and one bounded exploratory/outlier lead, starting with existing proofs, partial results, rigorous bounds, invariants, algorithms and failure regimes in the Left to Solve mathematics library and five physics challenges. Use primary references and source-specific exact statements/revisions where available; inspect at most six primary artifacts, do not claim to have reviewed any inaccessible material, and preserve prior exposure versus held-out status. The objective is transferable foundations for energy abundance and industrialized dynamic discovery, not solving the original open problems. For each candidate record the DBE bottleneck or unserved capability, exact mathematical mechanism, assumptions, provenance, relevant DBE phase/method IDs, explicit transfer mapping, alternatives, falsifier, independent checking procedure, resource budget, limitations and next bounded test. If a safe executable environment is actually available, run the existing finite V9 polynomial campaign and/or one small deterministic finite-domain check of M001–M004 (e.g., safe pruning or incremental reconstruction against an exhaustive oracle); record actual commands, inputs, results, and costs, separate fixture checks from any new research result, and do not claim generalized performance. If execution is unavailable, return a clearly marked test design and do not label it executed. Compare at least one proposed amplifier with a simple native baseline, retaining adverse findings and alternative paths. Keep formal, empirical and applied evidence separate; report clarity, confidence and creativity independently. No scientific promotion, no new pillar assignment, no claim bindings, no repository writes, no external agent leases/submissions, no changes to the production queue or cursor. Report actual source coverage, test results versus proposed tests, candidates and negative findings, gate status, any unverified assumptions, resource use where measurable, and the next useful decision. Deliver a concise, inspectable report with links to sources and a clear SHADOW_TRIAL label. End after this single trial; no ongoing or duplicate schedule.",
+  "result_retrieval": {
+    "reported_truncated": true,
+    "archive_note": "Full readable report reconstructed from the visible original conversation, with numerical results preserved verbatim in original JSON. The automation result accessor truncated the original report; no raw tool-call trace is available."
+  }
+}

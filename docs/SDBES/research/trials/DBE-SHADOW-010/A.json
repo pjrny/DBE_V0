@@ -1,0 +1,1113 @@
+{
+  "families": [
+    {
+      "id": "paired-12",
+      "n": 12,
+      "diagrams": {
+        "local": {
+          "nodes": 19,
+          "width": 2,
+          "arcs": 30,
+          "frontier_max": 1,
+          "serialized_bytes": 327,
+          "compile_cpu": 0.000477180000000077
+        },
+        "split": {
+          "nodes": 190,
+          "width": 64,
+          "arcs": 315,
+          "frontier_max": 6,
+          "serialized_bytes": 3981,
+          "compile_cpu": 0.0
+        }
+      },
+      "queries": [
+        {
+          "results": {
+            "local": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "feasible_count": 145,
+              "dp_states": 124
+            },
+            "split": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "feasible_count": 145,
+              "dp_states": 358
+            },
+            "numpy": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "feasible_count": 145
+            },
+            "fresh_numpy": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "feasible_count": 145
+            },
+            "native": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 26,
+              "winners": [
+                3329
+              ],
+              "feasible_count": 145
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.003996473999999917,
+            "fresh_numpy": 0.0,
+            "native": 0.021126647,
+            "oracle": 0.01233804000000005
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "feasible_count": 112,
+              "dp_states": 125
+            },
+            "split": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "feasible_count": 112,
+              "dp_states": 308
+            },
+            "numpy": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "feasible_count": 112
+            },
+            "fresh_numpy": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "feasible_count": 112
+            },
+            "native": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 17,
+              "winners": [
+                3148
+              ],
+              "feasible_count": 112
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.008000448999999965,
+            "native": 0.0017549410000000654,
+            "oracle": 0.006008415999999905
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "feasible_count": 148,
+              "dp_states": 106
+            },
+            "split": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "feasible_count": 148,
+              "dp_states": 321
+            },
+            "numpy": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "feasible_count": 148
+            },
+            "fresh_numpy": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "feasible_count": 148
+            },
+            "native": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "calls": 4
+            },
+            "oracle": {
+              "optimum": 32,
+              "winners": [
+                781,
+                1797,
+                1804
+              ],
+              "feasible_count": 148
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.0,
+            "native": 0.008005927000000024,
+            "oracle": 0.007993038000000063
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "feasible_count": 28,
+              "dp_states": 46
+            },
+            "split": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "feasible_count": 28,
+              "dp_states": 131
+            },
+            "numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "feasible_count": 28
+            },
+            "fresh_numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "feasible_count": 28
+            },
+            "native": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "calls": 22
+            },
+            "oracle": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072
+              ],
+              "feasible_count": 28
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.008003573999999958,
+            "native": 0.07045920000000006,
+            "oracle": 0.00399421099999997
+          }
+        }
+      ],
+      "numpy_compile_cpu": 0.0,
+      "numpy_table_bytes": 14580,
+      "structural_assignments": 729
+    },
+    {
+      "id": "paired-16",
+      "n": 16,
+      "diagrams": {
+        "local": {
+          "nodes": 25,
+          "width": 2,
+          "arcs": 40,
+          "frontier_max": 1,
+          "serialized_bytes": 445,
+          "compile_cpu": 0.0
+        },
+        "split": {
+          "nodes": 766,
+          "width": 256,
+          "arcs": 1275,
+          "frontier_max": 8,
+          "serialized_bytes": 18345,
+          "compile_cpu": 0.0
+        }
+      },
+      "queries": [
+        {
+          "results": {
+            "local": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "feasible_count": 1025,
+              "dp_states": 260
+            },
+            "split": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "feasible_count": 1025,
+              "dp_states": 1669
+            },
+            "numpy": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "feasible_count": 1025
+            },
+            "fresh_numpy": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "feasible_count": 1025
+            },
+            "native": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 38,
+              "winners": [
+                13073
+              ],
+              "feasible_count": 1025
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.008021389999999906,
+            "native": 0.0051946059999998795,
+            "oracle": 0.06904856700000006
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "feasible_count": 1060,
+              "dp_states": 239
+            },
+            "split": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "feasible_count": 1060,
+              "dp_states": 1591
+            },
+            "numpy": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "feasible_count": 1060
+            },
+            "fresh_numpy": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "feasible_count": 1060
+            },
+            "native": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 29,
+              "winners": [
+                28992
+              ],
+              "feasible_count": 1060
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.003945939000000065,
+            "numpy": 0.0,
+            "fresh_numpy": 0.0040008799999999844,
+            "native": 0.004002343000000019,
+            "oracle": 0.07308971599999992
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "feasible_count": 827,
+              "dp_states": 213
+            },
+            "split": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "feasible_count": 827,
+              "dp_states": 1345
+            },
+            "numpy": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "feasible_count": 827
+            },
+            "fresh_numpy": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "feasible_count": 827
+            },
+            "native": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 30,
+              "winners": [
+                61700
+              ],
+              "feasible_count": 827
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.004002693999999973,
+            "native": 0.00488874100000003,
+            "oracle": 0.07200957100000016
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "feasible_count": 45,
+              "dp_states": 62
+            },
+            "split": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "feasible_count": 45,
+              "dp_states": 265
+            },
+            "numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "feasible_count": 45
+            },
+            "fresh_numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "feasible_count": 45
+            },
+            "native": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "calls": 37
+            },
+            "oracle": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5,
+                12,
+                17,
+                20,
+                48,
+                65,
+                68,
+                80,
+                192,
+                257,
+                260,
+                272,
+                320,
+                768,
+                1025,
+                1028,
+                1040,
+                1088,
+                1280,
+                3072,
+                4097,
+                4100,
+                4112,
+                4160,
+                4352,
+                5120,
+                12288,
+                16385,
+                16388,
+                16400,
+                16448,
+                16640,
+                17408,
+                20480,
+                49152
+              ],
+              "feasible_count": 45
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.003997175999999936,
+            "native": 0.12573058999999986,
+            "oracle": 0.055992708
+          }
+        }
+      ],
+      "numpy_compile_cpu": 0.019966807000000086,
+      "numpy_table_bytes": 157464,
+      "structural_assignments": 6561
+    },
+    {
+      "id": "coupled-16",
+      "n": 16,
+      "diagrams": {
+        "local": {
+          "nodes": 60,
+          "width": 7,
+          "arcs": 70,
+          "frontier_max": 5,
+          "serialized_bytes": 865,
+          "compile_cpu": 0.0
+        },
+        "split": {
+          "nodes": 371,
+          "width": 81,
+          "arcs": 429,
+          "frontier_max": 8,
+          "serialized_bytes": 6740,
+          "compile_cpu": 0.0
+        }
+      },
+      "queries": [
+        {
+          "results": {
+            "local": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "feasible_count": 18,
+              "dp_states": 181
+            },
+            "split": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "feasible_count": 18,
+              "dp_states": 539
+            },
+            "numpy": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "feasible_count": 18
+            },
+            "fresh_numpy": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "feasible_count": 18
+            },
+            "native": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 20,
+              "winners": [
+                119
+              ],
+              "feasible_count": 18
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.0040005000000000734,
+            "native": 0.0039992579999998945,
+            "oracle": 0.07274291200000005
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "feasible_count": 12,
+              "dp_states": 133
+            },
+            "split": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "feasible_count": 12,
+              "dp_states": 495
+            },
+            "numpy": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "feasible_count": 12
+            },
+            "fresh_numpy": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "feasible_count": 12
+            },
+            "native": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 12,
+              "winners": [
+                7
+              ],
+              "feasible_count": 12
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.00400605800000009,
+            "native": 0.0052126329999999665,
+            "oracle": 0.06728823799999994
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "feasible_count": 19,
+              "dp_states": 164
+            },
+            "split": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "feasible_count": 19,
+              "dp_states": 533
+            },
+            "numpy": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "feasible_count": 19
+            },
+            "fresh_numpy": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "feasible_count": 19
+            },
+            "native": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "calls": 2
+            },
+            "oracle": {
+              "optimum": 16,
+              "winners": [
+                119
+              ],
+              "feasible_count": 19
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.0040062880000000245,
+            "native": 0.003998337000000074,
+            "oracle": 0.05999607299999998
+          }
+        },
+        {
+          "results": {
+            "local": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "feasible_count": 4,
+              "dp_states": 56
+            },
+            "split": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "feasible_count": 4,
+              "dp_states": 215
+            },
+            "numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "feasible_count": 4
+            },
+            "fresh_numpy": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "feasible_count": 4
+            },
+            "native": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "calls": 3
+            },
+            "oracle": {
+              "optimum": 2,
+              "winners": [
+                3,
+                5
+              ],
+              "feasible_count": 4
+            }
+          },
+          "cpu": {
+            "local": 0.0,
+            "split": 0.0,
+            "numpy": 0.0,
+            "fresh_numpy": 0.004005426999999839,
+            "native": 0.004002723000000152,
+            "oracle": 0.06984008399999997
+          }
+        }
+      ],
+      "numpy_compile_cpu": 0.004004606000000077,
+      "numpy_table_bytes": 456,
+      "structural_assignments": 19
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "process_cpu_excluding_imports_and_final_write": 0.9131529620000001,
+  "peak_rss_kib": 138936,
+  "input_sha256": "01948b00f0458478193c7f911f7394a82c1feafbf9d72f9fde91a1112db42de1"
+}

@@ -1,0 +1,193 @@
+{
+  "schema": "SDBES.MLEAttempt.1",
+  "attempt_id": "MLE-002-ATTEMPT-005",
+  "idea_id": "MLE-002",
+  "date": "2026-12-26",
+  "prior_attempt": "MLE-002-ATTEMPT-004",
+  "input_pin": "bcf60612436c3f9d4e1016671e8fe3fb79fa78fd",
+  "trial_id": null,
+  "source_amplifier": "future-observable-linear-closure",
+  "dataset": "Five newly designed synthetic project controls, exact rational and integer arithmetic",
+  "formal_rules": {
+    "full_identity_from_observation": "FAIL",
+    "all_current_ties_preserve_unrestricted_revisions": "FAIL",
+    "specified_linear_consumer_preservation": "PASS",
+    "physical_transfer": "UNTESTED"
+  },
+  "F": "Parent elementary linear closure result; no new theorem claimed",
+  "E": {
+    "DBE": {
+      "calibrated_physical_validation": false,
+      "cost_units": "synthetic relative units",
+      "mean_and_gradient_minimum_cost": [
+        2,
+        [
+          "node1"
+        ],
+        2
+      ],
+      "mean_only_minimum_cost": [
+        1,
+        [
+          "mean"
+        ],
+        1
+      ],
+      "sensor_subsets_per_target": 15
+    },
+    "DDF": {
+      "full_archive_required_for_unconstrained_revisions": true,
+      "initial_ties": [
+        "A",
+        "B",
+        "C"
+      ],
+      "matched_runtime_cost_measured": false,
+      "revision_checks": [
+        {
+          "all_current_ties": [
+            "B"
+          ],
+          "all_ties_preserves_full": false,
+          "full": [
+            "D"
+          ],
+          "keep_first": [
+            "A"
+          ],
+          "objective": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "all_current_ties": [
+            "C"
+          ],
+          "all_ties_preserves_full": false,
+          "full": [
+            "D"
+          ],
+          "keep_first": [
+            "A"
+          ],
+          "objective": [
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "all_current_ties": [
+            "C"
+          ],
+          "all_ties_preserves_full": false,
+          "full": [
+            "D"
+          ],
+          "keep_first": [
+            "A"
+          ],
+          "objective": [
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "tied_only_future_winners": [
+        [
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ]
+    },
+    "Discovery Amplifier": {
+      "declared_consumer_disagreements": 0,
+      "independent_scalars": 2,
+      "metadata_archive_recovery_overhead_unmeasured": true,
+      "pair_checks": 3240,
+      "raw_scalars": 4,
+      "revision_false_equivalences": 135,
+      "state_count": 81,
+      "summary_classes": 15
+    },
+    "Q=1000": {
+      "oracle_disagreements": 0,
+      "rank_after_y_rotation_added": 3,
+      "rank_under_x_rotation": 2,
+      "raw_z_false_equivalences": 81,
+      "scope": "ideal qubit; exact probabilities, not finite shots or fusion",
+      "state_pair_checks": 351,
+      "valid_density_states": 27
+    },
+    "SDBES": {
+      "current_equal_pairs": 3,
+      "equal_payload_distinct_provenance_pair": [
+        "evidence-A",
+        "evidence-C"
+      ],
+      "identity_merge_authorized": false,
+      "pair_checks": 3,
+      "revision_distinguishes_pairs": 2
+    },
+    "attempt": "MLE-002-ATTEMPT-005",
+    "exposure": "new designed synthetic development fixtures; not held out",
+    "production_change": false,
+    "promotion": false
+  },
+  "A": "Applied project transfer not validated",
+  "clarity": "high scoped",
+  "confidence": "high deterministic fixture results; actual scope unknown",
+  "creativity": null,
+  "relaxed_axiom": null,
+  "outcome": "REPRODUCED same-runtime replay; parent hashes also verified",
+  "scientific_promotion": false,
+  "promotion_ready": false,
+  "publication_status": "internal_review",
+  "resource": "Python 3.12.16; costs not matched except explicit toy sensor cost units",
+  "archive": "MLE-002-ATTEMPT-005/README.md",
+  "results": "MLE-002-ATTEMPT-005/results.json",
+  "script": "MLE-002-ATTEMPT-005/transfer_controls.py",
+  "manifest": "MLE-002-ATTEMPT-005/SHA256SUMS",
+  "journal": "../journal-lab-notes/topics/MLE-002-ATTEMPT-005.md",
+  "application_candidates": [
+    {
+      "project": "SDBES",
+      "classification": "CANDIDATE",
+      "status": "synthetic_revision_and_identity_control_checked",
+      "next": "Obtain approved typed evidence DAG and actual consumer/revision test; preserve source, authority and provenance."
+    },
+    {
+      "project": "DDF",
+      "classification": "CANDIDATE",
+      "status": "synthetic_unrestricted_revision_counterexample",
+      "next": "Freeze authorized full candidate records; compare complete native baseline with certified retention/recovery under independent objective revisions."
+    },
+    {
+      "project": "DBE",
+      "classification": "PROPOSED",
+      "status": "synthetic_thermal_measurement_control_checked",
+      "next": "Physical calibrated dynamics, feasible sensor costs and noise-aware consumer benchmark needed."
+    },
+    {
+      "project": "Q=1000",
+      "classification": "PROPOSED",
+      "status": "ideal_qubit_probability_control_checked",
+      "next": "Qualified domain review, actual measurement model and finite-shot uncertainty required."
+    },
+    {
+      "project": "Discovery Amplifier",
+      "classification": "PROPOSED",
+      "status": "synthetic_consumer_reconstruction_control_checked",
+      "next": "Actual held-out consumers and matched setup, compute, persistence, verification/restoration costs."
+    }
+  ],
+  "stop_reopen": "Actual approved held-out fixtures and independent cost/validity review; no production change"
+}

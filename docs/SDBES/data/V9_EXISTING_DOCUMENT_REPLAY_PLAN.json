@@ -1,0 +1,134 @@
+{
+  "schema": "SDBES.ExistingDocumentReplayPlan.1",
+  "status": "MANIFEST_DRAFT_NOT_EXECUTED",
+  "exposure": "DEVELOPMENT",
+  "regression_fixture": "../tests/V1_V4_R2_EXISTING_CASES.json",
+  "historical_assessments": "../tests/V1_V2_10_PAPER_ASSESSMENTS.json",
+  "cases": [
+    {
+      "id": "N01",
+      "title": "The SPARC Toroidal Field Model Coil Program",
+      "prior_contract": "component evidence requires composition and transfer assessment before whole-plant use",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "C02",
+      "title": "Self-Organizing Knotted Magnetic Structures in Plasma",
+      "prior_contract": "mechanistic simulation is SCENARIO_ONLY and cannot claim fusion-grade validation",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "C09",
+      "title": "Superabsorption in an organic microcavity: Toward a quantum battery",
+      "prior_contract": "charging mechanism cannot become storage service without a complete typed cycle balance",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "I01",
+      "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+      "prior_contract": "bounded source-device intervention remains valid; cross-device transfer remains PARTIAL",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "I02",
+      "title": "Scaling deep learning for materials discovery",
+      "prior_contract": "candidate discovery updates K(t), not deployed energy-system state X(t)",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "I03",
+      "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+      "prior_contract": "V4 preserves the V2/V3 correction and assessment lineage without changing the verdict",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "I04",
+      "title": "Quantum error correction below the surface code threshold",
+      "prior_contract": "memory demonstration cannot silently promote to fault-tolerant computer or scientific workload",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "I07",
+      "title": "Quantum Self-Correction in the 3D Cubic Code Model",
+      "prior_contract": "formal/model result is not authorized for device prediction or hardware transfer",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "E03",
+      "title": "Absence of Quantum Time Crystals",
+      "prior_contract": "formal no-go scope is preserved and not expanded into a physical claim outside assumptions",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "E04",
+      "title": "Quantum Energy Teleportation in Spin Chain Systems",
+      "prior_contract": "model protocol cannot claim practical energy service without complete resource accounting",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "M2_INTERNAL_BURN_CONTROL",
+      "title": "Internal near-ignition burn-control / E-RL result",
+      "prior_contract": "SCENARIO_ONLY 0-D precursor; cannot promote to TORAX, MHD, or machine validation",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "BUS_B_OFFLINE_COMPUTE",
+      "title": "Bus B offline topological compute",
+      "prior_contract": "research compute may change K(t); X(t) requires experiment and validated engineering intervention",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "S_L2_BARRIER_EVASION",
+      "title": "DBE-S S-L2 Floquet / multiphoton barrier evasion",
+      "prior_contract": "method disagreement is represented by a fidelity family and explicit kill test, not averaged",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "Q_ENG_1000",
+      "title": "Engineering gain Q_eng approximately 1000",
+      "prior_contract": "strict result is blocked unless the typed plant ledger closes",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    },
+    {
+      "id": "COMPONENT_COUPLING",
+      "title": "Cross-model component coupling",
+      "prior_contract": "composition requires semantic, unit, timebase, validity-domain, uncertainty, resource, and failure contracts",
+      "source_locator_status": "RESOLVE_PRIMARY_ARTIFACT_BEFORE_REPLAY",
+      "fresh_assessment_status": "NOT_RUN"
+    }
+  ],
+  "review_dimensions": [
+    "source identity and version",
+    "passage or artifact locator",
+    "exact claim and conditions",
+    "F/E/A evidence type",
+    "direction and limitation",
+    "independence lineage",
+    "missing premises and alternatives",
+    "next discriminating test"
+  ],
+  "adverse_controls": [
+    "duplicate underlying work",
+    "revised source",
+    "unsupported transfer",
+    "negative finding",
+    "missing premise",
+    "unbound mathematical method",
+    "inaccessible full text"
+  ],
+  "release_rule": "No unsupported promotion or invented source. Fresh review separate from frozen regression. Independent review and exact primary locators required."
+}

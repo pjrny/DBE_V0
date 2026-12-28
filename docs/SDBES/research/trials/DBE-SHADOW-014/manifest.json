@@ -1,0 +1,246 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-014",
+  "date": "2026-12-20",
+  "run_kind": "supplemental_evening_shadow_checkpoint_not_daily_cycle",
+  "parent_trial_id": "DBE-SHADOW-013",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "active_input_pin": "0fd4e4a840df39c4f4e4ae55042d19be70e063d4",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "archive": {
+    "path": "artifacts.tar.xz",
+    "bytes": 8036,
+    "sha256": "b33de6a71275e8894996b1afd8ee142779d345a43753b338a1d2a8eacbf0dc64",
+    "git_blob_sha": "03edb470632ccb8bda306988b2bc21bed39fb7f7",
+    "files": {
+      "audit.py": "2aff1dabd9f9ae3a95b5cd5b82e89e8719046bf1d817f865b522dd7e6366b196",
+      "audit-results.json": "3d4c105fc4bdb217dfbc65afaf9701aa103507ed4324bc6a763bb18059322e69",
+      "audit-time.txt": "60a069edce498ed83d7903b7991d5dbb7200b8c70c85ca96ad98622f26e5b075",
+      "mle003.py": "6259a980cf36941a34d665cfd8e6d29020110ad861baa97e954a6f99694fc303",
+      "mle-results.json": "a109dea456f605f168c2551551c31a3eef291aa6c6fe031d6485ebbc3ec01658",
+      "mle-time.txt": "382270dbd4d8a042cb673e3aebe88e69feb12fd25647fbfa622c5665779aa03f"
+    }
+  },
+  "internal_blobs": {
+    "DAILY_SHADOW_PROTOCOL.md@archive": "a929aed2b6937c127743745542c32334d8369fd2",
+    "DBE-SHADOW-001/manifest.json@archive": "076e82aad023cde683857f24988f23389061ebfb",
+    "README.md": "87c4881c1c8dd60d27fcd8159e69938786e32f9d",
+    "UNRESOLVED_DECISIONS.json": "c9e0699acf5f9339ee664213f94b0c6a49600fec",
+    "MECHANISM_REGISTRY.json": "3eb8c778d4423a20cca261951f956f714a33f6b7",
+    "DBE-SHADOW-013/manifest-summary.json": "afe7c570d3d701000b81310749801b6f48c33589",
+    "CROSS_DOMAIN_TRANSFERS.json": "c4e920a2945455fd186737970baa72ed320189de",
+    "math-learning/README.md": "69703900ff2cd16cea87e7c2a213a61ac88420d4"
+  },
+  "coordination": {
+    "map": "https://docs.google.com/document/d/1BLtyXcwIMz4mNCripitw1wh1wj4vVtJi6uWXgv3yVp4/edit",
+    "map_revision": "AIABs5-P3KNzPQ93wZpQ8fvIhXb7mHJhDF5GhXyYeS9CvZxZBbY2hWzFR7p5CrKzKNHTTbT4JOt6FNlhw-4BXP5VzrzrugjaF7k1X86Fn_8k",
+    "historical_hub": "https://docs.google.com/document/d/1ucwykwKibqc3QZzuRjM0guSpqXmmVZE2IMRcv6E1tv8/edit",
+    "journal_audit": "https://docs.google.com/document/d/1dgkrOvJk1zIh6ei26ht1-C0NoE0tbaVql6Bon0ir8lU/edit",
+    "gateway": "authenticated read/ack not available; Drive/GitHub fallback; no exclusive lease",
+    "overlap": "known prior 001-013 and editorial pilot excluded; concurrent private tasks unverified",
+    "review_only": true
+  },
+  "source_log": [
+    {
+      "url": "https://doi.org/10.4230/LIPIcs.CP.2025.21",
+      "revision": "CP 2025, published 2025-08-08",
+      "query": "certifying pseudo Boolean optimization VeriPB CakePB proof logging 2025 2026 optimization certificates",
+      "coverage": "HTML abstract, introduction and archived software references",
+      "sha256": null,
+      "exposure": "previously deferred native proof-logging lead; distinct finite completeness checker, not native proof replication",
+      "analysis_key": "CP2025.21|all-tie-prefix-completeness|audit-v1",
+      "software_refs": {
+        "VeriPB": "9dbb658ffb8d88815c3f3d8ff7fcefd6c6fc43db",
+        "CakePB": "b29b4e967413ee4e8c3dcb1bbc78bd0d508d6817"
+      }
+    },
+    {
+      "url": "https://math.ucr.edu/home/baez/octonions/node4.html",
+      "revision": "Baez, The Octonions, Bull AMS 39 (2002), section 2.1; web content version/hash not retrieved",
+      "query": "John Baez the octonions 2002 alternative algebra associator multiplication Fano plane arity",
+      "coverage": "section excerpt on multiplication and basis",
+      "sha256": null,
+      "exposure": "distinct MLE-003 attempt",
+      "analysis_key": "Baez2002|arity-vs-dimension|MLE003-v1"
+    }
+  ],
+  "coverage": "013 six original execution-file hashes matched local ZIP against remote manifest; branch 35 ahead of merge, 0 behind; PR32 open/unmerged. Original 002/003 still missing. No fresh observatory/physics/Left to Solve scan, no unchanged archive rerun; original 001 script/results/catalog/roadmap not re-read this supplemental checkpoint. math-learning/catalog.json 404; actual README used. Native VeriPB/CakePB not installed. Direct git DNS failed; connector blob upload matched exact local SHA.",
+  "limits": {
+    "priority": 1,
+    "protected_MLE": 1,
+    "primary_external_artifacts": 2,
+    "cpu_per_candidate_s": 60,
+    "legacy_bindings": [],
+    "scientific_promotions": 0,
+    "production_changes": false
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism_ids": [
+        "witness-revalidation",
+        "scoped-pruning",
+        "projected-enumeration"
+      ],
+      "research_ids": [
+        "DBE-M001",
+        "DBE-M002",
+        "DBE-M010"
+      ],
+      "methods": [
+        "GATES",
+        "AIRBD",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.6"
+      ],
+      "bottleneck": "verify exhaustion of all optimal research alternatives, not just objective and witness",
+      "assumptions": "nine binary choices, positive costs, integer weights including negatives, fixed budget, threshold implications, all-optimal-assignment consumer",
+      "formula": "each binary prefix p represents disjoint interval of length 2^(n-|p|); prune only if cost exceeds budget or partial score + sum positive remaining weights < L; every interval must partition [0,2^n)",
+      "transfer": "resource-constrained research/engineering portfolio with tied alternatives; finite certificate design, no production",
+      "baseline": "SciPy 1.17.0 HiGHS cold MILP optimum; exhaustive 512 assignments per seed for all ties; independent interval and exact arithmetic checker",
+      "falsifier": "any uncovered or overlapping interval, unsound bound, missing optimum/tie, stale consumer context",
+      "decision": "require exhaustion certificate in all-ties contract; digest equality alone is insufficient; native proof logging remains open",
+      "reopen": "pinned VeriPB/CakePB native proof toolchain, larger and real graphs, compare total certificate and checking cost against native all-tie enumeration",
+      "F": "elementary finite partition argument; no formal proof assistant",
+      "E": "12 designed synthetic fixtures, no held-out set; 72 adversarial mutations",
+      "A": "not validated",
+      "clarity": "high",
+      "confidence": "high finite scope; low scaling",
+      "creativity": "moderate",
+      "seeds": [
+        1400,
+        1401,
+        1402,
+        1403,
+        1404,
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410,
+        1411
+      ],
+      "native_and_oracle_matches": 12,
+      "winners": 18,
+      "tied_cases": 4,
+      "partition_records": 845,
+      "strict_prunes": 449,
+      "budget_prunes": 364,
+      "full_leaves": 32,
+      "mutations_rejected": 72,
+      "mutations_total": 72,
+      "digest_only_accepts": 48,
+      "cpu_seconds": 1.29,
+      "wall_seconds": 1.22,
+      "peak_rss_kib": 125840,
+      "internal_cpu_s": {
+        "native": 0.043732471,
+        "produce": 0,
+        "check": 0.000804684,
+        "oracle": 0.041448072,
+        "mutations": 0.015993372
+      },
+      "negative": "digest-only accepts 48/72; certificate exponential worst case; zero measured producer time below clock resolution; no cryptographic authentication or parser-fuzz claim"
+    },
+    {
+      "id": "MLE-003-ATTEMPT-001",
+      "idea": "MLE-003",
+      "trial_id": "DBE-SHADOW-014",
+      "prior_attempt": null,
+      "linked_mechanisms": [
+        "complementarity"
+      ],
+      "source": "Synthetic audit fixture threshold gate target 5, prerequisites [1,3,4], threshold 2",
+      "source_ref": "https://math.ucr.edu/home/baez/octonions/node4.html",
+      "domain": "dimensionless real octonion algebra, bounded integer samples with exact int64 arithmetic; separately Boolean cube with multilinear real polynomial",
+      "formula": "C_ij^k = coefficient of basis e_k in e_i e_j; multiplication bilinear with 2 inputs, basis dimension 8; majority gate ab+ac+bc-2abc",
+      "baseline": "NumPy einsum structure tensor against direct Cayley-Dickson quaternion multiplication, Boolean truth table exact checker",
+      "checks": {
+        "tensor_vs_direct": [
+          48,
+          48
+        ],
+        "norm_product": [
+          48,
+          48
+        ],
+        "alternativity": [
+          48,
+          48
+        ],
+        "distributivity_spot": [
+          48,
+          48
+        ],
+        "two_sided_conjugate_numerator": [
+          48,
+          48
+        ],
+        "basis_associativity_fail": [
+          168,
+          512
+        ],
+        "sample_associativity_fail": [
+          48,
+          48
+        ],
+        "gate_truth_table": [
+          8,
+          8
+        ],
+        "gate_third_difference": -2
+      },
+      "counterexample": "(e1 e2)e4=e7, e1(e2 e4)=-e7 in declared convention",
+      "rules": {
+        "closure_identity": "established algebra; closure checked on sampled products, identity not separately tested",
+        "bilinear": "PASS sampled left distributivity; right not separately checked",
+        "norm_multiplicativity": "PASS 48/48",
+        "alternativity": "PASS 48/48",
+        "associativity": "FAIL intentionally, established property not relaxed in trial",
+        "commutativity": "not required; not separately tested",
+        "inverse": "PASS conjugate numerator both orders 48/48; division operation and general inverse-domain implementation UNTESTED",
+        "gate_exactness": "PASS 8/8",
+        "full_inverse_of_gate": "FAIL many-to-one by truth table",
+        "global_division_of_gate": "NA",
+        "relaxation": "none"
+      },
+      "information_preservation": "structure tensor encodes binary multiplication; brackets required for composition; majority truth output cannot recover inputs; no equivalence between octonion dimension and gate arity",
+      "F": "established algebra and elementary finite-difference obstruction to degree <=2",
+      "E": "synthetic samples; tensor and direct checker share construction, not independent formal verification",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high for scoped exact checks; low applied transfer",
+      "creativity": "moderate",
+      "cpu_seconds": 0.79,
+      "wall_seconds": 0.8,
+      "peak_rss_kib": 96016,
+      "canonical_promotion": false,
+      "reopen": "a concrete applied consumer requiring order-sensitive composition or three-way interactions, independent dataset and fully independent multiplication oracle",
+      "receipt": "../DBE-SHADOW-014/manifest.json"
+    }
+  ],
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -v -o audit-time.txt bash -c 'ulimit -t 60; python audit.py > audit-results.json'",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -v -o mle-time.txt bash -c 'ulimit -t 60; python mle003.py > mle-results.json'"
+  ],
+  "resources": {
+    "cpu_seconds_total": 2.08,
+    "wall_seconds_process_sum": 2.02,
+    "setup_imports_in_process_measurement": true,
+    "retrieval_publication_review_and_shared_runtime": "unmeasured; no efficiency gain or cost crossover claimed",
+    "environment": "Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0"
+  },
+  "review": {
+    "second_daily_window": 5,
+    "denominator": 7,
+    "supplemental_not_counted_as_new_daily_cycle": true
+  },
+  "archive_path": "docs/SDBES/research/trials/DBE-SHADOW-014",
+  "scientific_promotion": false
+}

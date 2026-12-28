@@ -1,0 +1,415 @@
+[
+  {
+    "trial": "DBE-SHADOW-004",
+    "replay_id": "DBE-SHADOW-004-REPLAY-20261217",
+    "original_zip_sha256": "feb523392c100744e9a3412f5e51a7aa49cba40c4bfa0c1b467aeb6723ce346f",
+    "original_manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+    "original_hashes_verified": 27,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "shadow004.py",
+          "A",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.84,
+        "wall_s": 4.153,
+        "exit": 0,
+        "killed": false,
+        "log": "A cases 6 CPU 0.5192814280000001 wall 1.1682090740000604\nCPU 1.57 0.27\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow004.py",
+          "B",
+          "B.replay.json"
+        ],
+        "candidate": "B",
+        "cpu_s": 1.1400000000000001,
+        "wall_s": 1.626,
+        "exit": 0,
+        "killed": false,
+        "log": "B cases 16 CPU 0.14264170999999992 wall 0.18158003300004566\nCPU 1.06 0.08\n"
+      },
+      {
+        "command": [
+          "python",
+          "check_opb.py",
+          "A.replay.json",
+          "opb_audit.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.2599999999999998,
+        "wall_s": 1.942,
+        "exit": 0,
+        "killed": false,
+        "log": "audited 6 cases 57696 assignments 0.10687173299999997 CPU\nCPU 1.14 0.12\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "6cedc6685d9743d3a2208a44067103c28af2ad46a0bc15571e559ca504e3b795"
+      },
+      "B": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "add42a6c31d2a168525f9530c37c7d3fa09ea7eb781f2c018c0fa5b485cda74d"
+      }
+    },
+    "cpu_by_candidate": {
+      "A": 3.0999999999999996,
+      "B": 1.1400000000000001
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-005",
+    "replay_id": "DBE-SHADOW-005-REPLAY-20261217",
+    "original_zip_sha256": "7e6ef011fed010208163568e73dc34a4ec097431fe9fefca185872c0e431bffa",
+    "original_manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+    "original_hashes_verified": 6,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "shadow005.py",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 2.05,
+        "wall_s": 2.576,
+        "exit": 0,
+        "killed": false,
+        "log": "{\"adaptive\": {\"checks\": 167, \"cpu\": 0.05592890199999978, \"decisive\": 21, \"matvecs\": 325, \"steps\": 158}, \"assumption_rejections\": 1, \"cases\": 9, \"false_decisions\": 0, \"fixed\": {\"checks\": 9, \"cpu\": 0.033616956000000364, \"decisive\": 21, \"matvecs\": 297, \"steps\": 288}, \"invalid_receipts_rejected\": 27, \"native\": {\"check_cpu\": 0.0, \"decisive\": 24, \"solve_cpu\": 0.007981774999999969}, \"queries\": 27, \"ties\": 3}\n0.13368937599999997\nCPU 1.77 0.28\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "a81a8f2047c0ca3dff76c73120fc1519512d7a75e5f06daabf6445cc2558831d"
+      }
+    },
+    "cpu_by_candidate": {
+      "A": 2.05
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-006",
+    "replay_id": "DBE-SHADOW-006-REPLAY-20261217",
+    "original_zip_sha256": "7d9a58232974dac0bde320255e102c6c00924c98f18dc57e1100e9908cedbc4d",
+    "original_manifest_sha256": "bdb7017774674d70c2c6c55a2b54926875b4a46c370a20954ced2ed3824e9602",
+    "original_hashes_verified": 16,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "shadow006.py",
+          "A",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 2.3899999999999997,
+        "wall_s": 3.185,
+        "exit": 0,
+        "killed": false,
+        "log": " 47, \"cpu\": 0.015997070999999474, \"decisive\": 2, \"lu_factorizations\": 0, \"matvecs\": 132, \"steps\": 128, \"triangular_solve_calls\": 0, \"trigger_norms\": 132}, \"fused_period4\": {\"checks\": 36, \"cpu\": 0.015967297000000436, \"decisive\": 2, \"lu_factorizations\": 0, \"matvecs\": 132, \"steps\": 128, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"native\": {\"checks\": 4, \"cpu\": 0.0, \"decisive\": 11, \"lu_factorizations\": 4, \"matvecs\": 4, \"steps\": 0, \"triangular_solve_calls\": 4, \"trigger_norms\": 0}, \"separate_every\": {\"checks\": 132, \"cpu\": 0.043417913999999946, \"decisive\": 2, \"lu_factorizations\": 0, \"matvecs\": 260, \"steps\": 128, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}}, \"oracle_cpu\": 0.004895622999999905, \"queries\": 12, \"ties\": 1}, \"parent\": {\"adversarial_rejected\": 27, \"audit_cpu\": 0.08965336999999995, \"cases\": 9, \"methods\": {\"fixed32\": {\"checks\": 9, \"cpu\": 0.03423745300000003, \"decisive\": 21, \"lu_factorizations\": 0, \"matvecs\": 297, \"steps\": 288, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"fused_every\": {\"checks\": 167, \"cpu\": 0.04118492199999979, \"decisive\": 21, \"lu_factorizations\": 0, \"matvecs\": 167, \"steps\": 158, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"fused_halving\": {\"checks\": 106, \"cpu\": 0.033239806000000094, \"decisive\": 21, \"lu_factorizations\": 0, \"matvecs\": 168, \"steps\": 159, \"triangular_solve_calls\": 0, \"trigger_norms\": 168}, \"fused_period4\": {\"checks\": 50, \"cpu\": 0.020137709999999975, \"decisive\": 21, \"lu_factorizations\": 0, \"matvecs\": 173, \"steps\": 164, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"native\": {\"checks\": 9, \"cpu\": 0.003914044000000061, \"decisive\": 24, \"lu_factorizations\": 9, \"matvecs\": 9, \"steps\": 0, \"triangular_solve_calls\": 9, \"trigger_norms\": 0}, \"separate_every\": {\"checks\": 167, \"cpu\": 0.05798497600000019, \"decisive\": 21, \"lu_factorizations\": 0, \"matvecs\": 325, \"steps\": 158, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}}, \"oracle_cpu\": 0.014298283999999883, \"queries\": 27, \"ties\": 3}}\nCPU 0.44827575899999994\nCPU 2.03 0.36\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow006.py",
+          "B",
+          "B.replay.json"
+        ],
+        "candidate": "B",
+        "cpu_s": 2.07,
+        "wall_s": 3.285,
+        "exit": 0,
+        "killed": false,
+        "log": "orizations\": 13, \"matvecs\": 13, \"steps\": 0, \"triangular_solve_calls\": 13, \"trigger_norms\": 0}, \"primal4\": {\"checks\": 13, \"cpu\": 0.003995960000000132, \"decisive\": 10, \"lu_factorizations\": 0, \"matvecs\": 65, \"steps\": 0, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}}, \"oracle_cpu\": 0.01999462399999996, \"queries\": 39, \"ties\": 4}, \"new\": {\"adversarial_rejected\": 16, \"audit_cpu\": 0.03549392200000012, \"cases\": 4, \"methods\": {\"dual4\": {\"checks\": 4, \"cpu\": 0.006821716999999783, \"decisive\": 5, \"lu_factorizations\": 0, \"matvecs\": 80, \"steps\": 0, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"dual_native\": {\"checks\": 4, \"cpu\": 0.0, \"decisive\": 11, \"lu_factorizations\": 4, \"matvecs\": 32, \"steps\": 0, \"triangular_solve_calls\": 12, \"trigger_norms\": 0}, \"native\": {\"checks\": 4, \"cpu\": 0.00416196499999999, \"decisive\": 11, \"lu_factorizations\": 4, \"matvecs\": 4, \"steps\": 0, \"triangular_solve_calls\": 4, \"trigger_norms\": 0}, \"primal4\": {\"checks\": 4, \"cpu\": 0.0, \"decisive\": 1, \"lu_factorizations\": 0, \"matvecs\": 20, \"steps\": 0, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}}, \"oracle_cpu\": 0.0, \"queries\": 12, \"ties\": 1}, \"parent\": {\"adversarial_rejected\": 36, \"audit_cpu\": 0.08118770200000025, \"cases\": 9, \"methods\": {\"dual4\": {\"checks\": 9, \"cpu\": 0.015879636999999835, \"decisive\": 14, \"lu_factorizations\": 0, \"matvecs\": 180, \"steps\": 0, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}, \"dual_native\": {\"checks\": 9, \"cpu\": 0.01270725500000025, \"decisive\": 24, \"lu_factorizations\": 9, \"matvecs\": 72, \"steps\": 0, \"triangular_solve_calls\": 27, \"trigger_norms\": 0}, \"native\": {\"checks\": 9, \"cpu\": 0.008080321999999862, \"decisive\": 24, \"lu_factorizations\": 9, \"matvecs\": 9, \"steps\": 0, \"triangular_solve_calls\": 9, \"trigger_norms\": 0}, \"primal4\": {\"checks\": 9, \"cpu\": 0.003995960000000132, \"decisive\": 9, \"lu_factorizations\": 0, \"matvecs\": 45, \"steps\": 0, \"triangular_solve_calls\": 0, \"trigger_norms\": 0}}, \"oracle_cpu\": 0.01999462399999996, \"queries\": 27, \"ties\": 3}}\nCPU 0.1946837669999999\nCPU 1.93 0.14\n"
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.18,
+        "wall_s": 1.646,
+        "exit": 0,
+        "killed": false,
+        "log": "PASS: deterministic semantic replay, decision parity, width comparison and available artifact hashes\nCPU 1.02 0.16\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "48a7ce22b53276f52fc523ddd43c977caa1170db8cbbaa89eb2ecb74105dd76c"
+      },
+      "B": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "bb54e9de8e7c8348bad043e23d56209ec65a6ca774e8a8d9b1063d2658f0ff83"
+      }
+    },
+    "cpu_by_candidate": {
+      "A": 3.5699999999999994,
+      "B": 2.07
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-007",
+    "replay_id": "DBE-SHADOW-007-REPLAY-20261217",
+    "original_zip_sha256": "3acb9d79c2ef7221f21a36455dd0377e99fd98d3067b18882cf082aafaf76fa6",
+    "original_manifest_sha256": "2dfe1b436123802448ed15b81de63392620d12a448c6ef00b6e44208e9128673",
+    "original_hashes_verified": 24,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "shadow007.py",
+          "A",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 3.2600000000000002,
+        "wall_s": 5.438,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 3.06 0.20\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow007.py",
+          "B",
+          "B.replay.json"
+        ],
+        "candidate": "B",
+        "cpu_s": 1.38,
+        "wall_s": 1.851,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 1.21 0.17\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow007.py",
+          "A",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 3.24,
+        "wall_s": 3.539,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 3.14 0.10\n"
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.08,
+        "wall_s": 1.126,
+        "exit": 0,
+        "killed": false,
+        "log": "semantic replay matched A\nsemantic replay matched B\nsemantic replay matched precision36/A\nCPU 0.99 0.09\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "fd8d0b29293037b558d23dc73dd2e64fea6153c3ae9b87a3672213f34360d8b0"
+      },
+      "B": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "63b2c8313681a2b64a4765210045d4fe706d1bd886caeb945731f1e371237e1c"
+      },
+      "precision36/A": {
+        "executed": true,
+        "original_vs_new_equal": true
+      }
+    },
+    "cpu_by_candidate": {
+      "A": 7.58,
+      "B": 1.38
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-008",
+    "replay_id": "DBE-SHADOW-008-REPLAY-20261217",
+    "original_zip_sha256": "fe9b7b6a0fde712c0e053387a1a6b8d5955542e888a311388747be761039d82b",
+    "original_manifest_sha256": "21415431278c96a94eb86581086874aae2f1bfd1fcfe64dd4a6e684aff548d5f",
+    "original_hashes_verified": 9,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "shadow008.py",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 2.0500000000000003,
+        "wall_s": 4.49,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 1.82 0.23\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "9cdccc5f17895675bd35c7eca1c7671a40a02bbfe5980658fcdcc540cf6b7dea"
+      }
+    },
+    "review_note": "review.py requires missing 002/003; archived review preserved; semantic comparison performed",
+    "cpu_by_candidate": {
+      "A": 2.0500000000000003
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-009",
+    "replay_id": "DBE-SHADOW-009-REPLAY-20261217",
+    "original_zip_sha256": "28168d25fe67cf7d4265894a3a528d9a9e3801df45cf88f41ed06029555fbc4e",
+    "original_manifest_sha256": "18c2e585906e4c0acb6aed13336b23d0557e1e4a6886e9b0d2f205bf1ba62520",
+    "original_hashes_verified": 11,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "freeze.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.26,
+        "wall_s": 2.92,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 1.07 0.19\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow009.py",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 9.430000000000001,
+        "wall_s": 7.998,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 9.21 0.22\n"
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.01,
+        "wall_s": 1.075,
+        "exit": 0,
+        "killed": false,
+        "log": "{\n  \"semantic_replay_passed\": true,\n  \"prior\": [\n    {\n      \"trial_id\": \"DBE-SHADOW-002\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-003\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-004\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-005\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-006\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-007\",\n      \"available\": false\n    },\n    {\n      \"trial_id\": \"DBE-SHADOW-008\",\n      \"available\": false\n    }\n  ],\n  \"passed\": 0,\n  \"total\": 0\n}\nCPU 0.94 0.07\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "8e1ceafc0ba8e320fdf735a8a9202320c3d4cb1d1b5871313159b5c6f3b536aa"
+      }
+    },
+    "frozen_input_matches": true,
+    "cpu_by_candidate": {
+      "A": 11.700000000000001
+    },
+    "all_commands_pass": true
+  },
+  {
+    "trial": "DBE-SHADOW-010",
+    "replay_id": "DBE-SHADOW-010-REPLAY-20261217",
+    "original_zip_sha256": "ac50fa362df2d596a7b9887930c275d4d88d455ea342d1bbd991144c66b85fdd",
+    "original_manifest_sha256": "2f3db5fc8ebc7f485e0bee8eabc0da379ce747be9f8f45c9b424a9d031797117",
+    "original_hashes_verified": 13,
+    "steps": [
+      {
+        "command": [
+          "python",
+          "freeze.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.3699999999999999,
+        "wall_s": 1.871,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 1.13 0.24\n"
+      },
+      {
+        "command": [
+          "python",
+          "shadow010.py",
+          "A.replay.json"
+        ],
+        "candidate": "A",
+        "cpu_s": 2.9299999999999997,
+        "wall_s": 3.747,
+        "exit": 0,
+        "killed": false,
+        "log": "CPU 2.80 0.13\n"
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.25,
+        "wall_s": 1.738,
+        "exit": 0,
+        "killed": false,
+        "log": "{\n  \"semantic_replay_passed\": true,\n  \"oracle_agreement\": true,\n  \"families\": [\n    {\n      \"family\": \"paired-12\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 26,\n      \"structural_assignments\": 729,\n      \"local_width\": 2,\n      \"split_width\": 64,\n      \"local_nodes\": 19,\n      \"split_nodes\": 190,\n      \"local_serialized_bytes\": 327,\n      \"split_serialized_bytes\": 3981,\n      \"numpy_table_bytes\": 14580,\n      \"dp_states_local\": 401,\n      \"dp_states_split\": 1118,\n      \"native_calls\": 30\n    },\n    {\n      \"family\": \"paired-16\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 39,\n      \"structural_assignments\": 6561,\n      \"local_width\": 2,\n      \"split_width\": 256,\n      \"local_nodes\": 25,\n      \"split_nodes\": 766,\n      \"local_serialized_bytes\": 445,\n      \"split_serialized_bytes\": 18345,\n      \"numpy_table_bytes\": 157464,\n      \"dp_states_local\": 774,\n      \"dp_states_split\": 4870,\n      \"native_calls\": 43\n    },\n    {\n      \"family\": \"coupled-16\",\n      \"queries\": 4,\n      \"optimal_portfolios\": 5,\n      \"structural_assignments\": 19,\n      \"local_width\": 7,\n      \"split_width\": 81,\n      \"local_nodes\": 60,\n      \"split_nodes\": 371,\n      \"local_serialized_bytes\": 865,\n      \"split_serialized_bytes\": 6740,\n      \"numpy_table_bytes\": 456,\n      \"dp_states_local\": 534,\n      \"dp_states_split\": 1782,\n      \"native_calls\": 9\n    }\n  ],\n  \"timing_resolution_caveat\": \"process CPU clock yielded zeros for short sections; do not infer stable speedup\"\n}\nCPU 1.10 0.15\n"
+      },
+      {
+        "command": [
+          "python",
+          "continuity_check.py"
+        ],
+        "candidate": "A",
+        "cpu_s": 1.12,
+        "wall_s": 1.361,
+        "exit": 0,
+        "killed": false,
+        "log": "[{'trial': 'DBE-SHADOW-002', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-003', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-004', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-005', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-006', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-007', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-008', 'status': 'archive unavailable in runtime; library search did not recover it'}, {'trial': 'DBE-SHADOW-009', 'status': 'archive unavailable in runtime; library search did not recover it'}]\nCPU 1.02 0.10\n"
+      }
+    ],
+    "comparisons": {
+      "A": {
+        "executed": true,
+        "original_vs_new_equal": true,
+        "fresh_sha256": "dff7dce0ff3d8039d83cad51c26bcb1d1b0a5f2ef213776183cbd070e25a8ba9"
+      }
+    },
+    "frozen_input_matches": true,
+    "cpu_by_candidate": {
+      "A": 6.67
+    },
+    "all_commands_pass": true
+  }
+]

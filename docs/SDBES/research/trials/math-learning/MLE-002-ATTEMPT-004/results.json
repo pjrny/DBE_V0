@@ -1,0 +1,1638 @@
+{
+  "attempt": "MLE-002-ATTEMPT-004",
+  "candidate_application_fixtures": {
+    "DDF": {
+      "future_winners": [
+        "B"
+      ],
+      "initial_ties": [
+        "A",
+        "B"
+      ],
+      "naive_keep_first_winners": [
+        "A"
+      ],
+      "naive_merge_loses_true_future_winner": true,
+      "production_score_changed": false
+    },
+    "SDBES": {
+      "closure_detects_distinction": true,
+      "current_observable_equal": true,
+      "future_observable_differs": true,
+      "identity_merge_authorized": false
+    }
+  },
+  "contexts": 105,
+  "contexts_detail": [
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "identity",
+      "mask": 1,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 1,
+      "family": "swap",
+      "mask": 1,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        1,
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 32
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle",
+      "mask": 1,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "sum",
+      "mask": 1,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        1,
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 32
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 1,
+      "family": "shear",
+      "mask": 1,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        1,
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 32
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "sum_swap",
+      "mask": 1,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        1,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 48
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle_shear",
+      "mask": 1,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "identity",
+      "mask": 2,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 1,
+      "family": "swap",
+      "mask": 2,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        1,
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 32
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle",
+      "mask": 2,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "sum",
+      "mask": 2,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "shear",
+      "mask": 2,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "sum_swap",
+      "mask": 2,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 48
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle_shear",
+      "mask": 2,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 3,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 3,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 3,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 3,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 3,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 3,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 3,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "identity",
+      "mask": 4,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "swap",
+      "mask": 4,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle",
+      "mask": 4,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "sum",
+      "mask": 4,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "shear",
+      "mask": 4,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "sum_swap",
+      "mask": 4,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle_shear",
+      "mask": 4,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 5,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 5,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 5,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 5,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 5,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 5,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 5,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 6,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 6,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 6,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 6,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 6,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 6,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 6,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "identity",
+      "mask": 7,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "swap",
+      "mask": 7,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle",
+      "mask": 7,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum",
+      "mask": 7,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "shear",
+      "mask": 7,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum_swap",
+      "mask": 7,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle_shear",
+      "mask": 7,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "identity",
+      "mask": 8,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "swap",
+      "mask": 8,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle",
+      "mask": 8,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "sum",
+      "mask": 8,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "shear",
+      "mask": 8,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 1,
+      "coordinate_count": 1,
+      "current_rank": 1,
+      "family": "sum_swap",
+      "mask": 8,
+      "oracle_classes": 2,
+      "ranks_by_iteration": [
+        1,
+        1
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 1,
+      "family": "cycle_shear",
+      "mask": 8,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 56
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 9,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 9,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 9,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 9,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 9,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 9,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 9,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 10,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 10,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        2,
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 16
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 10,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 10,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 10,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 10,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 10,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "identity",
+      "mask": 11,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "swap",
+      "mask": 11,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle",
+      "mask": 11,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum",
+      "mask": 11,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "shear",
+      "mask": 11,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum_swap",
+      "mask": 11,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle_shear",
+      "mask": 11,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "identity",
+      "mask": 12,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "swap",
+      "mask": 12,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle",
+      "mask": 12,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "sum",
+      "mask": 12,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "shear",
+      "mask": 12,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 2,
+      "coordinate_count": 2,
+      "current_rank": 2,
+      "family": "sum_swap",
+      "mask": 12,
+      "oracle_classes": 4,
+      "ranks_by_iteration": [
+        2,
+        2
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 2,
+      "family": "cycle_shear",
+      "mask": 12,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 24
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "identity",
+      "mask": 13,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "swap",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "shear",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum_swap",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle_shear",
+      "mask": 13,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "identity",
+      "mask": 14,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "swap",
+      "mask": 14,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle",
+      "mask": 14,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "sum",
+      "mask": 14,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 3,
+      "coordinate_count": 3,
+      "current_rank": 3,
+      "family": "shear",
+      "mask": 14,
+      "oracle_classes": 8,
+      "ranks_by_iteration": [
+        3,
+        3
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "sum_swap",
+      "mask": 14,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 3,
+      "family": "cycle_shear",
+      "mask": 14,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        3,
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 8
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "identity",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "swap",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "cycle",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "sum",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "shear",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "sum_swap",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    },
+    {
+      "certified_unsafe_pairs": 0,
+      "closure_rank": 4,
+      "coordinate_count": 4,
+      "current_rank": 4,
+      "family": "cycle_shear",
+      "mask": 15,
+      "oracle_classes": 16,
+      "ranks_by_iteration": [
+        4,
+        4
+      ],
+      "raw_unsafe_pairs": 0
+    }
+  ],
+  "disagreements": 0,
+  "examples": {
+    "composition_trap": {
+      "first_distinguishing_step": 2,
+      "x": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "compressed_sum": {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coordinate_count": 4,
+      "safe_with_sum_only": true,
+      "unsafe_after_swap_added": true,
+      "x": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "field": "F2",
+  "oracle_comparisons": 14280,
+  "strict_linear_vs_coordinate_savings_contexts": 7,
+  "summary_transition_checks": 2160,
+  "unordered_state_pairs_per_context": 136,
+  "unsafe_raw_observation_contexts": 58
+}

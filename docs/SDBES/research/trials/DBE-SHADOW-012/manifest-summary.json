@@ -1,0 +1,191 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-012",
+  "date": "2026-12-19",
+  "parent_trial_id": "DBE-SHADOW-011",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "active_input_pin": "85d53d490fec15f1c1a77ae999d47f5740f456c8",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "archive": {
+    "path": "artifacts.tar.xz",
+    "git_blob_sha": "ea80d74edc811a8f8078f964b498d5761155b7f8",
+    "sha256": "9cb3d0911b5bb5fffda604d93e39442263cacfb11da9d7fc69b924ba0cfdbc9e",
+    "bytes": 4840,
+    "files": {
+      "typed_routes.py": "a945080030fc702422c972f07117f6748473290d68eb4e6478b1fd2cc8b2e0be",
+      "results.json": "116ec1a58060c772f492dc70663d9ef690cd7e72945d2c8dd13974326c735356",
+      "mle005.py": "757d82f5f13dce3fb62a62831099251709868c3f68c96943ff12ca22ac791602",
+      "mle005.json": "94a2856fc219fa8f709362c882cdc592cbd2113b0a116cd374c7b1f18927ea7e"
+    }
+  },
+  "source_log": [
+    {
+      "url": "https://github.com/pjrny/DBE_V0/blob/24b4ff20bda19360053bae9d22ca508d297c0f70/docs/SDBES/data/v9_operational_demo/reconstruction_receipt.json",
+      "git_blob": "58bb54f84a0914f66d882e22ea05a7d8d104515f",
+      "coverage": "full receipt; five revision masks; previous synthetic development exposure",
+      "reason": "new gate-aware optimization transfer; synthetic costs and semantics"
+    },
+    {
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol379-cp2026/html/LIPIcs.CP.2026.1/LIPIcs.CP.2026.1.html",
+      "revision": "CP 2026",
+      "query": "relaxed decision diagrams precedence constraints independent set optimization bounds Bergman decision diagrams discrete optimization",
+      "coverage": "indexed abstract only",
+      "reason": "current constraint reasoning lead",
+      "sha256": null
+    }
+  ],
+  "internal_blobs": {
+    "DAILY_SHADOW_PROTOCOL.md": "a929aed2b6937c127743745542c32334d8369fd2",
+    "README.md@archive": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+    "AMPLIFIER_TRIAL_HANDOFF.md": "914579a6199179f691c652a5390814bfcaf9fc33",
+    "DBE-SHADOW-001/manifest.json": "076e82aad023cde683857f24988f23389061ebfb",
+    "DBE-SHADOW-001/dbe_shadow_trial.py": "2250798381a612617d69d6a058eb74b08c40a721",
+    "DBE-SHADOW-001/dbe_shadow_trial_results.json": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+    "catalog.json": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+    "ROADMAP.md": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+    "DBE-SHADOW-011/manifest-summary.json": "2c96da61545b15cff3699b3f54fb0d9891b4adf1",
+    "UNRESOLVED_DECISIONS.json": "69eb26164b93b001d3e98153a740f7faf4adabe0",
+    "MECHANISM_REGISTRY.json": "e98f744767b2e3c17562ae51d57a2e30617629f2",
+    "FOUNDATION_INTAKE_HANDOFF.md": "af84fb409218862781f81c18491e87d2565cc8f1"
+  },
+  "coverage": "011 local ZIP six artifact hashes matched; five physics probes, Left to Solve and external observatories deferred, no distinct transfer; originals 002/003 missing",
+  "limits": {
+    "priority": 1,
+    "protected_MLE": 1,
+    "selected_external_primary_artifacts": 1,
+    "cpu_per_candidate_s": 60,
+    "held_out": 0,
+    "legacy_bindings": [],
+    "scientific_promotions": 0,
+    "production_changes": false
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism_ids": [
+        "bounded-diagrams",
+        "scoped-pruning",
+        "projected-enumeration",
+        "complementarity"
+      ],
+      "research_ids": [
+        "DBE-M002",
+        "DBE-M009",
+        "DBE-M010"
+      ],
+      "methods": [
+        "GATES",
+        "AIRBD",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V3",
+        "V9.2",
+        "V9.6"
+      ],
+      "bottleneck": "budgeted research portfolio with joint prerequisites and alternative witnesses",
+      "assumptions": "eight binary variables, OR route groups, AND joint target, integer additive objective, nonnegative costs, fixed availability and budget; zero feasible incumbent",
+      "formula": "U(p)=v(p)+max capacity-feasible remaining additive score ignoring gates; prune only U(p)<verified incumbent",
+      "transfer": "source route IDs and revision availability from reviewed synthetic receipt; portfolio economics synthetic; retain tied route identities",
+      "alternatives": [
+        "SciPy HiGHS MILP with objective equality and no-good cuts",
+        "direct enumeration of five route bits"
+      ],
+      "checker": "exhaustive direct Boolean OR/AND construction, all winners and bound descendant audit",
+      "falsifier": "lost optimal route set, invalid incumbent, false bound, stale scope",
+      "decision": "retain strict exclusion candidate; reject non-strict exclusion for all-tie consumers",
+      "stop_reopen": "45 queries x two orders; reopen on actual typed graph, persistent solver, actual memory cap and held-out family",
+      "F": "elementary containment argument, not machine checked",
+      "E": "standalone finite development fixture",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high finite scope, low generalization",
+      "creativity": "moderate",
+      "queries": 45,
+      "order_comparisons": 90,
+      "native_calls": 210,
+      "strict_prunes": 132,
+      "covered_descendants": 240,
+      "false_prunes": 0,
+      "non_strict_affected": 62,
+      "non_strict_lost": 274,
+      "non_strict_wrong_objective": 0,
+      "nodes": [
+        2161,
+        2129
+      ],
+      "cpu_seconds": 1.028817817,
+      "wall_seconds": 0.393593169,
+      "peak_rss_kib": 127376,
+      "component_cpu": {
+        "oracle": 0,
+        "native": 0.777284318,
+        "search": 0.163027633,
+        "audit": 0.079965388
+      }
+    },
+    {
+      "id": "MLE-005",
+      "attempt": "MLE-005-ATTEMPT-001",
+      "mechanism_ids": [
+        "projected-enumeration",
+        "scoped-pruning"
+      ],
+      "research_ids": [
+        "DBE-M001",
+        "DBE-M008"
+      ],
+      "methods": [
+        "EQUIV",
+        "REUSE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V1",
+        "V9.0",
+        "V9.6"
+      ],
+      "bottleneck": "loss of proof or route identity under projection",
+      "assumptions": "finite immutable tuples; five Boolean route bits; reversible integer bitmask encoding with context retained; algebra/division not applicable",
+      "formula": "decode(encode(record))=record; truth projection many-to-one",
+      "transfer": "retain revision/objective/budget and route witness alongside status, never infer proof equivalence",
+      "baseline": "native tuple set",
+      "checker": "all pairs collision count independent of grouping; exact roundtrip",
+      "falsifier": "distinct records collapse under claimed inverse",
+      "decision": "bitmask reversible in schema; truth-only and route-only context reconstruction falsified",
+      "stop_reopen": "165 records; reopen on actual proof DAG or held-out typed graph",
+      "F": "finite exact counterexample",
+      "E": "same development fixture, separate question",
+      "A": "unvalidated",
+      "clarity": "high",
+      "confidence": "high finite counterexample",
+      "creativity": "moderate",
+      "rules": {
+        "exact_packed_roundtrip": "PASS",
+        "declared_truth_preservation": "PASS",
+        "truth_only_lineage_reconstruction": "FAIL",
+        "route_only_context_reconstruction": "FAIL",
+        "category_theory_formal_equivalence": "UNTESTED",
+        "algebraic_axioms": "NOT_APPLICABLE"
+      },
+      "records": 165,
+      "truth_groups": 81,
+      "collision_groups": 38,
+      "truth_collision_pairs": 194,
+      "same_route_cross_context_pairs": 930,
+      "cpu_seconds": 0.004000662,
+      "wall_seconds": 0.003754108,
+      "peak_rss_kib": 122120,
+      "relaxed_axiom": null,
+      "promotion_ready": false
+    }
+  ],
+  "commands": [
+    "ulimit -t 60; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python typed_routes.py > results.json",
+    "ulimit -t 60; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python mle005.py > mle005.json"
+  ],
+  "environment": "Python 3.13.5; SciPy 1.17.0; NumPy 2.3.5; Linux x86_64",
+  "resources": "internal timings exclude imports; no per-method memory, retrieval, publication or human review costs. MLE microtimes below resolution. No actual width cap, persistent native solver or matched end-to-end efficiency claim.",
+  "review": "10 prior recorded completed daily cycles; second review window 4/7 including current cycle; no seven-cycle review"
+}

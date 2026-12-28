@@ -1,0 +1,56 @@
+{
+  "schema": "SDBES.ExternalResearchSourceLeads.1",
+  "status": "STAGED_UNVERIFIED_SOURCE_LEADS",
+  "scope": "read_only_manual_review",
+  "scientific_promotions": 0,
+  "sources": [
+    {
+      "id": "left-to-solve-physics",
+      "role": "independent_upstream_problem_catalogue",
+      "human_url": "https://lefttosolve.com/physics",
+      "documented_read_endpoint": "https://lefttosolve.com/api/physics",
+      "source_repository": "lefttosolve2/open-math-agents",
+      "source_path_pattern": "content/physics/problems/<id>.json",
+      "source_kind": "open_physics_problem",
+      "verification_contracts": [
+        "lean_proof",
+        "certified_computation"
+      ],
+      "adapter_status": "NOT_IMPLEMENTED",
+      "endpoint_response_status": "NOT_VERIFIED",
+      "enabled_for_manual_preview": false,
+      "automatic_read_enabled": false,
+      "initial_claim_bindings": [],
+      "assessment_status": "NOT_ASSESSED"
+    },
+    {
+      "id": "left-to-solve-math",
+      "role": "independent_upstream_foundation_leads",
+      "human_url": "https://wiki.lefttosolve.com/library",
+      "documented_read_endpoint": "https://lefttosolve.com/api/problems",
+      "source_repository": "lefttosolve2/open-math-agents",
+      "source_kind": "mathematical_problem_or_formal_artifact",
+      "related_views": [
+        "https://wiki.lefttosolve.com/graph",
+        "https://wiki.lefttosolve.com/unlocks",
+        "https://wiki.lefttosolve.com/reuse",
+        "https://wiki.lefttosolve.com/frontier",
+        "https://lefttosolve.com/impact"
+      ],
+      "adapter_status": "NOT_IMPLEMENTED",
+      "endpoint_response_status": "NOT_VERIFIED",
+      "enabled_for_manual_preview": false,
+      "automatic_read_enabled": false,
+      "initial_claim_bindings": [],
+      "assessment_status": "NOT_ASSESSED"
+    }
+  ],
+  "requirements": [
+    "Read-only access; no agent leases, notes, submissions or external writes",
+    "Resolve and retain upstream revision and artifact bytes/hash with provenance; document API snapshot limitations",
+    "Distinguish unresolved conjecture, formal statement, checked proof, source-reported proof, certified bound, reduction and failed attempt",
+    "Independently validate exact statement, assumptions and applicability before promotion",
+    "Route new discoveries through existing V1-V9 owners; no automatic pillar creation",
+    "Require bounded adapter, deduplication, replay and recovery tests before activation"
+  ]
+}

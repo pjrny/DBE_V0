@@ -1,0 +1,223 @@
+{
+  "attempt_id": "MLE-006-20261226-RANK1-MASK-v1-replay",
+  "connected_example": {
+    "completions": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "components": 1,
+    "edges_zero_indexed": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "disconnected_example": {
+    "completions": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    ],
+    "components": 2,
+    "edges_zero_indexed": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "exhaustive": [
+    {
+      "all_masks": 126,
+      "completion_histogram_covering": {
+        "2": 45
+      },
+      "covering_masks": 45,
+      "m": 3,
+      "mismatches": 0,
+      "n": 3,
+      "nonunique_covering": 45,
+      "observations": 4
+    },
+    {
+      "all_masks": 126,
+      "completion_histogram_covering": {
+        "1": 81,
+        "2": 9
+      },
+      "covering_masks": 90,
+      "m": 3,
+      "mismatches": 0,
+      "n": 3,
+      "nonunique_covering": 9,
+      "observations": 5
+    },
+    {
+      "all_masks": 84,
+      "completion_histogram_covering": {
+        "1": 78
+      },
+      "covering_masks": 78,
+      "m": 3,
+      "mismatches": 0,
+      "n": 3,
+      "nonunique_covering": 0,
+      "observations": 6
+    },
+    {
+      "all_masks": 11440,
+      "completion_histogram_covering": {
+        "1": 4096,
+        "2": 1680
+      },
+      "covering_masks": 5776,
+      "m": 4,
+      "mismatches": 0,
+      "n": 4,
+      "nonunique_covering": 1680,
+      "observations": 7
+    }
+  ],
+  "rank2_extension": {
+    "domain": "real rank exactly two",
+    "matrices": [
+      [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "observation_edges_zero_indexed": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

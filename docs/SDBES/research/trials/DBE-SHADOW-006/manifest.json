@@ -1,0 +1,773 @@
+{
+  "schema": "SDBES.ShadowAmplifierTrial.1",
+  "trial_id": "DBE-SHADOW-006",
+  "date": "2026-12-12",
+  "status": "COMPLETED_STANDALONE_DEVELOPMENT",
+  "parent_trial_id": "DBE-SHADOW-005",
+  "parent_receipt": {
+    "trial_id": "DBE-SHADOW-005",
+    "manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+    "verified_artifacts": 6
+  },
+  "original_trial_input_pin": "8ba1f0a3b0db05a82698568e754c59cac1715837",
+  "archive_commit": "91d1a0f8af6ac3c758c050fbe443ac826657e135",
+  "foundation_commit": "24b4ff20bda19360053bae9d22ca508d297c0f70",
+  "foundation_handoff": "https://github.com/pjrny/DBE_V0/pull/32#issuecomment-7516077732",
+  "head_check": {
+    "PR32": "open draft unchanged",
+    "PR34": "open draft unchanged",
+    "newer_reviewed_head": "none identified in relevant PRs",
+    "CI": "not rechecked; no integration claim"
+  },
+  "continuity": {
+    "recorded_prior_completed_daily_cycles": 4,
+    "current_delivered_cycle": 5,
+    "prior_receipts": [
+      {
+        "trial_id": "DBE-SHADOW-002",
+        "manifest_sha256": "d8661440555d04c547edbd823376b1893b191968e7b3c80570accecc65631f85",
+        "verified_artifacts": 4
+      },
+      {
+        "trial_id": "DBE-SHADOW-003",
+        "manifest_sha256": "520df04f357b7f8a2f405290071c03e02c5f89580bec997d0e3f18a44c2241d1",
+        "verified_artifacts": 6
+      },
+      {
+        "trial_id": "DBE-SHADOW-004",
+        "manifest_sha256": "0e3e322bf9a777d78a5780d029845843d191dc7e5b6d24a1e9511577c08165aa",
+        "verified_artifacts": 27
+      },
+      {
+        "trial_id": "DBE-SHADOW-005",
+        "manifest_sha256": "675d6a6f706bf6429ca717f3379cb0bd78e01f5731f5be9682394285be601f61",
+        "verified_artifacts": 6
+      }
+    ],
+    "prior_artifact_count": 43,
+    "seven_cycle_review_due": false
+  },
+  "internal_documents": [
+    {
+      "path": "docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "git_blob_sha": "a929aed2b6937c127743542c32334d8369fd2",
+      "coverage": "full",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DAILY_SHADOW_PROTOCOL.md",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/trials/README.md",
+      "git_blob_sha": "c0a239dd57455c78d00d1a71a3f5029cf4deb86f",
+      "coverage": "full",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/README.md",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "git_blob_sha": "914579a6199179f691c652a5390814bfcaf9fc33",
+      "coverage": "full",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/AMPLIFIER_TRIAL_HANDOFF.md",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "git_blob_sha": "076e82aad023cde683857f24988f23389061ebfb",
+      "coverage": "first 11000 characters",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/manifest.json",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "git_blob_sha": "2250798381a612617d69d6a058eb74b08c40a721",
+      "coverage": "first 4500 characters",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial.py",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "git_blob_sha": "1d5ca9f6b1237cb71a5db200e34c8d9bf07206dd",
+      "coverage": "full",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/trials/DBE-SHADOW-001/dbe_shadow_trial_results.json",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/research/catalog.json",
+      "git_blob_sha": "0691da812de3e8518a0a24fd108b76bc15ef55ec",
+      "coverage": "first 18000 characters; family, phase and method scope; all five probes from Trial 001 manifest",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/research/catalog.json",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    },
+    {
+      "path": "docs/SDBES/ROADMAP.md",
+      "git_blob_sha": "058e8b05027b0ddad7e60de5e2508f425ebc5b7c",
+      "coverage": "full",
+      "url": "https://github.com/pjrny/DBE_V0/blob/91d1a0f8af6ac3c758c050fbe443ac826657e135/docs/SDBES/ROADMAP.md",
+      "reason": "mandatory pinned control / deduplication / method and phase scope"
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "path": "research/catalog.json",
+      "status": "404",
+      "resolution": "docs/SDBES/research/catalog.json retrieved at same pin"
+    },
+    {
+      "toolchain": "veripb, cake_pb, roundingsat",
+      "status": "not on PATH; native proof logging deferred"
+    }
+  ],
+  "source_queries": [
+    "Shewchuk adaptive precision floating point arithmetic fast robust geometric predicates 1997 original paper adaptive exact arithmetic",
+    "goal oriented error estimation adjoint residual linear functional error bound dual weighted residual Becker Rannacher original paper",
+    "Becker Rannacher 2001 optimal control approach a posteriori error estimation finite element methods dual weighted residual abstract",
+    "adjoint error correction linear systems quantity of interest residual approximate adjoint error bound paper",
+    "direct navigation to https://wiki.lefttosolve.com/library for candidate formal reuse"
+  ],
+  "source_log": [
+    {
+      "title": "An optimal control approach to a posteriori error estimation in finite element methods",
+      "url": "https://doi.org/10.1017/S0962492901000010",
+      "revision": "Acta Numerica 10 (2001), pp. 1-102; online 2003-01-09",
+      "coverage": "Publisher abstract",
+      "reason": "Goal-oriented residual weighting for distinct consumer decisions",
+      "exposure": "new source for current cycle",
+      "raw_hash": null
+    },
+    {
+      "title": "Adaptive Precision Floating-Point Arithmetic and Fast Robust Geometric Predicates",
+      "url": "https://doi.org/10.1007/PL00009321",
+      "author_page": "https://www.cs.cmu.edu/~quake/robust.html",
+      "revision": "1997 publication; technical report CMU-CS-96-140",
+      "coverage": "Author project page and search abstract only; code not executed",
+      "reason": "Protected lead on certified sign filtering and roundoff failure regimes",
+      "exposure": "new source for current cycle",
+      "raw_hash": null
+    },
+    {
+      "title": "Left to Solve mathematics library",
+      "url": "https://wiki.lefttosolve.com/library",
+      "revision": "live index accessed 2026-12-12, immutable revision not resolved",
+      "coverage": "Navigation and source attribution only; no declarations retrieved",
+      "reason": "Check whether matching formal reuse entry accessible; no proof claim",
+      "exposure": "revisit of Trial001 index, justified by new dual/filter candidate",
+      "raw_hash": null
+    }
+  ],
+  "primary_external_artifacts_selected": 2,
+  "coverage": {
+    "mandatory_internal_control_documents": 8,
+    "external_library_navigation": 1,
+    "external_probes": {
+      "DBE-P001": "catalogue scope; conceptual relevance only, no live rescan",
+      "DBE-P002": "deferred unchanged",
+      "DBE-P003": "deferred unchanged",
+      "DBE-P004": "deferred unchanged",
+      "DBE-P005": "deferred unchanged"
+    },
+    "source_bytes": "not retained; source URLs/revisions and coverage only"
+  },
+  "scope": {
+    "max_primary_artifacts": 6,
+    "selected_investigations": 2,
+    "protected_exploratory_leads": 1,
+    "held_out_cases": 0,
+    "scientific_promotions": 0,
+    "claim_bindings": [],
+    "production_changes": false,
+    "repository_writes": false,
+    "schedule_changes": false,
+    "execution": "standalone only",
+    "cpu_cap_seconds_per_candidate": 60
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "mechanism": "Fused residual and iteration; periodic or residual-halving checks",
+      "research_ids": [
+        "DBE-M004",
+        "DBE-M010"
+      ],
+      "methods": [
+        "AIRBD",
+        "TRANSFER",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V4 R2",
+        "V9.2",
+        "V9.6"
+      ],
+      "bottleneck": "duplicated residual matvec and check overhead",
+      "assumptions": "exact rational fixed point with q<1; complete fixed consumer contract; rounding-aware proof needed for floating point",
+      "transfer": "pure model update -> residual -> threshold certificate",
+      "alternatives": [
+        "fixed32",
+        "separate_every",
+        "fused_every",
+        "fused_period4",
+        "fused_halving",
+        "SuperLU native"
+      ],
+      "checker": "SymPy exact solution and symbolic residual reconstruction; same author",
+      "falsifier": "incorrect classification or invalid residual reuse; no matched coverage resource advantage",
+      "decision": "retain fused residual where justified; native solver dominates these fixtures; no default cadence change",
+      "scope": "13 development cases plus one assumption rejection, 39 strict comparisons",
+      "budget_seconds": 60,
+      "stop_reopen": "stop now; reopen on large matrix-free models with rounding-safe bound",
+      "F": "elementary algebraic derivation, not formally checked",
+      "E": "tested standalone",
+      "A": "pending",
+      "clarity": "high",
+      "confidence": "high within exact fixture scope",
+      "creativity": "moderate",
+      "results": {
+        "all": {
+          "methods": {
+            "fixed32": {
+              "steps": 416,
+              "matvecs": 429,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.06250651499999971,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 23
+            },
+            "separate_every": {
+              "steps": 286,
+              "matvecs": 585,
+              "checks": 299,
+              "trigger_norms": 0,
+              "cpu": 0.10400327400000009,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 23
+            },
+            "fused_every": {
+              "steps": 286,
+              "matvecs": 299,
+              "checks": 299,
+              "trigger_norms": 0,
+              "cpu": 0.08025591600000026,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 23
+            },
+            "fused_period4": {
+              "steps": 292,
+              "matvecs": 305,
+              "checks": 86,
+              "trigger_norms": 0,
+              "cpu": 0.04748050599999987,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 23
+            },
+            "fused_halving": {
+              "steps": 287,
+              "matvecs": 300,
+              "checks": 153,
+              "trigger_norms": 300,
+              "cpu": 0.043993261999999866,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 23
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 13,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.00801330900000008,
+              "lu_factorizations": 13,
+              "triangular_solve_calls": 13,
+              "decisive": 35
+            }
+          },
+          "queries": 39,
+          "ties": 4,
+          "cases": 13,
+          "adversarial_rejected": 39,
+          "audit_cpu": 0.10406347500000024,
+          "oracle_cpu": 0.03198923699999989
+        },
+        "parent": {
+          "methods": {
+            "fixed32": {
+              "steps": 288,
+              "matvecs": 297,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.0545154109999999,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 21
+            },
+            "separate_every": {
+              "steps": 158,
+              "matvecs": 325,
+              "checks": 167,
+              "trigger_norms": 0,
+              "cpu": 0.0840251310000002,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 21
+            },
+            "fused_every": {
+              "steps": 158,
+              "matvecs": 167,
+              "checks": 167,
+              "trigger_norms": 0,
+              "cpu": 0.06425605799999978,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 21
+            },
+            "fused_period4": {
+              "steps": 164,
+              "matvecs": 173,
+              "checks": 50,
+              "trigger_norms": 0,
+              "cpu": 0.039477965000000115,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 21
+            },
+            "fused_halving": {
+              "steps": 159,
+              "matvecs": 168,
+              "checks": 106,
+              "trigger_norms": 168,
+              "cpu": 0.0359914400000001,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 21
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 9,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.004003815000000133,
+              "lu_factorizations": 9,
+              "triangular_solve_calls": 9,
+              "decisive": 24
+            }
+          },
+          "queries": 27,
+          "ties": 3,
+          "cases": 9,
+          "adversarial_rejected": 27,
+          "audit_cpu": 0.08805261200000003,
+          "oracle_cpu": 0.027987814999999916
+        },
+        "new": {
+          "methods": {
+            "fixed32": {
+              "steps": 128,
+              "matvecs": 132,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.007991103999999805,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 2
+            },
+            "separate_every": {
+              "steps": 128,
+              "matvecs": 260,
+              "checks": 132,
+              "trigger_norms": 0,
+              "cpu": 0.019978142999999893,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 2
+            },
+            "fused_every": {
+              "steps": 128,
+              "matvecs": 132,
+              "checks": 132,
+              "trigger_norms": 0,
+              "cpu": 0.015999858000000478,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 2
+            },
+            "fused_period4": {
+              "steps": 128,
+              "matvecs": 132,
+              "checks": 36,
+              "trigger_norms": 0,
+              "cpu": 0.008002540999999752,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 2
+            },
+            "fused_halving": {
+              "steps": 128,
+              "matvecs": 132,
+              "checks": 47,
+              "trigger_norms": 132,
+              "cpu": 0.00800182199999977,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 2
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 4,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.004009493999999947,
+              "lu_factorizations": 4,
+              "triangular_solve_calls": 4,
+              "decisive": 11
+            }
+          },
+          "queries": 12,
+          "ties": 1,
+          "cases": 4,
+          "adversarial_rejected": 12,
+          "audit_cpu": 0.01601086300000021,
+          "oracle_cpu": 0.004001421999999977
+        }
+      }
+    },
+    {
+      "id": "B",
+      "mechanism": "Output-specific adjoint residual certificate",
+      "research_ids": [
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M001",
+        "DBE-M010"
+      ],
+      "methods": [
+        "AIRBD",
+        "TRANSFER",
+        "EQUIV",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V4 R2",
+        "V9.0",
+        "V9.2",
+        "V9.3",
+        "V9.6"
+      ],
+      "bottleneck": "global bound overestimates relevant output uncertainty",
+      "assumptions": "linear fixed A=I-M, q<1, exact arithmetic, fixed consumer w",
+      "transfer": "model state -> linear target functional; adjoint weights error residual",
+      "alternatives": [
+        "primal4",
+        "dual4",
+        "native transpose LU",
+        "native primal LU"
+      ],
+      "checker": "symbolic exact reconstruction and oracle; same author",
+      "falsifier": "wrong interval or consumer scope; no amortized benefit compared to reusable LU/native solver",
+      "decision": "stage for repeated-RHS/few outputs tests; no general advantage here",
+      "scope": "same development inputs; 39 queries",
+      "budget_seconds": 60,
+      "stop_reopen": "predeclare larger repeated-RHS family and include setup/reuse costs",
+      "F": "algebraic derivation; source-reported duality inspiration",
+      "E": "tested standalone",
+      "A": "pending",
+      "clarity": "high",
+      "confidence": "high within exact scope",
+      "creativity": "moderate-high transfer",
+      "results": {
+        "all": {
+          "methods": {
+            "primal4": {
+              "steps": 0,
+              "matvecs": 65,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 10
+            },
+            "dual4": {
+              "steps": 0,
+              "matvecs": 260,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.054687785999999905,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 19
+            },
+            "dual_native": {
+              "steps": 0,
+              "matvecs": 104,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.0330621160000002,
+              "lu_factorizations": 13,
+              "triangular_solve_calls": 39,
+              "decisive": 35
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 13,
+              "checks": 13,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 13,
+              "triangular_solve_calls": 13,
+              "decisive": 35
+            }
+          },
+          "queries": 39,
+          "ties": 4,
+          "cases": 13,
+          "adversarial_rejected": 52,
+          "audit_cpu": 0.20457667400000012,
+          "oracle_cpu": 0.011918595999999892
+        },
+        "parent": {
+          "methods": {
+            "primal4": {
+              "steps": 0,
+              "matvecs": 45,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 9
+            },
+            "dual4": {
+              "steps": 0,
+              "matvecs": 180,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.05070166800000009,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 14
+            },
+            "dual_native": {
+              "steps": 0,
+              "matvecs": 72,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.021052983000000136,
+              "lu_factorizations": 9,
+              "triangular_solve_calls": 27,
+              "decisive": 24
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 9,
+              "checks": 9,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 9,
+              "triangular_solve_calls": 9,
+              "decisive": 24
+            }
+          },
+          "queries": 27,
+          "ties": 3,
+          "cases": 9,
+          "adversarial_rejected": 36,
+          "audit_cpu": 0.18868038300000012,
+          "oracle_cpu": 0.011918595999999892
+        },
+        "new": {
+          "methods": {
+            "primal4": {
+              "steps": 0,
+              "matvecs": 20,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 1
+            },
+            "dual4": {
+              "steps": 0,
+              "matvecs": 80,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.003986117999999816,
+              "lu_factorizations": 0,
+              "triangular_solve_calls": 0,
+              "decisive": 5
+            },
+            "dual_native": {
+              "steps": 0,
+              "matvecs": 32,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.01200913300000006,
+              "lu_factorizations": 4,
+              "triangular_solve_calls": 12,
+              "decisive": 11
+            },
+            "native": {
+              "steps": 0,
+              "matvecs": 4,
+              "checks": 4,
+              "trigger_norms": 0,
+              "cpu": 0.0,
+              "lu_factorizations": 4,
+              "triangular_solve_calls": 4,
+              "decisive": 11
+            }
+          },
+          "queries": 12,
+          "ties": 1,
+          "cases": 4,
+          "adversarial_rejected": 16,
+          "audit_cpu": 0.015896291000000007,
+          "oracle_cpu": 0.0
+        }
+      }
+    },
+    {
+      "id": "C",
+      "mechanism": "Filtered exact arithmetic for ambiguous sign predicates",
+      "research_ids": [
+        "DBE-M004",
+        "DBE-M006",
+        "DBE-M009"
+      ],
+      "methods": [
+        "AIRBD",
+        "TRANSFER",
+        "SUBSTRATE",
+        "BENCHMARK"
+      ],
+      "phases": [
+        "V4 R2",
+        "V9.2",
+        "V9.3",
+        "V9.5",
+        "V9.6"
+      ],
+      "bottleneck": "roundoff can change discrete feasibility/topology decisions",
+      "assumptions": "fixed input semantics, explicit rounding bound, exact fallback",
+      "transfer": "geometric determinant sign -> numerical predicate certificate; manufacturing and mesh engineering",
+      "alternatives": [
+        "native robust predicates",
+        "exact rational arithmetic"
+      ],
+      "checker": "proposed independent rational determinant oracle; no execution",
+      "falsifier": "accepted wrong sign or no benefit at matched correctness",
+      "decision": "protected lead only",
+      "scope": "source-level, not physical transfer",
+      "budget_seconds": 0,
+      "stop_reopen": "reopen with an actual consumer and near-degenerate cases",
+      "F": "source reported",
+      "E": "not executed",
+      "A": "pending",
+      "clarity": "moderate",
+      "confidence": "low for DBE transfer",
+      "creativity": "moderate-high"
+    }
+  ],
+  "resources": {
+    "A": {
+      "process_cpu_original": 2.33,
+      "process_cpu_replay": 2.67,
+      "total": 5.0,
+      "internal_cpu_original": 0.4842708470000001,
+      "internal_cpu_replay": 0.5291859819999998
+    },
+    "B": {
+      "process_cpu_original": 2.27,
+      "process_cpu_replay": 2.03,
+      "total": 4.3,
+      "internal_cpu_original": 0.325526274,
+      "internal_cpu_replay": 0.309780862
+    },
+    "commands": [
+      "python shadow006.py A A.json",
+      "python shadow006.py A A.replay.json",
+      "python shadow006.py B B.json",
+      "python shadow006.py B B.replay.json",
+      "python verify.py"
+    ],
+    "timing": "GNU time process user+system includes imports, oracle, audit and serialization; internal times coarse, not a benchmark",
+    "unmeasured": [
+      "network retrieval",
+      "external authoring",
+      "separate input setup",
+      "durable persistence",
+      "human review"
+    ]
+  },
+  "proposed_archive": "docs/SDBES/research/trials/DBE-SHADOW-006/",
+  "next_decision": "Predeclare larger repeated-RHS family; compare cached dual, reusable native LU and matrix-free solver under matched coverage. Do not repeat proof-logging attempt without new tools.",
+  "artifact_hashes": {
+    "A.json": {
+      "sha256": "fc858f1b3f3c0c3a8463d20044127f47e99ba7789db845600a162a70fd1c36fd",
+      "bytes": 188977
+    },
+    "A.log": {
+      "sha256": "a4de5270552eec261cb47396f52ed0e4356040a9cef4133ebfe6cdd49f758596",
+      "bytes": 3700
+    },
+    "A.replay.json": {
+      "sha256": "a98a3c0652d67a7710875bd05a5fcd9385735d84478edf73d92876c33173fedd",
+      "bytes": 189019
+    },
+    "A.replay.log": {
+      "sha256": "f7c10175db08599887e81fad71089daab487fdc4bb62243440603c28458a5b28",
+      "bytes": 3672
+    },
+    "A.replay.time.txt": {
+      "sha256": "208ae7374c6c890ca8c5d99649135f2d930719db5d46564bcd4207ab1ccb90d3",
+      "bytes": 54
+    },
+    "A.time.txt": {
+      "sha256": "556ac1cf2a82c6ee8c85610e8d96b8b7ec150fe495e0f48401f7adcc6a4870b7",
+      "bytes": 54
+    },
+    "B.json": {
+      "sha256": "caf6ba4fce3a5b266d452e7c037a11f545e74187e89ebc9b5f525c4be87c6419",
+      "bytes": 151770
+    },
+    "B.log": {
+      "sha256": "9c6ad79a61c1bbc4e8b9afa89bee0bea65b7634d7e61915a1cb2b9b177cd66c6",
+      "bytes": 2436
+    },
+    "B.replay.json": {
+      "sha256": "71a80010562a175f315c154dee729a09e9098cf1185a3bf41c6704efad98bc5c",
+      "bytes": 151786
+    },
+    "B.replay.log": {
+      "sha256": "710e4d8ced7ce3a4bcb94b4e90120882cc4acfdc086b52b72ecf462683f6b250",
+      "bytes": 2489
+    },
+    "B.replay.time.txt": {
+      "sha256": "68bcc521d38b25760bf3446d3206050249ef9ad5267d02e5e806f4ef2e9c63f5",
+      "bytes": 54
+    },
+    "B.time.txt": {
+      "sha256": "5f27c87f9a53988bd8b1621e7a4b91bedb51061d7786cef89c5b4ac55dff7c63",
+      "bytes": 54
+    },
+    "README.md": {
+      "sha256": "0f4efce1ef75ece9ee5f9c3d4827bbdabf2f9744fef20ce9ea93b3d759db6fd0",
+      "bytes": 8781
+    },
+    "inputs.json": {
+      "sha256": "606125f70c5e8f813d1ef8a3889709a4fd0060dd28289e9a1d583a0f1c570f59",
+      "bytes": 21144
+    },
+    "shadow006.py": {
+      "sha256": "e5c20353dc00c4a49a50205896ac4aac4e9b5a2c73f5d9a3b1da8629e29ed3a3",
+      "bytes": 8887
+    },
+    "verify.py": {
+      "sha256": "cbe694f5968fedbb0fff84f598251efe3ecf4cb0c2525c2ff0275b09c63ceb1a",
+      "bytes": 1304
+    }
+  }
+}

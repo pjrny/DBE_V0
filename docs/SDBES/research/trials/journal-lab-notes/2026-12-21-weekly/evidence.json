@@ -1,0 +1,623 @@
+{
+  "schema": "DBE.WeeklyEvidenceCompilation.1",
+  "record_id": "DBE-EVIDENCE-2026-W51",
+  "record_type": "derived_journal_compilation_not_experiment",
+  "created_at": "2026-12-21T12:52:45-06:00",
+  "period": {
+    "start": "2026-12-14",
+    "end_inclusive": "2026-12-20",
+    "timezone": "America/Chicago",
+    "iso_week": "2026-W51"
+  },
+  "source_repository": "pjrny/DBE_V0",
+  "source_branch": "sdbes/v9-foundations-observatory-roadmap",
+  "source_revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+  "publication_status": "internal_review",
+  "scientific_promotion": false,
+  "selection_rule": "Original dated public DBE trial reports 008–014, four linked MLE attempts, and the Dec17 historical replay receipt. This is selected source coverage, not all observatories, all conversations or private Flywheel ledgers.",
+  "coverage": {
+    "shadow_trial_records": 7,
+    "daily_trial_records": 6,
+    "supplemental_trial_records": 1,
+    "linked_mle_attempts": 4,
+    "historical_replay_summaries": 1,
+    "new_experiments_run_by_compiler": 0,
+    "new_independent_replications": 0,
+    "new_independent_human_reviews": 0,
+    "new_canonical_promotions": 0,
+    "daily_review_window_as_reported": "5/7; unchanged"
+  },
+  "verification": {
+    "performed": "Read exact source reports/receipts; checked identity, scope, counts in source text, metadata and crosslinks. Source-text hashes recorded.",
+    "not_performed": "Fresh execution, archive byte verification, formal checking, independent scientific replication or a live deployment test.",
+    "status_rule": "A reported finite-check pass is evidence only inside its documented fixture and checker scope; it is not independent validation of a general claim."
+  },
+  "resource_accounting": {
+    "compilation_cpu_seconds": null,
+    "compilation_wall_seconds": null,
+    "model_tokens": null,
+    "model_cost": null,
+    "unknown_reason": "No reliable aggregate session meter; original execution costs stay in pinned receipts, without being charged as new experiments."
+  },
+  "source_resources": {
+    "MECHANISM_REGISTRY.json": {
+      "repository": "pjrny/DBE_V0",
+      "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "path": "docs/SDBES/research/trials/MECHANISM_REGISTRY.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/MECHANISM_REGISTRY.json",
+      "git_blob_sha": "f51eca0bdfec3e39c8b22f894c6dca907414b46b",
+      "sha256": "329475e4e2041edb6fe5e3e71f7a1d008e6f9acfc39ac3fea90115f9d42e9160",
+      "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+      "verification": "fetched_text_read"
+    },
+    "UNRESOLVED_DECISIONS.json": {
+      "repository": "pjrny/DBE_V0",
+      "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "path": "docs/SDBES/research/trials/UNRESOLVED_DECISIONS.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/UNRESOLVED_DECISIONS.json",
+      "git_blob_sha": "2dea8ce083faccda62089815a969eea9b5c49ba5",
+      "sha256": "5d6c7a49872423a76569f876e3dbb2e61548830d25567f855cc153d305f4d60c",
+      "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+      "verification": "fetched_text_read"
+    },
+    "RESEARCH_METRICS.json": {
+      "repository": "pjrny/DBE_V0",
+      "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "path": "docs/SDBES/research/trials/RESEARCH_METRICS.json",
+      "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/RESEARCH_METRICS.json",
+      "git_blob_sha": "b70db648248bbc5314606f398d190359b46d1c13",
+      "sha256": "b171fa9368a1822277474afbf557a1adbd52090790f702bd07b81d607eef136d",
+      "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+      "verification": "fetched_text_read"
+    },
+    "RESEARCH_EVOLUTION.md": {
+      "repository": "pjrny/DBE_V0",
+      "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+      "path": "docs/SDBES/research/trials/RESEARCH_EVOLUTION.md",
+      "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/RESEARCH_EVOLUTION.md",
+      "git_blob_sha": "7e00c92f383f66a70257d5953b22fdaf751a719d",
+      "sha256": "4141c40c4e7224317030c3e78b4cf675883759da257bc5b2683c89ca9a4cdc23",
+      "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+      "verification": "fetched_text_read"
+    }
+  },
+  "items": [
+    {
+      "id": "DBE-SHADOW-008",
+      "title": "Guarded low-rank revisions",
+      "original_date": "2026-12-14",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-008/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-008/README.md",
+        "git_blob_sha": "545e80efc93f9c6e39fc413eb465c1935501d78f",
+        "sha256": "9a1dc9b5e09fbfc84076afe44e3c76e225723b9420af5a34f573dab957274e71",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Low-rank reuse with fresh residual certification, compared with native refactorization; fallback remains a recommended guard.",
+      "benchmark_baseline": "Sparse and dense native refactorization on 12 synthetic workloads and 60 revisions.",
+      "recorded_outcomes": "8,160/12,240 queries certified; 4,080 exact ties retained as unresolved; zero wrong certified decisions reported.",
+      "negative_results": "A cancellation stress case returned zero where the exact first component was near one. Dense native solve won on the smallest workload.",
+      "limitations": "Two fixed-order local timings do not establish a stable crossover; native sparse factor-update comparison absent; applied validation absent.",
+      "mechanism_ids": [
+        "low-rank-update"
+      ],
+      "unresolved_decision_ids": [
+        "low-rank-stability"
+      ],
+      "review_question": "Does the recorded scope justify retaining this established method as a reusable-method candidate while the native update comparison and conditioning checks remain open?",
+      "promotion_consideration": "CONSIDER_ESTABLISHED_METHOD; not promotion-ready",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-008",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-008.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-008/original.zip",
+      "supporting_receipts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-008/manifest.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-008/manifest.json",
+          "verification": "linked by source report; not independently read in this compilation"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-009",
+      "title": "Scoped structural compilation",
+      "original_date": "2026-12-15",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-009/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-009/README.md",
+        "git_blob_sha": "151c2e88c2a2590dc802681e54e56dd782dffb87",
+        "sha256": "bfbe18e613bfa37489931dc23898b8e69ad3765efc738a01ad003fccb3278345",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Reuse compiled structure while evaluating changed objectives and budgets.",
+      "benchmark_baseline": "Fresh NumPy enumeration, HiGHS and a direct oracle. Three synthetic development families; 24 queries; no held-out evaluation.",
+      "recorded_outcomes": "24/24 queries and 520 optimal portfolio incidences agreed; cache rebuilt 12 rather than 24 times.",
+      "negative_results": "A deliberately stale structural cache was wrong on 5/24 revisions. Timing ordering reversed between original run and replay.",
+      "limitations": "Exponential storage, no eviction benchmark, no stable timing benefit or production cache recommendation.",
+      "mechanism_ids": [
+        "structural-compilation"
+      ],
+      "unresolved_decision_ids": [
+        "typed-dependency-crossover",
+        "representation-crossover"
+      ],
+      "review_question": "Are the structural invalidation conditions and adverse outcomes stated completely, without turning fewer rebuilds into a speedup claim?",
+      "promotion_consideration": "CONSIDER_SCOPED_METHOD; crossover unverified",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-009",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-009.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-009/original.zip",
+      "supporting_receipts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-009/manifest.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-009/manifest.json",
+          "verification": "linked by source report; not independently read in this compilation"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-010",
+      "title": "Frontier-aware representation comparison",
+      "original_date": "2026-12-16",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-010/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-010/README.md",
+        "git_blob_sha": "3372db9a2add5d799f80969c51aaf817b919f70f",
+        "sha256": "d2f722d28edf5a80a178e9aca08fad80016e75507741a242888a35f867022bd2",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Compare existing frontier-aware representations and variable orders.",
+      "benchmark_baseline": "Explicit enumeration and native optimum/tie baselines. Three synthetic development families; 12 queries; the order contrast was deliberately designed; no held-out evaluation.",
+      "recorded_outcomes": "12/12 optimum/tie queries agreed; 70 optimal portfolio incidences retained.",
+      "negative_results": "Paired-16 width varied 128-fold with order and serialized representation size 41.2-fold; explicit enumeration was smaller on the coupled family.",
+      "limitations": "Serialized size and state counts are not end-to-end time or total-memory measurements.",
+      "mechanism_ids": [
+        "frontier-ordering",
+        "bounded-diagrams"
+      ],
+      "unresolved_decision_ids": [
+        "representation-crossover"
+      ],
+      "review_question": "Does the comparison retain the family/order dependence and distinguish serialized bytes from measured memory?",
+      "promotion_consideration": "WATCHLIST; representation selection needs matched costs",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-010",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-010.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-010/original.zip",
+      "supporting_receipts": [
+        {
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-010/manifest.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-010/manifest.json",
+          "verification": "linked by source report; not independently read in this compilation"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-011",
+      "title": "Bounded representations and consumer semantics",
+      "original_date": "2026-12-18",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-011/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-011/README.md",
+        "git_blob_sha": "2bab2c6920a43ab7aa2c433b73240d01eb1766f4",
+        "sha256": "d08c34f57af01e84efa9d957252f892e5299d81317fc3ef693be8744a4e57f50",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Recorded bounded-state comparison and consumer-scoped reduction.",
+      "benchmark_baseline": "Exhaustive oracle, native capacity DP and HiGHS.",
+      "recorded_outcomes": "96/96 bounds; 24/24 native optimum comparisons; 18 strict exclusions; zero lost optimal prefixes.",
+      "negative_results": "44 loose upper bounds and 23 suboptimal lower bounds; one recorded upper value 19 versus optimum 10.",
+      "limitations": "Retained width is not total memory; no typed graph, persistent solver or held-out dataset.",
+      "mechanism_ids": [
+        "bounded-diagrams"
+      ],
+      "unresolved_decision_ids": [
+        "representation-crossover"
+      ],
+      "review_question": "Are upper values, feasible witnesses and preserved alternatives clearly distinguished in the record?",
+      "promotion_consideration": "CONSIDER_SCOPED_METHOD; no integrated validation",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-011",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-011.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-011/artifacts.tar.xz",
+      "supporting_receipts": [
+        {
+          "repository": "pjrny/DBE_V0",
+          "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-011/manifest-summary.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-011/manifest-summary.json",
+          "git_blob_sha": "2c96da61545b15cff3699b3f54fb0d9891b4adf1",
+          "sha256": "ad2ebfa5f0d45cca763202dda9f1d4f409d07a7731db8686657b3f2f239c3ad5",
+          "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+          "verification": "fetched_text_read"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-012",
+      "title": "Typed-route portfolios and lineage",
+      "original_date": "2026-12-19",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-012/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-012/README.md",
+        "git_blob_sha": "4f6a8a08fae60018dc5b123e9724d7f3f5a2ddd7",
+        "sha256": "ca75c8a77c25397a88a5898538c99580358b4104bf14ab5e98581eb7639df2fb",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Recorded typed-route portfolio comparisons with complete winner-set checks.",
+      "benchmark_baseline": "Native HiGHS MILP with all-tie enumeration and independent direct route oracle.",
+      "recorded_outcomes": "45 queries in two orders: 90/90 comparisons agreed; 132 strict exclusions and zero false exclusions reported.",
+      "negative_results": "Non-strict negative control lost 274 winner incidences in 62/90 comparisons despite correct numerical optimum.",
+      "limitations": "Synthetic costs/objectives/constraints; no real graph, width cap, persistent native solver or integrated validation.",
+      "mechanism_ids": [
+        "scoped-pruning",
+        "projected-enumeration",
+        "complementarity"
+      ],
+      "unresolved_decision_ids": [
+        "native-proof-logging",
+        "typed-dependency-crossover"
+      ],
+      "review_question": "Does the journal preserve the distinction between the right numerical optimum and all usable winning routes?",
+      "promotion_consideration": "CONSIDER_CONSUMER_CONTRACT; formal and applied gates open",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-012",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-012.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-012/artifacts.tar.xz",
+      "supporting_receipts": [
+        {
+          "repository": "pjrny/DBE_V0",
+          "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-012/manifest-summary.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-012/manifest-summary.json",
+          "git_blob_sha": "4cf5284ede87a7b383ea8194f718b3b8f39f494f",
+          "sha256": "2f81bf5ffc7740aa30a53fd34ade2880858458004a0df782f7984346399ff94d",
+          "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+          "verification": "fetched_text_read"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-013",
+      "title": "Width-capped bounds and scoped Taylor jets",
+      "original_date": "2026-12-20",
+      "kind": "daily_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-013/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-013/README.md",
+        "git_blob_sha": "9e50486255b83fba9f786d1c9b64fafbe3b8b46d",
+        "sha256": "cdb862196ae62bf6a2c2392c4e01076a38770d90102a603f04575f8ffe94178d",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Recorded retained-layer width comparison on synthetic threshold-gate graphs.",
+      "benchmark_baseline": "Exact coverage checks and native optima; six development and six predeclared synthetic holdout seeds.",
+      "recorded_outcomes": "180/180 bound and coverage checks; 12/12 native matches; 10,440 feasible coverage incidences.",
+      "negative_results": "Restricted-as-upper failed 105/180; relaxed-as-feasible failed 157/180.",
+      "limitations": "Synthetic holdout is not independent scientific/domain data; width is not total memory; coverage does not establish full tie enumeration.",
+      "mechanism_ids": [
+        "bounded-diagrams",
+        "structural-compilation",
+        "scoped-pruning"
+      ],
+      "unresolved_decision_ids": [
+        "representation-crossover"
+      ],
+      "review_question": "Are the two invalid interpretations and the synthetic-only holdout qualification visible enough?",
+      "promotion_consideration": "CONSIDER_SCOPED_METHOD; total resource and domain validation absent",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-013",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-013.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-013/artifacts.tar.xz",
+      "supporting_receipts": [
+        {
+          "repository": "pjrny/DBE_V0",
+          "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-013/manifest-summary.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-013/manifest-summary.json",
+          "git_blob_sha": "afe7c570d3d701000b81310749801b6f48c33589",
+          "sha256": "e1d5a9193ef9c219e2021a8c5d54442d762aa0f587037fefdb2eaef9c9abc660",
+          "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+          "verification": "fetched_text_read"
+        }
+      ]
+    },
+    {
+      "id": "DBE-SHADOW-014",
+      "title": "Completeness receipts and interaction arity",
+      "original_date": "2026-12-20",
+      "kind": "supplemental_shadow_trial",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-014/README.md",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-014/README.md",
+        "git_blob_sha": "7e29e8f4b052f85cb1a1781a1708dfa67649c85d",
+        "sha256": "0de00e4c5b5b91ed471856e5269bae3642f8e687839826ab4d3c1cd7839e4a31",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Recorded completeness audit of finite synthetic portfolio certificates.",
+      "benchmark_baseline": "Native HiGHS optimum, exhaustive oracle and a separate prefix-partition checker.",
+      "recorded_outcomes": "12/12 portfolios; 18 winners; 845 partition records; 72/72 deliberate semantic mutations rejected.",
+      "negative_results": "Digest-only comparison accepted 48/72 invalid semantic records. This tests receipt semantics, not cryptographic strength.",
+      "limitations": "No native formal proof logging, actual graphs, full matched costs or independent human review. Supplemental checkpoint does not advance the daily review window.",
+      "mechanism_ids": [
+        "scoped-pruning",
+        "projected-enumeration",
+        "witness-revalidation"
+      ],
+      "unresolved_decision_ids": [
+        "native-proof-logging"
+      ],
+      "review_question": "Does the evidence support only the stated finite completeness checks, with native proof logging still open?",
+      "promotion_consideration": "CONSIDER_VERIFICATION_CONTRACT; no canonical promotion",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:DBE-SHADOW-014",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SHADOW-014.md",
+      "independent_evidence_increment": 0,
+      "artifact_url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-014/artifacts.tar.xz",
+      "supporting_receipts": [
+        {
+          "repository": "pjrny/DBE_V0",
+          "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+          "path": "docs/SDBES/research/trials/DBE-SHADOW-014/manifest.json",
+          "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/DBE-SHADOW-014/manifest.json",
+          "git_blob_sha": "a91bb39079dd1b0ed502ebb7a8073ac73fbd737b",
+          "sha256": "9eedda6c3ebf20a9b5d6c13c19e25d40934f84af26d4d5fd439805b6de1fbb8d",
+          "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+          "verification": "fetched_text_read"
+        }
+      ]
+    },
+    {
+      "id": "MLE-002-ATTEMPT-001",
+      "title": "Observable contract and failed full reconstruction",
+      "original_date": "2026-12-18",
+      "kind": "linked_mle_attempt",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/math-learning/MLE-002-ATTEMPT-001.json",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/math-learning/MLE-002-ATTEMPT-001.json",
+        "git_blob_sha": "47e8fc0f689c332d917ecdc7953075272bad5177",
+        "sha256": "6c203632730d8c6624828c6968da816d9055ca0877b687dac6463da52b4bc5e6",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Compare a declared qutrit marginal with full-state and coherence requirements.",
+      "benchmark_baseline": "Four designed normalized states, exact arithmetic, dense projectors and native einsum.",
+      "recorded_outcomes": "The declared marginal probabilities were preserved on all four designed states.",
+      "negative_results": "Full reconstruction and phase-sensitive coherence preservation failed.",
+      "limitations": "General complex-state and tensor scaling cases untested; linked to Trial 011, not independent replication.",
+      "mechanism_ids": [
+        "scoped-pruning"
+      ],
+      "unresolved_decision_ids": [
+        "mle002-observable-contract"
+      ],
+      "review_question": "Are the positive observable-only result and the failed full-inverse claim separated without implying general compression?",
+      "promotion_consideration": "NEGATIVE_BOUNDARY_EVIDENCE; not promotion-ready",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-002-ATTEMPT-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-001.md",
+      "independent_evidence_increment": 0,
+      "parent_trial_id": "DBE-SHADOW-011",
+      "supporting_receipts": []
+    },
+    {
+      "id": "MLE-005-ATTEMPT-001",
+      "title": "Context and lineage preservation",
+      "original_date": "2026-12-19",
+      "kind": "linked_mle_attempt",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/math-learning/MLE-005-ATTEMPT-001.json",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/math-learning/MLE-005-ATTEMPT-001.json",
+        "git_blob_sha": "be5007a234ab71c6c5330afac168abeae5f1ea80",
+        "sha256": "ea817aa9a6acc8448b3f9ee89d48c1aa33b9580ecd0d8d6c2276d0eebe6273f9",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Compare contextual route encodings and projections.",
+      "benchmark_baseline": "Native tuples and exact record recovery in Trial 012 fixtures.",
+      "recorded_outcomes": "165 contextual records recovered exactly from the recorded bitmask encoding.",
+      "negative_results": "Truth-only projection produced 81 groups, 38 collision groups and 194 distinct-route collision pairs; route-only projection also lost context.",
+      "limitations": "No categorical equivalence theorem, held-out proof graph or independent dataset.",
+      "mechanism_ids": [
+        "projected-enumeration",
+        "scoped-pruning"
+      ],
+      "unresolved_decision_ids": [
+        "mle005-lineage-contract"
+      ],
+      "review_question": "Does the journal retain identity, context and alternatives separately from a pass/fail or numeric status?",
+      "promotion_consideration": "CONSIDER_LINEAGE_CONTRACT; theorem/application unverified",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-005-ATTEMPT-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-005-ATTEMPT-001.md",
+      "independent_evidence_increment": 0,
+      "parent_trial_id": "DBE-SHADOW-012",
+      "supporting_receipts": []
+    },
+    {
+      "id": "MLE-004-ATTEMPT-001",
+      "title": "Exact retained Taylor coefficients",
+      "original_date": "2026-12-20",
+      "kind": "linked_mle_attempt",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/math-learning/MLE-004-ATTEMPT-001.json",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/math-learning/MLE-004-ATTEMPT-001.json",
+        "git_blob_sha": "6aaec7eed26c0b77dc0f405bc6ab761116be9523",
+        "sha256": "aadbdc32658ccc57309ed54f4eb1a7ff4d49eb79eca130963592e08e44c332a1",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Exact rational truncated Taylor-jet checks.",
+      "benchmark_baseline": "Three synthetic cases against exact oracle, SymPy and native automatic differentiation.",
+      "recorded_outcomes": "96/96 retained coefficients matched; 3/3 unit inverse checks and 3/3 nonunit rejections.",
+      "negative_results": "Higher-degree terms are discarded; global division fails.",
+      "limitations": "No novel algebra, warm native-AD speedup, independent dataset or validated derivative consumer; linked to Trial 013.",
+      "mechanism_ids": [
+        "bounded-diagrams"
+      ],
+      "unresolved_decision_ids": [
+        "mle004-jet-scope"
+      ],
+      "review_question": "Can established Taylor-jet references be reused while keeping the DBE derivative application and performance claims unverified?",
+      "promotion_consideration": "CONSIDER_ESTABLISHED_REPRESENTATION; not new foundation",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-004-ATTEMPT-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-004-ATTEMPT-001.md",
+      "independent_evidence_increment": 0,
+      "parent_trial_id": "DBE-SHADOW-013",
+      "supporting_receipts": []
+    },
+    {
+      "id": "MLE-003-ATTEMPT-001",
+      "title": "Interaction arity and algebraic dimension",
+      "original_date": "2026-12-20",
+      "kind": "linked_mle_attempt",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/math-learning/MLE-003-ATTEMPT-001.json",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/math-learning/MLE-003-ATTEMPT-001.json",
+        "git_blob_sha": "51a1340fc831d36a55c6b99b1ad53f4d97bd3d43",
+        "sha256": "e5350b8d972876a5e4695b1a33827053fbda34a4cae600ef84baf55c903bbcc5",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Recorded Boolean gate and established octonion structure-tensor checks.",
+      "benchmark_baseline": "Exact truth table and direct Cayley-Dickson calculation; shared construction limits independence.",
+      "recorded_outcomes": "8/8 gate truth-table checks and 48/48 tensor/direct product comparisons.",
+      "negative_results": "Associativity failed in 168/512 basis triples and 48/48 sampled triples, consistent with the established algebra.",
+      "limitations": "No new algebra, axiom relaxation, demonstrated speedup or applied order-sensitive consumer; linked to Trial 014.",
+      "mechanism_ids": [
+        "complementarity"
+      ],
+      "unresolved_decision_ids": [
+        "mle003-arity-contract"
+      ],
+      "review_question": "Is this classified as a scoped explanatory result rather than a novel algebra or performance mechanism?",
+      "promotion_consideration": "EXPLANATORY_NEGATIVE_BOUNDARY; no promotion",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_finite_fixture_checks",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:MLE-003-ATTEMPT-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-003-ATTEMPT-001.md",
+      "independent_evidence_increment": 0,
+      "parent_trial_id": "DBE-SHADOW-014",
+      "supporting_receipts": []
+    },
+    {
+      "id": "HISTORICAL-REPLAY-2026-12-17",
+      "title": "Historical archive recovery and replay",
+      "original_date": "2026-12-17",
+      "kind": "historical_replay",
+      "source": {
+        "repository": "pjrny/DBE_V0",
+        "revision": "d5b84df76f23763698cd308a5dd90cefc2c3998f",
+        "path": "docs/SDBES/research/trials/HISTORICAL_REPLAY_2026-12-17.json",
+        "url": "https://github.com/pjrny/DBE_V0/blob/d5b84df76f23763698cd308a5dd90cefc2c3998f/docs/SDBES/research/trials/HISTORICAL_REPLAY_2026-12-17.json",
+        "git_blob_sha": "203659a48a11b1013ed1e8db3fbfca2ff83a7cda",
+        "sha256": "df3b3c6d84935c073e7421348fd18cac2ea0269c27c2658427643002fa3e5e48",
+        "hash_scope": "fetched UTF-8 source file; not a fresh archive verification",
+        "verification": "fetched_text_read"
+      },
+      "methods_tested": "Historical recovery and exact-command replay reported by the archival task.",
+      "benchmark_baseline": "Original packages and separately stored replay outputs for Trials 004–010.",
+      "recorded_outcomes": "106 original manifest-listed artifact hashes, 14 remote ZIP blob identities and 11 matched semantic comparisons reported.",
+      "negative_results": "Original 002/003 packages remain missing; four replacement fixtures are reconstructions. Trial 008 review was not regenerated.",
+      "limitations": "41.31 successful-batch CPU seconds excludes initial wrapper failures and is not end-to-end cost. This compilation did not reverify ZIP bytes or replay commands. No discovery-count or review-window increment.",
+      "mechanism_ids": [],
+      "unresolved_decision_ids": [
+        "recover-002-003"
+      ],
+      "review_question": "Are recovered originals, fresh replays, missing originals and reconstructions distinguished without double-counting evidence?",
+      "promotion_consideration": "ARCHIVAL_PROVENANCE_ONLY",
+      "scientific_promotion": false,
+      "publication_status": "internal_review",
+      "evidence_status": "reported_archival_replay",
+      "compilation_verification": "Pinned source record read; additional receipts identified as read or linked-only in evidence.json; no fresh execution, archive download or independent replication in this compilation",
+      "feedback_status": "AWAITING_REVIEW",
+      "correlation_id": "DBE-EVIDENCE-2026-W51:HISTORICAL-REPLAY-2026-12-17",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/HISTORICAL-REPLAY-2026-12-17.md",
+      "independent_evidence_increment": 0,
+      "supporting_receipts": []
+    }
+  ]
+}

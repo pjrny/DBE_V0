@@ -3,7 +3,7 @@
 **Decision date:** December 5, 2026, America/Chicago.  
 **Development branch:** `sdbes/v9-discovery-workbench`.  
 **Parent:** `sdbes/v9-research-foundation` at `f414a584b0a03412341a46f0cf0639619458471c`.  
-**Stage:** executable planning and explanation pilot; research execution and scientific promotion remain separate gates.
+**Original stage:** executable planning and explanation pilot. A finite mathematical execution pilot now exists in [draft PR #26](https://github.com/pjrny/DBE_V0/pull/26); real-source execution and scientific promotion remain separate gates.
 
 ## Decision
 
@@ -92,6 +92,18 @@ Budget, research objective, exploration reserve, audit requirement, recovery set
 
 The formula lab illustrates a frozen one-step response `R_next = A + D * gamma`. It shows the constrained projection, partial step and residual error. A zero slope means the control has no leverage; a clipped target remains out of reach. Exact landing requires a reachable target and a full step. The demonstration's arithmetic is distinct from reproducing TEMPO-BP or verifying the entire discovery engine.
 
+## Next release proposal
+
+The [mathematical foundation and Observatory integration roadmap](V9_13_FOUNDATIONS_AND_OBSERVATORY_RELEASE_ROADMAP.md) is the December 6 scope, approved with the federated Observatory correction. It preserves the existing V9 numbering and gives the next implementation this order:
+
+1. Reconcile the paper-intake and executable-pilot tracks, including their versioned outcome definitions.
+2. Complete V9.0 real-source intake and catalogue targets for foundations, methods and datasets within the existing ledger.
+3. Benchmark fresh assessment on existing documents separately from the frozen V1–V8 contract regressions.
+4. Extend V9.1 typed methods/dependency routes and V9.2 resource/recovery receipts using a small set of solved examples.
+5. After the existing-document benchmark and admission gates, test a bounded central daily reader of registered independent Observatory catalogues. Preserve upstream autonomy and the existing weekly DBE Discovery Scan. V9.3 can propose gap-directed research briefs without controlling upstream jobs.
+
+Clarity, confidence and creativity remain separate operational views. The current 60/20/20 directed/exploration/checking preview split is a budget policy, not a three-part scientific confidence score. The detailed proposal includes source leads, acceptance criteria, backlog limits and the later V9.4–V9.6 work.
+
 ## Staged delivery
 
 | Stage | Deliverable | Release condition |
@@ -103,10 +115,11 @@ The formula lab illustrates a frozen one-step response `R_next = A + D * gamma`.
 | Transfer and recursive learning | Trajectory reuse, alternate representations, operator simplification and bottleneck-aware bundles | Held-out task-family utility after all training, verification and maintenance costs |
 | Comparative evaluation | Frozen policies and evaluation families, matched budgets, ablations and negative-result reporting | Prespecified worthwhile benefit without evidence loss or unsupported promotion |
 
-The current pilot does not implement a job executor, physical simulation, universal proof checker, learned policy, trained model factory or full 150-paper evaluation. It makes those next steps concrete and reviewable. The existing 150-paper candidate manifest stays provisional and unchanged; new papers used to design this pilot are marked as development exposure.
+The original workbench preview does not execute investigations. The later [operational pilot](V9_OPERATIONAL_DISCOVERY_IMPLEMENTATION_REPORT.md) executes a bounded polynomial campaign with an exact scoped checker. General source adapters, physical simulation, universal proof checking, learned policies, trained model factories and the full 150-paper evaluation remain future work. The 150-paper candidate manifest stays provisional; papers used to design these pilots are development exposure.
 
 ## Preservation and branch policy
 
 The development branch descends from the V9 R1 commit and keeps the prior framework. New modules and documents are additive. Existing scientific registries and regression conclusions are not rewritten by the pilot. The README and CI configuration may be updated to expose the new surface and run its checks. Merge, deployment and a scientific release are separate actions from committing this development work.
 
 For verification results and the exact implemented scope, see the [pilot implementation report](V9_11_WORKBENCH_IMPLEMENTATION_REPORT.md). For the paper folder/ZIP and small-index workflow, see the [intake guide](V9_10_PAPER_INTAKE_AND_PILOT_GUIDE.md).
+

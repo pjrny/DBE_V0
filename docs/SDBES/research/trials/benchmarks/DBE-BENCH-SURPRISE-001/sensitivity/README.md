@@ -1,0 +1,5 @@
+# SURPRISE-001-SENSITIVITY-001
+Fixed synthetic fixture and 120 assay opportunities per cohort, 60 seeds. Vary protected eligibility cutoff (0.2,0.4,0.6,0.8) and quota (0,0.10,0.25,0.50), with fixed evaluation threshold 0.6 to avoid changing the definition of a surprise while comparing. Same-code deterministic replay passed. Selection cannot see outcomes. This fixture is not empirical domain validation or optimization of a production threshold. At eligibility cutoff 0.6, raising quota from 0/10/25/50% gives mean hit rate 28.36/27.03/24.57/21.00% and surprising-hit recall 0/2.30/6.07/12.55%. At quota 25%, eligibility cutoff 0.4 gives 24.81% total hit rate and 6.61% surprise recall; widening to 0.8 gives 25.36% and 4.25%. This is a diagnostic frontier, not a recommendation; domain/stage-specific calibration requires independently verified actual data and total costs.
+
+Run from parent: `python3 sensitivity/sweep.py > replay.json; cmp sensitivity/results.json replay.json`.
+See [proposed Assumption Domain Packs](../../../assumption-domain-packs/README.md) for separate validity dimensions and hard gates.

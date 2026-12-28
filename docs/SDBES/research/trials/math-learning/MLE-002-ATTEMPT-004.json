@@ -1,0 +1,91 @@
+{
+  "schema": "SDBES.MLEAttempt.1",
+  "attempt_id": "MLE-002-ATTEMPT-004",
+  "idea_id": "MLE-002",
+  "date": "2026-12-26",
+  "trial_id": null,
+  "prior_attempt": "MLE-002-ATTEMPT-003",
+  "input_pin": "31ba9c4c207b62dbdaea90501defe16389a7d614",
+  "source_amplifier": "Scoped recoverability, rank-two observable equivalence failure, lineage preservation",
+  "dataset": "F2^4, all 16 vectors, 15 nonempty coordinate observation masks, seven fixed operator families; two synthetic project analogues, no actual project data",
+  "elements": "Unrestricted finite-dimensional vector space over field; linear H and finite declared linear T; any finite words incl empty; exact noiseless observations",
+  "formal_rules": {
+    "raw_observation_equivalence_compatible_with_all_declared_updates": "FAIL",
+    "one_step_verification_guarantees_future": "FAIL",
+    "linear_closure_future_equivalence": "PASS",
+    "linear_summary_updates_well_defined": "PASS",
+    "min_independent_linear_scalars": "PASS",
+    "arbitrary_unknown_future_operations": "UNTESTED_FOR_RESTRICTED_STATE_MODEL",
+    "nonlinear_noisy_physical_transfer": "UNTESTED"
+  },
+  "baseline": "Independent finite paired-state BFS over all reachable words; conservative coordinate-support closure; raw current observation and naive keep-first tie control",
+  "F": "Exact elementary linear algebra proof (any field), not proof-assistant checked; established observability prior art",
+  "E": {
+    "contexts": 105,
+    "pair_comparisons": 14280,
+    "summary_transition_checks": 2160,
+    "disagreements": 0,
+    "unsafe_raw_observation_contexts": 58,
+    "strict_linear_vs_coordinate_savings_contexts": 7,
+    "synthetic_project_candidate_controls": 2
+  },
+  "A": "Unvalidated applied transfer; SDBES/DDF candidate controls synthetic only; DBE/Q=1000/Amplifier proposed",
+  "clarity": "high scoped",
+  "confidence": "high for linear proof and tested F2 fixtures; unknown for actual project transfer",
+  "creativity": null,
+  "relaxed_axiom": null,
+  "exploratory_rule": "Repair observational equality by closure under declared future operations; not a field axiom relaxation",
+  "outcome": "REPRODUCED same-runtime deterministic replay; smallest linear sufficient summary for known linear operators; conclusions scoped; no novelty claim",
+  "scientific_promotion": false,
+  "promotion_ready": false,
+  "publication_status": "internal_review",
+  "resource": "Python 3.12.16; no matched resource performance measured",
+  "archive": "MLE-002-ATTEMPT-004/README.md",
+  "results": "MLE-002-ATTEMPT-004/results.json",
+  "script": "MLE-002-ATTEMPT-004/future_observables.py",
+  "manifest": "MLE-002-ATTEMPT-004/SHA256SUMS",
+  "journal": "../journal-lab-notes/topics/MLE-002-ATTEMPT-004.md",
+  "application_candidates": [
+    {
+      "project": "SDBES",
+      "classification": "CANDIDATE",
+      "target": "Distinguish current observable equivalence, future scoped behavior and exact evidence identity",
+      "fixture": "Two current-equivalent records separated by future sum; closure distinguishes them",
+      "next": "Approved held-out typed evidence DAG, actual consumers and revision tests; preserve evidence provenance and authority",
+      "status": "candidate_synthetic_fixture_checked"
+    },
+    {
+      "project": "DDF",
+      "classification": "CANDIDATE",
+      "target": "Preserve distinct tied candidates when later objectives or calculations may distinguish them",
+      "fixture": "Two tied candidates; keep-first loses unique future winner under two cyclic updates",
+      "next": "Frozen nonblind candidate records and independent objective revisions; compare native all-tie baseline at matched cost",
+      "status": "candidate_synthetic_fixture_checked"
+    },
+    {
+      "project": "DBE",
+      "classification": "PROPOSED",
+      "target": "Measurement placement and observation selection",
+      "fixture": null,
+      "next": "Physically defined map, feasible observation costs and actual consumer benchmark",
+      "status": "proposed_untested"
+    },
+    {
+      "project": "Q=1000",
+      "classification": "PROPOSED",
+      "target": "Explore observable selection / quantum tomography analogy",
+      "fixture": null,
+      "next": "Use mathematically valid quantum measurement model and qualified domain review; no physical inference",
+      "status": "proposed_exploratory_only"
+    },
+    {
+      "project": "Discovery Amplifier",
+      "classification": "PROPOSED",
+      "target": "Operation-scoped reconstructability and information-retention criterion",
+      "fixture": null,
+      "next": "Held-out actual consumer, baseline and matched end-to-end resource test",
+      "status": "proposed_untested"
+    }
+  ],
+  "stop_reopen": "Test actual held-out SDBES and DDF consumer/revision fixtures under cost-matched native baseline, with recoverable original lineage; unknown operators can invalidate certificate. Separate rank-two mask/Jacobian proposal remains open."
+}
