@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -2085,6 +2085,242 @@
         "OI-051"
       ],
       "fastestPath": "Local scratch inspection and source status codes recorded during the run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-01",
+      "date": "2026-12-28",
+      "paper": "both",
+      "section": "Observatory intake, exhaust / burn-control / plant beams, OI-047, OI-051",
+      "kind": "discovery",
+      "title": "Dec 26-27 catch-up: consolidated Observatory results (PR #75) and the new HOLD claims E-EXH, E-BURN, E-PLANT",
+      "summary_plain": "The Dec 26 and Dec 27 discovery passes never published. Since the last published discoveries (Dec 25), the nine open Observatory PRs were consolidated on Dec 27 (PR #75): 107 new catalog papers, 0 ADD, 14 HOLD, 93 REJECT. Oscar approved three new HOLD claims so exhaust, burn-control/fuelling and plant/tritium papers can be bound: E-EXH, E-BURN and E-PLANT. Earlier rejected papers were not rescored. Many of those rejects were rejected only because no such claim existed, so they are relevant reading, not negative evidence.",
+      "detail": "Reconciliation record research/runs/reconciliation-2026-12-27.md: nine runs wrote 122 review cards covering 109 distinct paper IDs; two journal records were merged into earlier preprint records, leaving 107 new catalog entries (14 HOLD, 93 REJECT). Catalog grew 699 to 806 papers. The new claims are HOLD C2 T2 D1 A2. E-EXH: detached or partially detached divertor keeps target heat loads within limits at the Q_sci = 1000 point (675 MW fusion) while preserving core fusion power; calibration uses density decay length, several lambda_q definitions, target footprints and global power balance (OI-006, OI-008, OI-009, OI-047). E-BURN: feedback on heating and fuelling holds a burning plasma near Q_sci = 1000, where P_aux/P_alpha = 1/200 (OI-002, OI-013, OI-050); disputer notes dlnQ/dlnx = 201 at Q = 1000. E-PLANT: coolant pumping, fixed loads and the tritium fuel cycle allow positive net electricity and sustainable tritium inventory at Q_sci = 1000; Q_eng about 1.9-6.4 at 675 MW, Q_sci = 1000 (OI-018, OI-020, OI-051). No catalog row is bound to the three new claims yet. Dec 26 Observatory (PR #73, closed) scored 15, 0 HOLD, 15 REJECT, 29 queued. Dec 27 Observatory (PR #74, closed) scored 15, 0 HOLD, 15 REJECT, 31 queued after reconciliation restored 14 dropped candidates. Evidence tier CONDITIONAL: the register change is recorded, but no claim moved and no Q number changed.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "Over the next 8 Observatory runs after 2026-12-27, the share of scored cards that bind an exhaust, burn-control/fuelling or plant claim (E-EXH, E-BURN, E-PLANT) is at least 30% of scored cards.",
+        "null": "The binding share does not differ from the pre-2026-12-27 baseline of unbound exhaust/plant cards (Fisher exact one-sided p >= 0.05), as pre-registered in OI-047.",
+        "kill": "No OPEN premise among OI-006, OI-013, OI-018, OI-020 moves to CONDITIONAL within 8 runs.",
+        "result": "Run 1 of 8 (Observatory 2026-12-28, PR #76, open): 2 of 15 scored cards bound a new claim (nf-2026-aec725 to E-BURN, fst-2026-2728553 to E-PLANT); 0 bound E-EXH."
+      },
+      "sources": [
+        {
+          "title": "Observatory reconciliation, 2026-12-27 (PR #75)",
+          "url": "https://github.com/pjrny/DBE_V0/blob/feature/research-grade-physics/research/runs/reconciliation-2026-12-27.md"
+        },
+        {
+          "title": "PR #75: consolidate nine open Observatory PRs and apply approved claims and register updates",
+          "url": "https://github.com/pjrny/DBE_V0/pull/75"
+        },
+        {
+          "title": "Observatory PR #73 (2026-12-26, closed)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/73"
+        },
+        {
+          "title": "Observatory PR #74 (2026-12-27, closed)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/74"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-013",
+        "OI-018",
+        "OI-020",
+        "OI-047",
+        "OI-051"
+      ],
+      "fastestPath": "git log on origin/feature/research-grade-physics and the reconciliation file added by PR #75.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-02",
+      "date": "2026-12-28",
+      "paper": "both",
+      "section": "Burn-control beam, plant beam, OI-013, OI-020",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-28 (PR #76): first bindings to E-BURN and E-PLANT; exhaust carry-overs from Dec 26-27",
+      "summary_plain": "Today's Observatory run scored 15 papers: 4 HOLD and 11 REJECT. Two HOLDs use the new claims. An LHD study of fuelling and heating patterns and core density collapses binds E-BURN, and a tritium breeding ratio methodology paper binds E-PLANT. Two surface-code papers bind E-QEC. No paper bound E-EXH. The LHD paper is open-loop scenario tailoring, not feedback burn control, and the breeding paper gives no TBR number in its abstract, so neither moves Q.",
+      "detail": "PR #76 is open and left for Oscar; CI build (3.10) and build (3.11) passed. nf-2026-aec725 (Nuclear Fusion, online 2026-12-11): pellet changes that steepen the edge pressure gradient and gas puffing reinforce confinement degradation from core density collapse; off-axis ECH improves edge ballooning stability and reduces energy loss during CDC relaxations; FAR3d reproduces the trends. Bound E-BURN as a core-fuelling paper; HOLD, A7 miss. fst-2026-2728553 (Fusion Science and Technology, published 2026-09-18, OSTI 17425942 entered 2026-12-28): flux-based TBR agrees across MCNP 6.3, Serpent 2.2.1 and OpenMC for ARC models, while depletion-based calculations miss tritium production from 7Li because 7Li(n,Xt) is built from summed inelastic cross sections rather than a true 7Li(n,t) channel; a hybrid method is recommended when composition evolves and 7Li matters. Bound E-PLANT; HOLD, A7 miss. The abstract gives no numeric discrepancy. Exhaust papers scored on Dec 26-27 and rejected then for lack of an exhaust claim include JET near-SOL decay lengths in D, T and DT (nf-2026-aec615), the power-exhaust-constrained SPARC separatrix operational space (nf-2026-aec6ae) and HL-3 strike-point and drift effects on detachment (ppcf-2026-aed03e). They stay REJECT; rebinding is proposed to Oscar only. doi.org/10.1080/15361055.2026.2728553 redirects to tandfonline, which returned HTTP 403 to curl; the DOI metadata was resolved through Crossref and the record through OSTI.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "If depletion-based TBR calculations omit 7Li(n,t) production, then for an ARC-like blanket with a significant 7Li contribution the depletion-based TBR is lower than the flux-based TBR computed on the same neutron flux.",
+        "null": "Depletion-based and flux-based TBR agree within Monte Carlo statistical uncertainty for the same blanket model.",
+        "kill": "A full-text check shows the depletion-based and flux-based TBR values agree within their statistical uncertainties, or shows that the missing 7Li channel changes TBR by less than the design margin for tritium self-sufficiency.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "Observatory PR #76 (2026-12-28, open)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/76"
+        },
+        {
+          "title": "Effect of the plasma fueling and heating pattern on the stability of core density collapses in LHD (Nuclear Fusion)",
+          "url": "https://doi.org/10.1088/1741-4326/aec725"
+        },
+        {
+          "title": "Evaluation of Flux- and Depletion-Based Methodologies for Tritium Breeding Ratio Prediction (OSTI 17425942)",
+          "url": "https://www.osti.gov/biblio/17425942"
+        },
+        {
+          "title": "Near scrape-off layer decay lengths in D, T and DT plasmas on JET (Nuclear Fusion)",
+          "url": "https://doi.org/10.1088/1741-4326/aec615"
+        },
+        {
+          "title": "The power exhaust constrained SPARC separatrix operational space (Nuclear Fusion)",
+          "url": "https://doi.org/10.1088/1741-4326/aec6ae"
+        },
+        {
+          "title": "Effects of strike point position and drifts on detachment and target heat loads in the HL-3 upper closed divertor (PPCF)",
+          "url": "https://doi.org/10.1088/1361-6587/aed03e"
+        }
+      ],
+      "openIssues": [
+        "OI-002",
+        "OI-006",
+        "OI-013",
+        "OI-020",
+        "OI-047",
+        "OI-050",
+        "OI-051"
+      ],
+      "fastestPath": "Today's Observatory run log research/runs/2026-12-28.json on observatory/2026-12-28; OSTI query sorted by entry date surfaced the TBR paper.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-03",
+      "date": "2026-12-28",
+      "paper": "DBE",
+      "section": "Exhaust beam, liquid-metal divertor screening, OI-006",
+      "kind": "test",
+      "title": "Dec 26-27 catch-up forensic: liquid-metal divertor screening audit (PC-2632) reproduces, and shows model clamps that hide dry-out",
+      "summary_plain": "A public audit of a liquid-metal divertor screening model was found during the unfinished Dec 26-27 discovery passes. I reran its verification today on a clean copy: all checks passed, including the C++ replay. The audit finds that an evaporation clamp in the archived solver keeps the film from drying out, that removing the clamp lowers peak temperature but makes the film thinner, and that adding vapor shielding lowers peak temperature and restores film thickness. It is a partial result about a screening model, not a reactor-qualified divertor window, so it does not change the exhaust-limited size.",
+      "detail": "Repository xiaohuang-6/pc-2632-liquid-metal-divertor-audit, revision 074b9d8 (2026-12-26). verify.py on 2026-12-28 in a clean clone, with g++ now present: manifest PASS; archive replay 8192 rows, max_rel 4.942e-09, max mass error 1.423e-11, max energy error 4.778e-12 PASS; clamp audit 818 runs and 165,547,443 cell-steps hit the 0.1*h clamp, 0 hit exp(8); theorem1 xdry_min 2.724521, hsat1_min 0.597439, 0 violations; slope jump 31/11; Hartmann checks EXACT; C++ build and smoke ok=True. The Dec 26 attempt failed because g++ was missing; the Dec 27 rerun skipped the C++ build for the same reason. README values: removing the cap (c=7) changes peakT_max 2.495551 -> 2.053358 and minFilm_min 0.831827 -> 0.576261; vapor shielding with gamma_s = 20 gives peakT_max 1.548654 and minFilm_min 0.935313. The repository states claim type partial_result and does not establish a reactor-qualified liquid-metal divertor operating window, corrosion lifetime, plasma contamination tolerance or tritium inventory balance. Model units are normalized; no mapping to divertor heat flux in MW/m2 or to R = 5.4-6.7 m is given, so none is inferred. Tier CONDITIONAL: numerical checks reproduced, physical scope limited to the screening model.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "The archived liquid-metal screening results that show no dry-out depend on the 0.1*h evaporation clamp: with the clamp removed, the minimum film thickness is substantially lower.",
+        "null": "Removing the clamp leaves minFilm_min within 5% of the archived value.",
+        "kill": "An unclamped rerun gives minFilm_min within 5% of the archived 0.831827, or the clamp is shown to be inactive in the runs used for the screening conclusion.",
+        "result": "Not killed. The reproduced ablation gives unclamped minFilm_min 0.576261 versus 0.831827 clamped (c=7), and 818 of 8,192 runs hit the clamp. This is a statement about the screening model only."
+      },
+      "sources": [
+        {
+          "title": "xiaohuang-6/pc-2632-liquid-metal-divertor-audit (revision 074b9d8)",
+          "url": "https://github.com/xiaohuang-6/pc-2632-liquid-metal-divertor-audit"
+        },
+        {
+          "title": "PC-2632 audit revision 2 commit 074b9d8d",
+          "url": "https://github.com/xiaohuang-6/pc-2632-liquid-metal-divertor-audit/commit/074b9d8d"
+        }
+      ],
+      "openIssues": [
+        "OI-006"
+      ],
+      "fastestPath": "GitHub repository search during the Dec 26 discovery pass; scratch in /workspace/dbe/discovery/run1226/repos and run1227/pc2632_verify_full.log.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-04",
+      "date": "2026-12-28",
+      "paper": "general",
+      "section": "Lean formalization, stellarator contract, OI-038",
+      "kind": "significant-candidate",
+      "title": "PlasmaLean ten-second device theorem: absorbed-input gain at least 16.3396 at unbounded scale; not rebuilt here",
+      "summary_plain": "PlasmaLean added 203 commits after the Dec 27 snapshot used by the interrupted discovery pass, 165 of them on Dec 28. Its README now leads with a ten-second pulse theorem on one stellarator winding, with a calibrated fusion yield of at least 816.98 keV per initial electron for 50 keV absorbed input, a gain of at least 16.3396. The project's own note says the scale is not bounded above, the construction is enormous, and neither ratio pays for coils, cooling or plant reset. That gain is not Q_sci and not Q_eng. I did not rebuild the library: the Dec 27 build failed on CircularWireCircles.lean with a typeclass heartbeat timeout, and that file has not changed since Dec 21. The full rebuild is queued as QL-006.",
+      "detail": "Local clone moved to origin/main b150df00 (2026-12-28 21:56 IST). 203 commits since 7316db0e (2026-12-27); 1,923 files changed. Theorem GraphMetric.ten_second_device in PlasmaLean/Design/CircularMovingGraphRelSpatialTenSeconds.lean; its docstring says the scale is not bounded above and no claim of net electric output is made. notes/theory/circular-ten-second-device.md (N-475): calibrated output at least 816.98 keV per initial electron, absorbed startup 50 keV per initial electron, auxiliary input during the burn zero, gain at least 816.98/50 = 16.3396 (arithmetic checked: 816.98/50 = 16.3396); neither ratio pays for operating the coils, cooling the plasma or resetting the plant; wall clearance more than ten light-seconds; practical device size and net electrical production not established. Follow-up note circular-cyclotron-startup.md: with an additional classical cyclotron law, above two tesla the pulse needs more than 1.345 keV of returned power or extra heat per initial electron per second near launch. Build status: Dec 26 log stops at job 13165/14413 with no completion line; Dec 27 log ends 'error: build failed' after 75m15s, with CircularWireCircles.lean:73:42 typeclass synthesis timeout (AddMonoidHomClass, 20000 heartbeats). git log shows CircularWireCircles.lean last changed at c20e0181 (2026-12-21). Import graph: the ten-second module depends on CircularWireCircles. No sorry tactic in library proofs; the word appears only in elaboration helpers and comments. Axioms of the new theorem were not printed because the library did not build. Lean formalization is not evidence of physical truth. Tier SEMANTICALLY UNVERIFIED.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "At head b150df00, PlasmaLean builds with lake and ten_second_device depends only on propext, Classical.choice and Quot.sound.",
+        "null": "The build fails, or the theorem depends on sorryAx or a custom axiom.",
+        "kill": "A completed build fails in CircularWireCircles.lean or elsewhere, or #print axioms for ten_second_device lists sorryAx or a nonstandard axiom. Separately for physics: the gain is not a Q_sci or Q_eng value unless coil, cooling and plant loads are included and the scale is finite.",
+        "result": "Not run today. Last completed attempt (Dec 27) failed on CircularWireCircles.lean; file unchanged since 2026-12-21. Queued as QL-006."
+      },
+      "sources": [
+        {
+          "title": "siddhartha-gadgil/PlasmaLean",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean"
+        },
+        {
+          "title": "PlasmaLean commit b150df00 (2026-12-28)",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/b150df00"
+        },
+        {
+          "title": "PlasmaLean note N-475: ten seconds on one winding",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/b150df00/notes/theory/circular-ten-second-device.md"
+        },
+        {
+          "title": "PlasmaLean ten-second device theorem source",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/b150df00/PlasmaLean/Design/CircularMovingGraphRelSpatialTenSeconds.lean"
+        },
+        {
+          "title": "PlasmaLean note: transport and radiation at startup (cyclotron)",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/b150df00/notes/theory/circular-cyclotron-startup.md"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub commits API for siddhartha-gadgil/PlasmaLean, then the README progress list.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-05",
+      "date": "2026-12-28",
+      "paper": "general",
+      "section": "Lean plasma roadmaps and Vlasov-Maxwell follow-up, OI-038",
+      "kind": "significant-candidate",
+      "title": "lean-plasma adds nine draft roadmaps; Vlasov-Maxwell repository v5 adds timestamps and a Lean README, not new proofs",
+      "summary_plain": "bjbraams/lean-plasma added nine draft roadmap folders on Dec 28, including collision invariants and the H-theorem, adiabatic invariants, and linear flows on tori with small divisors. The roadmap files are plans; one checked Suggested.lean file contains 21 sorry placeholders, so these are not completed proofs. The relativistic Vlasov-Maxwell repository published version 5 on Dec 26; compared with version 4 it adds timestamp files and a Lean README and changes the paper text, but no Lean source file. Its README still says Theorems 1.1-1.4 are not formalized as stated.",
+      "detail": "lean-plasma commit 800389f7 (2026-12-28): added Roadmaps/CollisionInvariantsHTheoremLinearTransport, FastPhasesAndAdiabaticInvariants, HalfPlaneZerosAndCauchyIntegrals, HermiteExpansionsInPolarCoordinates, LinearFlowsOnToriAndSmallDivisors, PeriodAndActionIntegralsOfPotentialWells, QuadraticFunctionalsWithSingularEndpoints, TemperedDistributionsHomogeneousAndPrincipalValue, TransportTheoremsForMovingDomainsAndLevelSets. CollisionInvariants.../Suggested.lean contains 21 sorry placeholders (22 word matches, one in a comment). Not built. david44hello/paper_relativistic-vlasov-maxwell-unbounded compare 08375d5 (v4) to d95506d (v5): CITATION.cff, README.md, SHA256SUMS, added lean/README.md, two figures, renamed paper PDF/TeX (+35/-20 lines), timestamp files. No change under lean/RVMUnbounded. D-20261225-04 recorded v4 as partial formalization. Not rebuilt today.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The lean-plasma roadmap commit adds completed, sorry-free proofs of collision-invariant or H-theorem results.",
+        "null": "The roadmap files are plans or contain sorry placeholders.",
+        "kill": "Suggested.lean files in the new roadmaps contain sorry, or the folders are labelled draft roadmaps without proved theorems.",
+        "result": "Killed as a completed-proof claim: the commit message is 'Added draft roadmaps', and CollisionInvariantsHTheoremLinearTransport/Suggested.lean contains 21 sorry placeholders. Kept as a watch item for future completed proofs."
+      },
+      "sources": [
+        {
+          "title": "bjbraams/lean-plasma commit 800389f7: Added draft roadmaps",
+          "url": "https://github.com/bjbraams/lean-plasma/commit/800389f7"
+        },
+        {
+          "title": "david44hello/paper_relativistic-vlasov-maxwell-unbounded commit d95506d1 (version 5)",
+          "url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/commit/d95506d1"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub repository search 'lean plasma' sorted by update, then commit file lists.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261228-06",
+      "date": "2026-12-28",
+      "paper": "general",
+      "section": "Failures, sources and process",
+      "kind": "failure",
+      "title": "Failure and process log: Dec 26-27 discovery passes unfinished, PlasmaLean builds incomplete, INIS 403, TBR publisher page 403",
+      "summary_plain": "The Dec 26 and Dec 27 discovery passes stopped during PlasmaLean builds and published nothing; they are caught up in this entry set. The Dec 26 build log stops at job 13,165 of 14,413. The Dec 27 build failed after about 75 minutes on a typeclass timeout in CircularWireCircles.lean. IAEA INIS again returned HTTP 403. The publisher page for the new tritium breeding paper returned HTTP 403 to curl, although the DOI itself resolves and Crossref and OSTI metadata were retrieved. arXiv announced no new items in the Monday feeds.",
+      "detail": "No discoveries/2026-12-26 or discoveries/2026-12-27 branch exists remotely; local discoveries/2026-12-26 points at 65aae72 with no discovery commit. state.json and log.jsonl stopped at 2026-12-25 before this run. Dec 26 PlasmaLean log last line: Built PlasmaLean.Design.RationalStellaratorGCTorusDataH3, job 13165/14413. Dec 27 pl_rel_build.log: real 75m15s, CircularWireCircles.lean typeclass timeout. PC-2632 verification on Dec 26 failed and on Dec 27 skipped the C++ step because g++ was missing; g++ is present today and the clean-copy verification passed. IAEA INIS HTTP 403. OpenAlex skipped, key unset. doi.org/10.1080/15361055.2026.2728553 returns 302 to tandfonline, which returned 403 to curl -L. arXiv RSS Monday 28 Dec: 0 items in nine feeds.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Discoveries PR #72 (2026-12-25), last published discoveries",
+          "url": "https://github.com/pjrny/DBE_V0/pull/72"
+        },
+        {
+          "title": "Observatory PR #76 (2026-12-28)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/76"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-047",
+        "OI-051"
+      ],
+      "fastestPath": "Local scratch inspection of run1226 and run1227 and HTTP status codes recorded during the run.",
       "status": "proposed"
     }
   ]
