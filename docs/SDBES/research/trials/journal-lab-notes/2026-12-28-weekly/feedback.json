@@ -1,0 +1,95 @@
+{
+  "schema": "DBE.JournalFeedback.1",
+  "record_id": "DBE-EVIDENCE-2026-W52",
+  "status": "PREPARED_NOT_YET_REQUESTED",
+  "events": [
+    {
+      "event": "START",
+      "date": "2026-12-28",
+      "source_revision": "266da24705e860336d50cb9bb46cb5e37c127c93",
+      "visibility": "public_source_research_review",
+      "scope": "existing records only; no reruns"
+    },
+    {
+      "event": "PRIOR_FEEDBACK_CHECK",
+      "date": "2026-12-28",
+      "prior_record": "DBE-EVIDENCE-2026-W51",
+      "correlated_ack": 0,
+      "correlated_return": 0,
+      "pending_items": 12
+    }
+  ],
+  "items": [
+    {
+      "item_id": "MLE-002-ATTEMPT-002",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-002",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-002.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Check graph proof assumptions, isolated vertices and rank-two literature.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "MLE-002-ATTEMPT-003",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-003",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-003.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Independently check minor/pivot assumptions and compare global uniqueness on new masks.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "MLE-002-ATTEMPT-004",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-004",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-004.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Check invariant row-span/minimum linear rank proof; require held-out real typed DAG and revision fixtures with matched full cost.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "MLE-002-ATTEMPT-005",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-005",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/MLE-002-ATTEMPT-005.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Require actual authorized nonblind fixtures, complete native comparator, provenance and scope-expansion tests.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "DBE-BENCH-SURPRISE-001",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:DBE-BENCH-SURPRISE-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-BENCH-SURPRISE-001.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Pre-register time-split independent outcomes, rejected-candidate audit and native/diversity comparisons at equal total cost.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "SURPRISE-001-SENSITIVITY-001",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:SURPRISE-001-SENSITIVITY-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/SURPRISE-001-SENSITIVITY-001.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Check fixed evaluation threshold and actual calibrated outcomes/costs; no production cutoff.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    },
+    {
+      "item_id": "DBE-SCAN-ROUTING-20261226-CONTROLS-001",
+      "correlation_id": "DBE-EVIDENCE-2026-W52:DBE-SCAN-ROUTING-20261226-CONTROLS-001",
+      "topic_journal_path": "docs/SDBES/research/trials/journal-lab-notes/topics/DBE-SCAN-ROUTING-20261226-CONTROLS-001.md",
+      "state": "PREPARED_NOT_YET_REQUESTED",
+      "review_question": "Recover provenance; independently qualify actual harness and energy accounting; retain reconstructed labels.",
+      "request_receipts": [],
+      "return_receipts": [],
+      "disposition": null
+    }
+  ],
+  "writeback_rule": "Append verified feedback; no overwrite of originals or unauthorized private disclosure."
+}

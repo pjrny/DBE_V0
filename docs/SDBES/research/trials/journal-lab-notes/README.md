@@ -57,3 +57,7 @@ The living journal records the chronological history of every mathematical attem
 - [20:20 checkpoint](topics/DBE-SDBES-2026-12-26-2020.md) — seven candidate routes.
 
 [Shared route register and reproducible controls](../discovery-scan-routing/2026-12-26/README.md). Original checkpoint bytes unavailable; reconstructed history, not original scan receipts. All 22 routes approved for research investigation, no scientific promotion or gateway ACK. For future scans append each unique checkpoint before routing; retain source revisions, evidence classes, adverse results, action status and return receipts; avoid rerunning linked completed work.
+
+## Weekly evidence — December 21–27, 2026
+
+[DBE-EVIDENCE-2026-W52](2026-12-28-weekly/README.md) · [digest](2026-12-28-weekly/DIGEST.md) · [feedback](2026-12-28-weekly/feedback.json). Four MLE attempts, surprise benchmark and sensitivity, reconstructed scan controls; no new numbered shadow trial found. [MLE-002-ATTEMPT-002](topics/MLE-002-ATTEMPT-002.md) · [MLE-002-ATTEMPT-003](topics/MLE-002-ATTEMPT-003.md) · [MLE-002-ATTEMPT-004](topics/MLE-002-ATTEMPT-004.md) · [MLE-002-ATTEMPT-005](topics/MLE-002-ATTEMPT-005.md) · [DBE-BENCH-SURPRISE-001](topics/DBE-BENCH-SURPRISE-001.md) · [SURPRISE-001-SENSITIVITY-001](topics/SURPRISE-001-SENSITIVITY-001.md) · [DBE-SCAN-ROUTING-20261226-CONTROLS-001](topics/DBE-SCAN-ROUTING-20261226-CONTROLS-001.md). W51: 12 reviews pending.

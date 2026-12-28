@@ -32,3 +32,7 @@ Formal: elementary proof and exact counterexamples under stated assumptions; no 
 | 2026-12-26 | AWAITING_REVIEW | Review question: verify assumptions and identify relevant rank-two completion literature and transfer test. No reviewer acknowledgment or decision claimed. |
 
 Append future revisions, counterexamples, review findings and exact source pins here without discarding earlier history.
+
+## Weekly review — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Weekly report](../2026-12-28-weekly/README.md) · [feedback](../2026-12-28-weekly/feedback.json). Correlation `DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-002`. Review question: Check graph proof assumptions and rank-two literature. Source results unchanged; no independent validation or promotion. Feedback prepared, see weekly transport receipts.

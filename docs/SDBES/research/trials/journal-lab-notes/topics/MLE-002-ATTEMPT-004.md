@@ -19,3 +19,7 @@ SDBES and DDF are candidate applications; both received a synthetic adverse cont
 | 2026-12-26 | AWAITING_REVIEW | Independent checking, actual domain fixtures, and resource comparison pending. No ACK, scientific promotion, editorial release, new shadow-trial count or Flywheel admission. |
 
 Next: test actual approved held-out consumer families and operation-set revisions, preserving identity/lineage. Earlier rank-two minor closure versus Jacobian proposal still open. Keep future corrections and source pins as append-only entries.
+
+## Weekly review — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Weekly report](../2026-12-28-weekly/README.md) · [feedback](../2026-12-28-weekly/feedback.json). Correlation `DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-004`. Review question: Independently check invariant row-span/minimum rank proof; held-out DAG and revision tests with matched cost. Source results unchanged; no independent validation or promotion. Feedback prepared, see weekly transport receipts.

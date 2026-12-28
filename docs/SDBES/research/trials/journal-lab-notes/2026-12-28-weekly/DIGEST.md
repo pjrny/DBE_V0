@@ -1,0 +1,3 @@
+# DBE-EVIDENCE-2026-W52 digest
+
+0 new numbered shadow trials located; 4 MLE attempts, synthetic surprise pilot + linked sensitivity and reconstructed scan controls. Future-observable closure: 14,280 pair checks and 2,160 transitions, zero disagreements; 58/105 raw-observation contexts unsafe. Connectivity does not generalize to rank two; local rank not global uniqueness; retaining current ties can lose future winner. Protected exploration trades overall hits for surprise recall, entropy decreased; uniform higher surprise recall in designed fixture. No independent validation or promotion; W51 12 pending. [Report](README.md) · [Evidence](evidence.json) · [Feedback](feedback.json).

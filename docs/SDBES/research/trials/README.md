@@ -63,3 +63,7 @@ The original ZIPs preserve all original files byte-for-byte. Unpack each into a 
 ## Discovery scan backtracking (2026-12-26)
 
 [Three recovered scan checkpoints and action-routing package](discovery-scan-routing/2026-12-26/README.md) retain source references, action dispositions and bounded controls. These are discovery scan/research routing records, not new numbered shadow trials. Original scan bytes are unavailable; no promotion.
+
+## Weekly evidence — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Report](journal-lab-notes/2026-12-28-weekly/README.md) · [digest](journal-lab-notes/2026-12-28-weekly/DIGEST.md). Existing Dec 26 records: rank boundaries, future-observable closure, adverse revision controls, protected exploration tradeoff, reconstructed scan controls. Original receipts authoritative; real-domain and matched-cost review pending. No new experiment or promotion.

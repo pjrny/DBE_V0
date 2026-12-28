@@ -11,3 +11,7 @@
 - Amplifier: 3,240 pairs, no scoped consumer disagreement, 135 false equivalences after revision; full storage cost unknown.
 
 All are synthetic, not genuine held-out domain tests. Preserve lineage and original alternatives, and require actual authorized sources, domain review, independent checker and matched end-to-end cost. Neither promotion nor production modification is authorized or claimed.
+
+## Weekly review — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Weekly report](../2026-12-28-weekly/README.md) · [feedback](../2026-12-28-weekly/feedback.json). Correlation `DBE-EVIDENCE-2026-W52:MLE-002-ATTEMPT-005`. Review question: Require authorized nonblind fixtures, full native comparator and scope expansion. Source results unchanged; no independent validation or promotion. Feedback prepared, see weekly transport receipts.

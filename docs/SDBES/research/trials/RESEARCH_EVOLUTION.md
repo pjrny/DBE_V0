@@ -57,3 +57,7 @@ MLE-002-ATTEMPT-004 repairs the prior failed unrestricted observational equality
 ## 2026-12-26 — discovery scan journal and action continuation
 
 [Scan-routing package](discovery-scan-routing/2026-12-26/README.md): 10 P1, 9 P2, 3 P3 candidate actions. Source triage and designed controls only. B04 links the prior surprise-retention experiment; AlienLab and Digital Tycho share one active rival-law development fixture. Preserve actual run/evidence, hidden-law scope, source data vintage and scenario limits; no canonical status changes.
+
+## Weekly evidence — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Report](journal-lab-notes/2026-12-28-weekly/README.md) · [digest](journal-lab-notes/2026-12-28-weekly/DIGEST.md). Existing Dec 26 records: rank boundaries, future-observable closure, adverse revision controls, protected exploration tradeoff, reconstructed scan controls. Original receipts authoritative; real-domain and matched-cost review pending. No new experiment or promotion.

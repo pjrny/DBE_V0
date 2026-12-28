@@ -84,3 +84,7 @@ MLE-002-ATTEMPT-003: 256 exact rank-two fixtures, 224 distinct locally regular p
 ## 2026-12-26 — MLE-002-ATTEMPT-005
 
 [Receipt](MLE-002-ATTEMPT-005.json) · [package](MLE-002-ATTEMPT-005/README.md) · [journal](../journal-lab-notes/topics/MLE-002-ATTEMPT-005.md). Five synthetic transfer controls after owner approval: candidate SDBES/DDF; proposed DBE/Q=1000/Amplifier. DDF all-current-ties insufficient on unrestricted revision, quantum and sensor analogues scoped, actual applied validation pending.
+
+## Weekly evidence — DBE-EVIDENCE-2026-W52 (2026-12-28)
+
+[Report](../journal-lab-notes/2026-12-28-weekly/README.md) · [digest](../journal-lab-notes/2026-12-28-weekly/DIGEST.md). Existing Dec 26 records: rank boundaries, future-observable closure, adverse revision controls, protected exploration tradeoff, reconstructed scan controls. Original receipts authoritative; real-domain and matched-cost review pending. No new experiment or promotion.
