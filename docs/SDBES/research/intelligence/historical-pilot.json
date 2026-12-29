@@ -1,0 +1,432 @@
+{
+  "schema": "DBE.IntelligencePilot.1",
+  "id": "DBE-INTEL-20261220-PILOT",
+  "kind": "historical_report_reconciliation",
+  "as_of": "2026-12-20",
+  "scientific_status": "NOT_ASSESSED",
+  "sources": {
+    "q1000": {
+      "ref": {
+        "repo": "pjrny/DBE_V0",
+        "commit": "718267909e14d192cf3c78cd5fa74a277990ec9f",
+        "path": "research/runs/2026-12-16.json",
+        "blob": "0ca82168ed9e2957f418883e6d2e55ff3e512024"
+      },
+      "run_id": "run-2026-12-16-daily",
+      "coverage": "historical completed receipt; later PRs 54/56 pending",
+      "counts": {
+        "harvested": 1997,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 5,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 8,
+        "newPillar": 0,
+        "reject": 7
+      },
+      "local_decisions": [
+        {
+          "paper": "2612.19024",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22713",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20408",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.22653",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19933",
+          "bind": "E-RL",
+          "cliBind": "E-RL",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.19980",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.20118",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.18700",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23715",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24639",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24858",
+          "bind": "S-L3",
+          "cliBind": "S-L3",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.23181",
+          "bind": "E-QEC",
+          "cliBind": "E-QEC",
+          "action": "HOLD",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24191",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24658",
+          "bind": null,
+          "cliBind": "E-S3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "FAIL"
+        },
+        {
+          "paper": "2612.24997",
+          "bind": null,
+          "cliBind": "S-L3",
+          "action": "REJECT",
+          "exit": 0,
+          "route": "QUEUE",
+          "a5": "PASS"
+        }
+      ],
+      "gate_misses": {
+        "A1": 7,
+        "A2": 8,
+        "A3": 15,
+        "A4": 15,
+        "A5": 14,
+        "A6": 0,
+        "A7": 8,
+        "A8": 0,
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "G4": 8,
+        "G5": 0,
+        "G6": 0
+      },
+      "claim_delta": "none",
+      "source_failures": [
+        {
+          "id": "arxiv-id-list",
+          "status": "failed",
+          "http": 429
+        },
+        {
+          "id": "arxiv-window-queries",
+          "status": "failed",
+          "http": 429
+        }
+      ],
+      "unscored": [
+        {
+          "id": "2612.23349",
+          "reason": "2026-12-14 E-QEC candidate. PACS architecture-aware Clifford synthesis from tableaus. Compilation tool; check for a QEC-circuit role. Over the cap."
+        },
+        {
+          "id": "2612.25093",
+          "reason": "2026-12-15 E-QEC candidate. Single-letter quantum capacity and the limits of local analysis. Information theory; the comment says work in progress, prepared using an LLM; may be reading list. Over the cap."
+        },
+        {
+          "id": "2612.23130",
+          "reason": "2026-12-14 E-QEC candidate. Lattice anomalies with extensive magic for symmetric short-range-entangled states. Likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.25100",
+          "reason": "2026-12-15 S-L3 candidate. Electron energy flow in collisional plasma, fluid closures against a Fokker-Planck kinetic description. Low-temperature discharge plasma; likely reading list. Over the cap."
+        },
+        {
+          "id": "2612.23322",
+          "reason": "2026-12-14 E-S3 candidate. Anyonic non-invertible subsystem symmetries and their anomalies. Check whether it reaches non-abelian braiding or fusion. Over the cap."
+        }
+      ]
+    },
+    "authentic_human": {
+      "ref": {
+        "repo": "pjrny/authentichuman",
+        "commit": "b2b6ce44b06432c29003bc429882ec9520fa75e0",
+        "path": "data/observatory.tsv",
+        "blob": "420db30bc9f0efe611f1fdd0e3304d9cd02b822f"
+      },
+      "coverage": "catalog snapshot, not daily run",
+      "rows": 61,
+      "local_status": {
+        "dossier": 6,
+        "watch-pending": 54,
+        "watch-skip": 1
+      },
+      "local_sections": {
+        "A": 12,
+        "B": 7,
+        "D": 16,
+        "S": 6,
+        "E": 15,
+        "F": 5
+      },
+      "importance": {
+        "1": 1,
+        "2": 4,
+        "3": 26,
+        "4": 19,
+        "5": 11
+      },
+      "keep_digging": {
+        "yes": 38,
+        "no": 23
+      },
+      "digests": 9,
+      "representative": {
+        "id": "W23",
+        "section": "B",
+        "status": "watch-pending",
+        "stance": "FOR",
+        "confidence": "Medium",
+        "importance": 3,
+        "mission_fit": "core",
+        "url": "https://arxiv.org/abs/2611.18504"
+      },
+      "central_check": {
+        "ref": {
+          "repo": "pjrny/DBE_V0",
+          "commit": "bc671606e0a17813ece994c2a8fc39f0c9ad1abd",
+          "path": "docs/SDBES/data/V9_W23_CHECKED_DECISION.json",
+          "blob": "67754d35a3642b824d0be0a138555ac053c8f7f2"
+        },
+        "schema": "SDBES.CheckedDecision.1",
+        "checker": "SDBES.W23.IdealSurface3.1",
+        "work_version": "arxiv:2611.18504v2",
+        "primary_sha256": "c6137df36ff9ea2aaf99a9eb86ae60d818836f47c13ebeaabcc977222740b2ee",
+        "primary_url": "https://arxiv.org/html/2611.18504v2",
+        "locators": [
+          "A4.SS4.SSS1",
+          "S2.T1"
+        ],
+        "listing_sha256": "cd86d59ce2e50c01b1f2ce46ac7ecc6da58ef29b5346c0c5a1688d53357de4e9",
+        "decision": "RETAIN_AS_DEVELOPMENT_METHOD",
+        "verified_claim": "The native distance-3 preparation yields ideal logical zero with 27 CNOTs.",
+        "computational_receipt": {
+          "data_qubits": 9,
+          "ancillas": 8,
+          "input_superposition_terms": 16,
+          "output_terms_equal_positive_amplitude": 16,
+          "terminal_ancillas_all_zero": true,
+          "cnot_gates": 27
+        },
+        "source_reported_only": [
+          "fault enumeration",
+          "larger distances",
+          "search performance"
+        ],
+        "hardware_evidence": "NONE_FROM_THIS_CHECK",
+        "scientific_promotion": false,
+        "exposure": "DEVELOPMENT"
+      }
+    },
+    "pes": {
+      "ref": {
+        "repo": "pjrny/PoliSim-DBE-Game",
+        "commit": "bc09bfc68199004f45ce014ca344a698f6300fa6",
+        "path": "game/observatory/data/discovery_state.json",
+        "blob": "0b4a9aaf28186986e5d182cacfa98f34fe0fa3c7"
+      },
+      "coverage": "historical dated state only; no current nightly receipt verified",
+      "local_run": {
+        "date": "2026-12-07",
+        "mode": "foundation",
+        "domain": "debt_accounts",
+        "queries": [
+          {
+            "query": "public debt dynamics primary balance interest growth identity",
+            "returned": 8,
+            "new": 8,
+            "relevantNew": 2,
+            "duplicates": 0,
+            "screenedOut": 6
+          },
+          {
+            "query": "System of National Accounts 2008 stock flow consistency",
+            "returned": 8,
+            "new": 8,
+            "relevantNew": 0,
+            "duplicates": 0,
+            "screenedOut": 8
+          }
+        ],
+        "newRecords": 16,
+        "relevantNewRecords": 2,
+        "duplicates": 0,
+        "screenedOut": 14,
+        "errors": [],
+        "yieldEvaluation": "yield: at least one new relevant review candidate; no evidence approved",
+        "lowYieldRuns": 0,
+        "domainStopped": false
+      },
+      "taxonomy_ref": {
+        "repo": "pjrny/PoliSim-DBE-Game",
+        "commit": "bc09bfc68199004f45ce014ca344a698f6300fa6",
+        "path": "game/observatory/data/taxonomy.json",
+        "blob": "3484239c767a50d793fc07064105bfc23309c4d3"
+      },
+      "quality_gate_ref": {
+        "repo": "pjrny/PoliSim-DBE-Game",
+        "commit": "bc09bfc68199004f45ce014ca344a698f6300fa6",
+        "path": "game/observatory/data/quality_gates.json",
+        "blob": "ff1369ebc16cedf3f491de16b03b74e23dd41ec5"
+      }
+    },
+    "dbe": {
+      "ref": {
+        "repo": "pjrny/DBE_V0",
+        "commit": "718267909e14d192cf3c78cd5fa74a277990ec9f",
+        "path": "research/discoveries/2026-12-20.md",
+        "blob": "58e31e0b35bfc76136b8a5e72d800c727c61c144"
+      },
+      "coverage": "19–20 Dec discovery report; 19 Dec incomplete",
+      "entries": [
+        "D-20261220-01",
+        "D-20261220-02",
+        "D-20261220-03",
+        "D-20261220-04",
+        "D-20261220-05"
+      ],
+      "notes": "No Q=1000 claim movement; Lean build is source-reported by local report, not independently rerun in this audit. OSTI and IAEA coverage failures."
+    },
+    "amplifier": {
+      "ref": {
+        "repo": "pjrny/DBE_V0",
+        "commit": "dc5c1570e68031c3cc6dd1f458ec110cda6243b1",
+        "path": "docs/SDBES/research/trials/DBE-SHADOW-013/README.md",
+        "blob": "9e50486255b83fba9f786d1c9b64fafbe3b8b46d"
+      },
+      "coverage": "completed standalone synthetic development receipt; not independent replication",
+      "run_id": "DBE-SHADOW-013",
+      "checks": {
+        "bound_and_coverage": [
+          180,
+          180
+        ],
+        "native_optimum": [
+          12,
+          12
+        ],
+        "taylor_coefficients": [
+          96,
+          96
+        ]
+      },
+      "negative": "Restricted-as-upper failed 105/180; relaxed-as-feasible failed 157/180; no persistent native solver; width cap is not a memory cap.",
+      "math": "MLE-004 exact rational Taylor jets; higher terms omitted, zero divisors, not division algebra; no novelty or speed claim."
+    }
+  },
+  "frontier": [
+    {
+      "id": "W23",
+      "kind": "gap",
+      "next": "Separate ideal preparation from faults, hardware and general search performance.",
+      "status": "OPEN"
+    },
+    {
+      "id": "DBE-SHADOW-013",
+      "kind": "method",
+      "next": "Test real typed graph and measured memory vs persistent solver; preserve adverse controls and ties.",
+      "status": "OPEN"
+    },
+    {
+      "id": "D-20261220-05",
+      "kind": "coverage",
+      "next": "Reconcile incomplete 19 Dec and unresolved OSTI/IAEA sources; no artificial negative result.",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q1000-PR54-56",
+      "kind": "disagreement",
+      "next": "Resolve overlapping pending run versions before catalog admission. No merge from this pilot.",
+      "status": "OPEN"
+    },
+    {
+      "id": "PES-discovery-state",
+      "kind": "coverage",
+      "next": "Locate current nightly report and actual source records; do not infer present-day state from 7 Dec receipt.",
+      "status": "OPEN"
+    }
+  ],
+  "publish": false,
+  "central_admissions": 0,
+  "shadow_execution": false
+}

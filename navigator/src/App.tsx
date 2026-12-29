@@ -77,6 +77,11 @@ export function App() {
       <button aria-pressed={surface === "discovery"} onClick={() => changeSurface("discovery")}>Discovery workbench · V9 pilot</button>
       <span className="v8-switch-note">6 domains · 90 discovery concepts · evidence first</span>
     </div>
+    <details className="checked-receipt">
+      <summary>Research intelligence — historical pilot (2026-12-20)</summary>
+      <p>Read-only historical reports, not live admission or new scientific results. Local classifications remain authoritative at their source; central assessments retain their scope.</p>
+      <p><a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/pilot-report.md">Daily intelligence and frontier</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/historical-report.json">Source feedback and evidence</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/visual-contract.json">Visual reporting standards</a>{" · "}<a href="https://github.com/pjrny/DBE_V0/blob/6bab80d1aaee7d8091df80f7433691c341ca8b21/docs/SDBES/research/intelligence/flywheel-lead.json">Public Flywheel desk candidate</a></p>
+    </details>
     {surface !== "discovery" && (state.query || filterCount > 0) && <div className="filter-caution"><Icon name="info"/><span>Current filters may hide relevant challenging or null records. Clear filters before interpreting the evidence set.</span><button onClick={() => { state.setQuery(""); state.setDomain("ALL"); state.setClassCode("ALL"); }}>Clear filters</button></div>}
     {surface === "discovery" ? <DiscoveryWorkbench/> : <><main className={`workspace ${surface === "universe" ? "v8-layout" : ""}`}>
       <div className={`filter-drawer ${filtersOpen ? "open" : ""}`}><Filters domain={state.domain} classCode={state.classCode} onDomain={state.setDomain} onClass={state.setClassCode} onClose={() => setFiltersOpen(false)}/></div>
