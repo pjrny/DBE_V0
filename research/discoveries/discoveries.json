@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -2321,6 +2321,155 @@
         "OI-051"
       ],
       "fastestPath": "Local scratch inspection of run1226 and run1227 and HTTP status codes recorded during the run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261229-01",
+      "date": "2026-12-29",
+      "paper": "both",
+      "section": "Observatory 2026-12-29; exhaust, burn control and plant (OI-006, OI-013, OI-051)",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-29: first E-EXH bindings, plus new E-BURN and E-PLANT holds",
+      "summary_plain": "Today's Observatory scan scored 15 papers: 5 HOLD and 10 REJECT, with no ADD and no version bump. Two papers bind the exhaust claim E-EXH for the first time since that claim was added: Helios alpha heat loads on the divertor, and EAST boron-neon detachment simulations. Two fuelling papers bind E-BURN, and a tungsten-alloy deuterium-retention paper binds E-PLANT. None of these gives a number that changes Q_sci or Q_eng.",
+      "detail": "Observatory PR #78 was cut from the head of still-open PR #76 (ba91eb6), because Observatory PRs are left for Oscar and are not merged by the run. HOLD: ppcf-2026-aecba0 (Helios, ASCOT5: divertor intercepts about 36% of lost alpha power on 14% of the area; peak alpha surface power 1.3 MW/m^2 on the first wall and 4.9 MW/m^2 on the divertor; E-EXH). nf-2026-aeb681 (EAST SOLPS-ITER boron-neon co-injection, partially detached outer divertor, H98 about 1; E-EXH). ppcf-2026-aecba1 (W7-X pellet size correlates positively with quasi-steady stored energy; E-BURN). nf-2026-aec574 (DIII-D charge-exchange neutrals fuel inside the pedestal; low-field-side midplane about ten times more efficient than near the X-point under a uniform edge neutral density; E-BURN). nf-2026-aec971 (in-situ deuterium retention in W-Ti and W-Ti-Ta alloys, motivated by tritium inventory; E-PLANT). Each new HOLD is an A7 miss. The Helios numbers are alpha losses only, not the full target heat flux, so they are not mapped onto the exhaust-limited size R about 5.4-6.7 m. 46 candidates remain queued, including the 17 E-QEC carry-overs.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "A divertor heat-load or detachment paper scored after 2026-12-27 can bind E-EXH without changing Q_sci = 1000 or the exhaust-limited size.",
+        "null": "The new E-EXH papers either do not report an exhaust observable or report a heat load that forces a change in the R about 5.4-6.7 m window.",
+        "kill": "If the Helios or EAST abstracts contain no divertor heat-load or detachment observable, withdraw the E-EXH binding. If either gives a calibrated target load at the 675 MW point that exceeds the assumed limit, reopen the size window.",
+        "result": "Both abstracts report exhaust-relevant observables: Helios alpha divertor peak 4.9 MW/m^2, and EAST partial detachment with boron-neon seeding. Neither gives a calibrated full target load at the 675 MW, Q_sci = 1000 point. Binding retained as HOLD; size window unchanged."
+      },
+      "sources": [
+        {
+          "title": "Observatory PR #78 (2026-12-29)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/78"
+        },
+        {
+          "title": "Alpha particle and heat flux to the first wall and divertor of the quasi-axisymmetric Helios fusion power plant",
+          "url": "https://doi.org/10.1088/1361-6587/aecba0"
+        },
+        {
+          "title": "SOLPS-ITER simulation analysis on the synergistic effect of boron and neon in detached plasma on EAST",
+          "url": "https://doi.org/10.1088/1741-4326/aeb681"
+        },
+        {
+          "title": "Empirical pellet-size scaling of quasi-steady-state plasma performance in Wendelstein 7-X",
+          "url": "https://doi.org/10.1088/1361-6587/aecba1"
+        },
+        {
+          "title": "Plasma fueling due to thermal charge exchange neutrals on DIII-D and future reactors",
+          "url": "https://doi.org/10.1088/1741-4326/aec574"
+        },
+        {
+          "title": "Evaluation of deuterium accumulation, retention, and release in W alloys via in-situ nuclear reaction analysis during deuterium plasma exposure",
+          "url": "https://doi.org/10.1088/1741-4326/aec971"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008",
+        "OI-013",
+        "OI-018",
+        "OI-047",
+        "OI-051"
+      ],
+      "fastestPath": "Crossref published-online date 2026-12-29 and OSTI entry date 2026-12-29, compared with the catalog on PR #76.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261229-02",
+      "date": "2026-12-29",
+      "paper": "general",
+      "section": "Forensic deep dive; PlasmaLean ten-second gain window (OI-038)",
+      "kind": "significant-candidate",
+      "title": "PlasmaLean now states a ten-second gain strictly between 16.39 and 20.30; still not Q_sci or Q_eng",
+      "summary_plain": "PlasmaLean added 541 commits since yesterday's head b150df00, reaching 848f3ebf. A new burn-window statement says the absorbed-input gain on a ten-second run lies strictly between 16.39 and 20.30. The arithmetic that turns the burn-fraction window into that gain checks out. The repository's own draft says this gain excludes plant costs, field preparation, extraction and electricity conversion, and that there is no engineering claim. It is not Q_sci and not Q_eng. The project was not rebuilt.",
+      "detail": "BurnWindow in CircularMovingGraphRelSurvivorWindow.lean states fraction: 2*total events / initial electrons lies in an open interval weighted by coreWeight between 0.0932 and 0.1154, and gain: 17589*total/(50*initial) lies in Ioo 16.39 20.30. The comment says the gain uses a conservative release of 17589 keV per birth and 50 keV per initial electron. Algebra: 17589*T/(50*U) = 175.89*(2*T/U). Then 175.89*0.0932 = 16.392948, rounded to the stated lower end 16.39, and 175.89*0.1154 = 20.297706, rounded to the stated upper end 20.30. Yesterday's lower bound was gain at least 16.3396, corresponding to 816.98 keV per initial electron over 50 keV. The new lower end 16.39 is slightly higher and is now paired with an upper end 20.30. Paper B README: the gain counts accepted events at 17,589 keV each on an absorbed input of 50 keV per initial electron, including preparation loss, and excludes plant costs, field preparation, extraction power and electricity conversion. It also says the pressure controller withdraws more than 90% of the kinetic energy transferred by fast-helium conversion, and that the consumed fraction is between 9.32% and 11.54% at sufficiently large size. The formal statement is about a dilated model (sufficiently large Lambda), not a laboratory device. CircularWireCircles.lean is still at c20e0181 from 2026-12-21, the file that timed out on 2026-12-27. Not rebuilt; QL-006 remains queued, and the head has moved past b150df00.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The stated gain window (16.39, 20.30) follows from the burn-fraction window and the constants 17589 keV and 50 keV, and it remains an absorbed-input ratio rather than Q_sci or Q_eng.",
+        "null": "The gain window does not follow from those constants, or the repository defines the gain as plant gain.",
+        "kill": "If 175.89 times the fraction endpoints does not match 16.39 and 20.30, or if the source includes coil, cooling and conversion power in the denominator, treat the window as a Q result only after that check.",
+        "result": "Arithmetic matches: 175.89*0.0932 = 16.392948 and 175.89*0.1154 = 20.297706. The README excludes plant costs. Not a Q_sci or Q_eng result. Lean build not rerun, so the proof itself is unverified here."
+      },
+      "sources": [
+        {
+          "title": "PlasmaLean BurnWindow, CircularMovingGraphRelSurvivorWindow.lean at 848f3ebf",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/848f3ebf3e26d5dc43aad78ad66a644a2ee45458/PlasmaLean/Design/CircularMovingGraphRelSurvivorWindow.lean"
+        },
+        {
+          "title": "PlasmaLean Paper B README, ten-second kinetic-Maxwell pulse",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/848f3ebf3e26d5dc43aad78ad66a644a2ee45458/paper/kinetic-pulse/README.md"
+        },
+        {
+          "title": "PlasmaLean head commit 848f3ebf",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/848f3ebf3e26d5dc43aad78ad66a644a2ee45458"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub commit history of siddhartha-gadgil/PlasmaLean since b150df00, then the survivor burn-window source.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261229-03",
+      "date": "2026-12-29",
+      "paper": "general",
+      "section": "Fusion modeling software (OI-034)",
+      "kind": "significant-candidate",
+      "title": "VMEX 0.18.3 changes results on nonuniform meshes and gyrokinetic drift signs",
+      "summary_plain": "The VMEX stellarator equilibrium code released v0.18.3 on 2026-12-29. The release notes say nonuniform meshes now use normalized toroidal flux, which can change bootstrap current, stability and gyrokinetic geometry, and that radial magnetic drifts now follow the GX sign convention. This matters if a later calculation uses VMEX, but it is not a Q result.",
+      "detail": "Release v0.18.3, published 2026-12-29T10:46:52Z (04:46 CT). Notes: on nonuniform APHI meshes, surface selection and profile sampling use normalized toroidal flux, affecting bootstrap current, Boozer spectra, fast ions, stability and gyrokinetic geometry. Radial magnetic drifts follow the GX sign convention, and the GKX interface halves four magnetic drift coefficients to convert from GS2 units. The notes say to recompute affected turbulence results. Not audited locally. uwplasma/NEARAX documentation was updated the same day; no physics result extracted.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "VMEX 0.18.3 changes numerical results for cases that used nonuniform APHI meshes or the previous gyrokinetic drift convention.",
+        "null": "Recomputed cases agree with v0.18.2 within the code's stated tolerance.",
+        "kill": "If a documented nonuniform-mesh case is unchanged between v0.18.2 and v0.18.3, the release note overstates the effect for that case.",
+        "result": ""
+      },
+      "sources": [
+        {
+          "title": "VMEX v0.18.3 release",
+          "url": "https://github.com/uwplasma/VMEX/releases/tag/v0.18.3"
+        },
+        {
+          "title": "NEARAX near-axis expansion code",
+          "url": "https://github.com/uwplasma/NEARAX"
+        }
+      ],
+      "openIssues": [
+        "OI-034"
+      ],
+      "fastestPath": "GitHub release list for uwplasma/VMEX.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261229-04",
+      "date": "2026-12-29",
+      "paper": "general",
+      "section": "Failures, sources and process",
+      "kind": "failure",
+      "title": "Failure and process log: PlasmaLean not rebuilt, INIS 403, lean-plasma still draft roadmaps",
+      "summary_plain": "PlasmaLean was read but not rebuilt, because the earlier full build failed on a file that has not changed since 2026-12-21. IAEA INIS again returned HTTP 403. lean-plasma added more draft roadmap commits; that is not a completed proof. No Q=1000 standing number moved.",
+      "detail": "PlasmaLean CircularWireCircles.lean last change remains c20e0181, 2026-12-21. QL-006 stays queued; the queued head b150df00 is behind today's 848f3ebf. lean-plasma head 3135e06, commits titled Added draft roadmaps. IAEA INIS HTTP 403. OpenAlex skipped, key unset. Older PPCF and Physics of Plasmas articles that are not in the catalog were not treated as newly published today. Observatory PR #76 remains open, so PR #78 is stacked on it.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #76 (2026-12-28)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/76"
+        },
+        {
+          "title": "bjbraams/lean-plasma",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-048"
+      ],
+      "fastestPath": "Local git history and HTTP status codes recorded during the run.",
       "status": "proposed"
     }
   ]
