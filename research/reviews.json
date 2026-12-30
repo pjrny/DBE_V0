@@ -1,6 +1,531 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "cards": [
+    {
+      "id": "rev-2026-12-30-nf-2026-aec6b1",
+      "paperId": "nf-2026-aec6b1",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A divertor materials exposure at high incident heat flux is not a detachment or lambda_q measurement, and boron dust is not controlled impurity seeding. It does not show that target loads stay within limits at Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Boron pebble aggregate was exposed for the first time as a granular plasma-facing material in the DIII-D divertor, at incident heat flux up to q_parallel = 80 MW/m^2, in L-mode lower single null plasmas. Significant boron dust was emitted. Only about half of the released boron was recovered locally as mm-sized particles. A preliminary surface-recession rate of about 1 cm/s is reported as consistent with laser bench tests. Core performance was not adversely affected by the boron dust.",
+        "why": "The exposure is in a divertor, but the abstract reports dust emission and recession of a granular plasma-facing material, not detachment, lambda_q, a target heat-load limit, impurity seeding for detachment, or helium ash. It does not bind E-EXH, E-BURN or E-PLANT. Off-path reading list. It does not change the exhaust-limited size R about 5.4-6.7 m.",
+        "limit": "Abstract-level report of a materials exposure; preliminary recession estimate; no detachment or power-balance observable."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 48,
+        "confidence": 80,
+        "popularity": 3
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.45662",
+      "paperId": "2612.45662",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "An ITG heat-flux model is not evidence that feedback can hold a plasma near Q_sci = 1000, and it is not a divertor heat-load measurement.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A phenomenological model estimates ion-temperature-gradient thresholds, growth rates and heat flux from nonlinear gyrokinetic simulations on Miller tokamak equilibria, with a linear scaling in the temperature-gradient ratio a/L_T. The model is fitted on a small scan in safety factor, major radius and shear.",
+        "why": "Core ITG transport can affect confinement, but this model does not report burn-control feedback, divertor exhaust or a plant ledger. Off-path reading list.",
+        "limit": "Phenomenological fit to a small simulation set; no Q or exhaust result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 42,
+        "confidence": 68,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.46889",
+      "paperId": "2612.46889",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Zonal-flow versus streamer saturation in a fluid ITG model does not bind the Q=1000 exhaust, burn or plant claims.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A two-dimensional, three-component fluid ITG model keeps the diamagnetic nonlinearity and the finite-Larmor-radius nonlinearity that conserves potential vorticity. Simulations bifurcate between a zonal-flow-dominated state and a high-transport state. Finite parallel wavenumber acts like large-scale dissipation.",
+        "why": "A reduced turbulence model of ITG saturation does not report exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Reduced fluid model; no reactor heat-load or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 36,
+        "confidence": 66,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.46314",
+      "paperId": "2612.46314",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A memory-efficient BGK kinetic solver does not show that hole-burning or SRS/SBS is included in a fusion rate.",
+      "ledger": "none.",
+      "plain": {
+        "core": "The Numerical Flow Iteration method is extended to collisional rarefied gas and plasma flows with a BGK collision operator, storing fields and moments and reconstructing the distribution along characteristics. Benchmarks compare with analytical solutions and a discrete-velocity method.",
+        "why": "S-L3 asks that Vlasov, hole-burning and SRS/SBS sit in the rate. This is a general collisional Vlasov-Maxwell solver for propulsion and astrophysical examples, not a hole-burning or SRS/SBS rate calculation. Off-path reading list.",
+        "limit": "Numerical-method paper; no fusion rate or energy ledger."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 66,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.47096",
+      "paperId": "2612.47096",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Mentioning polarized fusion as a use of polarized beams is not a measurement of fusion gain.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A roadmap describes laser-plasma acceleration of spin-polarized protons and electrons from photodissociated hydrogen halide targets. The abstract says polarization preservation in such schemes has so far been demonstrated only for helium-3, and lists polarized fusion among applications of polarized beams.",
+        "why": "A beam-acceleration roadmap that mentions polarized fusion as an application does not report a fusion gain, exhaust solution or burn control. Off-path reading list.",
+        "limit": "Roadmap; no polarization-preservation result for protons or electrons is claimed as already demonstrated, and no Q is reported."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 28,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-osti-17435691",
+      "paperId": "osti-17435691",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Without an abstract, the title alone cannot bind an exhaust, burn or plant claim, and no number is inferred.",
+      "ledger": "none.",
+      "plain": {
+        "core": "An APS DPP 2026 conference record titled as a study of the effect of hohlraum window thickness on hot-spot velocity. The OSTI record has no abstract.",
+        "why": "An ICF hohlraum conference record with no abstract does not report divertor exhaust, burn control or plant recirculation for the Q=1000 ledger. Off-path reading list.",
+        "limit": "No abstract on the OSTI record, so no numerical result is taken from it."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 32,
+        "confidence": 55,
+        "popularity": 1
+      }
+    },
+    {
+      "id": "rev-2026-12-30-ppcf-2026-aeb978",
+      "paperId": "ppcf-2026-aeb978",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A warm-dense-matter stopping-power platform is not evidence on divertor detachment, burn control near Q_sci = 1000, or plant recirculation.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A high-repetition-rate platform measures proton stopping power in warm dense matter, using laser-driven protons of 0.3-0.6 MeV. The abstract says the regime is relevant to inertial confinement fusion and charged-particle transport, and lists limitations including sample-condition uncertainty, finite bunch duration and scattering.",
+        "why": "An ICF stopping-power platform does not report magnetic-confinement exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Platform and limitations paper; no stopping-power value or gain is taken from the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 74,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.42111",
+      "paperId": "2612.42111",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Wakefield acceleration does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Prebunching a proton beam at multiples of the plasma wavelength is proposed for plasma wakefield acceleration. For AWAKE parameters, the abstract says nearly 100% current modulation is achieved within a chicane of about 100 m.",
+        "why": "Plasma wakefield acceleration is not a fusion exhaust, burn-control or plant result. Off-path reading list.",
+        "limit": "Accelerator concept; no fusion ledger."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 22,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.42294",
+      "paperId": "2612.42294",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A Coulomb-logarithm calculation does not bind E-EXH, E-BURN or E-PLANT.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Transport cross sections are derived from partial Rutherford scattering to fix the Coulomb logarithm, and tested by molecular dynamics in the one-component plasma.",
+        "why": "One-component-plasma transport cross sections are not a divertor, burn or plant result. Off-path reading list.",
+        "limit": "Theory and molecular-dynamics test; no reactor observable."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 24,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.42573",
+      "paperId": "2612.42573",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Inferring Yukawa-liquid parameters does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Convolutional neural networks infer coupling and screening parameters of two-dimensional Yukawa liquids from single snapshots, compared with pair-correlation methods.",
+        "why": "Dusty-plasma parameter inference is not fusion exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Simulation snapshots of a 2D Yukawa liquid."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.42726",
+      "paperId": "2612.42726",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Dusty-plasma turbulence does not bind E-EXH or E-BURN.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Two-dimensional generalized-hydrodynamic equations are solved for drift-wave turbulence in a strongly coupled dusty plasma, varying memory time and screening.",
+        "why": "Dusty-plasma drift waves are not tokamak divertor exhaust or burn control. Off-path reading list.",
+        "limit": "Two-dimensional model of a dusty plasma."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 22,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.43042",
+      "paperId": "2612.43042",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A recombination-efficiency study does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "The paper studies how virtual electron-ion pairs affect recombination efficiency in evolving non-ideal plasmas, including ultracold plasmas.",
+        "why": "Recombination in non-ideal plasmas is not a fusion exhaust, burn or plant result. Off-path reading list.",
+        "limit": "Classical recombination criterion study."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.43983",
+      "paperId": "2612.43983",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Velocity condensation in rotating MHD turbulence does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "The paper compares velocity condensation in rotating hydrodynamic turbulence and magnetohydrodynamic turbulence, including magnetic self-arrest.",
+        "why": "Astrophysical or general MHD turbulence condensation is not a fusion-reactor exhaust or burn result. Off-path reading list.",
+        "limit": "Turbulence theory; no fusion device."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 18,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.45133",
+      "paperId": "2612.45133",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A titanium-plasma spectroscopy calculation does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Time-independent density functional theory is used for spectroscopic calculations of highly compressed hot titanium plasmas near Mott transitions.",
+        "why": "Warm-dense-matter spectroscopy is not divertor exhaust, burn control or the tritium plant. Off-path reading list.",
+        "limit": "Spectroscopy method; no fusion gain."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-30-2612.41956",
+      "paperId": "2612.41956",
+      "date": "2026-12-30",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Hosing in a plasma accelerator does not bind a Q=1000 claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Ion motion and the hosing instability are studied for witness beams in plasma-based accelerators, including a tilted beam state and emittance growth.",
+        "why": "Plasma-accelerator beam dynamics are not fusion exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Accelerator instability study."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 18,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
     {
       "id": "rev-2026-12-29-ppcf-2026-aecba0",
       "paperId": "ppcf-2026-aecba0",
