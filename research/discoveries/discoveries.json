@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -2470,6 +2470,133 @@
         "OI-048"
       ],
       "fastestPath": "Local git history and HTTP status codes recorded during the run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261230-01",
+      "date": "2026-12-30",
+      "paper": "both",
+      "section": "Observatory 2026-12-30; exhaust (OI-006)",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-30: 15 scored, 0 HOLD, including a DIII-D boron-pebble divertor exposure",
+      "summary_plain": "Today's Observatory scan scored 15 papers and rejected all 15 as off-path reading list. There was no HOLD, no ADD and no version bump. The new Nuclear Fusion paper on boron pebble aggregate in the DIII-D divertor reports dust and surface recession, not detachment or the heat-flux width, so it was not bound to the exhaust claim E-EXH.",
+      "detail": "Observatory PR #80 (observatory/2026-12-30) was cut from the head of still-open PR #78 (8f5bf17), which contains still-open PR #76. Seven new papers were scored first: nf-2026-aec6b1 (DIII-D boron pebble aggregate, incident heat flux up to q_parallel = 80 MW/m^2; significant boron dust; only about half of the released boron recovered locally; preliminary recession about 1 cm/s), arXiv 2612.45662 and 2612.46889 (ITG models), 2612.46314 (Vlasov-Maxwell-BGK solver), 2612.47096 (spin-polarized laser-plasma acceleration roadmap), OSTI 17435691 (hohlraum window thickness, no abstract) and ppcf-2026-aeb978 (proton stopping power in warm dense matter). Then eight oldest non-E-QEC carry-overs were scored: 2612.42111, 2612.42294, 2612.42573, 2612.42726, 2612.43042, 2612.43983, 2612.45133 and 2612.41956. 52 candidates remain queued, including the older E-QEC carry-overs and new E-QEC titles such as arXiv 2612.46505. The 80 MW/m^2 figure is an incident heat flux on a materials sample, not a target-load limit at the 675 MW, Q_sci = 1000 point.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "A divertor materials-exposure paper that reports dust and recession, but not detachment or lambda_q, does not bind E-EXH and does not change the exhaust-limited size.",
+        "null": "The boron-pebble abstract reports a detachment, lambda_q, target-footprint or global power-balance observable that E-EXH requires.",
+        "kill": "If the full text reports a jointly calibrated detachment or lambda_q observable at a stated separatrix power, rescore the paper as an E-EXH candidate and recheck the R about 5.4-6.7 m window.",
+        "result": "Abstract-level review only. The abstract reports dust emission, local recovery of about half the released boron, and a preliminary recession rate of about 1 cm/s. No detachment or lambda_q result is stated. Not killed."
+      },
+      "sources": [
+        {
+          "title": "Observatory PR #80 (2026-12-30)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/80"
+        },
+        {
+          "title": "First divertor exposure experiments of a renewable boron pebble aggregate in DIII-D",
+          "url": "https://doi.org/10.1088/1741-4326/aec6b1"
+        },
+        {
+          "title": "Observatory PR #78 (2026-12-29)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/78"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-048"
+      ],
+      "fastestPath": "Nuclear Fusion RSS and Crossref, checked against the Observatory catalog on the PR #78 head.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261230-02",
+      "date": "2026-12-30",
+      "paper": "general",
+      "section": "Forensic deep dive; PlasmaLean finite-coil ideal minimum (OI-038)",
+      "kind": "significant-candidate",
+      "title": "PlasmaLean finite-coil theorem states an ideal energy minimum and embedded tori, not a fusion gain",
+      "summary_plain": "PlasmaLean moved 344 commits past yesterday's head 848f3ebf, to 4fd2f98e. The finite-coil theorem coil_wall_minimum says that sufficiently thin coils can give winding, two nested embedded tori, an ideal energy minimum and linear ideal evolution. The source file has no sorry and no declared axiom. A targeted build failed again on CircularWireCircles.lean, which has not changed since 2026-12-21. This is a mathematical stellarator-equilibrium statement. It is not Q_sci or Q_eng.",
+      "detail": "Compare 848f3ebf...4fd2f98e: ahead 344, behind 0. Head commit: Consolidate the 26 finite-coils replies at Lean revision ee274e6c. The finite-coils README says the construction gives winding and an ideal energy minimum while leaving guiding-centre transport open, and that it is an AI-assisted working draft awaiting independent mathematical review. coil_wall_minimum assumes positive mu, q < p, positive q, positive tau and positive b, and concludes existence of a length, seeds, a compact set, finitely many coil mounts, and for all sufficiently small positive thickness, currents such that the corrected field is an equilibrium, has a vacuum field in the core, satisfies IdealMinimum, realizes two disjoint embedded tori, and has a current-free transform statement with bound 1/3. IdealMinimum is a local energy-minimum and variation statement in a trial class, for adiabatic exponent greater than one according to the file comment. No number for gain, Q_sci or Q_eng appears in this theorem. Build command: lake build PlasmaLean.Design.CircularMovingGraphWallCoilMinimum, Lean 4.37.0. Failure: CircularWireCircles.lean:73:42 failed to synthesize AddMonoidHomClass, deterministic timeout at typeclass, maximum heartbeats 20000. Last change of that file remains c20e0181, 2026-12-21. Axioms of coil_wall_minimum were not printed because the module did not build. Lean formalization, even if later rebuilt, is not evidence of physical truth.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "coil_wall_minimum is an ideal-MHD finite-coil equilibrium and energy-minimum statement, and it does not state a fusion gain.",
+        "null": "The theorem statement or its immediate definitions include a fusion-power, absorbed-gain, Q_sci or Q_eng conclusion.",
+        "kill": "A successful build that prints a nonstandard axiom or sorryAx for coil_wall_minimum, or a statement that identifies the ideal minimum with Q_sci or Q_eng.",
+        "result": "Source read at 4fd2f98e. No gain or Q symbol appears in CircularMovingGraphWallCoilMinimum.lean. Build failed on the unchanged CircularWireCircles.lean timeout, so axioms were not printed. Semantic reading is unverified by a rebuild."
+      },
+      "sources": [
+        {
+          "title": "PlasmaLean commit 4fd2f98e",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/4fd2f98e"
+        },
+        {
+          "title": "PlasmaLean CircularMovingGraphWallCoilMinimum.lean at 4fd2f98e",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/4fd2f98e/PlasmaLean/Design/CircularMovingGraphWallCoilMinimum.lean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub commit list for siddhartha-gadgil/PlasmaLean, then the finite-coils README and the named theorem file.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261230-03",
+      "date": "2026-12-30",
+      "paper": "general",
+      "section": "Significant discovery candidate; Willow error-correction scaling (E-QEC)",
+      "kind": "significant-candidate",
+      "title": "Willow error-correction reanalysis says a check fails more often when the surrounding code is larger",
+      "summary_plain": "arXiv 2612.46505 reanalyzes three public error-correction records from Google's Willow processors. It says the same check fails more often if the code around it is larger, with no saturation up to 97 qubits, and that decoupling heat limits how many logical qubits fit in one refrigerator. This is relevant to the E-QEC kill question, but it is an abstract-level reanalysis, not a measured logical-error result that larger codes are worse. It was queued, not scored, because E-QEC comes after exhaust and burn control.",
+      "detail": "Abstract: all three runs protect idle qubits with dynamical decoupling. Two problems are claimed to be absent from resource estimates for transmon-based active QEC. First, decoupling draws cooling power, and its heat alone limits one refrigerator to far fewer logical qubits than those estimated for factoring. Second, the same check fails more often if the code around it is larger. The abstract says Google expects this rise in physical error rate to saturate, but the rise survives reinforcement-learning calibration on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. E-QEC's kill text says: if a larger code makes logical error worse on the relevant platform, drop as default. The abstract distinguishes a rising physical check-failure rate from the logical error. It does not report that logical error itself increased. No number from the abstract is treated as a Q result.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The Willow reanalysis reports a physical check-failure rate that rises with code size, which could stop logical error from falling, without itself showing that logical error increased.",
+        "null": "The paper reports that logical error increased as the code was enlarged, on the same platform.",
+        "kill": "If the full text shows logical error rising with code distance on Willow, E-QEC's default-layer claim needs review. If the rise saturates or is a calibration artifact, the scaling concern does not meet the kill.",
+        "result": "Abstract only. It says the physical check fails more often as the surrounding code grows, and that logical error would stop falling if that rise continues. It does not state that logical error increased. Not scored in the Observatory today."
+      },
+      "sources": [
+        {
+          "title": "No free lunch: what Willow's error-correction data teach about scaling (arXiv 2612.46505)",
+          "url": "https://arxiv.org/abs/2612.46505"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "quant-ph arXiv RSS title scan for error-correction papers.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261230-04",
+      "date": "2026-12-30",
+      "paper": "general",
+      "section": "Failures, sources and process",
+      "kind": "failure",
+      "title": "Failure and process log: PlasmaLean coil theorem not rebuilt, INIS 403, VMEX example reverted",
+      "summary_plain": "The PlasmaLean finite-coil module did not build, because CircularWireCircles.lean again hit a typeclass heartbeat timeout. IAEA INIS again returned HTTP 403. VMEX reverted a NEARAX-to-VMEX example added the day before. lean-plasma commits are still titled draft roadmaps. No Q=1000 standing number moved.",
+      "detail": "PlasmaLean build log: error at CircularWireCircles.lean:73:42, failed to synthesize AddMonoidHomClass, deterministic timeout at typeclass, maximum number of heartbeats 20000. The file last changed at c20e0181 on 2026-12-21. QL-006 remains queued. IAEA INIS HTTP 403. OpenAlex skipped, key unset. VMEX commit 4366b5a5 reverts the NEARAX-to-VMEX fixed-boundary optimization example (#1059). lean-plasma head 90e2a290, commit title Added draft roadmaps. Observatory PRs #76 and #78 remain open, so PR #80 is stacked on #78.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #80 (2026-12-30)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/80"
+        },
+        {
+          "title": "VMEX revert of NEARAX-to-VMEX example",
+          "url": "https://github.com/uwplasma/VMEX/commit/4366b5a5"
+        },
+        {
+          "title": "bjbraams/lean-plasma",
+          "url": "https://github.com/bjbraams/lean-plasma"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-048"
+      ],
+      "fastestPath": "Local Lean build log and HTTP status codes recorded during the run.",
       "status": "proposed"
     }
   ]
