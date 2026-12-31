@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -2597,6 +2597,157 @@
         "OI-048"
       ],
       "fastestPath": "Local Lean build log and HTTP status codes recorded during the run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261231-01",
+      "date": "2026-12-31",
+      "paper": "both",
+      "section": "Observatory 2026-12-31; exhaust (OI-006), burn control (OI-013), disruptions (OI-004)",
+      "kind": "discovery",
+      "title": "Observatory 2026-12-31: 15 scored, 0 HOLD, including KSTAR ELM-frequency control and ARC alpha transport",
+      "summary_plain": "Today's Observatory scan scored 15 new papers and rejected all 15 as off-path reading list. There was no HOLD, no ADD and no version bump. The KSTAR paper controls ELM frequency with divertor gas puffing, but it reports ELM frequency and tungsten radiation, not detachment or the heat-flux width. The ARC alpha-transport paper says losses are largely benign at a planned Q of about 51, but the abstract gives no loss fraction.",
+      "detail": "Observatory PR #82 (observatory/2026-12-31) was cut from the head of still-open PR #80 (ac08951), which contains still-open PR #78 and PR #76. Scored: ppcf-2026-aec7fd (KSTAR real-time ELM-frequency feedback; two-step target, 30 Hz increase for 4 s then 30 Hz decrease for 3 s; mean and median absolute percentage errors about 13% and 12%; controlled shot did not significantly reduce core radiation or W 41+ EUV relative to a reference discharge, and increased gas degraded beta_N), jpp-2026-258x (ARC reduced alpha transport; planned upper Q about 51; NOVA finds unstable Alfven eigenmodes, NUBEAM plus RBQ shows only localised redistribution; abstract says largely benign alpha transport and losses), 2612.49069 (disruption sideways forces with multiple resistive walls), ppcf-2026-aed03f (integrated disruption modelling), ppcf-2026-aecdb2 (finite wall resistivity and tearing modes), 2612.48090 (MIST), 2612.47534 (G4PLASMA), 2612.47827 (RFP topology), 2612.47927 (laser protons), 2612.47936 (turbulent reconnection), 2612.47958 (wave dispersion), 2612.48299 (PICSP3D), 2612.48346 (wakefield spin polarization), 2612.48241 (betatron radiation), osti-17426502 (CGYRO skew-periodic discretization). Nuclear Fusion DOI 10.1088/1741-4326/aed23c is the journal version of catalogued arXiv 2609.30452, which already has that DOI. 61 candidates remain queued, including 9 new quant-ph candidates. None of these rejects changes Q_sci = 1000 being ignition minus 0.5%, the exhaust-limited size R about 5.4-6.7 m, or Q_eng about 1.9-6.4 at the 675 MW point.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "The KSTAR ELM-frequency paper and the ARC alpha-transport paper do not bind E-EXH or E-BURN, because neither abstract reports detachment, lambda_q, a target heat-load limit, an alpha-loss fraction, or burn-control feedback.",
+        "null": "Either abstract reports a detachment, lambda_q, divertor heat-load, alpha-loss fraction, or burn-control observable that those claims require.",
+        "kill": "If the full text of either paper reports such an observable, rescore it as an E-EXH or E-BURN candidate and recheck the standing Q numbers.",
+        "result": "Abstract-level review only. KSTAR reports ELM-frequency tracking errors of about 13% mean and 12% median, and tungsten radiation. ARC reports largely benign alpha transport without a numerical loss fraction. Not killed."
+      },
+      "sources": [
+        {
+          "title": "Observatory PR #82 (2026-12-31)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/82"
+        },
+        {
+          "title": "KSTAR ELM-frequency feedback, DOI 10.1088/1361-6587/aec7fd",
+          "url": "https://doi.org/10.1088/1361-6587/aec7fd"
+        },
+        {
+          "title": "ARC alpha transport, DOI 10.1017/s002237782610258x",
+          "url": "https://doi.org/10.1017/s002237782610258x"
+        },
+        {
+          "title": "OSTI 17434317",
+          "url": "https://www.osti.gov/biblio/17434317"
+        },
+        {
+          "title": "OSTI 17431428",
+          "url": "https://www.osti.gov/biblio/17431428"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-013",
+        "OI-004",
+        "OI-048"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph RSS, Crossref journal listings and OSTI recent records, checked against the catalog on observatory/2026-12-30.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261231-02",
+      "date": "2026-12-31",
+      "paper": "general",
+      "section": "Forensic deep dive; PlasmaLean fixed-launch absorbed gain (OI-038)",
+      "kind": "significant-candidate",
+      "title": "PlasmaLean fixed-launch theorem states absorbed gain above 16.398, not Q_sci or Q_eng",
+      "summary_plain": "PlasmaLean moved 32 commits past yesterday's head 4fd2f98e, to d0d4cd8f. The new theorem fixed_gain says that, at a fixed prepared launch satisfying a static surplus test, sufficiently large scattering rates give a ten-second pulse whose gated fusion energy exceeds 16.398 times the absorbed launch allocation. The project's own note says this is a plasma energy ratio, with no coil power, material heat capture or net electrical output. It is not Q_sci = 1000 and not Q_eng.",
+      "detail": "Compare 4fd2f98e...d0d4cd8f: ahead 32, behind 0. Theorem Fast.fixed_gain is in PlasmaLean/Design/CircularMovingGraphRelResolvedWallPhysicalBurnJoint.lean. It assumes a covering family, positive width, a loaded launch, a measurable correction region and Surplus, and concludes existence of a physical pulse with absorbed released energy and 16.398 < 17589 * Fusion.keV * (10^20 * (SI.light*Lambda)^3 * released) / (kinetic + integral localLoss). Note N-544 says the launch budget includes kinetic energy and preparation loss at 50 keV per initial electron, and that the accepted gated fusion energy in the two pressure regions exceeds 16.398 times the actual absorbed allocation. Arithmetic check: 17589/50 = 351.78, and 16.398*50/17589 = 0.046614. If the denominator is the stated 50 keV allocation per initial electron, gain above 16.398 corresponds to credited fusion energy above about 4.66% of 17589 keV per initial electron. That interpretation uses the note's 50 keV statement; it is not a measured burn fraction. The same note says examples of the sufficient geometric inequality require a large dilation, that attainable rates and an upper bound on size are not supplied, and that no coil power, material heat capture or net electrical output is established. It also says the wave result limits any interpretation as magnetic confinement. The two theorem files read today contain no sorry and no declared axiom. The library was not rebuilt, so axioms were not printed. CircularWireCircles.lean is still last changed at c20e0181 on 2026-12-21, the file that previously timed out. Lean formalization is not evidence of physical truth. QL-006 remains queued.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "fixed_gain states an absorbed plasma-energy ratio above 16.398 under a gated reaction law, and it does not state Q_sci or Q_eng.",
+        "null": "The theorem statement or note N-544 includes coil power, plant recirculation or net electrical output, or identifies the ratio with Q_sci = P_fus/P_heat.",
+        "kill": "If a rebuild fails, or printed axioms include sorryAx or a custom axiom, the formal result stays unverified. If the ratio is later shown to include plant loads and equal Q_eng, revisit the classification. Neither happened in this source read.",
+        "result": "Source read at d0d4cd8f. The stated ratio divides gated fusion energy by kinetic energy plus local preparation loss. Note N-544 excludes coil power, heat capture and net electrical output. Not rebuilt. Killed as a Q_sci or Q_eng result."
+      },
+      "sources": [
+        {
+          "title": "PlasmaLean commit d0d4cd8f",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/d0d4cd8f"
+        },
+        {
+          "title": "fixed_gain source",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/d0d4cd8f/PlasmaLean/Design/CircularMovingGraphRelResolvedWallPhysicalBurnJoint.lean"
+        },
+        {
+          "title": "Chamber.gain source",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/d0d4cd8f/PlasmaLean/Design/CircularMovingGraphRelResolvedWallPhysicalBurnGain.lean"
+        },
+        {
+          "title": "Note N-544, yield and field escape at a fixed launch",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/d0d4cd8f/notes/theory/circular-fixed-yield.md"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub commits API for siddhartha-gadgil/PlasmaLean, compared with the 2026-12-30 head 4fd2f98e.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261231-03",
+      "date": "2026-12-31",
+      "paper": "general",
+      "section": "Significant discovery candidate; VMEX fast-ion loss proxy",
+      "kind": "significant-candidate",
+      "title": "VMEX says the smoothed fast-ion loss proxy should be reported, not optimized, because its gradient can change sign with the grid",
+      "summary_plain": "VMEX commit 303b2924 clarifies Gamma_alpha, a smoothed estimate of the fraction of births on a surface that are lost on trapped orbits. The new comment says to report its value, and not to optimize it, because its gradient changes sign with the grid. This is a numerical-method warning about an alpha-loss proxy. It is not a measured alpha-loss fraction and not a Q result.",
+      "detail": "Commit 303b2924, 2026-12-31 03:53 UTC (2026-12-30 21:53 CT), titled Clarify the fast-ion loss proxies and NEO_JAX 1.3.2 quadrature (#1066). vmex/core/fastion.py changes the GammaAlpha docstring: smoothed Gamma_alpha (Velasco et al. 2021, eq. 25), estimate of the fraction of all births on the surface predicted to be lost on trapped orbits. Report its value; its gradient changes sign with the grid, so don't optimize it. The first derivative taken through this term gives a RuntimeWarning. Docs in docs/explanation/confinement.rst and docs/reference/objectives.rst were also edited. No loss-fraction number is given in the commit message. Latest VMEX release remains v0.18.3 from 2026-12-29.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "The VMEX change is a documentation and docstring clarification that Gamma_alpha is a reported loss proxy whose gradient is grid-dependent, not a new physics result on alpha confinement.",
+        "null": "The commit changes the computed loss fraction or claims a validated alpha-loss value for a reactor.",
+        "kill": "If the code change alters the reported Gamma_alpha value rather than its description, or if a later release treats the proxy as an optimization objective despite the warning, recheck any alpha-loss use of VMEX.",
+        "result": "The fastion.py diff changes the docstring only, by 3 added lines and 1 removed line. No numerical loss fraction is stated. Not killed."
+      },
+      "sources": [
+        {
+          "title": "VMEX commit 303b2924",
+          "url": "https://github.com/uwplasma/VMEX/commit/303b2924"
+        },
+        {
+          "title": "uwplasma/VMEX",
+          "url": "https://github.com/uwplasma/VMEX"
+        }
+      ],
+      "openIssues": [
+        "OI-033"
+      ],
+      "fastestPath": "GitHub commits API for uwplasma/VMEX since the 2026-12-30 discovery run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20261231-04",
+      "date": "2026-12-31",
+      "paper": "general",
+      "section": "Failures, sources and process",
+      "kind": "failure",
+      "title": "Failure and process log: PlasmaLean gain theorem not rebuilt, INIS 403, Nuclear Fusion RSS empty",
+      "summary_plain": "The PlasmaLean fixed-gain theorem was read from source and not rebuilt, because the earlier dependency CircularWireCircles.lean is unchanged since 2026-12-21 and previously hit a typeclass timeout. IAEA INIS again returned HTTP 403. The Nuclear Fusion RSS returned HTTP 200 but no items, so Crossref was used. No Q=1000 standing number moved.",
+      "detail": "PlasmaLean head d0d4cd8f. QL-006 remains queued; the queued pin is still b150df00. IAEA INIS HTTP 403. OpenAlex skipped, key unset. Nuclear Fusion RSS HTTP 200 with no parsed items. lean-plasma head b880f3e3, 2026-12-31, revises Alpha structures and weakens some hypotheses; commit message says it corrects texts that claimed more than the statements. Not audited as a Q result. Observatory PRs #76, #78 and #80 remain open, so PR #82 is stacked on #80.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #82 (2026-12-31)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/82"
+        },
+        {
+          "title": "PlasmaLean commit d0d4cd8f",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/d0d4cd8f"
+        },
+        {
+          "title": "bjbraams/lean-plasma commit b880f3e3",
+          "url": "https://github.com/bjbraams/lean-plasma/commit/b880f3e3"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-048"
+      ],
+      "fastestPath": "HTTP status codes and repository commit logs recorded during the run.",
       "status": "proposed"
     }
   ]
