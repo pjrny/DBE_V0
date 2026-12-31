@@ -1,6 +1,531 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "cards": [
+    {
+      "id": "rev-2026-12-31-ppcf-2026-aec7fd",
+      "paperId": "ppcf-2026-aec7fd",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Tracking ELM frequency with divertor gas is not evidence that a detached divertor keeps target loads within limits at Q_sci = 1000, and it is not burn control near ignition.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A proportional-integral controller on KSTAR used a D2 divertor gas puff to track a two-step ELM-frequency target, a 30 Hz increase for 4 s followed by a 30 Hz decrease for 3 s, with mean and median absolute percentage errors of about 13% and 12%. Compared with a reference discharge, the controlled shot did not show a significant drop in volume-integrated core radiation or W 41+ EUV, and increased gas use degraded beta_N and may not enhance impurity flushing. Without divertor gas puffing, core radiation rose exponentially.",
+        "why": "The actuator is a divertor gas puff, but the controlled quantity is ELM frequency and the reported comparison is tungsten radiation and beta_N, not detachment, lambda_q, a target heat-load limit or helium ash. It is not burn control at P_aux/P_alpha = 1/200. It does not bind E-EXH, E-BURN or E-PLANT. Off-path reading list. It does not change the exhaust-limited size R about 5.4-6.7 m.",
+        "limit": "Abstract-level KSTAR feedback result; ELM-frequency tracking, not a detached-divertor heat-flux measurement; tungsten flushing was not improved relative to the reference discharge."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 55,
+        "confidence": 80,
+        "popularity": 3
+      }
+    },
+    {
+      "id": "rev-2026-12-31-jpp-2026-258x",
+      "paperId": "jpp-2026-258x",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A qualitative statement that alpha transport is largely benign at ARC Q about 51 is not a measured alpha-loss fraction and is not feedback that holds a plasma near Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Reduced energetic-particle transport models, the resonance-broadened quasilinear model and ORBIT-kick, assess MHD effects on alpha particles in the ARC burning-plasma design, whose planned upper Q is about 51. NOVA finds multiple unstable Alfven eigenmodes, but NUBEAM plus RBQ shows only localised alpha redistribution on time scales beyond the slowing-down time. Tearing-mode and sawtooth transport modelled with ORBIT-kick and TRANSP also gave largely benign alpha transport and losses. The abstract says these initial results present small risks for alpha confinement, pressure redistribution and heating efficiency in ARC.",
+        "why": "Alpha confinement matters near Q_sci = 1000, where a 0.5% fast-alpha loss can cut Q_sci to about 500, but this abstract reports no alpha-loss fraction, no divertor heat load, and no burn-control feedback. It is an ARC design study at Q about 51, not the 675 MW, Q_sci = 1000 point. The related SPARC alpha-transport paper nf-2026-aecf35 was also left unbound. Off-path reading list.",
+        "limit": "Abstract-level reduced models; no numerical alpha-loss fraction in the abstract; no detachment or Q_sci = 1000 mapping."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 58,
+        "confidence": 78,
+        "popularity": 3
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.49069",
+      "paperId": "2612.49069",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A sideways-force formula for resistive walls does not bind exhaust, burn control or plant recirculation, and it does not change Q_sci or Q_eng.",
+      "ledger": "none.",
+      "plain": {
+        "core": "An analytical calculation extends a single-wall model of the net lateral force from a non-rotating kink evolving as exp(gamma t) to an arbitrary number of concentric resistive walls. For N = 1 the original single-wall result is recovered. In the coincident-wall limit the net force uses an effective wall time equal to the sum of the wall times. For N = 2 the first-wall force agrees with a published double-wall model, while the second-wall prediction differs. At fixed growth rate and plasma-surface amplitude, adding an outer wall reduces the force on the innermost wall, illustrated for N = 1, 2 and 3 with RFX-mod wall parameters.",
+        "why": "Disruption forces are an engineering risk (OI-004), but this calculation does not report divertor exhaust, burn control or a plant ledger. Off-path reading list.",
+        "limit": "Analytical multi-wall model; no heat-load, detachment or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 40,
+        "confidence": 66,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-ppcf-2026-aed03f",
+      "paperId": "ppcf-2026-aed03f",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Integrated disruption-mitigation modelling is not a detached-divertor limit and is not burn control at P_aux/P_alpha = 1/200.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Disruptions cause sudden loss of confinement and asymmetric energy deposition on plasma-facing components. The abstract reviews integrated 3D modelling, including JOREK modules, and the difficulty of optimising disruption-mitigation systems such as shattered pellet injection when several mitigation functions conflict. It states that mitigation is essential for future machines such as ITER to avoid operational delays and shorter component lifetime.",
+        "why": "Disruption mitigation protects the machine, but the abstract does not report divertor detachment, lambda_q, burn-control precision or plant recirculation. Earlier disruption papers in this catalog were also left unbound. Off-path reading list.",
+        "limit": "Abstract-level review of modelling challenges; no numerical exhaust or Q result extracted."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 46,
+        "confidence": 76,
+        "popularity": 3
+      }
+    },
+    {
+      "id": "rev-2026-12-31-ppcf-2026-aecdb2",
+      "paperId": "ppcf-2026-aecdb2",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Wall-resistivity effects on linear tearing growth are not evidence about detached exhaust or burn control near Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A semi-analytic cylindrical solver calculates the tearing-mode stability parameter Delta-prime and the linear growth rate for arbitrary wall resistivity, resolving the transition between the ideal-wall and no-wall limits. The results are benchmarked against JOREK coupled to STARWALL and against CASTOR3D. The abstract says finite wall resistivity can modify tearing-mode stability and growth and potentially alter disruption onset.",
+        "why": "Tearing stability can precede disruptions, but the abstract reports no exhaust, burn-control or plant-ledger observable. Off-path reading list.",
+        "limit": "Linear cylindrical model and code benchmark; no Q or divertor result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 42,
+        "confidence": 76,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.48090",
+      "paperId": "2612.48090",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Ideal and tearing eigenvalues in MRxMHD do not bind E-EXH, E-BURN or E-PLANT.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Multi-region relaxed MHD is used to describe both ideal and tearing modes by confining the ideal constraint to a discrete set of magnetic surfaces. A spectral-Galerkin method solves the eigenvalue problem for stepped-pressure equilibria. Each mode stabilised by an ideal wall gives rise to a growing wall mode when the wall is thin and resistive. A short-wavelength interface ballooning equation is derived. The formulation is implemented in MIST, a differentiable JAX code, and compared with TERPSICHORE for the quasi-axisymmetric stellarator QAS3 carrying a net toroidal current.",
+        "why": "Stellarator ideal and tearing stability is not a divertor, burn-control or plant result. Off-path reading list.",
+        "limit": "Linear variational stability code; no confinement-time or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 38,
+        "confidence": 66,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.47534",
+      "paperId": "2612.47534",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Agreement between two implementations of a stopping-power model does not show that alpha heating sustains Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "G4PLASMA is a roadmap for plasma-aware charged-particle transport in Geant4. The modified Li-Petrasso stopping-power model is integrated as a continuous energy-loss model. Pointwise checks against an independent MATLAB implementation cover alpha particles in deuterium-tritium and proton-boron-11 plasmas, and protons in deuterium-tritium plasma. A transport benchmark compares proton energy loss through a 1 mm fully ionised hydrogen plasma layer. The abstract reports close numerical agreement under the investigated conditions.",
+        "why": "Alpha stopping in a D-T plasma is microphysics of energy deposition, but the paper is a code extension and verification exercise, not a burn, exhaust or plant ledger. Off-path reading list.",
+        "limit": "Implementation and numerical verification; no fusion-gain or confinement result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 36,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.47827",
+      "paperId": "2612.47827",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Topology diagnostics in an RFP simulation do not bind the Q=1000 exhaust, burn or plant claims.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Weighted Birkhoff averages, Lagrangian-descriptor-like metrics and Lagrangian coherent structures are combined to diagnose magnetic topology in nonlinear MHD simulations of reversed-field-pinch plasmas. A method reconstructs three-dimensional candidate Lagrangian coherent structures from a field-line mapping on one reference section.",
+        "why": "RFP magnetic-topology diagnostics do not report fusion exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Simulation diagnostics; no reactor energy ledger."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 28,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.47927",
+      "paperId": "2612.47927",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A collimated proton beam is not a fusion-energy ledger result.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A femtosecond petawatt laser on a double-layer target produces an energy-selected collimated proton source with a half-divergence angle as low as 0.85 degrees. The collimated beam reaches up to 40 MeV with a total charge of 2.2 nC. Simulations attribute the collimation mainly to the radial electric field of transition radiation, which reaches 9 TV/m.",
+        "why": "Laser proton acceleration is not magnetic-fusion exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Proton-source experiment and simulation; no fusion gain."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 24,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.47936",
+      "paperId": "2612.47936",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fast reconnection in a model ensemble does not bind the Q=1000 claims.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A turbulent-reconnection model uses an incompressible Gaussian velocity field that is white in time. Renormalized perturbation theory gives an effective magnetic diffusivity equal to molecular plus turbulent diffusivity, so the reconnection rate stays finite as molecular diffusivity tends to zero.",
+        "why": "A generic turbulent-reconnection model does not address tokamak exhaust, burn control or plant loads. Off-path reading list.",
+        "limit": "Idealised turbulence ensemble; no fusion-device observable."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 22,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.47958",
+      "paperId": "2612.47958",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Wave-dispersion benchmarks do not bind the Q=1000 claims.",
+      "ledger": "none.",
+      "plain": {
+        "core": "BO-SK is a non-iterative matrix eigenvalue solver for parallel and perpendicular waves in multispecies plasmas with subtracted-Kappa and subtracted-Maxwellian distributions. Benchmarks include parallel Landau damping, firehose and electromagnetic ion cyclotron instabilities, beam instabilities and perpendicular Bernstein waves.",
+        "why": "A space-plasma dispersion solver does not report fusion exhaust, burn control or plant recirculation. Off-path reading list.",
+        "limit": "Linear kinetic waves; no reactor ledger."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 22,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.48299",
+      "paperId": "2612.48299",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "An electrostatic PIC code for objects in low-pressure plasma does not bind the Q=1000 claims.",
+      "ledger": "none.",
+      "plain": {
+        "core": "PICSP3D is an open-source electrostatic 3D3V particle-in-cell code for low-pressure plasmas interacting with conducting objects such as spacecraft, probes, dust grains and electrodes. CAD objects are embedded in a Cartesian grid with cut-cell stencils.",
+        "why": "Plasma-object interaction for probes and spacecraft is not fusion exhaust or burn control. Off-path reading list.",
+        "limit": "Numerical code paper; no fusion energy result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.48346",
+      "paperId": "2612.48346",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Polarized electron beams from a wakefield are not polarized D-T fuel and do not change Q_sci.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A weak Laguerre-Gaussian pulse superimposed on a Gaussian driver suppresses spin depolarization in laser wakefield acceleration. Quasi-3D PIC simulations report beam polarization rising from approximately 40% to 80%, with nanocoulomb-level charge.",
+        "why": "Electron-beam spin polarization is not a demonstrated spin-polarised fusion-fuel result, and the paper does not study fusion fuel. Off-path reading list.",
+        "limit": "Accelerator simulation; no fusion cross-section or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-2612.48241",
+      "paperId": "2612.48241",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Betatron photon yield is not fusion power and does not bind the Q ledger.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Quasi-3D PIC simulations superpose a weak Laguerre-Gaussian pulse on an intense Gaussian driver. The transverse asymmetry drives bubble drift, and the drift can enhance photon yield and total radiated energy by factors of 1.51 and 2.74, while nearly doubling the critical photon energy relative to the pure-Gaussian case.",
+        "why": "Betatron radiation from laser wakefield acceleration is not fusion exhaust or burn control. Off-path reading list.",
+        "limit": "Simulation of accelerator radiation; no fusion gain."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 18,
+        "confidence": 62,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2026-12-31-osti-17426502",
+      "paperId": "osti-17426502",
+      "date": "2026-12-31",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A gyrokinetic discretization choice is not a measurement of divertor heat loads or of burn control near Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "The skew-periodic parallel boundary condition in CGYRO shifts the radial Fourier index after each poloidal transit and partitions the radial spectrum into ballooning sectors. On a finite lattice, sector mixing from wrap-around is a source of low-resolution error. A gauge transform yields a smooth extended parallel angle. Nonlinear simulations show that the upwind derivative alone yields converged fluxes even when the highest toroidal modes are unresolved, while a parallel dealiasing filter can turn an unresolved mode into a nonlinear runaway and is not recommended.",
+        "why": "Gyrokinetic numerics can affect transport predictions, but this paper is a discretization analysis. It does not report exhaust, burn control or a plant ledger. Off-path reading list.",
+        "limit": "Numerical-method paper; no reactor heat-load or Q result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 40,
+        "confidence": 74,
+        "popularity": 2
+      }
+    },
     {
       "id": "rev-2026-12-30-nf-2026-aec6b1",
       "paperId": "nf-2026-aec6b1",
