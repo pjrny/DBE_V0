@@ -1,0 +1,241 @@
+{
+  "id": "run-2026-12-28-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-28T10:29:00-06:00",
+  "finishedAt": null,
+  "windowStart": "2026-12-27",
+  "windowEnd": "2026-12-28",
+  "sources": [
+    {
+      "id": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+      "status": "ok",
+      "http": 200,
+      "requests": 9,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "RSS for physics.plasm-ph, quant-ph, nucl-th, nucl-ex, cond-mat.supr-con, math-ph, cond-mat.str-el, cond-mat.mes-hall and hep-th: HTTP 200, Monday 28 Dec 2026 feed (pubDate 00:00 -0500), 0 items in every feed. Monday follows the weekend, and the Sunday-evening announcement would normally appear in the Monday feed; no items were announced."
+    },
+    {
+      "id": "arxiv-api",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 3,
+      "returned": 253,
+      "new": 0,
+      "ms": null,
+      "error": "physics.plasm-ph newest submitted first (80 results) HTTP 200: newest submission still 2612.40280 (2026-12-24). quant-ph newest submitted first (150 results) HTTP 200: newest 2612.41438 (2026-12-24). id_list lookup resolved all 23 arXiv carry-overs. No new arXiv submission since 2026-12-24."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 7,
+      "returned": 9,
+      "new": 0,
+      "ms": null,
+      "error": "ListRecords physics.plasm-ph from 2026-12-25: 9 records, all datestamped 2026-12-25 (older papers or replacements). GetRecord resolved licences for the 6 scored arXiv carry-overs."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 10,
+      "new": 0,
+      "ms": null,
+      "error": "Byte-identical to the 2026-12-27 feed; no new article."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/journals/1741-4326/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 5,
+      "returned": 180,
+      "new": 0,
+      "ms": null,
+      "error": "Nuclear Fusion (60 newest by published-online), Plasma Physics and Controlled Fusion (40) and Physics of Plasmas (40): no article online after 2026-12-24. Fusion Engineering and Design listing (40) was not sorted by date (sort ignored) and was not used for new-item detection. Crossref metadata resolved for the TBR paper 10.1080/15361055.2026.2728553."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 2,
+      "returned": 50,
+      "new": 1,
+      "ms": null,
+      "error": "Records entered 2026-12-28 include Fusion Science and Technology paper 'Evaluation of Flux- and Depletion-Based Methodologies for Tritium Breeding Ratio Prediction' (OSTI 17425942, DOI 10.1080/15361055.2026.2728553, published 2026-09-18), not catalogued before; scored today as E-PLANT HOLD. Other records entered 2026-12-26..28 are unrelated (astrophysics, additive manufacturing, fission safeguards) or older fusion records already seen."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "HTTP 403 persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "local-intake",
+      "url": null,
+      "status": "ok",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "No new local intake file; no papers from Oscar submitted in chat since the last run."
+    }
+  ],
+  "counts": {
+    "harvested": 32,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 17,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 4,
+    "newPillar": 0,
+    "reject": 11
+  },
+  "paperIds": [
+    "nf-2026-aec725",
+    "2612.26254",
+    "ppcf-2026-aed24c",
+    "nf-2026-aecc56",
+    "nf-2026-aec4ec",
+    "nf-2026-aec577",
+    "nf-2026-aec4ed",
+    "2612.26303",
+    "2612.25703",
+    "2612.26109",
+    "ppcf-2026-aed24d",
+    "ppcf-2026-aecb9f",
+    "fst-2026-2728553",
+    "2612.26041",
+    "2612.26673"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.26713",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: geometric approach to spatially coupled qLDPC codes. E-QEC scored after burn-control/exhaust; over the cap."
+    },
+    {
+      "id": "2612.26794",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: bootstrap decoder for logical SU(2) gates in transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.26797",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: predicting bivariate bicycle code performance. Over the cap."
+    },
+    {
+      "id": "2612.26838",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: Clifford simulator for QEC under non-Pauli device noise. Over the cap."
+    },
+    {
+      "id": "2612.26879",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: depth-optimal coherent encoding of good qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.27134",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: magic gates below the color-code threshold (Quantinuum Helios hardware). Over the cap."
+    },
+    {
+      "id": "2612.26230",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: measurement-free QEC of erasure errors. Over the cap."
+    },
+    {
+      "id": "2612.25871",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: quantum error correction for reliable quantum memory (introductory chapter). Over the cap."
+    },
+    {
+      "id": "2612.39954",
+      "reason": "E-QEC candidate queued since PR #71: surface-code search for spin-sector collapse noise on an ion trap. Over the cap."
+    },
+    {
+      "id": "2612.40063",
+      "reason": "E-QEC candidate queued since PR #71: classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.40289",
+      "reason": "E-QEC candidate queued since PR #71: tile codes on semi-hyperbolic tiles. Over the cap."
+    },
+    {
+      "id": "2612.40386",
+      "reason": "E-QEC candidate queued since PR #71: belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+    },
+    {
+      "id": "2612.40645",
+      "reason": "E-QEC candidate queued since PR #71: logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+    },
+    {
+      "id": "2612.40682",
+      "reason": "E-QEC candidate queued since PR #71: erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+    },
+    {
+      "id": "2612.40740",
+      "reason": "E-QEC candidate queued since PR #71: real-time dynamic decoding for fast transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.41187",
+      "reason": "E-QEC candidate queued since PR #71: TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+    },
+    {
+      "id": "2612.41411",
+      "reason": "E-QEC candidate queued since PR #71: classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 11,
+    "tqc": 4
+  },
+  "gateMisses": {
+    "A1": 11,
+    "A2": 11,
+    "A3": 15,
+    "A4": 15,
+    "A5": 2,
+    "A6": 0,
+    "A7": 4,
+    "A8": 0,
+    "G4": 11
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 1
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-28",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Monday run (CT date 2026-12-28), first run after the 2026-12-27 reconciliation (PR #75, merge 76bfd82), which closed Observatory PRs #54, #56, #64, #66, #68, #70, #71, #73 and #74 and added HOLD claims E-EXH, E-BURN and E-PLANT. No older observatory PR is open, so the branch was cut from origin/feature/research-grade-physics 76bfd82. arXiv: all nine RSS feeds for Monday 28 Dec had 0 items; the API showed no physics.plasm-ph or quant-ph submission newer than 2026-12-24; OAI records for physics.plasm-ph since 2026-12-25 are datestamped 2026-12-25. Nuclear Fusion RSS byte-identical to 2026-12-27; Crossref showed no NF, PPCF or PoP article online after 2026-12-24. OSTI listed one new fusion-relevant record, the tritium breeding ratio methodology paper (OSTI 17425942), scored today. IAEA INIS HTTP 403. OpenAlex skipped (key unset). Scored 15 (15-card cap), yesterday's 31 unscoredIds first: the burn-control/fuelling and exhaust-related carry-overs first (NF aec725 fuelling/heating pattern; arXiv 2612.26254 Raytrax; PPCF aed24c edge stability/RMP), then the other non-E-QEC carry-overs oldest first (NF aecc56, aec4ec, aec577, aec4ed; arXiv 2612.26303, 2612.25703, 2612.26109; PPCF aed24d, aecb9f), then the new plant paper (FST 2728553), then the oldest E-QEC carry-overs (2612.26041, 2612.26673). 4 HOLD: nf-2026-aec725 (E-BURN, core fuelling), fst-2026-2728553 (E-PLANT, tritium breeding), 2612.26041 and 2612.26673 (E-QEC). 11 REJECT (off-path reading list, A1 misses under the current claims, including E-EXH, E-BURN and E-PLANT). 0 ADD, 0 bump. 4 A7 misses (each new HOLD). Effect of the new claims: two of today's papers bind claims that did not exist before 2026-12-27 (aec725 to E-BURN, FST 2728553 to E-PLANT). No scored paper bound E-EXH today: the only exhaust-related carry-over scored, PPCF aed24c, studies pedestal stability and RMP screening and reports no divertor heat-load, detachment or lambda_q observable. Previously rejected papers were not rescored (reconciliation 2026-12-27: new HOLD claims apply to future scoring; earlier REJECT decisions retained). Candidates for Oscar to consider for rebinding are listed in the PR body only. 17 carry-overs remain, all E-QEC candidates. score.py was run for the three bound HOLD claims' papers; unbound REJECT papers were routed by the A1 rule without a score.py call, as in earlier runs. This run log is mirrored at the top of catalog.runs."
+}
