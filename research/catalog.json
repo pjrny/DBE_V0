@@ -35726,9 +35726,998 @@
       "bindAction": "REJECT",
       "pillarEffect": "none",
       "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec725",
+      "doi": "10.1088/1741-4326/aec725",
+      "title": "Effect of the plasma fueling and heating pattern on the stability of core density collapses in LHD",
+      "authors": [
+        "J. Varela",
+        "Y. Takemura",
+        "K.Y. Watanabe",
+        "B. Breizman",
+        "F. Waelbroeck",
+        "D.A. Spong",
+        "L. Garcia",
+        "Y. Ghai",
+        "D. del Castillo-Negrete"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec725",
+      "fields": [
+        "plasma"
+      ],
+      "role": "engine",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "fuelling",
+        "heating-pattern",
+        "lhd",
+        "stellarator",
+        "core-density-collapse",
+        "carry-over from PR #74 unscored backlog"
+      ],
+      "importance": 62,
+      "confidence": 82,
+      "popularity": 4,
+      "coreIdea": "LHD experiments test fuelling and heating patterns (pellet injection, gas puffing, perpendicular NBI, off-axis ECH) to avoid core density collapse (CDC). Pellet changes that steepen the edge pressure gradient and gas puffing both reinforce the confinement degradation from CDC; off-axis ECH improves edge ballooning stability and reduces the energy loss during CDC relaxations, a trend reproduced by FAR3d linear simulations.",
+      "whyItMatters": "Binds E-BURN (burn control and fuelling precision; the claim was added to bind core-fuelling papers): it tests how fuelling and heating patterns change core density stability. It is open-loop scenario tailoring in LHD, not feedback burn control at P_aux/P_alpha = 1/200 (OI-013), and gives no Q number. Journal venue, but C is unchanged and a new HOLD counts as an A7 miss. E-BURN stays HOLD C2.",
+      "limitation": "Abstract-level; LHD stellarator, no feedback controller, no burn or Q value; no numeric confinement factors in the abstract.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec725",
+      "claimIds": [
+        "E-BURN"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26254",
+      "arxiv": "2612.26254",
+      "arxivVersion": "v1",
+      "title": "Raytrax: A Python Package for ECRH Ray Tracing Based on JAX",
+      "authors": [
+        "David M. Straub",
+        "Pavel Aleynikov",
+        "Nikolai Marushchenko",
+        "Philipp Jurašić"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.26254",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "ecrh",
+        "ray-tracing",
+        "software",
+        "restored carry-over from 2026-12-17 queue",
+        "reading-list"
+      ],
+      "importance": 45,
+      "confidence": 60,
+      "popularity": 3,
+      "coreIdea": "Raytrax is an open-source JAX package for ECRH ray tracing in the geometric optics approximation. It follows a launch mode through cutoffs or folds of the dispersion surface, computes absorption with the fully relativistic dielectric tensor, and is JIT-compiled and automatically differentiable, so deposition gradients with respect to beam parameters can be used for launch optimization.",
+      "whyItMatters": "Heating-actuator modelling tool. It computes deposition and its gradients for design optimization; the abstract describes no feedback loop, no real-time controller and no burn control, so it does not bind E-BURN, and it is not an E-RL plant controller. Off-path reading list.",
+      "limitation": "Software description; no deposition validation numbers or control demonstration in the abstract.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26254",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "ppcf-2026-aed24c",
+      "doi": "10.1088/1361-6587/aed24c",
+      "title": "Edge stability of high β N plasmas in HL-3 and their response to externally applied magnetic perturbations",
+      "authors": [
+        "Felipe Machado Salvador",
+        "Guangzhou Hao",
+        "Guanqi Dong",
+        "Mengyuan He",
+        "R R Ma",
+        "Wei Wang",
+        "Andreas Kleiner",
+        "Nate Ferraro",
+        "Jin Chen",
+        "Seegyoung Seol",
+        "José Roberto Fernandes Jr.",
+        "Jose Helder F. Severo",
+        "Gustavo Paganini Canal"
+      ],
+      "year": 2026,
+      "date": "2026-12-22",
+      "venue": "Plasma Physics and Controlled Fusion (2026)",
+      "url": "https://doi.org/10.1088/1361-6587/aed24c",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "edge-stability",
+        "rmp",
+        "elm",
+        "hl-3",
+        "exhaust-related",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 48,
+      "confidence": 78,
+      "popularity": 3,
+      "coreIdea": "M3D-C1 linear MHD study of high beta_N ELMy H-mode plasmas in HL-3 and their forced response to RMPs, comparing single-fluid, two-fluid and two-fluid plus ion gyroviscous models. All models give the largest growth rate at ntor = 8; resonant fields are predominantly screened for the reference rotation, while imposed higher ion toroidal rotation gives an amplification factor of about 6.4 for the dominant ntor = 2 harmonic at q = 4 and a broad stochastic region near the pedestal.",
+      "whyItMatters": "Edge stability and RMP screening, labelled exhaust-related because ELM control protects divertor targets. It reports no divertor heat load, detachment, lambda_q or helium-ash result, so it does not bind E-EXH (divertor exhaust and multi-observable detachment). Off-path reading list.",
+      "limitation": "Linear modelling about reconstructed equilibria; no target heat-flux numbers.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
+      "oaStatus": "unknown",
+      "fulltextUrl": "https://doi.org/10.1088/1361-6587/aed24c",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aecc56",
+      "doi": "10.1088/1741-4326/aecc56",
+      "title": "Synergistic effects of neoclassical dynamics and pitch-angle scattering on runaway electron avalanche",
+      "authors": [
+        "Qihang Li",
+        "Yiwei Deng",
+        "Zhaoke Yu",
+        "Rongbin Zhu",
+        "Ziheng Zhou",
+        "Chang Liu",
+        "Feng Wang"
+      ],
+      "year": 2026,
+      "date": "2026-12-09",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aecc56",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "runaway-electrons",
+        "disruption",
+        "kinetic",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 82,
+      "popularity": 3,
+      "coreIdea": "Self-consistent runaway-electron avalanche growth rates from the bounce-averaged kinetic equation, including collisional pitch-angle scattering and particle trapping, validated against DREAM and PTC across a wide range of aspect ratios. The formulation covers finite effective ion charge, low aspect ratio and partial screening by high-Z impurities, and computes the trapped runaway fraction.",
+      "whyItMatters": "Disruption and runaway-electron physics, relevant to machine protection but not to exhaust, burn control, plant recirculation or any KEEP claim. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Linear avalanche growth rates; no reactor design or Q result.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aecc56",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec4ec",
+      "doi": "10.1088/1741-4326/aec4ec",
+      "title": "Design and modeling of a runaway electron mitigation coil for the TCV tokamak",
+      "authors": [
+        "A.F. Battey",
+        "U. Sheikh",
+        "F. Crisinel",
+        "C. Hansen",
+        "J. Decker",
+        "D. Fasel"
+      ],
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec4ec",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "runaway-electrons",
+        "mitigation-coil",
+        "tcv",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 40,
+      "confidence": 82,
+      "popularity": 3,
+      "coreIdea": "Design and ThinCurr electromagnetic modelling of a passive runaway electron mitigation coil (REMC) for TCV that couples to the disruption loop voltage during the current quench and drives an n = 1 perturbation. A four-legged coil was chosen for the first installation; validation will test coupling, current-quench rate and prevention of runaway plateaus.",
+      "whyItMatters": "Passive disruption mitigation design; machine protection, not exhaust, burn control or plant recirculation. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Design and modelling only; experimental validation pending.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec4ec",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec577",
+      "doi": "10.1088/1741-4326/aec577",
+      "title": "Parameter scan of multi-fluid equilibria in rotating p - 11 B plasmas: effects on fusion power and bremsstrahlung losses",
+      "authors": [
+        "Xingyu Li",
+        "Huasheng Xie",
+        "Lai Wei",
+        "Zheng-Xiong Wang"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec577",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "p-11b",
+        "advanced-fuel",
+        "bremsstrahlung",
+        "equilibrium",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 50,
+      "confidence": 82,
+      "popularity": 3,
+      "coreIdea": "Parameter scan of prescribed-profile rotating p-11B multi-fluid equilibria with VEQ-MF, evaluating fusion power with a drift-Maxwellian reactivity and relativistic bremsstrahlung. Finite-difference and VEQ-MF results agree within 0.49% in stored energy and both powers; the fusion-to-bremsstrahlung ratio has a broad maximum near fuel-ion ratio f = N_B0/N_p0 = 0.08 in the equal-rotation case, and faster equal rotation promotes outboard boron accumulation and bremsstrahlung.",
+      "whyItMatters": "Advanced-fuel (p-11B) power balance, relevant to OI-031 (advanced fuels need far more confinement), but it is not D-T exhaust, burn control or tritium plant recirculation. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Prescribed profiles and equilibrium model; no confinement or Q result.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec577",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "nf-2026-aec4ed",
+      "doi": "10.1088/1741-4326/aec4ed",
+      "title": "The science of compressional heating on the LM26 magnetized target fusion experiment",
+      "authors": [
+        "S.J. Howard",
+        "D.P. Brennan",
+        "K. Epp",
+        "P. Forysinski",
+        "D. Plant",
+        "M. Reynolds",
+        "A. Froese",
+        "N. Sirmas",
+        "D. Krotez",
+        "V. Suponitsky",
+        "R. Zindler",
+        "E. Love",
+        "C. MacDonald",
+        "N. Kumar",
+        "Z. Seifollahi Moghadam",
+        "K. Conquergood",
+        "A. Wong",
+        "W. Zawalski",
+        "B. Rablah",
+        "W. Kozicki",
+        "P. Carle",
+        "A. Rohollahi",
+        "C. Preston",
+        "A.M.D. Lee",
+        "J. Hobbis",
+        "L. Santos",
+        "X. Feng",
+        "M. Schellenberg-Beaver",
+        "R. Tingley",
+        "R. Underwood",
+        "J. Sanchez Rojo",
+        "J. Gorenstein",
+        "D. Froese",
+        "E. Cessford",
+        "J. Pratt",
+        "J. Crofts",
+        "J. Sardari",
+        "G. Faust",
+        "D. Ross",
+        "J. Wilkie",
+        "S. Bernard",
+        "S. Edwards",
+        "R. Oosterom",
+        "M. Yurkiv",
+        "J.Y.J. Cheng",
+        "C. Connor",
+        "S. Bolanos",
+        "C. Gutjahr",
+        "E. Chan",
+        "M. Greenwood",
+        "E. Ng",
+        "A. Massey",
+        "K. Chen",
+        "R. Svihra",
+        "A. Gromer",
+        "S. Lee",
+        "X. Zhu",
+        "L. Marshall",
+        "C. Eyrich",
+        "A. Mahoney",
+        "M. Davidson",
+        "H. Feng",
+        "A. Rudy",
+        "M. Laberge"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "Nuclear Fusion (2026)",
+      "url": "https://doi.org/10.1088/1741-4326/aec4ed",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "magnetized-target-fusion",
+        "lm26",
+        "compression",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 45,
+      "confidence": 82,
+      "popularity": 3,
+      "coreIdea": "First 11 compression experiments on General Fusion's LM26, compressing a spherical tokamak deuterium plasma with an imploding solid lithium liner. The highest-performing shots show more than a three-fold electron temperature increase, a ten-fold density increase and a ten-fold poloidal field increase from three-fold radial compression; the integrated model attributes most of the temperature rise to compressional heating, and neutron flux rises during compression.",
+      "whyItMatters": "Magnetized target fusion heating result on a different platform from the steady magnetic-confinement Q ledger; no exhaust, burn-control or plant result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Deuterium plasma, pulsed compression; no gain or Q value in the abstract.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "gold",
+      "fulltextUrl": "https://doi.org/10.1088/1741-4326/aec4ed",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26303",
+      "arxiv": "2612.26303",
+      "arxivVersion": "v1",
+      "title": "Low-collisionality radial neoclassical transport in piecewise omnigenous stellarators",
+      "authors": [
+        "Ivan Calvo",
+        "Jose Luis Velasco",
+        "Felix I. Parra"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv physics.plasm-ph",
+      "url": "https://arxiv.org/abs/2612.26303",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "stellarator",
+        "neoclassical-transport",
+        "omnigenity",
+        "restored carry-over from 2026-12-17 queue",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 60,
+      "popularity": 3,
+      "coreIdea": "Analytical calculation of low-collisionality radial neoclassical transport in model piecewise omnigenous stellarator fields, where transport is analogous to the tokamak banana regime. Geometric quantities that strongly affect banana transport are identified for configuration design, and the analytical results are checked against numerical simulations.",
+      "whyItMatters": "Stellarator confinement theory. It does not address divertor exhaust, burn control or plant recirculation, and no KEEP claim binds. Off-path reading list.",
+      "limitation": "Model fields; abstract gives no transport numbers.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26303",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.25703",
+      "arxiv": "2612.25703",
+      "arxivVersion": "v1",
+      "title": "Rabi-beat characterization of minimal Kitaev chains and Su-Schrieffer-Heeger chains toward non-Abelian braiding",
+      "authors": [
+        "Tianyu Huang",
+        "Jie Liu",
+        "Yijia Wu"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv cond-mat.mes-hall",
+      "url": "https://arxiv.org/abs/2612.25703",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "majorana",
+        "kitaev-chain",
+        "ssh",
+        "restored carry-over from 2026-12-17 queue",
+        "reading-list"
+      ],
+      "importance": 30,
+      "confidence": 60,
+      "popularity": 2,
+      "coreIdea": "Proposes coupling an auxiliary quantum dot to minimal Kitaev chains or SSH chains so that departures from their ideal operating points appear as a beat between two Rabi oscillations in the same total-parity sector, giving signatures of parameter detuning toward non-Abelian braiding tests.",
+      "whyItMatters": "Majorana/zero-mode characterisation. E-MZM is WATCH, which fails A1, and no KEEP or HOLD claim binds. Off-path reading list.",
+      "limitation": "Theory proposal; no braiding demonstration.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.25703",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26109",
+      "arxiv": "2612.26109",
+      "arxivVersion": "v1",
+      "title": "A Hierarchy of Fusion Categories by Pivotal Height",
+      "authors": [
+        "Ce Shen"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv hep-th",
+      "url": "https://arxiv.org/abs/2612.26109",
+      "fields": [
+        "tqc"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "fusion-categories",
+        "mathematics",
+        "restored carry-over from 2026-12-17 queue",
+        "reading-list"
+      ],
+      "importance": 25,
+      "confidence": 60,
+      "popularity": 2,
+      "coreIdea": "Introduces the pivotal height of a complex fusion category: height 0 exactly for spherical structures, infinite exactly when no pivotal structure exists, with a strict hierarchy in between; at finite height r the least order of the slope is 2^r. Constructs towers of heights from nonpivotal categories.",
+      "whyItMatters": "Category-theory result about fusion categories. Despite the shared word 'fusion', it is not about nuclear fusion and states no link to the S3 braid-plus-fusion claim or a fusion measurement. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Pure mathematics; no physical model.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26109",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "ppcf-2026-aed24d",
+      "doi": "10.1088/1361-6587/aed24d",
+      "title": "Gyrokinetic modelling of thermal ions and energetic particles for Alfvén eigenmode simulations in tokamak plasmas using KAEC code",
+      "authors": [
+        "Zhengjie Ma",
+        "Limin Yu",
+        "Xianmei Zhang",
+        "Rui Zheng",
+        "Debing Zhang",
+        "Shiyang Liu",
+        "Guoyong Fu"
+      ],
+      "year": 2026,
+      "date": "2026-12-22",
+      "venue": "Plasma Physics and Controlled Fusion (2026)",
+      "url": "https://doi.org/10.1088/1361-6587/aed24d",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "alfven-eigenmodes",
+        "gyrokinetic",
+        "energetic-particles",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 42,
+      "confidence": 78,
+      "popularity": 3,
+      "coreIdea": "Extends the hybrid kinetic-MHD eigenvalue code KAEC with gyrokinetic background ions, energy- and pitch-dependent energetic-particle distributions and a DESC equilibrium interface. Verified on an n = 6 TAE benchmark and a DIII-D RSAE case, where the background-ion kinetic response reduces the RSAE growth rate, more so at higher background-ion beta.",
+      "whyItMatters": "Energetic-particle stability modelling, background physics for alpha confinement, but no burn-control, exhaust or Q result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Linear eigenvalue modelling; no alpha-loss or performance numbers in the abstract.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
+      "oaStatus": "unknown",
+      "fulltextUrl": "https://doi.org/10.1088/1361-6587/aed24d",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "ppcf-2026-aecb9f",
+      "doi": "10.1088/1361-6587/aecb9f",
+      "title": "Observation of Alfvénic fluctuations in spherical tokamak plasmas initiated and sustained solely by ECH/ECCD on LATE",
+      "authors": [
+        "R Kajita",
+        "M Uchida",
+        "Y Nozawa",
+        "H Tanaka"
+      ],
+      "year": 2026,
+      "date": "2026-12-23",
+      "venue": "Plasma Physics and Controlled Fusion (2026)",
+      "url": "https://doi.org/10.1088/1361-6587/aecb9f",
+      "fields": [
+        "plasma"
+      ],
+      "role": "off-path",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "alfvenic",
+        "spherical-tokamak",
+        "late",
+        "carry-over from PR #74 unscored backlog",
+        "reading-list"
+      ],
+      "importance": 35,
+      "confidence": 78,
+      "popularity": 3,
+      "coreIdea": "Observes magnetic, density and potential fluctuations from tens to over one hundred kHz in LATE spherical tokamak plasmas sustained solely by ECH/ECCD, with n = 1 and a TAE-like frequency scaling. At large elongation the fluctuations burst with density drops from plasma ejection; energetic-electron loss to the centre post correlates with fluctuation amplitude.",
+      "whyItMatters": "Energetic-electron-driven fluctuations in a non-burning spherical tokamak; no exhaust, burn-control or plant result. No KEEP or HOLD claim binds (A1 miss). Off-path reading list.",
+      "limitation": "Low-temperature ECH plasma; no quantitative transport or Q result.",
+      "source": "Crossref DOI metadata; carry-over from PR #74 unscored backlog",
+      "sourceTier": "journal",
+      "licence": "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
+      "oaStatus": "unknown",
+      "fulltextUrl": "https://doi.org/10.1088/1361-6587/aecb9f",
+      "claimIds": [],
+      "bindAction": "REJECT",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "fst-2026-2728553",
+      "doi": "10.1080/15361055.2026.2728553",
+      "title": "Evaluation of Flux- and Depletion-Based Methodologies for Tritium Breeding Ratio Prediction: Limitations of Current 7 Li Nuclear Data Processing",
+      "authors": [
+        "Cihang Lu",
+        "Arantxa Cuadra",
+        "David Brown",
+        "Gustavo Nobre"
+      ],
+      "year": 2026,
+      "date": "2026-09-18",
+      "venue": "Fusion Science and Technology (2026)",
+      "url": "https://doi.org/10.1080/15361055.2026.2728553",
+      "fields": [
+        "plasma"
+      ],
+      "role": "engine",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "tritium",
+        "breeding-ratio",
+        "blanket",
+        "neutronics",
+        "nuclear-data",
+        "new"
+      ],
+      "importance": 60,
+      "confidence": 80,
+      "popularity": 3,
+      "coreIdea": "Compares flux-based and depletion-based tritium breeding ratio (TBR) prediction with MCNP 6.3, Serpent 2.2.1 and OpenMC models of the ARC blanket. Flux-based TBR agrees across the three codes, but depletion-based calculations miss tritium production from 7Li because the aggregate 7Li(n,Xt) channel is built from summed inelastic cross sections rather than a true 7Li(n,t) channel; the paper examines corrections and complications from breakup-flag and pseudolevel representations in the ENDF evaluation.",
+      "whyItMatters": "Binds E-PLANT (plant recirculation and tritium fuel cycle): TBR prediction decides whether a blanket can sustain the tritium inventory. It shows a systematic method-dependent bias in depletion-based TBR from 7Li nuclear-data processing, which matters for tritium self-sufficiency accounting (OI-020). It gives no TBR value or inventory in the abstract. Journal venue, but C is unchanged and a new HOLD counts as an A7 miss. E-PLANT stays HOLD C2.",
+      "limitation": "Methodology comparison on ARC models; abstract gives no numeric TBR discrepancy.",
+      "source": "OSTI API (entered 2026-12-28) + Crossref DOI metadata",
+      "sourceTier": "journal",
+      "licence": "https://doi.org/10.1080/policies-text-data-mining",
+      "oaStatus": "closed",
+      "fulltextUrl": "https://www.osti.gov/biblio/17425942",
+      "claimIds": [
+        "E-PLANT"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26041",
+      "arxiv": "2612.26041",
+      "arxivVersion": "v1",
+      "title": "Complete Local Degeneracy Aggregation for Surface-Code Decoding via Constraint-Preserving Simulated Bifurcation",
+      "authors": [
+        "Jiapei Zhuang",
+        "Yaocheng Chen"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.26041",
+      "fields": [
+        "tqc"
+      ],
+      "role": "engine",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "qec",
+        "surface-code",
+        "decoder",
+        "restored carry-over from 2026-12-17 queue"
+      ],
+      "importance": 58,
+      "confidence": 60,
+      "popularity": 4,
+      "coreIdea": "Combines constraint-preserving simulated bifurcation with complete stabilizer-orbit expansion to include degeneracy in surface-code decoding. On rotated surface codes under code-capacity depolarizing noise, fixed-budget CP-SB with radius-two orbit expansion outperforms matching and correlated belief propagation with ordered-statistics post-processing.",
+      "whyItMatters": "Binds E-QEC (surface-code decoding, Bus B). Decoder performance under code-capacity noise only; bare arXiv (A5 miss), C unchanged, and a new HOLD counts as an A7 miss. E-QEC stays C4.",
+      "limitation": "Code-capacity noise, simulation only; no circuit-level or hardware result in the excerpt read.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26041",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
+    },
+    {
+      "id": "2612.26673",
+      "arxiv": "2612.26673",
+      "arxivVersion": "v1",
+      "title": "Efficient spatial access to the surface code Hadamard and Y basis",
+      "authors": [
+        "Yiming Zhang"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "arXiv quant-ph",
+      "url": "https://arxiv.org/abs/2612.26673",
+      "fields": [
+        "tqc"
+      ],
+      "role": "engine",
+      "foundational": false,
+      "tags": [
+        "daily-run",
+        "2026-12-28",
+        "qec",
+        "surface-code",
+        "lattice-surgery",
+        "restored carry-over from 2026-12-17 queue"
+      ],
+      "importance": 56,
+      "confidence": 60,
+      "popularity": 4,
+      "coreIdea": "Constructs circuits for the spatial Hadamard pipe in place without additional overhead and for the spatial Y-basis block in a d x d x d spacetime volume at code distance d, benchmarked with Monte Carlo sampling under circuit-level noise, making Clifford spacetime symmetry practical for lattice-surgery compilers.",
+      "whyItMatters": "Binds E-QEC (surface-code logical operations, Bus B). Circuit constructions with simulated noise; bare arXiv (A5 miss), C unchanged, and a new HOLD counts as an A7 miss. E-QEC stays C4.",
+      "limitation": "Simulation under circuit-level noise; no hardware demonstration.",
+      "source": "arXiv API id_list + OAI-PMH GetRecord; carry-over from the 2026-12-27 unscored queue",
+      "sourceTier": "preprint",
+      "licence": "http://creativecommons.org/licenses/by/4.0/",
+      "oaStatus": "green",
+      "fulltextUrl": "https://arxiv.org/pdf/2612.26673",
+      "claimIds": [
+        "E-QEC"
+      ],
+      "bindAction": "HOLD",
+      "pillarEffect": "none",
+      "lang": "en"
     }
   ],
   "runs": [
+    {
+      "id": "run-2026-12-28-daily",
+      "kind": "daily",
+      "startedAt": "2026-12-28T10:29:00-06:00",
+      "finishedAt": null,
+      "windowStart": "2026-12-27",
+      "windowEnd": "2026-12-28",
+      "sources": [
+        {
+          "id": "arxiv-rss",
+          "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+          "status": "ok",
+          "http": 200,
+          "requests": 9,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "RSS for physics.plasm-ph, quant-ph, nucl-th, nucl-ex, cond-mat.supr-con, math-ph, cond-mat.str-el, cond-mat.mes-hall and hep-th: HTTP 200, Monday 28 Dec 2026 feed (pubDate 00:00 -0500), 0 items in every feed. Monday follows the weekend, and the Sunday-evening announcement would normally appear in the Monday feed; no items were announced."
+        },
+        {
+          "id": "arxiv-api",
+          "url": "https://export.arxiv.org/api/query",
+          "status": "ok",
+          "http": 200,
+          "requests": 3,
+          "returned": 253,
+          "new": 0,
+          "ms": null,
+          "error": "physics.plasm-ph newest submitted first (80 results) HTTP 200: newest submission still 2612.40280 (2026-12-24). quant-ph newest submitted first (150 results) HTTP 200: newest 2612.41438 (2026-12-24). id_list lookup resolved all 23 arXiv carry-overs. No new arXiv submission since 2026-12-24."
+        },
+        {
+          "id": "arxiv-oai",
+          "url": "https://oaipmh.arxiv.org/oai",
+          "status": "ok",
+          "http": 200,
+          "requests": 7,
+          "returned": 9,
+          "new": 0,
+          "ms": null,
+          "error": "ListRecords physics.plasm-ph from 2026-12-25: 9 records, all datestamped 2026-12-25 (older papers or replacements). GetRecord resolved licences for the 6 scored arXiv carry-overs."
+        },
+        {
+          "id": "nuclear-fusion-rss",
+          "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+          "status": "ok",
+          "http": 200,
+          "requests": 1,
+          "returned": 10,
+          "new": 0,
+          "ms": null,
+          "error": "Byte-identical to the 2026-12-27 feed; no new article."
+        },
+        {
+          "id": "crossref",
+          "url": "https://api.crossref.org/journals/1741-4326/works",
+          "status": "ok",
+          "http": 200,
+          "requests": 5,
+          "returned": 180,
+          "new": 0,
+          "ms": null,
+          "error": "Nuclear Fusion (60 newest by published-online), Plasma Physics and Controlled Fusion (40) and Physics of Plasmas (40): no article online after 2026-12-24. Fusion Engineering and Design listing (40) was not sorted by date (sort ignored) and was not used for new-item detection. Crossref metadata resolved for the TBR paper 10.1080/15361055.2026.2728553."
+        },
+        {
+          "id": "osti",
+          "url": "https://www.osti.gov/api/v1/records",
+          "status": "ok",
+          "http": 200,
+          "requests": 2,
+          "returned": 50,
+          "new": 1,
+          "ms": null,
+          "error": "Records entered 2026-12-28 include Fusion Science and Technology paper 'Evaluation of Flux- and Depletion-Based Methodologies for Tritium Breeding Ratio Prediction' (OSTI 17425942, DOI 10.1080/15361055.2026.2728553, published 2026-09-18), not catalogued before; scored today as E-PLANT HOLD. Other records entered 2026-12-26..28 are unrelated (astrophysics, additive manufacturing, fission safeguards) or older fusion records already seen."
+        },
+        {
+          "id": "iaea-inis",
+          "url": "https://inis.iaea.org/api/records",
+          "status": "failed",
+          "http": 403,
+          "requests": 1,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "HTTP 403 persists."
+        },
+        {
+          "id": "openalex",
+          "url": "https://api.openalex.org/works",
+          "status": "skipped",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "OPENALEX_API_KEY unset"
+        },
+        {
+          "id": "local-intake",
+          "url": null,
+          "status": "ok",
+          "http": null,
+          "requests": 0,
+          "returned": 0,
+          "new": 0,
+          "ms": null,
+          "error": "No new local intake file; no papers from Oscar submitted in chat since the last run."
+        }
+      ],
+      "counts": {
+        "harvested": 32,
+        "duplicates": 0,
+        "merged": 0,
+        "new": 15,
+        "scored": 15,
+        "unscored": 17,
+        "add": 0,
+        "strengthen": 0,
+        "weaken": 0,
+        "hold": 4,
+        "newPillar": 0,
+        "reject": 11
+      },
+      "paperIds": [
+        "nf-2026-aec725",
+        "2612.26254",
+        "ppcf-2026-aed24c",
+        "nf-2026-aecc56",
+        "nf-2026-aec4ec",
+        "nf-2026-aec577",
+        "nf-2026-aec4ed",
+        "2612.26303",
+        "2612.25703",
+        "2612.26109",
+        "ppcf-2026-aed24d",
+        "ppcf-2026-aecb9f",
+        "fst-2026-2728553",
+        "2612.26041",
+        "2612.26673"
+      ],
+      "unscoredIds": [
+        {
+          "id": "2612.26713",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: geometric approach to spatially coupled qLDPC codes. E-QEC scored after burn-control/exhaust; over the cap."
+        },
+        {
+          "id": "2612.26794",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: bootstrap decoder for logical SU(2) gates in transversal architectures. Over the cap."
+        },
+        {
+          "id": "2612.26797",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: predicting bivariate bicycle code performance. Over the cap."
+        },
+        {
+          "id": "2612.26838",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: Clifford simulator for QEC under non-Pauli device noise. Over the cap."
+        },
+        {
+          "id": "2612.26879",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: depth-optimal coherent encoding of good qLDPC codes. Over the cap."
+        },
+        {
+          "id": "2612.27134",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: magic gates below the color-code threshold (Quantinuum Helios hardware). Over the cap."
+        },
+        {
+          "id": "2612.26230",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: measurement-free QEC of erasure errors. Over the cap."
+        },
+        {
+          "id": "2612.25871",
+          "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: quantum error correction for reliable quantum memory (introductory chapter). Over the cap."
+        },
+        {
+          "id": "2612.39954",
+          "reason": "E-QEC candidate queued since PR #71: surface-code search for spin-sector collapse noise on an ion trap. Over the cap."
+        },
+        {
+          "id": "2612.40063",
+          "reason": "E-QEC candidate queued since PR #71: classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+        },
+        {
+          "id": "2612.40289",
+          "reason": "E-QEC candidate queued since PR #71: tile codes on semi-hyperbolic tiles. Over the cap."
+        },
+        {
+          "id": "2612.40386",
+          "reason": "E-QEC candidate queued since PR #71: belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+        },
+        {
+          "id": "2612.40645",
+          "reason": "E-QEC candidate queued since PR #71: logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+        },
+        {
+          "id": "2612.40682",
+          "reason": "E-QEC candidate queued since PR #71: erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+        },
+        {
+          "id": "2612.40740",
+          "reason": "E-QEC candidate queued since PR #71: real-time dynamic decoding for fast transversal architectures. Over the cap."
+        },
+        {
+          "id": "2612.41187",
+          "reason": "E-QEC candidate queued since PR #71: TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+        },
+        {
+          "id": "2612.41411",
+          "reason": "E-QEC candidate queued since PR #71: classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+        }
+      ],
+      "fieldCounts": {
+        "plasma": 11,
+        "tqc": 4
+      },
+      "gateMisses": {
+        "A1": 11,
+        "A2": 11,
+        "A3": 15,
+        "A4": 15,
+        "A5": 2,
+        "A6": 0,
+        "A7": 4,
+        "A8": 0,
+        "G4": 11
+      },
+      "claimDelta": "none",
+      "versionBump": null,
+      "fulltext": {
+        "cached": 0,
+        "privateOnly": 0,
+        "noOA": 1
+      },
+      "tests": {
+        "command": "PYTHONPATH=. python3 -m pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+        "result": "pass",
+        "summary": "22 passed, 30 subtests passed"
+      },
+      "branch": "observatory/2026-12-28",
+      "pr": null,
+      "suspiciousContent": [],
+      "notes": "Monday run (CT date 2026-12-28), first run after the 2026-12-27 reconciliation (PR #75, merge 76bfd82), which closed Observatory PRs #54, #56, #64, #66, #68, #70, #71, #73 and #74 and added HOLD claims E-EXH, E-BURN and E-PLANT. No older observatory PR is open, so the branch was cut from origin/feature/research-grade-physics 76bfd82. arXiv: all nine RSS feeds for Monday 28 Dec had 0 items; the API showed no physics.plasm-ph or quant-ph submission newer than 2026-12-24; OAI records for physics.plasm-ph since 2026-12-25 are datestamped 2026-12-25. Nuclear Fusion RSS byte-identical to 2026-12-27; Crossref showed no NF, PPCF or PoP article online after 2026-12-24. OSTI listed one new fusion-relevant record, the tritium breeding ratio methodology paper (OSTI 17425942), scored today. IAEA INIS HTTP 403. OpenAlex skipped (key unset). Scored 15 (15-card cap), yesterday's 31 unscoredIds first: the burn-control/fuelling and exhaust-related carry-overs first (NF aec725 fuelling/heating pattern; arXiv 2612.26254 Raytrax; PPCF aed24c edge stability/RMP), then the other non-E-QEC carry-overs oldest first (NF aecc56, aec4ec, aec577, aec4ed; arXiv 2612.26303, 2612.25703, 2612.26109; PPCF aed24d, aecb9f), then the new plant paper (FST 2728553), then the oldest E-QEC carry-overs (2612.26041, 2612.26673). 4 HOLD: nf-2026-aec725 (E-BURN, core fuelling), fst-2026-2728553 (E-PLANT, tritium breeding), 2612.26041 and 2612.26673 (E-QEC). 11 REJECT (off-path reading list, A1 misses under the current claims, including E-EXH, E-BURN and E-PLANT). 0 ADD, 0 bump. 4 A7 misses (each new HOLD). Effect of the new claims: two of today's papers bind claims that did not exist before 2026-12-27 (aec725 to E-BURN, FST 2728553 to E-PLANT). No scored paper bound E-EXH today: the only exhaust-related carry-over scored, PPCF aed24c, studies pedestal stability and RMP screening and reports no divertor heat-load, detachment or lambda_q observable. Previously rejected papers were not rescored (reconciliation 2026-12-27: new HOLD claims apply to future scoring; earlier REJECT decisions retained). Candidates for Oscar to consider for rebinding are listed in the PR body only. 17 carry-overs remain, all E-QEC candidates. score.py was run for the three bound HOLD claims' papers; unbound REJECT papers were routed by the A1 rule without a score.py call, as in earlier runs. This run log is mirrored at the top of catalog.runs."
+    },
     {
       "id": "run-2026-12-27-daily",
       "kind": "daily",
