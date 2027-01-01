@@ -1,6 +1,533 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "cards": [
+    {
+      "id": "rev-2027-01-01-2612.50091",
+      "paperId": "2612.50091",
+      "date": "2027-01-01",
+      "bind": [
+        "S-L3"
+      ],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "pass",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "G1 passes: the quantities are the Vlasov-Poisson field mode and distribution, in normalized units. G2 passes: no plant ledger is closed. G3 passes: no cross-section or rate is scaled without bound. G4 passes: 1D electrostatic Vlasov-Poisson is an S-L3 platform. G5 passes: the Lean library can be rebuilt and its axiom audit rerun this quarter. G6 passes: no Q_eng is computed."
+      },
+      "gateNote": "G1 passes: the quantities are the Vlasov-Poisson field mode and distribution, in normalized units. G2 passes: no plant ledger is closed. G3 passes: no cross-section or rate is scaled without bound. G4 passes: 1D electrostatic Vlasov-Poisson is an S-L3 platform. G5 passes: the Lean library can be rebuilt and its axiom audit rerun this quarter. G6 passes: no Q_eng is computed.",
+      "score": "S-L3 C4 T2 D2 A3 stays",
+      "action": "HOLD",
+      "route": "QUEUE",
+      "version": null,
+      "disputer": "An existence theorem that some finely prepared small data trap particles does not show that trapping changes a fusion-relevant rate, and the constants are not given. S-L3 stays C4.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A mathematical construction for the 1D periodic electrostatic Vlasov-Poisson equation: from arbitrarily small perturbations of stable homogeneous equilibria, in sufficiently high Sobolev regularity, plasma echoes are programmed (an inverse 'echo programming' step) so that the field returns to strength of order epsilon and then drives significant rearrangement of the velocity distribution and persistent particle trapping, including coherent standing waves. The arXiv comment says the draft announces results whose proofs are in a Lean formalization, github.com/Jacob24876/VP-Echoes.",
+        "why": "Binds S-L3 only (Vlasov / hole-burning structures must sit in the rate): it is a rigorous statement that nonlinear trapping and coherent structures can form from arbitrarily small, Penrose-stable data, so linear Landau damping alone does not bound late-time Vlasov behaviour. Bare arXiv, so A5 fails and C4 does not move. Not hole-burning, SRS or SBS, and not a reactivity or Q. New HOLD is an A7 miss.",
+        "limit": "Existence results in 1D electrostatic Vlasov-Poisson with unspecified constants c, C and epsilon_0; no collisions, no magnetic field, no 3D; the human-readable manuscript is not yet released and the Lean proofs were written with AI coding agents and are self-assessed."
+      },
+      "claimDelta": "none",
+      "whyQueued": "A1 pass (S-L3 only). A2 pass. A3 miss: HOLD is not INCLUDE. A4 miss: C unchanged and no published numerical bound tightens. A5 miss: bare arXiv. A6 pass. A7 miss: one more HOLD. A8 pass.",
+      "autoGate": "miss A3, A4, A5, A7",
+      "scoreHeuristic": {
+        "importance": 62,
+        "confidence": 70,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50495",
+      "paperId": "2612.50495",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Better molecular rate tables do not by themselves show that a detached divertor keeps target loads within limits at Q_sci = 1000.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Collisional-radiative rate coefficients for destruction of H2 in vibrational and rotational levels (v,J), and of HD, D2, HT, DT and T2 in vibrational levels (J = 0), split into fourteen channels by final atoms, with the code that computes them. Tables for H2, D2 and T2 (J = 0) carry uncertainties propagated from the atomic and molecular data.",
+        "why": "Molecular rates are inputs to edge and detachment modelling, but the paper reports no detachment state, lambda_q, target heat flux or power balance. It does not bind E-EXH. Off-path reading list. It does not change the exhaust-limited size R about 5.4-6.7 m.",
+        "limit": "Atomic and molecular data product; rotational resolution only for H2; no divertor simulation or validation against a detached plasma in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 50,
+        "confidence": 70,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50410",
+      "paperId": "2612.50410",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "DR rate tables with a factor-of-three reference spread cannot calibrate the E-EXH detachment claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Model rate coefficients and cross sections for dissociative recombination and dissociative excitation of H2+, HD+, HT+, D2+, DT+ and T2+ from two-step multichannel quantum-defect theory with R-matrix input. The abstract says absolute DR of vibrationally excited ions is not validated: for hot H2+ the model lies between storage-ring data and an older recommended cross section whose rate coefficients differ by factors of 2.8-2.9 at Te = 0.3-1 eV.",
+        "why": "Inputs to edge molecular chemistry, not a detachment, heat-flux or burn result. Does not bind E-EXH. Off-path reading list.",
+        "limit": "Model data with an acknowledged factor 2.8-2.9 spread in the reference data for hot H2+; no divertor result."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 44,
+        "confidence": 68,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.51088",
+      "paperId": "2612.51088",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A better equilibrium basis up to the separatrix does not measure or bound divertor heat loads.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A ridge basis built on the Fourier-Zernike basis lets inverse MHD equilibrium solvers such as VMEC and DESC represent sharp corners along prescribed X-lines of a separatrix while keeping the magnetic field bounded and continuous, and the current density bounded for suitable profiles.",
+        "why": "Separatrix geometry matters for divertors, but this is an equilibrium representation method with no exhaust, heat-flux or detachment result. Does not bind E-EXH. Off-path reading list.",
+        "limit": "Numerical method; no divertor heat-load or transport calculation."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 42,
+        "confidence": 68,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.49955",
+      "paperId": "2612.49955",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A drift-kinetic island correction does not bind exhaust, burn control or the plant ledger.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Extends drift-kinetic theory of small magnetic islands in a low-collisionality tokamak to include a finite-width chaotic layer of overlapping secondary islands near the separatrix, where parallel streaming may relax the pressure gradient that governs neoclassical tearing mode growth. The layer field is prescribed as harmonics localised near the separatrix and the equations are expanded in its amplitude.",
+        "why": "NTM physics affects confinement, but no burn-control, exhaust or plant quantity is reported. Off-path reading list.",
+        "limit": "Analytic expansion in a prescribed layer amplitude; no experimental comparison in the abstract."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 40,
+        "confidence": 66,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.51011",
+      "paperId": "2612.51011",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "An equilibrium parameterisation does not bind any KEEP or HOLD claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Introduces RMFEquilibrium in DESC, building cross-sections of toroidal-helix stellarators in a rotation-minimizing frame along a helical axis, because constant-phi planes cut such plasmas obliquely; the abstract says a circular tube with radius half the helical amplitude is 6 per cent in error with five toroidal harmonics per field period in the standard representation.",
+        "why": "Stellarator equilibrium representation; no exhaust, burn-control or plant result. Off-path reading list.",
+        "limit": "Equilibrium-code method; no transport or power balance."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 36,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50387",
+      "paperId": "2612.50387",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Transport transitions in a reduced interchange model do not bind E-EXH, E-BURN or E-PLANT.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A fluid model of buoyancy-driven interchange dynamics in a magnetised, unstably stratified plasma, derived for a Z-pinch and for an atmosphere under gravity, with a single dimensionless parameter Lambda. The study reports transitions between high- and low-transport states and spontaneous imbalance in the Alfvenic turbulence.",
+        "why": "Transport-transition physics in a reduced model; not a tokamak burn, exhaust or plant quantity. Off-path reading list.",
+        "limit": "Reduced fluid model; Z-pinch and atmospheric geometry rather than a divertor tokamak."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 34,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.49658",
+      "paperId": "2612.49658",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Strongly coupled tracer diffusion does not bind any magnetic-confinement HOLD claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Proposes that a trace ion of charge Z in a strongly coupled plasma acts as a sphere of radius proportional to Z^(1/3): high-charge impurities diffuse as Stokes-Einstein spheres in a viscous host and low-charge impurities percolate through a heavier host. The analytic law agrees with molecular dynamics to about 10% for charge ratios up to 32.",
+        "why": "Dense-plasma transport for astrophysics and inertial fusion; not magnetic-confinement burn control or exhaust. Off-path reading list.",
+        "limit": "Strong-coupling regime; validated against molecular dynamics only."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 30,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.51053",
+      "paperId": "2612.51053",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A memory collision operator does not bind E-EXH, E-BURN, E-PLANT or S-L3 hole-burning.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Derives a kinetic equation from the BBGKY hierarchy that keeps memory from the finite duration of collisions, treats moderate coupling through equilibrium spatial correlations and includes the magnetic field in collisional dynamics, giving a parameter-free collision operator for time correlation functions.",
+        "why": "Collision-operator theory for moderately coupled, strongly magnetized plasmas; not a fusion burn, exhaust or plant quantity. Off-path reading list.",
+        "limit": "Regime of moderate coupling and strong magnetization; abstract-level comparison only."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 30,
+        "confidence": 64,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.49922",
+      "paperId": "2612.49922",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "An identifiability review does not bind any claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A review asking whether physics-informed machine learning plus partial experimental observations determine a unique hidden system state, and proposing a way to answer it.",
+        "why": "Methodological review; no fusion ledger quantity. Off-path reading list.",
+        "limit": "Review; no new measurement."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 20,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50133",
+      "paperId": "2612.50133",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "A sandpile model does not bind any claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A sandpile model in which recent activity attracts mobile drains self-organises into travelling bands with a characteristic spacing, increasing internal transport without changing the mean outflow.",
+        "why": "Statistical-physics model; not a fusion ledger quantity. Off-path reading list.",
+        "limit": "Toy model; no plasma measurement."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 18,
+        "confidence": 58,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50185",
+      "paperId": "2612.50185",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "An RF sheath diagnostic study does not bind any claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A one-dimensional simulation follows argon ions across a radio-frequency sheath and through an ideal retarding field energy analyser, up to 10 Pa and 2-27.12 MHz, to test whether the derived ion energy distribution matches the true one at the electrode.",
+        "why": "Low-temperature plasma diagnostics; off-path reading list.",
+        "limit": "Argon RF discharge only."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 16,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.50243",
+      "paperId": "2612.50243",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Fast-neutral bombardment in an RF discharge does not bind any claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "A Monte Carlo model of Ar+ ions and fast Ar neutrals across a collisional 13.56 MHz sheath (maximum sheath voltage 2000 V, 0.5-10 Pa) estimates how much electrode bombardment a retarding field energy analyser misses because it does not detect neutrals.",
+        "why": "Low-temperature plasma diagnostics; off-path reading list.",
+        "limit": "Argon RF discharge only."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 16,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.42092",
+      "paperId": "2612.42092",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Radiation-belt transport inference does not bind any fusion claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "FIRE, a physics-informed neural network conditioned on solar wind and geomagnetic state, reconstructs outer radiation belt electron flux from 0.24 to 4.2 MeV over 2014-2016 from Van Allen Probes data and infers Fokker-Planck transport coefficients.",
+        "why": "Space-plasma inference; off-path reading list. Carry-over from the 2026-12-26 queue.",
+        "limit": "Magnetospheric application."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 14,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
+    {
+      "id": "rev-2027-01-01-2612.42803",
+      "paperId": "2612.42803",
+      "date": "2027-01-01",
+      "bind": [],
+      "gates": {
+        "G1": "pass",
+        "G2": "pass",
+        "G3": "pass",
+        "G4": "fail",
+        "G5": "pass",
+        "G6": "pass",
+        "note": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound."
+      },
+      "gateNote": "A1 miss: no KEEP/HOLD claim covers this topic, including the E-EXH, E-BURN and E-PLANT HOLD claims added 2026-12-27; G4 fail because unbound.",
+      "score": "none (off-path reading list)",
+      "action": "REJECT",
+      "route": "OFF-PATH",
+      "version": null,
+      "disputer": "Solar-wind solitary structures do not bind any fusion claim.",
+      "ledger": "none.",
+      "plain": {
+        "core": "Validates a multi-diagnostic framework for identifying magnetosonic solitary structures in solar-wind plasma with WIND data at L1, using the sheath of the ICME that drove the geomagnetic storm of 19-20 January 2026.",
+        "why": "Space-plasma observation; off-path reading list. Carry-over from the 2026-12-26 queue.",
+        "limit": "Single-spacecraft solar-wind case study."
+      },
+      "claimDelta": "none",
+      "whyQueued": "Not queued (A1 miss: unbound, so it stays off the active HOLD queue).",
+      "autoGate": "miss A1, A2, A3, A4",
+      "scoreHeuristic": {
+        "importance": 12,
+        "confidence": 60,
+        "popularity": 2
+      }
+    },
     {
       "id": "rev-2026-12-31-ppcf-2026-aec7fd",
       "paperId": "ppcf-2026-aec7fd",

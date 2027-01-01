@@ -26,6 +26,7 @@ Runs from 2026-09-23 through 2026-10-03 were committed directly to `feature/rese
 
 | Date | PR | Holds | Rejects | Carry-overs queued | Run file | Review cards |
 | --- | --- | ---: | ---: | ---: | --- | --- |
+| 2027-01-01 | PR opened by this run (left open for Oscar) | 1 | 14 | 72 | [`research/runs/2027-01-01.json`](2027-01-01.json) | [`research/reviews/2027-01-01/`](../reviews/2027-01-01/) (15) |
 | 2026-12-31 | PR opened by this run (left open for Oscar) | 0 | 15 | 61 | [`research/runs/2026-12-31.json`](2026-12-31.json) | [`research/reviews/2026-12-31/`](../reviews/2026-12-31/) (15) |
 | 2026-12-30 | PR opened by this run (left open for Oscar) | 0 | 15 | 52 | [`research/runs/2026-12-30.json`](2026-12-30.json) | [`research/reviews/2026-12-30/`](../reviews/2026-12-30/) (15) |
 | 2026-12-29 | PR opened by this run (left open for Oscar) | 5 | 10 | 46 | [`research/runs/2026-12-29.json`](2026-12-29.json) | [`research/reviews/2026-12-29/`](../reviews/2026-12-29/) (15) |
