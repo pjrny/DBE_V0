@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
       "id": "D-20261208-01",
@@ -2748,6 +2748,222 @@
         "OI-048"
       ],
       "fastestPath": "HTTP status codes and repository commit logs recorded during the run.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-01",
+      "date": "2027-01-01",
+      "paper": "both",
+      "section": "Observatory 2027-01-01; Q=1000 exhaust beam (OI-006, OI-008) and DBE-S S-L3 microphysics",
+      "kind": "discovery",
+      "title": "Observatory 2027-01-01: 15 scored, 1 HOLD on S-L3 (Vlasov-Poisson echo trapping), 14 REJECT",
+      "summary_plain": "Today's Observatory scan scored 15 papers: 13 new plasma papers from the 1 January arXiv listing and 2 old carry-overs. One was held: a mathematical result that plasma echoes can cause lasting particle trapping from tiny, stable starting perturbations. It binds the DBE-S S-L3 claim only and does not raise its confidence level. Two molecular-hydrogen data papers feed divertor models but report no detachment or heat-flux number, so they were not bound to the exhaust claim.",
+      "detail": "Observatory PR #84 (observatory/2027-01-01) was cut from the head of still-open PR #82 (ca87e6e), which contains still-open PR #80, #78 and #76. HOLD: arXiv 2612.50091 (J. Bedrossian) binds S-L3; bare arXiv, A5 miss; C4 unchanged; new HOLD is an A7 miss (gate misses A3, A4, A5, A7). REJECT, off-path reading list: 2612.50495 (collisional-radiative rates for H2 (v,J) and HD, D2, HT, DT, T2, fourteen channels, with uncertainty tables for H2, D2, T2), 2612.50410 (DR and DE of H2+ isotopologues; abstract notes reference rate coefficients for hot H2+ differ by factors of 2.8-2.9 at Te = 0.3-1 eV), 2612.51088 (ridge basis for sharp separatrix in inverse MHD equilibria), 2612.49955, 2612.51011, 2612.50387, 2612.49658, 2612.51053, 2612.49922, 2612.50133, 2612.50185, 2612.50243, and carry-overs 2612.42092 and 2612.42803. Crossref and OSTI returned no fusion records beyond ones already catalogued. 72 carry-overs queued. claims.json not edited. Exhaust-limited size R about 5.4-6.7 m unchanged.",
+      "evidence_tier": "CONDITIONAL",
+      "test": {
+        "hypothesis": "No paper scored today reports a detached-divertor target heat load, lambda_q or power balance that could move E-EXH at the 675 MW, Q_sci = 1000 point.",
+        "null": "At least one scored paper reports such a number for a reactor-relevant exhaust condition.",
+        "kill": "If any scored abstract gives a target heat flux, lambda_q or detachment threshold at P_sep of order 85 MW or more, bind it to E-EXH and revisit. Not found today.",
+        "result": "Not killed. The two molecular-hydrogen papers are atomic-data inputs only; the ridge-basis paper is an equilibrium method."
+      },
+      "sources": [
+        {
+          "title": "Observatory PR #84",
+          "url": "https://github.com/pjrny/DBE_V0/pull/84"
+        },
+        {
+          "title": "arXiv 2612.50091",
+          "url": "https://arxiv.org/abs/2612.50091"
+        },
+        {
+          "title": "arXiv 2612.50495",
+          "url": "https://arxiv.org/abs/2612.50495"
+        },
+        {
+          "title": "arXiv 2612.50410",
+          "url": "https://arxiv.org/abs/2612.50410"
+        }
+      ],
+      "openIssues": [
+        "OI-006",
+        "OI-008"
+      ],
+      "fastestPath": "arXiv physics.plasm-ph RSS for 1 Jan 2027, arXiv API and OAI, checked against the catalog on observatory/2026-12-31.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-02",
+      "date": "2027-01-01",
+      "paper": "DBE-S",
+      "section": "Forensic deep dive; S-L3 Vlasov microphysics beam; formal artifacts beyond 0-D (OI-038)",
+      "kind": "significant-candidate",
+      "title": "VP-Echoes: Lean proof of nonlinear plasma-echo revival in 1D Vlasov-Poisson rebuilt locally with standard axioms only",
+      "summary_plain": "Jacob Bedrossian posted a Lean library proving that tiny, carefully prepared perturbations of a stable plasma can produce a large electric-field echo much later, even though the linear theory says the field should have died away. We rebuilt the main revival theorem on the box and it depends only on Lean's three standard axioms. This is a proved mathematical fact about an idealised one-dimensional plasma with no collisions; it is not evidence about any fusion rate or Q.",
+      "detail": "Repo Jacob24876/VP-Echoes, single commit c44c9e30 (2026-12-30 UTC), Lean 4.34.1, Mathlib v4.34.1, about 779k lines of Lean. Local build on the box: lake exe cache get, then lake build --wfail VPEchoes.Frozen.DeterministicRevival completed (9542 jobs, exit 0). #print axioms VPEchoes.deterministicRevival: [propext, Classical.choice, Quot.sound]. The DeterministicRevival Solution.lean (by exact VPEchoes.deterministicRevival) elaborated with warningAsError and no output; its definitions and statement are textually identical to Challenge.lean after removing comments (3550 characters each). The 13 sorry in the repo are the intentional one-per-Challenge.lean placeholders; no axiom declarations were found. The author's GitHub Actions run 52886792846 on c44c9e30 (lake build --wfail plus verify.py, which checks 49 declarations against the same three axioms) concluded success; the other 12 theorems were not rebuilt locally. Semantic read of the revival statement: for M the Cauchy law 1/(pi(1+v^2)) or the Maxwellian pi^(-1/2) exp(-v^2), and Sobolev index m >= 5, there are c, C, eps0 > 0 such that for every eps in (0, eps0) a smooth positive datum within eps of M in a weighted H^m norm has a classical solution of repulsive periodic Vlasov-Poisson with, at some t* in [c/eps^2, C/eps^2], |E_1(t*)| >= c eps, while every linearized solution from the same datum has |E_1(t*)| <= eta(eps) eps with eta -> 0; it also asserts a quiet interval of length >= c/eps^2 with |E| <= C eps^2, and, for the Cauchy law, E = 0 on [0, c/eps^2]. The conclusion c eps <= |E_1| rules out the trivial solution E = 0. SymPy 1.14.0 checks: both backgrounds integrate to 1, matching the neutralising term -1; both are single-humped (M'(v) = -2v/(pi(1+v^2)^2) and -2v exp(-v^2)/sqrt(pi)); for the Cauchy law the linear dielectric is eps(k,w) = (w + ik - 1)(w + ik + 1)/(w + ik)^2, roots w = +-1 - ik, and the free-streaming mode-1 density is exp(-t), so the linear field decays exponentially, consistent with the o(eps) linear bound at t* of order 1/eps^2. Illustrative only: at n = 1e20 m^-3, 1/omega_pe = 1.773e-12 s, so 1/eps^2 plasma periods is 1.77e-8 s for eps = 0.01 and 1.77e-6 s for eps = 0.001, times the unstated constants c to C. The formalization metadata says AI coding agents (Codex, Claude, DeepSeek) wrote the Lean proofs under the author's direction, review status self-assessed, and the manuscript is in preparation. Three files adapt lean-plasma (Braams) modules. Bottleneck: 1D, electrostatic, collisionless, unstated constants. Catalyst: first kinetic-level (phase-space) formal artifact touching the S-L3 beam, beyond the 0-D scope noted in OI-038. Lean formalization is not evidence of physical truth.",
+      "evidence_tier": "PROVED",
+      "test": {
+        "hypothesis": "VPEchoes.deterministicRevival builds from source and depends only on propext, Classical.choice and Quot.sound, and its statement is non-vacuous: a nonlinear mode-1 field of at least c eps at a time of order 1/eps^2 where the linearized field is o(eps).",
+        "null": "The build fails, the axiom list includes sorryAx or a custom axiom, or the statement can be met by a trivial solution.",
+        "kill": "Build failure, a non-standard axiom, or a Challenge/Solution statement mismatch would downgrade this to SEMANTICALLY UNVERIFIED. Any claim that this changes a fusion rate or Q is killed unless a separate physics link is shown.",
+        "result": "Passed for deterministicRevival: local build exit 0, standard axioms only, Challenge and Solution statements identical, E = 0 excluded by the c eps lower bound. Other 12 theorems rely on the author's CI run. No fusion-rate or Q consequence; S-L3 stays C4."
+      },
+      "sources": [
+        {
+          "title": "arXiv 2612.50091, From plasma echoes to nonlinear particle trapping and coherent waves near stable equilibria in Vlasov-Poisson",
+          "url": "https://arxiv.org/abs/2612.50091"
+        },
+        {
+          "title": "VP-Echoes repository",
+          "url": "https://github.com/Jacob24876/VP-Echoes"
+        },
+        {
+          "title": "VP-Echoes commit c44c9e30",
+          "url": "https://github.com/Jacob24876/VP-Echoes/commit/c44c9e30"
+        },
+        {
+          "title": "DeterministicRevival challenge statement",
+          "url": "https://github.com/Jacob24876/VP-Echoes/blob/c44c9e30/VPEchoesChallenges/DeterministicRevival/Challenge.lean"
+        },
+        {
+          "title": "verify.py axiom audit",
+          "url": "https://github.com/Jacob24876/VP-Echoes/blob/c44c9e30/verify.py"
+        },
+        {
+          "title": "Author CI run 52886792846",
+          "url": "https://github.com/Jacob24876/VP-Echoes/actions/runs/52886792846"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "Found via the arXiv comment on 2612.50091 in today's physics.plasm-ph cross-list, minutes into the scan; the repository was not in the PlasmaLean, VMEX or lean-plasma watch list.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-03",
+      "date": "2027-01-01",
+      "paper": "general",
+      "section": "PlasmaLean head check; formal artifacts (OI-038)",
+      "kind": "significant-candidate",
+      "title": "PlasmaLean adds a matched virial pressure identity for loaded launches, not a Q result, not rebuilt",
+      "summary_plain": "PlasmaLean moved 11 commits past yesterday's head to 687de050. The new files prove an exact pressure budget for a launch: the pressure rise costs at most one third of the initial magnetic self-energy. This is a bound inside the project's own launch model, not a fusion gain, Q_sci or Q_eng.",
+      "detail": "Compare d0d4cd8f...687de050: ahead 11, behind 0. Twenty-five new files PlasmaLean/Design/CircularMovingGraphRelMatchedVirial*.lean. In CircularMovingGraphRelMatchedVirialGain.lean the theorem gain states: integral of pressure = 32 * pulseVolume + (integral |selfField|^2 - integral |smoothField selfField|^2)/6 for any valid loaded launch; lower states 32 * pulseVolume <= integral of pressure; upper states integral of pressure <= 32 * pulseVolume + (integral |selfField|^2)/6. The docstring's 'one third of the initial magnetic self-energy' matches /6 if the self-energy is (1/2) integral |B|^2 (SymPy: 1/6 = (1/3)(1/2)). The name gain refers to a pressure budget, not a fusion gain. Commit messages mention separate tests for gain and alpha heating; not read in detail. No sorry or axiom in the file read. Not rebuilt; QL-006 stays queued.",
+      "evidence_tier": "SEMANTICALLY UNVERIFIED",
+      "test": {
+        "hypothesis": "The new Virial theorems bound a launch pressure integral by magnetic self-energy and do not state Q_sci or Q_eng.",
+        "null": "The new theorems define or bound P_fus/P_heat or a plant ratio.",
+        "kill": "If a rebuild fails or printed axioms include sorryAx, the formal status stays unverified. If a new theorem identifies a ratio with Q_sci, reclassify.",
+        "result": "Source read at 687de050: pressure budget only, no Q. Not rebuilt."
+      },
+      "sources": [
+        {
+          "title": "PlasmaLean compare d0d4cd8f...687de050",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/compare/d0d4cd8f...687de050"
+        },
+        {
+          "title": "PlasmaLean commit 687de050",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/commit/687de050"
+        },
+        {
+          "title": "CircularMovingGraphRelMatchedVirialGain.lean",
+          "url": "https://github.com/siddhartha-gadgil/PlasmaLean/blob/687de050/PlasmaLean/Design/CircularMovingGraphRelMatchedVirialGain.lean"
+        }
+      ],
+      "openIssues": [
+        "OI-038"
+      ],
+      "fastestPath": "GitHub compare API for siddhartha-gadgil/PlasmaLean against the 2026-12-31 head d0d4cd8f.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-04",
+      "date": "2027-01-01",
+      "paper": "general",
+      "section": "lean-plasma and VMEX head checks (OI-038, OI-033)",
+      "kind": "discovery",
+      "title": "lean-plasma drafts a Vlasov-Poisson and mean-field roadmap; VMEX adds only a test fix",
+      "summary_plain": "lean-plasma moved 4 commits to aef1c13a and added a roadmap for formalising the Vlasov-Poisson system and mean-field limits, with its targets still written as open placeholders. It cites Miller's mean-field formalization and Bedrossian's Landau-damping formalization. VMEX added one commit that isolates a test; there is no new release after v0.18.3.",
+      "detail": "lean-plasma compare b880f3e3...aef1c13a: ahead 4. Added Roadmaps/VlasovPoissonAndMeanFieldLimits/ (README.md +888 lines, Suggested.lean +789 lines with 65 occurrences of sorry, as stated targets) and Handbook-review.md. The README cites J. K. Miller, Vlasov_Meanfield_Formalization (arXiv:2607.08986) and J. Bedrossian, LandauDamping-Public (arXiv:2609.16801), and says lean-plasma has no existence theorem. VP-Echoes adapts three lean-plasma modules at b819bbed. VMEX compare 303b2924...HEAD: ahead 1, commit fb1b9e5b 'Isolate the missed-anchor Jacobian test from cached ladder solves (#1067)'. Latest release v0.18.3 (2026-12-29).",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "Neither head change adds a proved result that bears on the Q=1000 ledger.",
+        "null": "lean-plasma or VMEX added a proved theorem or solver result on confinement, exhaust or burn.",
+        "kill": "If the Suggested.lean targets are proved without sorry, re-check for an S-L3 or OI-038 binding.",
+        "result": "Roadmap only (targets as sorry); VMEX test isolation only. No Q movement."
+      },
+      "sources": [
+        {
+          "title": "lean-plasma commit aef1c13a",
+          "url": "https://github.com/bjbraams/lean-plasma/commit/aef1c13a"
+        },
+        {
+          "title": "lean-plasma Vlasov-Poisson roadmap",
+          "url": "https://github.com/bjbraams/lean-plasma/blob/aef1c13a/Roadmaps/VlasovPoissonAndMeanFieldLimits/README.md"
+        },
+        {
+          "title": "VMEX commit fb1b9e5b",
+          "url": "https://github.com/uwplasma/VMEX/commit/fb1b9e5b"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-033"
+      ],
+      "fastestPath": "GitHub compare API for bjbraams/lean-plasma and uwplasma/VMEX against yesterday's heads.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-05",
+      "date": "2027-01-01",
+      "paper": "general",
+      "section": "Significant candidates unrelated to Q=1000",
+      "kind": "significant-candidate",
+      "title": "Unsal proposes a route toward a Yang-Mills mass-gap proof via a quantum-deformed lattice theory",
+      "summary_plain": "A math-ph cross-list asks whether Balaban's constructive lattice Yang-Mills method can reach the mass gap if the theory is deformed so its center symmetry stays unbroken. The title says 'toward a proof': it is a proposed route, not a proof of the Millennium Prize problem. Tracked because a valid result would be fundamental.",
+      "detail": "arXiv 2612.49944 (cross-listed to math-ph on 1 Jan 2027). Abstract: Balaban's construction controls the ultraviolet in finite volume; on R^3 x S^1_L it stops because the coupling becomes strong before the gap appears. A double-trace holonomy deformation keeps zero-form center symmetry unbroken at one loop, leaves the ultraviolet and the R^4 theory unchanged and keeps the lattice measure positive. At finite N on a small circle, the abstract says Balaban's construction can be joined to semiclassics, with the coupling running as in four dimensions up to distances of order NL/2pi, then freezing at a small value. Not read beyond the abstract. No Q=1000 relevance.",
+      "evidence_tier": "OPEN",
+      "test": {
+        "hypothesis": "The paper states a complete proof of a mass gap for the deformed lattice theory in the thermodynamic limit.",
+        "null": "It states a program or partial results only.",
+        "kill": "If the full text lists unproved steps or conjectures, keep it as OPEN and do not describe it as a proof.",
+        "result": "Title and abstract describe a route ('toward a proof'); full text not read."
+      },
+      "sources": [
+        {
+          "title": "arXiv 2612.49944",
+          "url": "https://arxiv.org/abs/2612.49944"
+        }
+      ],
+      "openIssues": [],
+      "fastestPath": "arXiv math-ph RSS cross-list filter for 'confinement' in today's scan.",
+      "status": "proposed"
+    },
+    {
+      "id": "D-20270101-06",
+      "date": "2027-01-01",
+      "paper": "general",
+      "section": "Failure and process log (OI-038, OI-048)",
+      "kind": "failure",
+      "title": "Failure and process log 2027-01-01",
+      "summary_plain": "IAEA INIS still returns HTTP 403, OpenAlex is skipped because no key is set, and the Nuclear Fusion RSS feed returned no parseable items. PlasmaLean was not rebuilt and stays queued. Nothing moved the Q=1000 numbers.",
+      "detail": "IAEA INIS HTTP 403. OpenAlex skipped, OPENALEX_API_KEY unset. Nuclear Fusion RSS HTTP 200, byte-identical to the 2026-12-31 fetch, no items parsed; Crossref used. A first Crossref query with from-created-date returned 0 items for all journals; a second with from-online-pub-date worked. The first OSTI request without an Accept header returned XML; a second with Accept: application/json worked. SymPy was not installed on the box; a local virtual environment was created for the checks. PlasmaLean 687de050 not rebuilt; CircularWireCircles.lean timeout history unchanged; QL-006 queued. Only deterministicRevival of VP-Echoes was rebuilt locally; the full verify.py was not run. Killed as a Q result: VP-Echoes revival and PlasmaLean virial pressure bounds are not Q_sci or Q_eng. Q=1000 movement: none.",
+      "evidence_tier": "OPEN",
+      "test": null,
+      "sources": [
+        {
+          "title": "Observatory PR #84",
+          "url": "https://github.com/pjrny/DBE_V0/pull/84"
+        },
+        {
+          "title": "Discoveries PR #83 (previous run)",
+          "url": "https://github.com/pjrny/DBE_V0/pull/83"
+        }
+      ],
+      "openIssues": [
+        "OI-038",
+        "OI-048"
+      ],
+      "fastestPath": "HTTP status codes and build logs recorded during the run.",
       "status": "proposed"
     }
   ]
