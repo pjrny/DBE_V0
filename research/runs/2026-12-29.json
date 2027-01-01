@@ -1,0 +1,357 @@
+{
+  "id": "run-2026-12-29-daily",
+  "kind": "daily",
+  "startedAt": "2026-12-29T10:26:00-06:00",
+  "finishedAt": null,
+  "windowStart": "2026-12-28",
+  "windowEnd": "2026-12-29",
+  "sources": [
+    {
+      "id": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/physics.plasm-ph",
+      "status": "ok",
+      "http": 200,
+      "requests": 9,
+      "returned": 21,
+      "new": 21,
+      "ms": null,
+      "error": "Tuesday 29 Dec 2026 feeds. physics.plasm-ph returned 21 items, including replacements. None were already in the catalog. quant-ph returned 313 items; 12 titles matched error-correction keywords, of which 2612.44965 is a fault-tolerant cost audit of cryptographic attacks and was not queued as E-QEC."
+    },
+    {
+      "id": "arxiv-api",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "ok",
+      "http": 200,
+      "requests": 3,
+      "returned": 234,
+      "new": 21,
+      "ms": null,
+      "error": "physics.plasm-ph newest submitted first: newest 2612.45324 submitted 2026-12-28. quant-ph newest 2612.45393. id_list resolved replacements 2307.09772v3, 2604.23913v3, 2612.17658v2 and 2512.19768v3."
+    },
+    {
+      "id": "arxiv-oai",
+      "url": "https://oaipmh.arxiv.org/oai",
+      "status": "ok",
+      "http": 200,
+      "requests": 6,
+      "returned": null,
+      "new": 0,
+      "ms": null,
+      "error": "ListRecords physics.plasm-ph from 2026-12-26 HTTP 200. GetRecord resolved licences for the five scored arXiv papers."
+    },
+    {
+      "id": "nuclear-fusion-rss",
+      "url": "https://iopscience.iop.org/journal/rss/1741-4326",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 11,
+      "new": 0,
+      "ms": null,
+      "error": "RDF feed HTTP 200 with 11 items; new-article detection used Crossref."
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/journals/1741-4326/works",
+      "status": "ok",
+      "http": 200,
+      "requests": 9,
+      "returned": 180,
+      "new": 4,
+      "ms": null,
+      "error": "Nuclear Fusion: new online 2026-12-29, deuterium retention in W alloys (10.1088/1741-4326/aec971). PPCF: new online 2026-12-29, Helios alpha heat flux (aecba0), xenon aerosol PIC (aed042), W7-X pellet-size scaling (aecba1). Physics of Plasmas: new online 2026-12-29, ICRF startup in LHD (5.0341657) and whistler harmonics (5.0334914). Older PPCF and PoP articles not in the catalog were not treated as new today. Fusion Engineering and Design listing is not date-sorted and was not used for new-item detection."
+    },
+    {
+      "id": "osti",
+      "url": "https://www.osti.gov/api/v1/records",
+      "status": "ok",
+      "http": 200,
+      "requests": 1,
+      "returned": 50,
+      "new": 5,
+      "ms": null,
+      "error": "Fusion records entered 2026-12-29 and not previously catalogued: DIII-D charge-exchange fuelling (OSTI 17432337), EAST SOLPS-ITER boron-neon detachment (OSTI 17426021), MagLIF temperature (OSTI 17430866), MAST-U 3D-field diagnostic (OSTI 17426020). LWIR ICF platform (OSTI 17435170) entered 2026-12-28 and was not catalogued. SLICS on OMEGA left unscored."
+    },
+    {
+      "id": "iaea-inis",
+      "url": "https://inis.iaea.org/api/records",
+      "status": "failed",
+      "http": 403,
+      "requests": 1,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "HTTP 403 persists."
+    },
+    {
+      "id": "openalex",
+      "url": "https://api.openalex.org/works",
+      "status": "skipped",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "OPENALEX_API_KEY unset"
+    },
+    {
+      "id": "local-intake",
+      "url": null,
+      "status": "ok",
+      "http": null,
+      "requests": 0,
+      "returned": 0,
+      "new": 0,
+      "ms": null,
+      "error": "No papers from Oscar submitted for intake since the 2026-12-28 run."
+    }
+  ],
+  "counts": {
+    "harvested": 61,
+    "duplicates": 0,
+    "merged": 0,
+    "new": 15,
+    "scored": 15,
+    "unscored": 46,
+    "add": 0,
+    "strengthen": 0,
+    "weaken": 0,
+    "hold": 5,
+    "newPillar": 0,
+    "reject": 10
+  },
+  "paperIds": [
+    "ppcf-2026-aecba0",
+    "nf-2026-aeb681",
+    "ppcf-2026-aecba1",
+    "nf-2026-aec574",
+    "nf-2026-aec971",
+    "2612.17658",
+    "2612.43009",
+    "2612.44387",
+    "rsi-2026-0349605",
+    "pop-2026-0341657",
+    "pre-2026-yy6p-vtvh",
+    "2612.44345",
+    "2604.23913",
+    "ppcf-2026-aed042",
+    "fp-2026-1969078"
+  ],
+  "unscoredIds": [
+    {
+      "id": "2612.42111",
+      "reason": "New physics.plasm-ph: plasma wakefield acceleration driven by prebunched proton beams. Lower bound-claim relevance than the scored fusion papers; over the cap."
+    },
+    {
+      "id": "2612.42294",
+      "reason": "New physics.plasm-ph: transport cross sections in the one-component plasma. Over the cap."
+    },
+    {
+      "id": "2612.42573",
+      "reason": "New physics.plasm-ph: CNN inference of Yukawa-liquid parameters. Over the cap."
+    },
+    {
+      "id": "2612.42726",
+      "reason": "New physics.plasm-ph: drift-wave turbulence in strongly coupled dusty plasma. Over the cap."
+    },
+    {
+      "id": "2612.43042",
+      "reason": "New physics.plasm-ph: recombination in non-ideal plasmas. Over the cap."
+    },
+    {
+      "id": "2612.43983",
+      "reason": "New physics.plasm-ph: velocity condensation in rotating MHD turbulence. Over the cap."
+    },
+    {
+      "id": "2612.45133",
+      "reason": "New physics.plasm-ph: DFT spectroscopy of compressed hot titanium plasmas. Over the cap."
+    },
+    {
+      "id": "2612.41956",
+      "reason": "New physics.plasm-ph cross-list: hosing instability in plasma-based accelerators. Over the cap."
+    },
+    {
+      "id": "2612.42092",
+      "reason": "New physics.plasm-ph cross-list: radiation-belt electrons. Over the cap."
+    },
+    {
+      "id": "2612.42803",
+      "reason": "New physics.plasm-ph cross-list: solar-wind magnetosonic structures. Over the cap."
+    },
+    {
+      "id": "2612.43972",
+      "reason": "New physics.plasm-ph cross-list: strong-field QED verification route. Over the cap."
+    },
+    {
+      "id": "2612.44979",
+      "reason": "New physics.plasm-ph cross-list: perfectly matched layer for the Yee scheme. Over the cap."
+    },
+    {
+      "id": "2612.45277",
+      "reason": "New physics.plasm-ph cross-list: nonperturbative pair production. Over the cap."
+    },
+    {
+      "id": "2612.45324",
+      "reason": "New physics.plasm-ph cross-list: radiation reaction in plane-wave fields. Over the cap."
+    },
+    {
+      "id": "2307.09772",
+      "reason": "Replacement in physics.plasm-ph: normal mode analysis of fluid discontinuities. Over the cap."
+    },
+    {
+      "id": "2512.19768",
+      "reason": "Replacement in physics.plasm-ph: dynamical-time framework for charged particles. Over the cap."
+    },
+    {
+      "id": "10.1063/5.0334914",
+      "reason": "New Physics of Plasmas online 2026-12-29: higher-harmonic generation of whistler waves. Over the cap."
+    },
+    {
+      "id": "osti-3028357",
+      "reason": "OSTI entered 2026-12-28: SLICS short-lived isotope counting on OMEGA. Over the cap."
+    },
+    {
+      "id": "2612.26713",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: geometric approach to spatially coupled qLDPC codes. E-QEC scored after burn-control/exhaust; over the cap."
+    },
+    {
+      "id": "2612.26794",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: bootstrap decoder for logical SU(2) gates in transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.26797",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: predicting bivariate bicycle code performance. Over the cap."
+    },
+    {
+      "id": "2612.26838",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: Clifford simulator for QEC under non-Pauli device noise. Over the cap."
+    },
+    {
+      "id": "2612.26879",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: depth-optimal coherent encoding of good qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.27134",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: magic gates below the color-code threshold (Quantinuum Helios hardware). Over the cap."
+    },
+    {
+      "id": "2612.26230",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: measurement-free QEC of erasure errors. Over the cap."
+    },
+    {
+      "id": "2612.25871",
+      "reason": "E-QEC candidate, restored 2026-12-27 from the 2026-12-17 queue: quantum error correction for reliable quantum memory (introductory chapter). Over the cap."
+    },
+    {
+      "id": "2612.39954",
+      "reason": "E-QEC candidate queued since PR #71: surface-code search for spin-sector collapse noise on an ion trap. Over the cap."
+    },
+    {
+      "id": "2612.40063",
+      "reason": "E-QEC candidate queued since PR #71: classical comparison theorem for Davies Lindbladians of qLDPC codes. Over the cap."
+    },
+    {
+      "id": "2612.40289",
+      "reason": "E-QEC candidate queued since PR #71: tile codes on semi-hyperbolic tiles. Over the cap."
+    },
+    {
+      "id": "2612.40386",
+      "reason": "E-QEC candidate queued since PR #71: belief-matching with Pauli envelopes for atom-loss decoding on surface codes. Over the cap."
+    },
+    {
+      "id": "2612.40645",
+      "reason": "E-QEC candidate queued since PR #71: logical Hadamard gate for semi-self-dual tile codes. Over the cap."
+    },
+    {
+      "id": "2612.40682",
+      "reason": "E-QEC candidate queued since PR #71: erasure-aware quantum memories with a native three-qubit Rydberg gate. Over the cap."
+    },
+    {
+      "id": "2612.40740",
+      "reason": "E-QEC candidate queued since PR #71: real-time dynamic decoding for fast transversal architectures. Over the cap."
+    },
+    {
+      "id": "2612.41187",
+      "reason": "E-QEC candidate queued since PR #71: TimeLeap real-time decoding of atom loss using revocable belief propagation. Over the cap."
+    },
+    {
+      "id": "2612.41411",
+      "reason": "E-QEC candidate queued since PR #71: classifying transversal non-Clifford gates on quantum LDPC codes via cohomology. Over the cap."
+    },
+    {
+      "id": "2612.41979",
+      "reason": "New quant-ph E-QEC candidate: bosonic quantum error correction reliability. Over the cap; E-QEC after burn-control and exhaust."
+    },
+    {
+      "id": "2612.43703",
+      "reason": "New quant-ph E-QEC candidate: isometric tensor networks for 2D stabilizer states. Over the cap."
+    },
+    {
+      "id": "2612.43791",
+      "reason": "New quant-ph E-QEC candidate: online logical-ambiguity estimation and postselection. Over the cap."
+    },
+    {
+      "id": "2612.44210",
+      "reason": "New quant-ph E-QEC candidate: error correction from protection of Bell nonlocality. Over the cap."
+    },
+    {
+      "id": "2612.45393",
+      "reason": "New quant-ph E-QEC candidate: qudit error-correcting codes from graph states. Over the cap."
+    },
+    {
+      "id": "2603.20294",
+      "reason": "quant-ph replacement E-QEC candidate: 67%-rate CSS code on the FCC lattice. Over the cap."
+    },
+    {
+      "id": "2603.25757",
+      "reason": "quant-ph replacement E-QEC candidate: decoder effects on surface-GKP thresholds. Over the cap."
+    },
+    {
+      "id": "2611.16691",
+      "reason": "quant-ph replacement E-QEC candidate: persistent-mediator architecture for color codes. Over the cap."
+    },
+    {
+      "id": "2611.25025",
+      "reason": "quant-ph replacement E-QEC candidate: Clifford hierarchy from Clifford stabilizers in 2D. Over the cap."
+    },
+    {
+      "id": "2611.38575",
+      "reason": "quant-ph replacement E-QEC candidate: reinforcement-learning control of information erasure in QEC. Over the cap."
+    },
+    {
+      "id": "2601.00972",
+      "reason": "quant-ph replacement E-QEC candidate: surface-code decoding under bit-flip and phase-flip errors. Over the cap."
+    }
+  ],
+  "fieldCounts": {
+    "plasma": 15,
+    "tqc": 0
+  },
+  "gateMisses": {
+    "A1": 10,
+    "A2": 10,
+    "A3": 15,
+    "A4": 15,
+    "A5": 5,
+    "A6": 0,
+    "A7": 5,
+    "A8": 0,
+    "G4": 10
+  },
+  "claimDelta": "none",
+  "versionBump": null,
+  "fulltext": {
+    "cached": 0,
+    "privateOnly": 0,
+    "noOA": 0
+  },
+  "tests": {
+    "command": "PYTHONPATH=. /workspace/dbe/.venv-ci/bin/pytest -q tests/test_research.py tests/test_claims.py tests/test_api.py tests/test_plasma.py tests/test_transport.py tests/test_pages_hub.py",
+    "result": "pass",
+    "summary": "22 passed, 30 subtests passed"
+  },
+  "branch": "observatory/2026-12-29",
+  "pr": null,
+  "suspiciousContent": [],
+  "notes": "Tuesday run (CT date 2026-12-29). Observatory PR #76 (observatory/2026-12-28) is still open, and this run does not merge Observatory PRs, so observatory/2026-12-29 was cut from the head of PR #76 (ba91eb6) and deduped against it. Scored 15, the daily cap. New burn-control, exhaust and plant papers were scored before the 17 E-QEC carry-overs. 5 HOLD: ppcf-2026-aecba0 and nf-2026-aeb681 bind E-EXH; ppcf-2026-aecba1 and nf-2026-aec574 bind E-BURN; nf-2026-aec971 binds E-PLANT. 10 REJECT, off-path reading list. 0 ADD, 0 bump. 5 A7 misses, one per new HOLD. A5 misses counted for the bare arXiv rejects and are not applied to HOLD decisions. The 17 E-QEC carry-overs remain, and lower-relevance new plasma papers and new E-QEC candidates are queued. claims.json was not edited."
+}
